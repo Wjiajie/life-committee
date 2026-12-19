@@ -1,0 +1,668 @@
+{
+  "batch": "batch-08",
+  "articles": [
+    {
+      "article_id": "vol0003-c07",
+      "summary": "探讨微信在理性设计中融入人文关怀的产品观，阐明产品臃肿不在于功能数量而在体验，并分享小团队充分授权的组织原则。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "做产品纠结功能增减或规模定位时，帮你用克制与真实需求替代盲目堆砌"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "团队扩张担心陷入流程僵化时，提醒你保持小规模并给予成员充分授权"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0026-c04",
+      "summary": "系统拆解从用户直觉与极简交互出发的产品思维，通过手机单按键等细节讨论如何克制设计欲望，构建经得起推敲的产品观。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "打磨产品总想靠复杂功能取胜时，引导你回到极简交互与用户第一直觉"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "面对海量产品方法论无所适从时，帮你用底层产品哲学理清判断标准"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0013-c06",
+      "summary": "结合心理学训练与三十年亲身经历拆解抑郁真相，点明抑郁的反面不是快乐而是活力，为陷入情绪泥沼或想陪伴亲友的人提供支点。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "当你被长期低落与无力感吞噬却难以启齿时，帮你理解抑郁并非软弱而是活力枯竭"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "当身边亲友表面乐观却深陷情绪痛苦时，教你读懂隐藏的求救信号并温和靠近"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0095-c01",
+      "summary": "以一名普通哲学系毕业生在三百年后被机器复活的科幻故事，折射个体平凡日常与未来技术剧变碰撞时关于存在与记忆的冲击。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "当你想借助思想实验审视技术奇点与未来社会如何重塑普通人的生命经验时"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "在宏大叙事与琐碎日常之间感到抽离时，借角色回望普通一生的选择与重量"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0016-c07",
+      "summary": "从心理咨询师的真实临床观察出发，揭示人如何从讨好期待的假面中松绑，说明唯有先接纳原本的自己，真正的改变才会发生。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "当你长期活在他人期待的面具下不知自己是谁时，引导你倾听内在真实感受"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "因无法立刻变成完美状态而反复自责时，帮你通过接纳现状获得松弛与转变"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0025-c07",
+      "summary": "指出信息爆炸时代的真正症结不在信息量过多，而在于旧的筛选机制已然失灵，提醒我们先校准问题定义再寻找信息工具。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "当你每天被海量资讯淹没感到精疲力竭时，帮你意识到问题出在筛选机制而非信息本身"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "面对难题久攻不下时，启发你检查是不是从一开始就用错了定义问题的方式"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0088-c05",
+      "summary": "从社交软件演进史剖析长期在线社群的治理悖论，指出任何规模化群体若无约束设计，最终都会因内部人际摩擦走向失序。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "当你经营的社群或团队扩大后气氛变质、噪音变多时，帮你看懂群体失序的结构性成因"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "想理解互联网社交产品与公共讨论为何常走向混乱时，提供早期的清晰洞察"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0014-c04",
+      "summary": "反驳避免丢脸的社交本能，论证敢于问笨问题、不怕显得愚蠢的人如何更快纠偏、触及深层真相并捕捉被忽视的高价值机会。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "因为怕问出幼稚问题而死撑假装懂行时，帮你放下自尊包袱加速真实成长"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "担心想法看起来荒谬而不敢尝试或表达时，给你推翻体面焦虑的勇气"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0071-c06",
+      "summary": "提炼一线实战派的团队管理心法，阐明高效管理者应通过设定方向与评估投入质量来放大团队杠杆，而非陷入事必躬亲的管控。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "带团队只会紧盯结果指标或事事亲自插手时，教你用投入质量与高杠杆替代微观管控"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "想厘清管理者在组织中的真实职责、提升跨团队协作人效时，提供可落地的判断标尺"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0002-c05",
+      "summary": "剖析现代人把爱当成等待被爱、只挑对象或追求瞬间迷恋的常见误区，重申爱是一门需要付出时间练习与学习的生命艺术。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "在亲密关系里总觉得遇不到对的人或害怕不被爱时，帮你把焦点拉回自身的爱之能力"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "把感情当成消费品般频繁筛选却依然感到孤独时，带你反思现代关系里的自我迷失"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0118-c02",
+      "summary": "对话病毒爆款制造机 MSCHF 创始人，拆解艺术与商业跨界恶作剧背后的文化介入机制，反思如何在爆红之后防止创意枯竭。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "做内容或品牌总想追逐爆款却怕流于套路时，参考另类创意团队如何打破品类边界"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "创意陷入重复模板感到枯竭时，看懂如何用文化反讽和跨界实验重燃表达欲"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0055-c04",
+      "summary": "揭示步数、打卡与点赞等游戏化机制如何把人的内在追求偷换成数字竞赛，提醒人分辨自己究竟在玩什么游戏、又为谁而玩。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "当你被各种打卡、排名和点赞指标推着走却越来越空虚时，帮你认清正在玩的虚假游戏"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "因社交比较与数据高低坐立不安时，帮你抽离分数绑定找回最初的行动本意"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0111-c04",
+      "summary": "剖析短视频与信息流如何通过加速刺激扭曲人类的时间感知，解释人们为什么总在不知不觉中被偷走大段注意力与清醒岁月。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "每次想看两分钟手机却刷掉半小时而懊恼时，带你认清产品设计如何暗中劫持时间感"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "感觉休息越刷越累、时间越过越快时，解释碎片化信息输入带来的隐形精神消耗"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0018-c07",
+      "summary": "从认知科学角度解析专家是如何炼成的，指出直觉本质上是长期积累的模式识别与关联检索，为高效教学与刻意练习提供坐标。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "学了很多理论却在实战中派不上用场时，帮你看懂从死记硬背到模式识别的跃迁路径"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "想把直觉和经验条理化时，解释为何海量知识组块才是高质量直觉的真正底座"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0025-c06",
+      "summary": "借科技公司骨干离职的案例探讨专家隐性知识的不可替代性，说明组织应如何识别、留存并善用真正掌握问题直觉的核心人才。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "管理者以为人人都能靠手册替代时，提醒你隐性专家知识才是组织的核心资产"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "想在团队中评估不同成员的真实贡献与判断力时，帮你看清经验组块背后的价值"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0119-c01",
+      "summary": "七十五岁的西蒙在卡内基梅隆大学分享治学与人生回望，谈好奇心如何驱使他在多个学科间穿梭，展现保持终身探索欲的智识榜样。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "对专业边界感到厌倦或丧失探索热情时，从全才学者一生的好奇心实践里汲取能量"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "在年岁增长或跨界尝试时犹豫是否太晚，看懂长期主义研究者如何看待探索本身"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0038-c04",
+      "summary": "结合内在家庭系统疗法与临床案例，揭示许多久治不愈的慢性疼痛其实是内心焦虑或压抑情绪的躯体信使，教人学会倾听而非对抗。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "当身体反复出现查不出器质性病变的疼痛与疲惫时，帮你识别高压下发出的身心警报"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "面对重要时刻就莫名紧张甚至躯体不适时，引导你安抚内心受惊吓的保护部分"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0101-c02",
+      "summary": "从词典编纂到技术革新，论证文明跃迁的关键在于人与人的有效连接，揭示跨界碰撞如何让有限的个体智慧产生倍增效应。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "思考人类社会如何在纷争与挑战中持续进步时，带你看见跨地域连接带来的智识倍增"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "习惯单打独斗感到视野受限时，提醒你开放交流与协作网络如何拓宽个人能力边界"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0052-c03",
+      "summary": "在麦肯锡的经典演讲中戳破到达终点就一劳永逸的幻想，阐述个体为何需要持续打破惯性，通过有意识的自我更新对抗中年僵化。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "当你按部就班完成世俗节点却感到生命日渐枯燥僵化时，提醒你主动开启自我更新"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "误以为到达某个职位或年龄就能高枕无忧时，帮你重拾持续挑战未知的勇气"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0058-c05",
+      "summary": "借达尔文权衡婚姻等经典故事剖析重大人生抉择的困境，指出关键选择往往无法靠利弊清单算尽，它本身就在重塑未来的你。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "面对婚姻、转行等不可逆的人生大决定反复纠结时，帮你理解为何单靠利弊清单算不清"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "因无法预知选择后的全部后果而迟迟不敢落子时，缓和对完美确定性的过度执念"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0007-c05",
+      "summary": "从求职焦虑切入剖析人从为钱所困到驾驭金钱的心路，指出金钱只是价值观的放大器，真正的自由取决于注意力是否被金钱绑架。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "money",
+          "weight": "primary",
+          "reason": "对存款数字感到焦虑或不知赚多少钱才够时，帮你重建金钱与自我价值的健康边界"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "在求职或收入不稳定期被匮乏感压得喘不过气时，带你看清注意力自由的真正含义"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0015-c05",
+      "summary": "把播客、视频与书籍比作持续涌入的信息流，提出对抗过载的根本解法不在于囤积更多笔记，而在于通过动手创造实现信息释放。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "收藏了大量课程与文章却越来越焦虑时，提醒你用动手创作替代无止境的信息囤积"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "觉得自己懂很多却始终写不出或做不出东西时，引导你从输出创造中消化输入"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0017-c07",
+      "summary": "对比迎合注意力经济的流水线内容与经得起岁月沉淀的经典，帮助创作者摆脱高频日更的焦虑，找到深耕作品的节奏。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "陷入追热点、赶更新的创作疲惫时，帮你分辨快餐内容与真正值得倾注心血的经典"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "作品数量不少却感觉没有代表作时，提供从高频交付转向深度挖掘的创作节奏"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0055-c06",
+      "summary": "勾勒个体自我意识演进的五级阶梯，追踪人如何从模仿他人弥补自卑出发，逐步长出独立主体性，最终走向不再被自我执念困住的境地。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "不清楚自己处在个人成长哪个阶段、总在盲目模仿他人时，提供清晰的自我演化图谱"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "突破了基础生存却不知下一步往何处去时，帮你看清自我实现之后的深层转向"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0082-c07",
+      "summary": "借两个学习房间的趣味思想实验，揭示把知识当成打卡清单的局限，论证真正滋养人的学习来自对单一热爱主题的深度沉浸。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "什么热门都想学一点却发现大脑依旧空洞时，帮你看穿广度收集替代不了深度理解"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "被琳琅满目的学习清单分散精力时，引导你收拢战线回到真正令自己着迷的单一命题"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0082-c08",
+      "summary": "提出衡量信息摄入深度的注意力资本框架，对比被动喂养导致的固执偏见与专注求证带来的开放心态，教你辨别自己是否真懂。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "读了不少观点却容易被情绪带偏、陷入非黑即白争论时，用注意力资本校准认知深度"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "想验证自己对某个领域究竟是真懂还是浅层复读时，提供一套检验信息质量的标尺"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0099-c03",
+      "summary": "指出大语言模型的本质是将电力转化为智能的机器，剖析算力幂律增长背后能源供应、经济成本与物理定律构成的硬约束。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "想知道AI热潮继续狂飙到底卡在哪个现实瓶颈时，带你从算法转向能源与物理基建视角"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "被各种AI奇迹宣传冲昏头脑时，用能量转化与算力账单拉回冷静的底层物理尺度"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0042-c07",
+      "summary": "对比组织面对失误时本能寻找替罪羊的指责文化与基于契约的负责机制，指出唯有转向共同追查根因才能真正修复团队协作。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "把组织里的甩锅换成彼此负责，看清协作出了什么问题"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "帮你在团队里建立约定，而不是找替罪羊"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0026-c03",
+      "summary": "还原 Notion 产品负责人的深度访谈，揭秘其极简而富有弹性的底层架构如何支撑起高速增长，以及背后独特的人才观与组织文化。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "思考如何做出兼具高自由度与简洁美感的产品时，拆解 Notion 团队的架构取舍"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "好奇高速成长的技术团队如何维持克制的人才密度与产品文化时，提供一手样本"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0096-c03",
+      "summary": "借预测加工理论切入，论证单纯靠道理说服很难改写大脑深层的欲望，唯有通过亲身参与的仪式才能真正重塑人的价值观。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "明白许多道理却始终无法发自内心认同或改变时，帮你看见理性说教与行动仪式的落差"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "想戒除坏习惯或真正把新信念内化为本能时，启发你重新设计日常生活中的微小仪式"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0088-c06",
+      "summary": "援引哈佛七十五年追踪研究重申高质量关系才是长期幸福的基石，并提出用微小的日常善意践行积极敏锐性来经营真诚联结。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "忙于事业却感到人际关系日益疏离冷漠时，教你用高频而真诚的小举动重建深度联结"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "追逐财富名声却怀疑什么才算好人生时，用跨越七十五年的实证研究帮你校准方向"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0008-c07",
+      "summary": "阐述知识工作者如何像经营企业一样管理自己，借助回馈分析法看清自身优势、工作习惯与价值观，在漫长职业生涯中主动掌舵。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "指望公司安排前途却越来越迷茫时，教你盘点自身优势与价值观成为自己人生的掌舵人"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "面临岗位选择或职业下半场转型时，提供用回馈分析法校准判断的实操工具"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0026-c07",
+      "summary": "预见知识社会对传统科层制的瓦解，阐明现代管理者无法再单纯依赖命令与控制，必须学会用信任、任务导向和透明信息凝聚团队。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "面对专业能力比自己强的下属不知如何带队时，帮你完成从命令控制到协同引导的转型"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "在跨部门或扁平化组织中需要推动事情落地时，教你如何在没有绝对权力下建立影响力"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0093-c06",
+      "summary": "从西非贝珠货币崩塌的历史切入，揭示任意增发与操纵货币如何变相窃取普通人的时间劳动，进而阐明货币稀缺性背后的自由逻辑。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "money",
+          "weight": "primary",
+          "reason": "好奇为什么拼命工作却觉得钱越来越不经花时，帮你从货币历史看懂购买力被稀释的根源"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "想理解通货膨胀与去中心化货币背后的历史叙事时，提供超越涨跌行情的政治经济视角"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0057-c06",
+      "summary": "还原澳洲板球名将从低谷反思中提炼的三层专注法，说明顶级表现者并非死盯眼前的球，而是靠节奏切换与前兆观察保持临场定力。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "练了很久却一到关键时刻就发挥失常时，教你区分全神贯注的层次与无效紧绷"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "遭遇外界批评后心态失衡怀疑自我时，看顶级选手如何把挫折拆成可训练的动作细节"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0056-c06",
+      "summary": "重新审视看不见的大猩猩等认知盲区实验，质疑人们是否被过度说教要面面俱到，论证有时忽略干扰恰恰是高级认知的能力。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "总被认知偏差吓得怀疑自己一切直觉时，帮你用更平衡的眼光重估人类注意力的效率"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "害怕漏掉任何细节而试图事事兼顾时，为你正名主动忽略无关噪音的认知合理性"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0092-c05",
+      "summary": "从维基百科绝大多数词条最终都会指向哲学的现象出发，探讨人如何借好奇心追问表象背后的根源，活出智识丰盈的日常。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "日复一日应付琐碎生活感到精神贫瘠时，启发你通过追问万物根源找回思辨乐趣"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "读书停留在零散碎片无法串联时，展示从具体问题一路追根溯源至底层哲学的思维路径"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0027-c07",
+      "summary": "通过蜂鸟悬浮的比喻剖析当代人高速忙碌却无法着陆的焦虑状态，并从浙江村田野调查延展至婚姻商品化与边缘群体处境的观察。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "每天拼命奔跑却觉得生活悬在半空没有着落时，帮你用社会学视野看清悬浮感的来源"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "想超越个人抱怨理解代际流动、城市边缘人及婚恋变迁背后的时代结构时，提供锋利切口"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0034-c03",
+      "summary": "反思学者跨越舒适区做异域田野调查的价值，主张以多一分犹豫与反省的逆动态度，扎进真实细节而非空谈宏观概念。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "习惯用宏大标签快速下结论却看不清真实处境时，提醒你蹲下来贴近具体细节找依据"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "怀疑自己所做冷门或艰难工作的价值时，看懂跳出主流惯性的逆动精神有何意义"
+        }
+      ]
+    }
+  ]
+}

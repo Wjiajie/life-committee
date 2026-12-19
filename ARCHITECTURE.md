@@ -4,52 +4,48 @@
 
 | 模块 | 负责的领域 | 公开接口 | 允许依赖 | 规则文档 |
 |------|------------|----------|----------|----------|
-| `catalog` | 参考资料目录：把「参考答案」epub 切分成文章，归属作者，汇总信息源 | `catalog.build` 的阶段函数（`extract` / `names` / `build` / `validate`）；命令行 `python -m catalog <阶段>` | 标准库 | `docs/runs/epub-author-catalog/graph.md` |
-
-`catalog` 内部分三圈：
-
-| 位置 | 职责 |
-|------|------|
-| `catalog/core/` | 领域核心，纯函数，只收发普通数据：`chapters`（章节分类与文章头解析）、`articles`（版本合并与跨书去重）、`authors`（作者拆分、别名归并、文章级更正）、`sources`（出处抽取、调研结果校验、按 URL 去重）、`assemble`（汇总目录、生成待调研批次）、`render`（Markdown / CSV 文本） |
-| `catalog/adapters/` | 读 epub（`epub`）、读写 JSON / CSV / 文本（`store`） |
-| `catalog/build.py`、`catalog/__main__.py` | 编排：每个阶段读取上一阶段产物和策展数据，调用核心，写出产物 |
+| `catalog` | 参考资料目录：把本地「参考答案」EPUB 切分成文章，归属作者，汇总信息源 | `catalog.build` 的阶段函数（`extract` / `names` / `build` / `validate`）；命令行 `python -m catalog <阶段>` | 标准库 | `docs/runs/epub-author-catalog/graph.md` |
+| `lifeboard` | 人生董事会：收录过滤、委员档案与主站点推导、思想近邻、数据校验与双端导出 | `python -m lifeboard export` / `check` | 只读 `data/catalog/` 产物；不导入 `catalog` 包 | `docs/design/life-board-site.md`、`docs/runs/life-board-site/progress.md` |
+| `lifeboard/web` | 纯静态网站（Next.js `output: "export"`）：首页策展与随机偶遇、委员会全景、438 篇委员人物志、14 座困境专题馆、纯本地收藏夹、Skill 指南 | `npm run build` → `lifeboard/web/out/` | 只读 `public/data/*.json` 与浏览器 `localStorage` | — |
+| `skills/life-committee` | 人生董事会 Agent Skill：在用户自己的 AI 客户端里澄清困境、检索真实委员档案、给出破局指引 | `SKILL.md` + `scripts/lookup.py` | 仅 Python 标准库 + 同目录 `references/*.json` | `skills/life-committee/README.md` |
 
 ## 依赖方向
 
-```
-__main__ → build → core
-                 → adapters
-```
+```text
+datasets/参考答案/*.epub（只读，不入库）
+  └─ catalog (extract → build) → data/catalog/*.json（只读事实）
+                                 data/catalog/fragments/*.md（仅本地策展用，不入库不发布）
 
-`core` 不依赖 `adapters`、`build`；`adapters` 不依赖 `build`。由 `uv run lint-imports`（`pyproject.toml` 中的 import-linter 合约）强制检查。
-
-## 数据流与目录
-
-```
-datasets/参考答案/*.epub                 原始资料（只读）
-  └─ extract → data/work/*.json          中间产物，可随时重算
-               data/catalog/fragments/    文章片段正文
-data/curated/                             策展数据（判断结果，可人工修改，每条附依据）
-  ├─ author_aliases.json                  作者别名、中英文名、多作者拆分
-  ├─ article_overrides.json               文章级更正：改作者、合并重复
-  └─ sources/batch-XX.json                网络调研得到的出处与作者信息源
-  └─ build → data/catalog/                最终产物：authors.json / articles.json / sources.json / *.csv / authors.md
+data/catalog/*.json + data/curated/lifeboard/{dilemmas,featured,avatars,profiles,annotations}
+  └─ lifeboard.__main__ → lifeboard.adapters → lifeboard.core
+       ├─ 导出给网站 → lifeboard/web/public/data/{authors,articles,dilemmas}.json
+       │                  └─ Next.js (output: "export") → lifeboard/web/out/（纯静态 HTML/CSS/JS）
+       └─ 导出给 Skill → skills/life-committee/references/{members,dilemmas}.json
+                          └─ skills/life-committee/scripts/lookup.py（纯标准库）
 ```
 
-确定性步骤（切分、解析、去重、汇总、导出、校验）全部在代码里；需要判断的结论只存在于 `data/curated/`，代码每次从原书重新计算再叠加它们。
+硬性边界（由 `uv run lint-imports` 强制检查）：
+- `catalog.core` 不依赖 `catalog.adapters` / `catalog.build` / `catalog.__main__`
+- `catalog.adapters` 不依赖 `catalog.build` / `catalog.__main__`
+- `lifeboard.core` 不依赖 `lifeboard.adapters` / `lifeboard.scripts` / `lifeboard.__main__`
+- `catalog` 与 `lifeboard` 互不导入
+
+## 双端解耦原则
+
+- **纯静态网站（无后端、无登录、无数据库、无站内聊天 API）**：专注高审美浏览、探索、阅读外链与纯浏览器本地收藏（`localStorage` 键 `lifeboard.saved.v2`，分享链接通过 URL `#v2.<ids>` 传递且永不含私密备忘）。
+- **Agent Skill（运行在用户自己的 AI 客户端）**：承接个性化深度问诊、按委员档案组席与破局行动指引；所有委员与外链均通过确定性脚本 `lookup.py` 检索，严禁编造。
+- **单一事实源与版权底线**：网站与 Skill 共享同一套 `python -m lifeboard export` 产物；不发布任何文章正文、`evidence` 或「参考答案」期数，由 `python -m lifeboard check` 强制检查。
 
 ## 新功能放在哪里
 
 | 功能类型 | 归属 |
 |----------|------|
-| 新的文章头格式、章节分类规则 | `catalog/core/chapters.py` |
-| 作者归并、更正规则 | `catalog/core/authors.py` + `data/curated/` |
-| 出处类型、去重规则、调研结果结构 | `catalog/core/sources.py` |
-| 新的导出格式（如网页用的数据） | `catalog/core/render.py` + `catalog/build.py` |
-| 网页本身 | 新顶层模块，届时先提方案 |
+| EPUB 解析、作者归并、出处调研 | `catalog/core/` + `data/curated/` |
+| 收录过滤、SVG 印记、主站点推导、思想近邻、质量校验 | `lifeboard/core/` |
+| 策展数据读写与双端 JSON 导出 | `lifeboard/adapters/` + `data/curated/lifeboard/` |
+| 静态网站页面、视觉与本地收藏交互 | `lifeboard/web/` |
+| AI 顾问工作流与检索脚本 | `skills/life-committee/` |
 
 ## 已知例外
 
-| 位置 | 违反的原则 | 原因 | 计划 |
-|------|------------|------|------|
-| 无 | | | |
+无。

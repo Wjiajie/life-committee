@@ -1,0 +1,733 @@
+{
+  "batch": "batch-13",
+  "articles": [
+    {
+      "article_id": "vol0060-c06",
+      "summary": "从历史学者视角质疑“进步必然发生”的线性神话，梳理文明演进的曲折、脆弱与个体行动在其中的真实分量。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "帮你跳出非黑即白的时代悲观或盲目乐观，看清历史进步的曲折机制"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "当宏大环境动荡让人感到无力时，重新锚定普通人理性行动的价值"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "打破一切会自动变好的宿命幻觉，促人思考自己想推动怎样的未来"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0013-c03",
+      "summary": "阐释“预测未来最好方式就是发明它”的底层逻辑，指出技术普及的二十年周期、价值市场潜力与忘掉旧框架的设计法则。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "看清新技术从诞生到大众普及的时间规律，不被短期舆论冷热带偏"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "区分商品市场与高价值市场，理解真正有突破力的产品从何而来"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "借忘掉现有环境与方案的思路，打破阻碍原创构想的思维惯性"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0017-c03",
+      "summary": "剖析语言与文字如何作为“外在遗传”承载人类发明，警示当代即时口语化新媒介对深度思考与长远文明的潜在反噬。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "从人类文化演进的尺度理解文字与新兴数字媒介如何重塑我们的心智"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "帮人察觉碎片化、即时性交流工具对独立判断与概念表达的悄悄削弱"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0027-c05",
+      "summary": "回顾 Dynabook 初心与当代智能设备的落差，批判消费导向的软件生态，探讨如何让计算机真正辅助人类深度学习与创造。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "对比个人计算的原始理想与商业现实，理解数字工具为何让人越刷越浅"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "反思被动接收信息的设备习惯，提示你夺回工具用于思考的主动权"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "打破用表面效率修补认知问题的循环，转向能提升思维深度的学习工具"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0086-c06",
+      "summary": "追溯“噪音”一词从烦扰、癫狂到神圣轰鸣与抗争号角的文化光谱，揭示人类如何与混乱的听觉经验共处。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "拓展对声音、文化与现代感官环境的理解，看清噪音并非单一贬义标签"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "在信息与感官喧嚣令人烦躁时，通过历史与文学视角重新安放对干扰的感受"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0042-c03",
+      "summary": "结合担任国务院高官后重返家庭的亲历，戳破“兼顾一切”的幻觉，探讨职场时间制度、社会预期与务实的平衡策略。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "直面高强度职场文化与照料责任的冲突，帮你摆脱全能超人式的自责"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "在事业机会与家庭关键期发生碰撞时，提供坦诚而现实的取舍参照"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "重新审视亲密关系与养育投入的分量，推动伴侣与家庭共同分担责任"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0035-c06",
+      "summary": "基于对百余位领袖的深度访谈，阐明领导者不必套用固定模板，而应从自身经历与逆境提炼真诚的带领之道。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "纠偏必须具备某种强势性格才能管人的误区，帮你建立真实可信的领导风格"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "引导你把过往挫折重新编织成个人信念，而非被动旁观自己的经历"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0002-c04",
+      "summary": "回顾创立 Westbeach 与 lululemon 的一线历程，剖析创业者为何拒绝温和确定性、敢于把不受欢迎的想法推向市场。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "展现从零打造消费品牌的真实心态与风险承受力，校准你的创业预期"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "在稳健回报与孤注一掷的跃迁之间犹豫时，看清创业决策的本质差异"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0016-c05",
+      "summary": "围绕《噪声》展开访谈，区分系统偏差与随机噪声，提出延迟直觉、独立思考等具体“决策卫生”流程来减少误判。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "教你用独立评估和推迟拍板的流程，防止重要决定被当天心情或外界带偏"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "帮你分辨哪些失误来自固定偏见、哪些来自无规律的判断波动，不再盲目归因"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "为招聘、评审与团队讨论提供去从众化的结构工具，提升集体判断质量"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0005-c07",
+      "summary": "对比凯恩斯的短工时预言与现实过劳，揭示大量行政、流程与形式主义岗位如何制造集体忙碌与精神消耗。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "精准命名忙了一天却觉得自己在演戏的虚无感，把痛苦归因于结构而非个人懒惰"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "看透职场里层层汇报与冗余岗位的生成逻辑，减轻对无效工作的道德内耗"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "反思技术效率提升却未换来闲暇的经济社会矛盾，拓展对现代劳动体系的认知"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0113-c02",
+      "summary": "深挖现代职场中“明知不必存在却依然运转”的岗位成因，反驳消费主义解释，直指管理主义膨胀带来的心灵创伤。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "承认从事无意义劳动带来的真实精神伤痛，给感到被日常消耗的你提供清醒慰藉"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "拆解白领与管理部门盲目扩张的制度动力，让你对荒诞流程多一份抽离感"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0005-c08",
+      "summary": "在 MIT 毕业演讲中分享寻找“兴奋问题”、融入顶尖圈层与不怕试错的心法，提醒人摆脱校园满分思维并警惕安逸陷阱。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "用找到追着跑的网球比喻帮你识别真正热爱的问题，告别盲目内卷"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "强调只靠一次押对方向就能抵消多次试错，鼓舞想做难而有价值之事的人"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "点明靠近高手与榜样所在的圈子对个人成长视野的决定性拉动"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0125-c01",
+      "summary": "借游戏哲学家阮承诗的“能动性”理论，揭示清晰可量化的外部指标如何窄化我们的追求，反思人生被分数游戏绑架的困境。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "帮你认清分数高却依然空虚的根源，夺回定义什么算好生活的自主权"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "拆解社交媒体点赞、排行与量化考核如何悄悄替换你原本的真实目标"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "从游戏艺术与能动性设计的新视角，重新理解当代数字系统对人性的引导"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0108-c01",
+      "summary": "对比插画、视频与动态多媒体，从耐久性、传播效率与抽象概念表达力三个维度论证为何文字始终是最强大的沟通技术。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "在音视频席卷注意力的时代，提供看清文字跨千年技术优势的清醒坐标"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "鼓励内容创作者与思考者沉下心用文字梳理复杂概念，不被花哨媒介形式绑架"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0088-c04",
+      "summary": "通过生物体型与物理力学规律的经典剖析，阐明规模增长如何引发结构性限制，进而启发人们对组织与系统最优边界的思考。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "用通俗物理与生物实例讲透尺度法则，打破万物皆可无限等比放大的错觉"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "警示项目或公司盲目扩张规模而不改造内部结构的脆弱性，帮你寻找合适体量"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "提醒管理者随着团队人数变化及时调整协作架构，不能套用小团队做法"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0091-c09",
+      "summary": "回顾从 GeForce 起步二十五年的技术脉络，全景解读加速计算、AI 工厂及人工智能向医疗、交通等实体产业渗透的新图景。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "帮你站到算力与产业一线视角，系统把握这一轮人工智能技术扩散的真实路线图"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "为科技从业者与创业者提供观察硬件、软件与垂直行业结合点的重要窗口"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0025-c05",
+      "summary": "系统拆解锚定、沉没成本、证实偏见等大脑常踩的隐蔽决策陷阱，并逐一给出在拍板前提前设防的实用应对策略。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "给面临重大取舍或止损难题的你一套防坑清单，避免被沉没成本与第一印象绑架"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "帮人看清那些连自己都察觉不到的思维盲区，减少靠惯性自我说服的误判"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0110-c04",
+      "summary": "剖析全球政治经济制度长期围绕“稀缺分配”构建的底层逻辑，揭示当生产力带来“丰裕”时旧秩序崩解与自下而上重构的挑战。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "帮你理解当代社会撕裂与制度失灵背后的深层转换：不是东西太少，而是不知如何面对过多"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "重新审视财富分配、生产丰裕与现代资本主义面临的结构性拐点"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0110-c05",
+      "summary": "从系统思辨切入“担起个人责任”为何在当下重新变得紧迫，帮读者在宏大焦虑之外重新定义属于自己的分量与行动力。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "当你被宏观趋势和抽象思考裹挟而找不到着力点时，提示你通过承担具体责任找回落地感"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "把面对时代动荡的漂浮不安，转化为聚焦自身可控范围的清醒行动"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0065-c07",
+      "summary": "从和室建筑、器物光泽到雨夜听檐声，细述日本传统美学如何在暗影与克制光线中安顿身心，温柔对照现代追求极致明亮的焦躁。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "在紧张高效的日常里为你打开一处感官慢下来的角落，借光影细节抚平审美麻木"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "展现东西方生活美学与现代技术侵入传统居所时的微妙张力，丰富你看待日常的目光"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0103-c03",
+      "summary": "追溯“消费”词源与上世纪五十年代以来的消费革命，跳出单纯道德批判，拆解广告、快时尚与商品符号如何重塑现代人生活。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "帮你看透被营销、次日达与潮流商品包围的生活图景，理解消费社会的形成逻辑"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "分辨哪些花费是为了满足真实生活与精神体验，哪些只是在为符号与冲动买单"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0079-c04",
+      "summary": "剖析地图比例尺、投影与符号化三大要素的必然失真，教你识破数据呈现背后的技术误区与刻意误导，建立看图的理性怀疑力。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "打破图表与地图即客观真相的迷信，学会追问你看到的只是无数画法中的哪一种"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "帮你理解信息浓缩与视觉表达背后的隐性立场，更清醒地阅读媒体与报告"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0072-c07",
+      "summary": "指出把金融“期权思维”套用于职业规划的隐患，剖析一味最大化选择权如何让人不敢承诺、在安全观望中耗散真正的抱负。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "直击既要又要、总想留后路的决策拖延病，促使你明确目标后勇敢做减法"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "帮你区分有底气的灵活与缺乏方向感的逃避，重新校准职业选择的出发点"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0074-c06",
+      "summary": "反驳进步全靠精准规划的迷思，用“凸性”概念说明科学发现往往源于低成本试错与收益不对称，倡导在可控损失下大胆摸索。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "教你设计亏得起、赢了赚翻的试错结构，用行动探索代替漫长的纸上推演"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "摆脱必须先把所有因果搞懂才拍板的完美主义束缚，转向更有韧性的选择策略"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "鼓励通过低代价的密集动手试验打破卡顿，而不是空等灵光乍现"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0087-c04",
+      "summary": "区分快速套用经验与攻克复杂长期难题的本质差异，借助心智计算模型与包含睡眠的创造力周期，指出分心与精力匮乏才是最大阻碍。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "帮你突破硬骨头难题久攻不下的瓶颈，学会靠长期积累、睡眠整合与规律节律出成果"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "点破频繁分心和透支精力对深度求解的毁灭性打击，促使你清理干扰源"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0119-c02",
+      "summary": "讲述休长假重返手术台后专业手感骤失的震动体验，结合非逻辑判断与有限理性理论，探讨熟练直觉如何建立又为何脆断。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "抚慰因手感生疏或阶段性失准而怀疑自己专业能力的你，理解直觉重建需要过程"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "把说不清道不明的忽然不笃定还原为可理解的认知机制，缓解复工或转型恐慌"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0006-c07",
+      "summary": "给年轻人在升学、加入创业公司与自主创业之间的务实建言，强调选对共事人群、承担适度风险并避开只看短期薪酬的短视。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "帮助年轻人在求学、进大厂还是去初创公司的岔路口理清权重，少受短期薪资干扰"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "点明只有真正热爱想法才适合自己创业，否则不如先加入上升期团队积累势能"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "提醒你把与聪明有野心的人共事放在职业早期筛选条件的首位"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0041-c09",
+      "summary": "提炼顶尖科技公司在草创期展现的十六条共性，涵盖产品细节痴迷、招聘不妥协、内部沟通坦诚与长远愿景定力。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "早期成功公司共有的质量、人才与愿景习惯"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "招聘不妥协、文化与沟通怎么立规矩"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0066-c05",
+      "summary": "把制图学延展至心智模型与信息导航，阐明好地图的价值正在于刻意舍弃冗余、只为特定行动保留关键抽象。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "教你像绘制实用地图一样提炼思维框架，敢于忽略无关细节以免被全量信息淹没"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "理解所有理论与模型都只是服务于特定目标的局部抽象，不再误把地图当领土"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0111-c03",
+      "summary": "拆解语言与隐喻对主观时间感知的遮蔽，借“时间意识”等概念反思人们把时间想象成单向河流带来的认知局限。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "松动时间如流水一去不返的单一隐喻，重新审视自己对过去、当下与流逝感的体验"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "当你被线性倒计时和岁月焦虑逼得喘不过气时，换个角度理解主观时间的弹性"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0096-c02",
+      "summary": "拒绝用单一标签定义宗教与仪式，展示行为、权力、信仰与社会组织如何在具体仪式中多维度交织运作。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "帮你突破非此即彼的简化定义习惯，学会从多维度结构理解文化与群体行为"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "看清日常习俗、聚会与职场仪式如何在无形中维系人与人之间的协作秩序"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0096-c05",
+      "summary": "类比基因与语言多样性流失，警示当代学术工业体系与群体仪式正把人类心智锁定进单一窄化的运作模式。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "让你警觉现代高效理性模式对多元感知能力的清扫，看清自身思维惯性的来源"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "解释为什么长期顺应工业化与绩效化思维模式会让人感到内心枯竭与异化"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0089-c05",
+      "summary": "反驳“乱糟糟更有创造力”的鸡汤辩护，诚实剖析物理与思维混乱带来的真实羞耻与压力，探讨秩序感如何安顿人心。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "不再强迫自己假装喜欢凌乱环境，正视杂乱引发的焦虑并从建立局部秩序开始减负"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "揭开把拖延和杂乱美化为天才状态的自我安慰，温和推动外部与脑内的清理"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0015-c03",
+      "summary": "以苹果等案例拆解由“为什么、怎么做、做什么”构成的黄金圈模型，说明如何用核心信念而非功能参数打动人心、凝聚团队。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "帮带队者跳出天天催进度、讲指标的枯燥指令，用共同使命感召团队自发行动"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "指导创业者与营销人梳理品牌底层立意，避免产品陷入同质化价格战"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "追问自己手头忙碌的事情到底为什么而做，帮你在日常琐事里找回意义锚点"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0091-c05",
+      "summary": "以“有损压缩图像”精准类比大语言模型对网络文本的统计重组，揭示模型幻觉的生成原理及其无法替代原始思考的局限。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "用计算机压缩常识戳破大模型的拟人化迷雾，让你更清醒地判断何时能用、何时不可轻信"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "看清全网文本被反复压缩再生成可能带来的信息退化风险，理解原创表达的价值"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0091-c07",
+      "summary": "反思“许愿精灵”隐喻对 AI 风险的误导，转而将人工智能比作麦肯锡顾问，直指商业逐利与责任转嫁才是真正隐患。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "把对人工智能失控的科幻恐惧拉回现实商业语境，看清技术如何被企业用来放大逐利"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "消解超级机器马上毁灭人类的抽象恐慌，聚焦真正需要社会约束的企业行为"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0091-c08",
+      "summary": "从罗尔德·达尔的自动写作机寓言出发，论证真正的艺术源于人类亲手做出的无数细微抉择与生命表达，而非统计概率输出。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "安抚在生成式工具面前怀疑写作与创作意义的人，重申亲身思考与表达的不可替代"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "提醒创作者不要把辛苦打磨细节的过程外包给一键生成，在亲手选择中找回创作主体感"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0121-c03",
+      "summary": "重访 1987 年《滚石》对库布里克的罕见长谈，展现这位偏执细节控导演如何看待真实的多面性、影像留白与严苛创作纪律。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "对照一流创作者对作品质感的苛求标准，激发自己突破差不多就行的平庸瓶颈"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "在怀疑创作表达太直白或太晦涩时，借鉴库布里克对视觉模糊性与多面真实的拿捏"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0008-c03",
+      "summary": "整理巴菲特佛罗里达大学经典问答，分享品格习惯养成、拒绝用核心底线去冒险、以及按“财富自由后想做什么”选工作的朴素法则。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "money",
+          "weight": "primary",
+          "reason": "重塑财富观与风险底线，警惕为了赚额外的钱赌掉输不起的生活根基"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "用若已财务自由还会不会干这把尺子，帮你在职业或投资诱惑前迅速做出清醒取舍"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "通过列出钦佩之人并践行其好品质，给出一条可落地的个人成长路径"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "batch": "batch-05",
+  "profiles": [
+    {
+      "author_id": "adam-grant",
+      "role": "组织心理学家与沃顿商学院教授",
+      "bio": "沃顿商学院高分教授与组织心理学家，著有《给予与索取》《离经叛道》。擅长拆解利他与索取的职场博弈、创意萌发机制及逆境韧性培养。",
+      "lens": [
+        "组织心理",
+        "利他博弈",
+        "逆境韧性"
+      ],
+      "when_to_consult": "在合作中纠结付出是否吃亏、团队氛围功利或想激发创意与韧性时",
+      "quote_hook": "聪明的给予者不靠牺牲自我成全他人，而靠筛选合作者建立正向循环",
+      "primary_dilemmas": [
+        "people",
+        "office",
+        "leading"
+      ]
+    },
+    {
+      "author_id": "alkjash",
+      "role": "LessWrong 理性社区写作者",
+      "bio": "LessWrong 社区写作者与个人博客作者，常从自身经历切入反思日常思维误区，拆解“吃苦才算努力”等内耗式文化规训的隐蔽代价。",
+      "lens": [
+        "理性反思",
+        "反内耗",
+        "努力观重构"
+      ],
+      "when_to_consult": "因为没觉得足够痛苦就怀疑自己偷懒，或用自我折磨替代有效努力时",
+      "quote_hook": "痛苦只是消耗而非产出证明，笑得出来同样能把事情做到极致",
+      "primary_dilemmas": [
+        "burnout",
+        "anxious",
+        "muddled"
+      ]
+    },
+    {
+      "author_id": "barry-schwartz",
+      "role": "心理学家与《选择的悖论》作者",
+      "bio": "斯沃斯莫尔学院心理学学者，著有《选择的悖论》。长期研究选择自由与人类幸福感的关系，揭示选项泛滥如何诱发焦虑、后悔与决策瘫痪。",
+      "lens": [
+        "选择悖论",
+        "幸福感",
+        "决策心理"
+      ],
+      "when_to_consult": "面对海量选项反复纠结、总怕选错或拥有很多却依然不满足时",
+      "quote_hook": "自由并非选项无限多，学会设限与知足才能从比较和后悔中解脱",
+      "primary_dilemmas": [
+        "deciding",
+        "overwhelmed",
+        "anxious"
+      ]
+    },
+    {
+      "author_id": "brandon-chu",
+      "role": "前 Shopify 产品副总裁与产品博主",
+      "bio": "前 Shopify 产品副总裁，长期撰写产品管理方法论。擅长把复杂商业决策提炼为可复用的心智模型，强调无情而聚焦的优先级取舍。",
+      "lens": [
+        "心智模型",
+        "优先级取舍",
+        "产品决策"
+      ],
+      "when_to_consult": "面对一堆待办事项不知先做什么，或想建立结构化决策工具箱时",
+      "quote_hook": "效率只在做对事时才有意义，一流团队靠不断说不来守住聚焦",
+      "primary_dilemmas": [
+        "deciding",
+        "overwhelmed",
+        "leading"
+      ]
+    },
+    {
+      "author_id": "bronwyn-fryer",
+      "role": "《哈佛商业评论》前资深编辑",
+      "bio": "《哈佛商业评论》资深编辑与作者，曾专访编剧导师罗伯特·麦基，剖析商业表达为何常陷于官话与枯燥幻灯片，探索故事说服力之道。",
+      "lens": [
+        "故事说服",
+        "商业表达",
+        "叙事结构"
+      ],
+      "when_to_consult": "写方案讲理讲不通、汇报枯燥没人听，想靠叙事打动人心时",
+      "quote_hook": "事实和数据只能告知，唯有直面冲突与人性的故事才真正说服人",
+      "primary_dilemmas": [
+        "office",
+        "leading",
+        "people"
+      ]
+    },
+    {
+      "author_id": "cyril-northcote-parkinson",
+      "role": "历史学家与帕金森定律提出者",
+      "bio": "英国学者与评论家，以 1955 年在《经济学人》提出的帕金森定律闻名，擅长用辛辣讽刺的观察揭示官僚机构扩张与时间弹性真相。",
+      "lens": [
+        "组织官僚",
+        "时间弹性",
+        "制度讽刺"
+      ],
+      "when_to_consult": "觉得机构越忙越低效、人手越加活越碎，或自己总把小事拖满全天时",
+      "quote_hook": "工作会自动膨胀到占满所有可用时间，而组织规模与产出并无必然联系",
+      "primary_dilemmas": [
+        "world",
+        "office",
+        "overwhelmed"
+      ]
+    },
+    {
+      "author_id": "david-robson",
+      "role": "科学作家与人际连接研究者",
+      "bio": "科普作家，著有《聪明的陷阱》《连接的法则》。善用心理学与社会学实证拆解认知盲区和沟通障碍，提供可操作的日常社交策略。",
+      "lens": [
+        "深度倾听",
+        "社交心理",
+        "认知偏差"
+      ],
+      "when_to_consult": "聊天总是冷场或各自独白、想建立真诚信任却不知如何开口时",
+      "quote_hook": "好对话的核心不在自己说得多漂亮，而在好奇追问让对方真正被听见",
+      "primary_dilemmas": [
+        "people",
+        "office",
+        "anxious"
+      ]
+    },
+    {
+      "author_id": "dylan-field",
+      "role": "Figma 联合创始人兼首席执行官",
+      "bio": "20 岁创办在线设计工具 Figma 并任 CEO，历经近三年打磨才发布首个版本。重视长期产品信念、高密度人才筛选与设计驱动组织。",
+      "lens": [
+        "设计驱动",
+        "早期创业",
+        "人才密度"
+      ],
+      "when_to_consult": "创业早期产品打磨漫长、纠结招人标准或想让设计真正主导产品时",
+      "quote_hook": "与其费心押注每一个风口，不如把极少数对的人聚在一起长期打磨",
+      "primary_dilemmas": [
+        "venture",
+        "leading",
+        "deciding"
+      ]
+    },
+    {
+      "author_id": "elna-schutz",
+      "role": "自由撰稿人与具身体验探索者",
+      "bio": "Psyche 专栏撰稿人，曾长期面对慢性疼痛困扰。擅长从日常照镜子、久坐伏案与病痛体会出发，以具身心理学重塑人与身体的关系。",
+      "lens": [
+        "具身心理",
+        "身心联结",
+        "疼痛接纳"
+      ],
+      "when_to_consult": "长期伏案忽略身体信号、对外貌体型不满或陷入身心疏离疲惫时",
+      "quote_hook": "身体不是承载头脑的外壳或待修机器，你就是身体本身",
+      "primary_dilemmas": [
+        "burnout",
+        "anxious",
+        "lost"
+      ]
+    },
+    {
+      "author_id": "friedrich-hayek",
+      "role": "经济学家与社会思想家",
+      "bio": "奥地利学派代表学者与《通往奴役之路》作者，在知识论与思维方法上亦有深厚思考，坦承自身属于靠反复重构困惑来产出的思考者。",
+      "lens": [
+        "思考类型",
+        "知识重构",
+        "独立认知"
+      ],
+      "when_to_consult": "记不住现成结论、表达总嫌笨拙，怀疑自己不如博闻强记者聪明时",
+      "quote_hook": "真正属于自己的新见解，往往诞生于忘记标准答案后的反复困惑里",
+      "primary_dilemmas": [
+        "muddled",
+        "plateau",
+        "anxious"
+      ]
+    },
+    {
+      "author_id": "helen-fisher",
+      "role": "生物人类学家与爱情机制研究者",
+      "bio": "生物人类学家与《我们为何相爱》作者，长期借助脑科学工具研究欲望、浪漫吸引与长期依恋，揭示“上头”与“恋爱脑”背后的化学机制。",
+      "lens": [
+        "亲密神经学",
+        "恋爱脑",
+        "长期依恋"
+      ],
+      "when_to_consult": "陷入疯狂心动怕失去理智、分不清激情与长久伴侣，或失恋戒断痛苦时",
+      "quote_hook": "热恋像一场不由自主的大脑化学风暴，重大关系决定要等风平浪静再下",
+      "primary_dilemmas": [
+        "people",
+        "deciding",
+        "anxious"
+      ]
+    },
+    {
+      "author_id": "james-currier",
+      "role": "NFX 联合创始人与连续创业投资人",
+      "bio": "五次创办企业并联合创立风投 NFX，早期投资过 DoorDash 与 Lyft。善将商业“网络效应”迁移至个人选择分析，强调环境塑形力。",
+      "lens": [
+        "环境网络",
+        "人生轨迹",
+        "隐形约束"
+      ],
+      "when_to_consult": "感觉单靠自律改不掉现状，想换圈子、选城市或重塑长期路径时",
+      "quote_hook": "你以为自己在独立做选择，其实绝大多数轨迹早被身处的无形网络锁定",
+      "primary_dilemmas": [
+        "deciding",
+        "lost",
+        "plateau"
+      ]
+    },
+    {
+      "author_id": "jimmy-soni",
+      "role": "传记作家与 Aeon 专栏撰稿人",
+      "bio": "非虚构写作者与 Aeon 专栏作者，合著克劳德·香农传记《玩耍的头脑》，擅长追溯信息时代先驱如何从游戏心与跨界好奇中重塑认知。",
+      "lens": [
+        "科学传记",
+        "跨界好奇",
+        "信息思想"
+      ],
+      "when_to_consult": "想从信息论先驱与博学者的故事里找回探索乐趣和跨界灵感时",
+      "quote_hook": "划时代的创造常源于不问功利的玩心与跨界追问，而非死板规划",
+      "primary_dilemmas": [
+        "plateau",
+        "lost",
+        "muddled"
+      ]
+    },
+    {
+      "author_id": "john-brockman",
+      "role": "Edge.org 创办人与科学思想策展人",
+      "bio": "科学思想平台 Edge.org 创办人与文学经纪人，长期组织跨学科前沿对话，汇聚物理、生物与社会科学家探讨城市、企业等复杂系统规律。",
+      "lens": [
+        "复杂系统",
+        "规模法则",
+        "跨界对话"
+      ],
+      "when_to_consult": "困惑为何大公司越做越僵化、城市却生机勃勃，想看懂规模规律时",
+      "quote_hook": "决定城市活力与企业寿命的不是意愿，而是隐藏在规模背后的非线性法则",
+      "primary_dilemmas": [
+        "world",
+        "leading",
+        "venture"
+      ]
+    },
+    {
+      "author_id": "jordan-fisher-smith",
+      "role": "前公园护林员与自然随笔作家",
+      "bio": "曾在美国山林担任 21 年公园护林员，著有《自然黑色》。习惯从自由巡护与荒野经验出发，倡导人偶尔脱离标准轨道，练习无目的漫游。",
+      "lens": [
+        "无目的漫游",
+        "反规训",
+        "自然感官"
+      ],
+      "when_to_consult": "生活被日程和KPI填满、感到麻木窒息，想找回探索惊喜时",
+      "quote_hook": "偶尔偏离设定好的轨道去无目的漫游，才能把麻木的感官重新摇醒",
+      "primary_dilemmas": [
+        "burnout",
+        "lost",
+        "plateau"
+      ]
+    },
+    {
+      "author_id": "kurt-armstrong",
+      "role": "专栏作者与多元手作劳动经历者",
+      "bio": "《Comment》撰稿人，曾做过农活、修屋顶、园艺和咖啡师等多种工作。擅长反思消费主义“换新”幻觉，倡导在修复与留守中耕耘价值。",
+      "lens": [
+        "修复与留守",
+        "反消费主义",
+        "日常耕耘"
+      ],
+      "when_to_consult": "总想靠换工作、搬家、买新东西或旅游重启人生，却依旧不快乐时",
+      "quote_hook": "换新和出走带不走内心的不安，真正的满足常来自修补并守住手头生活",
+      "primary_dilemmas": [
+        "lost",
+        "plateau",
+        "money"
+      ]
+    },
+    {
+      "author_id": "li-xiang",
+      "role": "理想汽车创始人兼首席执行官",
+      "bio": "三次创业的连续创业者、理想汽车 CEO。擅长从商业本质做反常识推演，强调企业在不同发展阶段的节奏匹配以及组织专业度建设。",
+      "lens": [
+        "创业节奏",
+        "本质推演",
+        "CEO修炼"
+      ],
+      "when_to_consult": "创业团队盲目扩张或与阶段错配、面对主流共识犹豫要不要逆向定位时",
+      "quote_hook": "企业失败大多不是不够努力，而是把成熟期的打法错用在了验证期",
+      "primary_dilemmas": [
+        "venture",
+        "leading",
+        "deciding"
+      ]
+    },
+    {
+      "author_id": "marc-randolph",
+      "role": "Netflix 联合创始人兼首任 CEO",
+      "bio": "流媒体巨头 Netflix 联合创始人，著有《这绝对行不通》。反复以亲历提醒创业者：别过度保护脑中点子，尽早扔进现实里试错。",
+      "lens": [
+        "行动验证",
+        "创业试错",
+        "去点子执念"
+      ],
+      "when_to_consult": "攥着好主意怕被人抄袭迟迟不敢动，或总觉得缺完美方案才起步时",
+      "quote_hook": "没人在乎偷走你的点子，真正稀缺的是把粗糙想法推入现实试错的胆量",
+      "primary_dilemmas": [
+        "blocked",
+        "venture",
+        "anxious"
+      ]
+    },
+    {
+      "author_id": "mencius",
+      "role": "战国儒家思想家与《孟子》作者",
+      "bio": "战国时期儒家代表人物，主张性善与仁政王道。在《公孙丑》等篇章中以辩论层层追问功利霸业与内在德性，探讨不动心与养气工夫。",
+      "lens": [
+        "王道仁政",
+        "养气不动心",
+        "古典德性"
+      ],
+      "when_to_consult": "在短期功利捷径与长远道义原则间动摇，想在大事前稳住心志时",
+      "quote_hook": "功利算计或许能换来一时之霸，唯守住道义与浩然之气方能真正服众",
+      "primary_dilemmas": [
+        "world",
+        "deciding",
+        "lost"
+      ]
+    },
+    {
+      "author_id": "morgan-housel",
+      "role": "《金钱心理学》作者与投资撰稿人",
+      "bio": "协同基金合伙人，《金钱心理学》作者。擅长用浅白故事讲透金钱背后的人性欲望、风险规律与跨学科常识，少谈公式而重心理定力。",
+      "lens": [
+        "金钱心理",
+        "跨界常识",
+        "结果超然"
+      ],
+      "when_to_consult": "纠结怎么花钱才值、被市场波动搅乱心态，或想看透人性弱点时",
+      "quote_hook": "花钱是自我认知的镜子，而长期胜算来自对短期起伏保持不在乎的定力",
+      "primary_dilemmas": [
+        "money",
+        "anxious",
+        "world"
+      ]
+    },
+    {
+      "author_id": "morgan-shipley",
+      "role": "宗教学者与世俗灵性探索者",
+      "bio": "密歇根州立大学宗教学教授，研究现代意识与灵性传统。打破“灵性必属神秘宗教”的刻板印象，在日常创造与自然联结中寻找精神安顿。",
+      "lens": [
+        "世俗灵性",
+        "内在平和",
+        "当下扎根"
+      ],
+      "when_to_consult": "在俗务喧嚣中觉得精神干涸、无信仰寄托又渴望内在平静与联结时",
+      "quote_hook": "灵性不必仰赖神秘仪式，任何让你扎根当下并与世界相连的日常皆是修行",
+      "primary_dilemmas": [
+        "lost",
+        "anxious",
+        "burnout"
+      ]
+    },
+    {
+      "author_id": "naval-ravikant",
+      "role": "AngelList 创始人与天使投资人",
+      "bio": "AngelList 联合创始人及硅谷天使投资人，曾投资 Uber、Twitter 等公司。融合商业杠杆、独立判断与幸福哲学思考。",
+      "lens": [
+        "商业杠杆",
+        "专长判断",
+        "内在平静"
+      ],
+      "when_to_consult": "想摆脱单纯出卖时间换钱、规划个人杠杆路径或重新对齐财富与幸福时",
+      "quote_hook": "用专长、责任与无许可杠杆创造睡后财富，但最终要换回身心的平静",
+      "primary_dilemmas": [
+        "money",
+        "deciding",
+        "lost"
+      ]
+    },
+    {
+      "author_id": "oliver-burkeman",
+      "role": "作家与反效率主义时间观察者",
+      "bio": "英国记者与专栏作家，著有《四千周》。长期批判“收件箱归零”等效率神话，指出过度追求生产力源于人对生命有限性的焦虑回避。",
+      "lens": [
+        "有限性",
+        "反效率神话",
+        "时间焦虑"
+      ],
+      "when_to_consult": "越学时间管理越觉得待办清不完、被待办清单压得喘不过气时",
+      "quote_hook": "待办清单永远清不完，承认时间有限并主动放弃才是真正的解脱",
+      "primary_dilemmas": [
+        "overwhelmed",
+        "anxious",
+        "burnout"
+      ]
+    },
+    {
+      "author_id": "richard-lewis",
+      "role": "跨文化沟通学者与模型提出者",
+      "bio": "CrossCulture 创始人，著有《当文化发生碰撞》。总结线性、多向并行与循环三类文化时间观，帮助跨国团队化解摩擦。",
+      "lens": [
+        "文化时间观",
+        "跨国协作",
+        "沟通摩擦"
+      ],
+      "when_to_consult": "与不同国家同事合作总因守时、节奏和优先级观念不同产生误会时",
+      "quote_hook": "时间从不是放之四海而皆准的标尺，看懂文化节拍才能少生跨国摩擦",
+      "primary_dilemmas": [
+        "world",
+        "office",
+        "people"
+      ]
+    },
+    {
+      "author_id": "ronald-siegel",
+      "role": "心理治疗师与内在家庭疗法作者",
+      "bio": "临床心理治疗实践者与专栏作者，长期关注正念与内在家庭系统（IFS）疗法，擅长引导受慢性疼痛困扰者倾听内心的受伤部分。",
+      "lens": [
+        "内在家庭疗法",
+        "慢性疼痛",
+        "自我倾听"
+      ],
+      "when_to_consult": "内心常有互相打架的声音，或身体长期不适却只会硬扛和自我压抑时",
+      "quote_hook": "不必急着消灭内心的痛感与抗拒，学会倾听内在各个部分才可能和解",
+      "primary_dilemmas": [
+        "anxious",
+        "burnout",
+        "lost"
+      ]
+    },
+    {
+      "author_id": "santiago-ramon-y-cajal",
+      "role": "神经解剖学家与科研方法导师",
+      "bio": "西班牙现代神经科学先驱，著有《给青年科学家的忠告》。以犀利而风趣的医者笔法解剖有才华却迟迟交不出作品的各类拖延病灶。",
+      "lens": [
+        "意志力诊断",
+        "科研产出",
+        "行动瘫痪"
+      ],
+      "when_to_consult": "条件齐全、想法满满却总在完美主义或空想里拖着不动笔时",
+      "quote_hook": "阻碍创造的往往不是智商或条件不足，而是伪装成深思熟虑的意志力瘫痪",
+      "primary_dilemmas": [
+        "blocked",
+        "plateau",
+        "muddled"
+      ]
+    },
+    {
+      "author_id": "simon-sarris",
+      "role": "独立写作者与文化随笔作者",
+      "bio": "个人通讯 The Map is Mostly Water 作者，关注现代教育规训、媒介传播与个人能动性，主张回到具体动手与面对面真对话。",
+      "lens": [
+        "个人能动性",
+        "媒介反思",
+        "具体实践"
+      ],
+      "when_to_consult": "整天刷信息却觉得大脑空转、怀疑学校和流水线教育消磨行动力时",
+      "quote_hook": "亲手铺一段小路比转发千条观点更真实，能动性只能在真世界里练出来",
+      "primary_dilemmas": [
+        "blocked",
+        "world",
+        "muddled"
+      ]
+    },
+    {
+      "author_id": "susumu-kitagawa",
+      "role": "诺贝尔化学奖得主与材料科学家",
+      "bio": "京都大学高等研究院教授、金属有机框架开拓者，2025 年诺贝尔化学奖得主。九十年代在众人质疑中坚持冷门探索，终成里程碑。",
+      "lens": [
+        "冷门坚守",
+        "好奇驱动",
+        "科研传承"
+      ],
+      "when_to_consult": "做的方向没人看好、被质疑“不可能”，或因没有宏伟规划而自我怀疑时",
+      "quote_hook": "不必事先画出宏伟蓝图，盯住真正吸引你的问题并在质疑声里熬下去",
+      "primary_dilemmas": [
+        "lost",
+        "plateau",
+        "blocked"
+      ]
+    },
+    {
+      "author_id": "tulika-bahadur",
+      "role": "艺术美学网站创办人与随笔写作者",
+      "bio": "美学网站 On Art and Aesthetics 创办人，关注艺术、文学与精神空间营造，倡导建构能抵御外界喧嚣的物理与数字花园。",
+      "lens": [
+        "精神花园",
+        "数字笔记",
+        "抵抗喧嚣"
+      ],
+      "when_to_consult": "被热点信息流扯得心神不宁，想经营一片安静沉淀的自留地时",
+      "quote_hook": "每个人都该亲手照料一座物理或精神花园，用来抵御外界的浮躁与变化",
+      "primary_dilemmas": [
+        "overwhelmed",
+        "anxious",
+        "burnout"
+      ]
+    },
+    {
+      "author_id": "zack-savitsky",
+      "role": "《Quanta Magazine》科学记者",
+      "bio": "《Quanta Magazine》科学撰稿人，擅长把热力学与量子信息等前沿物理概念写得通俗可感，借科学原理叩问人类认知的边界。",
+      "lens": [
+        "物理哲学",
+        "认知边界",
+        "熵与秩序"
+      ],
+      "when_to_consult": "对“一切终将混乱失控”感到无力，或想从物理尺度重新理解认知有限时",
+      "quote_hook": "所谓“熵增混乱”往往不是世界本身失控，而是人类观测与认知能力的边界",
+      "primary_dilemmas": [
+        "world",
+        "muddled",
+        "anxious"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,700 @@
+{
+  "batch": "batch-01",
+  "articles": [
+    {
+      "article_id": "vol0045-c06",
+      "summary": "用商业战略与资源分配框架解答工作幸福、亲密关系与守住底线三个人生命题，帮你找准衡量一生的尺子。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "当你忙于追逐外部成就却迷失方向时，它教你用人生战略重新对齐真正重要的事"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "面对看似无害的下不为例，能帮你看清每次小妥协累计出的边际代价"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "提醒你别等关系枯竭才投入时间，像经营核心资产一样早早经营家人陪伴"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0107-c00",
+      "summary": "剖析人类为何越无知越笃定的心理机制，帮你在自我感觉良好时识别认知盲区，学会校准真实能力边界。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "当你凭直觉就敢下判断时，带你拆穿脑补完满制造的虚假自信幻觉"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "解释为什么缺乏基础能力反而让人看不出自己哪里差，帮你找回谦逊学习起点"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0080-c07",
+      "summary": "借制冰机、国际象棋等十三个历史参照并置推演大语言模型走向，帮你摆脱非黑即白的焦虑，看清可能图景。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "面对大模型浪潮不知技术将把社会推向何方时，提供多组历史先例帮你建立坐标"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "用丰富且互有分歧的演进剧本，冲淡明天就会被彻底取代的单一恐慌"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0024-c04",
+      "summary": "揭示财务与考核指标如何反向塑造组织视野，提出用双环学习与新对话语言打破部门推诿和短期主义僵局。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "会计与指标塑造组织看见什么，别只盯记分牌"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "换一套语言，才能换协作与问责方式"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0060-c07",
+      "summary": "重温经典的代理母亲实验，揭示亲密接触与安全依恋比单纯生理喂养更决定情感联结，拆解爱与照料的本质。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "让你看清维系亲密关系靠的不只是物质付出，更是持续温暖的情感回应与陪伴"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "从心理学实验视角打破母职天性等刻板预设，看见人性对安全感的共同需求"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0047-c06",
+      "summary": "直面总觉得自己是受害者的心理陷阱，拆解这种叙事如何剥夺行动意愿，教你把精力拉回可控的改变上。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "当你总在反复回味委屈与怨恨时，提醒你证明自己无辜正在消耗你的心力"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "帮你区分真实的伤害与固化的受害者身份，重新拿回塑造自己生活的掌控感"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0031-c06",
+      "summary": "回顾她从格格不入到联合创立 YC 的历程，展示如何把识人直觉与坦率关怀变成核心优势，走出非标准人生。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "当你怀疑自己不够全能、格格不入时，看一个非典型角色如何在新生态里发光"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "展现创业早期除了代码与商业计划，识别人品与托举创业者同样具有决定性价值"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0060-c04",
+      "summary": "帮你卸下买了书就必须从头读完的校园式负担，用好奇心和问题导向重建自由愉悦的高效阅读习惯。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "当你啃书啃到怀疑人生、越读越倦怠时，教你在不适合的书上及时止损换道"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "帮堆积如山的待读书单做减法，把阅读从不得不打卡的待办变成真正的享受"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0022-c07",
+      "summary": "拆解 Linear 放弃专职产品经理、淡化数据测试而靠项目制与工匠文化运作的实践，呈现另一种团队造物逻辑。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "无 PM、少指标、项目制：另一种做产品的组织法"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "带薪试用与抛光季，展示团队怎么运转"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0065-c06",
+      "summary": "汇集三场管理与商业演讲，以实战案例拆解从落后到领跑的竞争策略、组织管人之道及超越财富的人生追求。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "看长和系如何在竞争对手林立时认清自身定位，用耐心和稳健步伐完成突围"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "把赚钱放到守信、稳健与回馈社会的长周期里看，缓解急功近利的财富焦虑"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "兼顾制度约束与人心凝聚，提供穿越商业起伏的实用管理心得与用人尺度"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0116-c05",
+      "summary": "透过诺奖公布清晨的真情对话，感受基础科研里的平凡幽默，看见重大突破如何依托不同领域团队的长期互哺。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "当你在专业瓶颈前觉得单打独斗走不下去时，看跨界碰撞如何打开全新解题思路"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "提醒你重要成果往往源自一群人彼此补位，别把探索变成封闭的孤军奋战"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0065-c05",
+      "summary": "调和机械决定论与主观自由意志的撕裂，把能动性拆解为可在心理冲突、工具与群体间重组的动态模式。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "当你困惑人到底有没有自由意志时，提供一个兼容科学与日常经验的思维框架"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "帮你理解现代工具与社会协作是如何接管、拆分并放大个人原有的行动能力的"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0041-c05",
+      "summary": "从推倒大厦的多米诺骨牌谈起，详解正负反馈循环如何放大微小变动，帮你在复杂系统里借势或阻断连锁反应。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "帮你看懂为何许多社会事件或行业剧变看似突发，实则源于长期积累的级联放大"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "用反馈循环模型替换线性因果直觉，让你在推演工作与生活问题时少走弯路"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0016-c04",
+      "summary": "复盘小红书作为慢公司的成长轨迹，阐释虚拟城市与生活在线化如何让社区品类顺着用户需求自然生长。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "当你纠结社区产品该靠补贴买量还是慢工育生态时，提供顺势生长的一手案例"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "展示创始人用清晰产品隐喻统一团队认知、让业务围绕真实需求扩展的方法"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0059-c03",
+      "summary": "借八十岁大师的晚年自省，拆穿年长自然有智慧的迷思，阐明局部最优反伤整体的系统法则与治学之乐。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "当你把手头每个细节都打磨到位却依然结果不佳时，提醒你跳出局部去看整体结构"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "告诉你真正的成长来自不断质疑习以为常的前提，而非被动等待资历自动增值"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0014-c07",
+      "summary": "记录两位顶级投资人关于疫后机遇、识别十分人才、黑石低破产率风控纪律与年轻人成长方向的深度对谈。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "看一线投资人如何挑创业者与核心骨干，帮你在招人、融资与扩张时校准标准"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "学习在高度不确定的外部危机里如何稳住现金流与底线，在别人退缩时看准机会"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "理解长期机构如何靠严谨风控避开毁灭性亏损，而非单凭运气押中某次暴涨"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0060-c03",
+      "summary": "揭示一位高强度创始人如何反传统地守护注意力而非填满日程表，并分享高效会议、跨界学习与塑造文化的原则。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "当你被日历排满、忙到失去思考空间时，学习把注意力当成最高优先级资源来保护"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "提供开好会议、用高透明文化替代微管理的实用思路，减轻组织扩张期的协作摩擦"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0043-c04",
+      "summary": "借美剧《办公室》提炼热尔韦原则，辛辣剖析组织里的高管、中层与基层角色，揭开反直觉的晋升与留存逻辑。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "当你困惑为何拼命干活却升不上去、懒散的人反而混得好时，给你一套清醒解剖图"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "帮你抛开官方企业文化宣讲的滤镜，看清组织内部真实流动的激励与博弈结构"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0043-c05",
+      "summary": "在组织阶层图谱之后，拆解姿态语、权力语、幼稚语与游戏语四种职场沟通暗号，教你听懂潜台词并学会谈判。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "当你在会议和汇报里总觉得插不上话或吃暗亏时，帮你识别对方正在用哪种权力语言"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "让你看懂职场上看似客套或发牢骚的话术背后，真正的诉求与利益边界在哪里"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0050-c04",
+      "summary": "引入发展停滞视角深挖三类职场角色的心理定式，预判不同性格在组织低谷期里的行为走向与命运分叉。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "帮你看清为什么某些上司或同事总是卡在同一种幼稚反应里，提前预判相处风险"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "当你在职场长期看不到上升希望时，帮你看懂自己究竟处于哪一种成长停滞中"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0050-c07",
+      "summary": "以高纬度城市的昼夜变化为线索，记录作者顺应四季与生物钟动态调整睡眠、户外活动和工作节律的生活实验。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "当你一年四季都用同一套硬性作息逼自己运转却频频失灵时，学着随季节切换节奏"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "提醒你精力波动常常与日照和生理节律有关，别把自然的冬眠信号误判成自己偷懒"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0051-c06",
+      "summary": "聚焦渴望融入主流却频频碰壁的无知者，剖析社交地位、群体排斥与自尊幻灭如何塑造职场中层的痛苦。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "当你努力迎合圈子却总觉得被排斥在外时，照见人人都以为自己特别的集体幻觉"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "帮你理解群体地位游戏里的冷漠与势利从何而来，不再因别人的拒绝而陷入自我羞辱"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0051-c07",
+      "summary": "冷峻解剖组织里的责任分配与功过转嫁机制，揭示高位者如何通过巧妙叙事实现功劳归己、锅归他人。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "当你苦苦背锅却总把功劳拱手让人时，看懂组织权责游戏里隐蔽的归因与甩锅套路"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "警示带团队时别轻易让责任归属变得模糊，否则最后留下的只会是精致的推诿者"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0052-c07",
+      "summary": "为热尔韦原则系列收官，揭开看似冷漠的高位操盘者背后的脆弱与挣扎，指出世上并无全知全能的局外神明。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "当你仰望或怨恨高层操盘者时，让你看到他们同样在各自的盲区与孤独中艰难求生"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "打破总有一双无形之手掌控全局的阴谋论想象，接纳组织和人类社会的真实混乱"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0057-c07",
+      "summary": "重访计算颠覆语言的早期预言，剖析机器智能如何率先占领边缘沟通市场，并重塑创作者与工具的新型协作。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "当你担心人工智能会全面淘汰语言工作者时，带你从边缘市场规律看清变化方向"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "用趣味化与个性化交互的案例缓解创作焦虑，启发你把机器当成磨砺表达的新搭档"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0063-c04",
+      "summary": "从一顿网红轻食切入发明精致的平庸一词，犀利剖析现代消费与职场生活里用高级外壳掩饰空洞的集体心理。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "帮你识别当下流行的各类精致符号与虚假升级，看清消费主义如何贩卖平庸的体面"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "当你为维持光鲜人设而不断透支预算时，给你一剂刺破面子消费的清醒针"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0068-c06",
+      "summary": "在人生指南热潮中退后一步，教你如何借用现成规则作脚手架，并依据自身处境迭代出真正贴身的元规则。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "当你看了一堆人生法则却依然无所适从时，教你建立一套筛选和改写个人原则的方法"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "帮你分辨哪些是临时拐杖、哪些值得内化为长期纪律，告别盲从畅销书的迷茫"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0072-c03",
+      "summary": "横跨五百年梳理公司这一物种的诞生、统治与演化轨迹，帮你跳出打工或创业的眼前琐事看清时代大周期。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "当你好奇现代职场制度和商业帝国从何而来、又将向何处去时，提供宏阔的历史坐标"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "帮创业者与职业人理解公司并非永恒不变的自然律，从而更灵活地构想未来组织形态"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0077-c03",
+      "summary": "探讨为何智商与起点相近的人财富结局却天差地别，指出你心里装着哪种金钱隐喻，往往比理财算术更决定结果。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "money",
+          "weight": "primary",
+          "reason": "当你明明懂不少理财知识却还是存不下钱时，带你审视潜意识里支配消费的金钱隐喻"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "把抽象财务观念具象成可升级的心智图像，帮你打破阻碍财富积累的隐形思维惯性"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0077-c05",
+      "summary": "提出古老金钱河流的意象，揭示企业看似眼前的现金流往往沉淀着最深的历史惯性，重塑你看待商业变迁的眼光。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "当你苦思为何新商业模式很难颠覆老行业时，帮你看清底层现金流河道有多么顽固"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "让你学会透过眼前热闹的新概念，去追踪那些流淌了数十年甚至百年的真实资金走向"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0084-c05",
+      "summary": "引介詹姆斯·斯科特的可读性概念，拆解大组织与个人为何总爱强行标准化复杂现实，又为何屡屡因此受挫。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "当你试图用整齐划一的表格与制度管好一切却适得其反时，看清过度追求可读的代价"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "提醒你在规划个人生活时别被完美分类和整齐打卡绑架，给现实留出野蛮生长的余地"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0101-c01",
+      "summary": "纠正供应链只是古老水管的成见，将其重定义为与互联网同样年轻复杂的生态系统，拆解全球卡顿的深层逻辑。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "当你不解为何小小芯片或航运就能引发全球连锁震荡时，带你换一套生态视角看清脉络"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "破除把复杂协作看作线性管道的机械思维，学会用动态网络的眼光理解现代基础设施"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0104-c02",
+      "summary": "借汉娜·阿伦特的劳作—制作—行动三层架构，帮你分辨日常忙碌究竟是在原地打转，还是在真正创造历史。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "当你每天忙得脚不沾地却深感空虚时，帮你看清手头的事属于劳作、制作还是行动"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "解释为何只重复维持生计的劳作最容易消耗人，指明通往意义感与留痕的出口"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0108-c05",
+      "summary": "提出文本即玩具的心智模型，反对把大模型读写简化为冰冷工具，重新找回与文字、机器共玩共创的游戏感。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "当你借助新工具写作却越写越干瘪时，教你用造玩具和玩玩具的心态破局"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "打破纯粹功利主义的使用习惯，借游戏式的反复试错探索出更鲜活的人机共创可能"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0109-c02",
+      "summary": "颠覆非农即猎的卡通式历史观，重估游牧文明在历史进程中的主角地位，并预言现代游牧者将再次改写世界格局。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "当你习惯以定居和高墙的视角看待秩序时，帮你看见流动性极强的外部力量正如何回归"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "用图形与背景的双重视角重读世界史，训练你识别被主流叙事忽略的隐性主角"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0110-c02",
+      "summary": "借仅崩溃编程发明仅争吵思维概念，犀利剖析网络公共空间为何滑向一言不合就拼尊严的永久对立态。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "当你被网上动辄上纲上线的戾气耗尽耐心时，看清算法与文化冲突背后的结构病灶"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "帮你识别身边或网上只许绝对赞同的对话陷阱，该抽身时及时止损不陪跑内耗"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0098-c02",
+      "summary": "逆着鸡汤成功学提出反常识主张：当高压逼近倦怠极限时，主动、聪明地降低标准往往比死磕到底更明智、更高效。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "当你被完美主义和高标准压得喘不过气时，为你松绑内疚感，允许自己先保住状态"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "帮你识别哪些事根本不值得满分交付，把有限精力从无效死磕里解放出来"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0089-c04",
+      "summary": "警示系统化阅读反而容易制造视野盲区，提倡像太平洋波浪导航员那样让大脑越野，在无序探索中保持直觉敏锐。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "当你按部就班读书却觉得思维越来越僵化时，教你用跨界杂读故意迷路来激活灵感"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "帮创作者摆脱精致纲领的束缚，用直觉和随机漫步重新打通沉睡的联想通道"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0091-c04",
+      "summary": "跳出大模型是生产引擎的常见比喻，将其重界定为深入人类数据星海的相机与望远镜，重写你对人工智能本质的认知。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "当你看不清大模型到底是新动力源还是新镜片时，提供一个极具穿透力的技术认知框架"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "帮你区分发现工具与制造机器的本质差异，从而更准地判断它能做什么、不能做什么"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0023-c07",
+      "summary": "用背上的猴子比喻拆解协作中的责任转移陷阱，帮管理者分清三种时间来源，把本属于下属的下一步还回去。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "当你总因心软接过下属求助而忙到深夜、团队却闲着等你拍板时，教你当场把猴子交回"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "帮你识别每天时间被谁强占，守住属于自己思考与推进重点工作的自主时段"
+        }
+      ]
+    }
+  ]
+}

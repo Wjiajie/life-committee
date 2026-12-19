@@ -1,0 +1,703 @@
+{
+  "batch": "batch-14",
+  "articles": [
+    {
+      "article_id": "vol0089-c06",
+      "summary": "借自身规划崩塌的大学经历，拆解线性战略思维为何在真实生活里频频失灵，探讨结构消失后如何靠适应力重建秩序。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "拆解过度依赖精细战略的代价，帮你在多变现实中重新理解如何做选择"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "当升学或职业这类既定轨道走完、外部秩序突然消失时，给出心理锚点"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0118-c01",
+      "summary": "从恒今基金会“万年钟”实践出发，对照大学、宗教与自然界植物的延续策略，提炼组织跨越漫长周期的核心机制。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "探讨组织如何避免随创始人或时代老化，建立可传承的自我更新机制"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "在追逐短期回报的商业环境里，提供把事业放到更长周期里审视的坐标"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "借自然生态与千年机构样本，拓展人对制度演化与时间尺度的理解"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0083-c04",
+      "summary": "系统梳理神经系统的核心组件与可塑性原理，解释思想、情绪与行为背后的生理机制，并给出重塑大脑习惯的科学入口。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "帮人先看清自己大脑这台仪器的底层构造，才能不再盲目地跟自己较劲"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "从神经可塑性角度说明成年人也能通过正确刺激持续改写行为模式"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0119-c05",
+      "summary": "从神经生物学拆解 ADHD 与普通人分心的底层原因，区分专注与集中概念，提供无需盲目贴标签的注意力训练思路。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "当你信息过载、坐不住又容易走神时，提供基于脑科学的专注力校准方法"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "解释为什么光靠逼自己坐下并不管用，帮你找回进入深度工作状态的开关"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0098-c01",
+      "summary": "从生物学机制剖析压力如何成为情绪与外界交互的信号，打破压力一概有害的误区，并给出实时切换警觉与平静的工具。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "直接面对紧绷与焦虑反应，区分好压力与坏压力并学会从生理层面降温"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "长期高压容易耗空精力，教你识别警觉过载信号并主动切换恢复模式"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0064-c03",
+      "summary": "通过团队内耗案例引入“信任方程式”，教你逐项诊断上下级与同事之间信任流失的根源，并给出可落地的修复动作。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "针对职场中因缺乏信任而拿不到核心机会、沟通处处设防的困局给出解法"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "帮助管理者化解目标一致却互相拆台的团队矛盾，重建跨人协作基础"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "提供观察人际摩擦的理性框架，避免轻易对他人动机做出最坏预设"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0105-c03",
+      "summary": "选自《思想录》的经典随笔，点破人类为何宁愿四处折腾也不愿独处，直指“消遣”背后对空虚与生命脆弱的本能逃避。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "戳穿人们靠忙碌和喧嚣麻痹自己的机制，帮你在静不下来时看见焦虑源头"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "当你怀疑自己整天忙于追逐外部热闹到底图什么，这段省思能帮你停顿"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0071-c05",
+      "summary": "结合马赛族少年驱狮等经典演讲案例，拆解普通人如何通过聚焦核心主线、制造共鸣与反复打磨完成高水准公开表达。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "汇报与提案总抓不住重点时，教你用讲故事和聚焦主线打动决策者与听众"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "打破表达靠天赋的迷思，给出一套可以靠刻意练习持续精进的演讲手艺"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0099-c02",
+      "summary": "借外星硬件工程师造访地球的思想实验，串联数据中心、提花织机与生命系统，揭示“计算”如何超越硅基材料而存在。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "跳出芯片与算力的日常讨论，从演化与物理高度重塑对技术与生命的理解"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "帮你剥离载体材质的干扰，学会追问复杂现象背后真正不变的运行机制"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0021-c03",
+      "summary": "系统剖析公司、城市与生态等复杂系统中的关键杠杆点，说明为何微小位置调整能带来剧变，而错误发力只会适得其反。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "当你治标不治本、陷入反复救火时，帮你辨别哪些改动只是微调数字、哪些触及规则"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "提供寻找四两拨千斤干预点的系统视角，避免在低效细节上白费力气"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "指导组织管理者从调节目标与信息流入手，而非只靠下命令强推执行"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0041-c03",
+      "summary": "反思工业思维下的预测与控制幻觉，结合非线性自组织系统的特性，阐述在不可控的现实中如何边观察边调适地行动。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "当你试图把未来算得滴水不漏却迟迟不敢动身时，教你接纳不确定性并灵活调整"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "放下对一切尽在掌握的执念，缓解因无法预测复杂局面而产生的失控恐慌"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0012-c04",
+      "summary": "精选段永平关于投资与企业经营的问答实录，阐述“买股票就是买公司”等核心原则，揭示伟大企业背后的长期常识。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "money",
+          "weight": "primary",
+          "reason": "纠正盯盘追涨杀跌的短视心态，用企业真实价值与长期现金流重塑投资观"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "从实业与投资双向视角探讨好生意的本质，帮你避开看似热闹的伪需求"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0024-c05",
+      "summary": "汇集多位一线管理者与招聘者的建议，整理涵盖业务、文化与岗位权责的 40 个面试反问，帮求职者避坑并展现思考深度。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "可直接带进面试场的提问清单，帮你在跳槽或求职时识别好团队与真实职责"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "手握多个岗位机会拿不准怎么选时，用精准提问撬出比宣传语更真实的信号"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0004-c06",
+      "summary": "梳理工作倦怠的生理心理征兆、职场诱因与预防手段，指出单纯靠情绪调节治标不治本，帮你判断何时调整节奏、何时离开。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "系统识别耗竭前的早期信号，把你从自我责怪拉回到可诊断的成因与退路"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "区分哪些压力来自可控的工作方式，哪些来自无解的职场结构消耗"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0078-c07",
+      "summary": "从星巴克储值卡与 PayPal 账户余额切入，拆解“零利率顾客负债”如何成为企业的低成本融资利器，看清日常商业运作真相。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "用一个买咖啡的日常切口，带你读懂现代商业与金融信用如何隐形运转"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "看清储值返现与沉睡余额背后的资金逻辑，对自己的现金流多一分清醒"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0121-c01",
+      "summary": "完整呈现 1966 年对导演库布里克的磁带访谈实录，从国际象棋少年时代谈起，细述长期创作中如何以耐心对抗挫败感。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "在推进复杂作品或难题频频受阻时，从库布里克的坦诚自述里获得继续磨的定力"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "看见大师早年的摸索与笨功夫，打破只看成品光环而产生的急躁与焦虑"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0039-c07",
+      "summary": "从青年时随父建楼梯修房的经历切入，阐明为何越是看似平常的工作越藏着决定成败的隐形细节，以及它如何引发团队分歧。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "专治“我想明白了就等于做完了”的宏观幻觉，提醒你对真实难度留出余量"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "当你因为低估工作量而中途卡死时，帮你看清卡顿其实源自正常的细节密度"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "解释为什么两个认真做事的人还是会吵架——因为各自看见了不同的细节"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0003-c04",
+      "summary": "把心智模型拆成“分析系统”和“做决策”两大模块，给出第一性原理、约束法则及长中短日常四级决策的实操用法。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "把日常小事与长期大决定分层配对思考模型，告别全凭惯性与直觉拍脑袋"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "教你用第一性原理与关键约束剖析陌生系统，迅速理出抓得住的因果线"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0029-c04",
+      "summary": "借用创业界“虚荣指标”概念，盘点阅读时长、粉丝数等看似体面却无实效的人生陷阱，提供筛选真目标的三步检视框架。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "当你怀疑自己忙碌半天却在追逐他人眼里的体面标签时，帮你识别假目标"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "跳出刷数量、攒履历的表面勤奋，把时间重新押注在能产生真实复利的事上"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0066-c04",
+      "summary": "以信息压缩视角重构好奇心、美感与科学发现的本质，阐明智能系统为何总被“刚能学会却尚未完全吃透”的规律吸引。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "用「可压缩性/有趣性」解释好奇与智能为何推进"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "进步来自发现更短解释，而不是堆更多信息"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0022-c04",
+      "summary": "分享 AI 研究者 Lex Fridman 的一日作息样本，展现其如何借充足睡眠、锻炼与三段 4 小时冲刺维持高强度专注。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "面对杂事吞噬全天时，参考他用固定作息区块与仪式感守住核心工作时段"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "打破拼命等于少睡的误区，提醒高负荷运转同样需要严格保障睡眠与恢复"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0005-c09",
+      "summary": "山姆·奥特曼对谈扎克伯格的创业复盘，梳理从校园兴趣起步、构建快速学习型产品团队到敢于承担关键风险的实战经验。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "拆解创业不该为了开公司而找项目，而要建一家能最快验证假设的学习机器"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "面对求稳还是大步调整方向的两难，点破过度保守本身才是最大的长期风险"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0062-c06",
+      "summary": "Atlassian 联合创始人深度长谈时间分配、决策与学习之道，示范如何一边执掌大型软件公司，一边守住家庭陪伴底线。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "证明高强度责任并不等于无休止加班，提供把家庭时间排在首位的现实样板"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "分享联席 CEO 在庞大组织中如何筛选信息、抓核心决策而不陷入事必躬亲"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "提醒忙于事业的人别把亲密陪伴排到日程末位，主动给孩子和家人留出硬时间"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0061-c07",
+      "summary": "拆解内疚感与完美主义如何让人在“盲目拔高标准”和“摆烂放弃”间反复横跳，教你按真实目标精准分配认真程度。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "任务多到喘不过气时，允许你主动对次要事项“有策略地敷衍”以腾出精力"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "打破要么做到完美要么干脆不做的僵局，让你可以先用低标准把事推起来"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "帮习惯靠内疚和自责驱动行动的人松绑，用目标牵引替代自我道德审判"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0092-c04",
+      "summary": "《理想国》第七卷经典哲学对话，以终生面壁的囚徒误将影子当真物为喻，揭示认知局限的根源与艰难挣脱幻象的必经过程。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "当众人盲从流行叙事时，提供一个照见自身认知盲区与集体幻觉的千年坐标"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "提醒离开熟悉的舒适幻象难免刺眼不适，帮你在思想转折期理解痛苦的意义"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0072-c04",
+      "summary": "从连锁品牌、手写请柬等日常选择切入，分享行为与营销视角下左右判断的十个心理法则，阐释“不追求完美”的决策智慧。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "引入西蒙的“满足标准”思路，解救在选项间追求最优解而陷入瘫痪的人"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "看懂手写心意、昂贵信号在人际与商业互动中为什么比纯实用指标更有分量"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "打破“人类纯理性经济人”的课本假设，认识日常社会心理运行的潜规则"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0034-c07",
+      "summary": "从编码、存储到检索三个环节系统拆解记忆科学，纠正“单纯想记住就有用”的误区，给出深度加工与提取练习的实操建议。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "学习总是前学后忘停滞不前时，用检索练习和深度编码打通长期记忆路径"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "信息量过大记不住时，帮你放弃无效的机械重复，把精力集中到有效检索"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0050-c06",
+      "summary": "结合完成 MIT 计算机课程的亲身实践，分享先整体覆盖、再通过即时反馈刷题、配合直觉解释攻克难懂学科的两阶段方法。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "面对完全看不懂的硬核学科无从下手时，给出快速破冰并建立直觉的步骤"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "告别看书看懂了但一做题就懵的假熟练，用高强度输出逼出真理解"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0113-c04",
+      "summary": "重访法兰克福《论胡扯》并提出反转观点：在高度不确定的变革期，容忍不严谨的脑洞闲谈其实是低成本保留创新期权。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "帮你重新审视“不成熟观点”的价值，避免因追求绝对严谨而陷入思维僵化"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "在未知新赛道摸索时，理解为什么早期看似胡扯的试错反而藏着突破机会"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0008-c05",
+      "summary": "颠覆“学习就是多囤知识”的传统观念，提出21世纪学习的核心吞吐量在于加速提出并验证个人假设，用行动检验认知。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "治好“看了很多文章依然没长进”的囤积症，把重心从输入量转向假设验证"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "在信息爆炸下帮人断舍离，不再为追不完的资料清单感到焦虑内疚"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0067-c06",
+      "summary": "拆解照搬他人高大上自律模板为何频频失效，提出把生活当作微型实验场、通过记录与迭代打造个性化习惯的实操框架。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "总在立flag又放弃的循环里打转时，改用小步试错替代一次性彻底改变"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "帮你在既想求稳又渴望新鲜感的拉扯中，摸索出真正贴合自身节奏的生活方式"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0085-c06",
+      "summary": "重温戈德拉特在《目标》中提出的约束理论（TOC），阐释为何任何系统都存在唯一决定整体上限的瓶颈，以及识别改进五步法。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "事多到忙不过来时，教你停下全面加速的冲动，先找出卡住全局的那个瓶颈"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "帮知识工作者看清局部忙碌未必等于整体有效产出，重构日常任务优先级"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0085-c07",
+      "summary": "以微软 IT 团队积压五倍工单却实现生产力飙升 155% 为例，示范如何把鼓-缓冲-绳机制落地到软件与知识型团队。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "带团队面临需求积压、交付一再延期时，提供经过真实大厂验证的限流调度法"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "用具体案例拆解如何在多线并发的日常工作里缩短周期、把准时率拉回来"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0092-c07",
+      "summary": "反思传统自我提升书只会喊“反复去做好习惯”的失效根源，探讨建立一套普通人也能持续运转的行为改变系统需要跨过哪些门槛。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "解释为什么知道道理却依然改不了习惯，帮你避开简单重复的机械自律误区"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "减少因反复尝试热门习惯失败而攒下的挫败感，重新设计低摩擦改变路径"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0078-c08",
+      "summary": "借铁砧公司利润率拆解为何省下开支比盲目扩营收更直接，并引出减少时间、精力与金钱三重浪费的“360 度授权”思路。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "纠正只盯流水规模不看净利润与隐性消耗的创业误区，算清每分成本账"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "帮事必躬亲的管理者腾出手来，学会用结构化授权削减重复低价值琐事"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0057-c03",
+      "summary": "收录麦克雷文上将在德州大学毕业典礼上的著名演讲，从清晨叠被子讲起，用十个军旅故事传递行动秩序、团队与抗压信念。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "当你陷入拖延觉得眼下小事不值一提时，用最小可完成动作帮你撬动今天"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "给刚踏入新阶段或面对不确定未来的年轻人，提供十条朴实稳重的人生锚点"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0003-c08",
+      "summary": "2013 年初创期专访实录，分享今日头条如何在移动浪潮早期确立产品理念，并阐述捕捉新技术与新介质规律的核心判断。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "帮创业者分清底层理念与表面战术的轻重，看准技术介质迁徙时的站位"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "提醒人在做产品方向选择时别只抠局部技巧，方向错了越努力偏得越远"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0007-c07",
+      "summary": "拆解企业从小变大时的治理难题，批判把 CEO 当成超级计算机的自上而下管控，提出“Context, not Control”原则。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "当你招来优秀人才却管得束手束脚时，学会用信息透明取代层层审批控制"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "解释为什么只等上面拍板会拖垮组织效率，提供一线基于上下文自主判断的思路"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0012-c06",
+      "summary": "字节跳动九周年全员演讲，阐述如何用“平常心”剥离过往成败包袱与外部竞争噪音，在剧变时代专注当下并做长远判断。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "被行业喧嚣、过往得失或外界评价搅得心神不定时，帮你稳住心态聚焦当下"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "卸下自我设定的光环或标签包袱，以普通人的清醒心态重新打开想象力"
+        }
+      ]
+    }
+  ]
+}

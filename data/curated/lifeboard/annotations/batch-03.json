@@ -1,0 +1,745 @@
+{
+  "batch": "batch-03",
+  "articles": [
+    {
+      "article_id": "vol0061-c03",
+      "summary": "系统介绍哲学家勒内·吉拉尔的模仿欲望与替罪羊机制，说明人们为什么总在追逐别人想要的东西。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "看清许多看似自主的渴望，其实来自对周围人的模仿与攀比"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "理解人际竞争与替罪羊机制如何悄然制造群体冲突"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "用模仿欲望框架读懂消费、名利与社会潮流背后的驱动力"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0080-c04",
+      "summary": "通过学生与物理老师的梦境对话，拆解人脑里的经验背包为何会在复杂与陌生尺度面前遭遇失序。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "借师生对话拆解经验包袱，看清秩序感与混乱感如何互相转化"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "打破把知识装进固定格子的习惯，重新面对超出直觉的复杂世界"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0083-c05",
+      "summary": "结合具体谈话脚本，讲述管理者如何在否定晋升或指出绩效短板时既直率推进结果，又给足未来希望。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "给出否定晋升与指出绩效不足的谈话脚本，兼顾直率与未来感"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "看清好人主义如何拖垮团队，学会把对事的要求与对人的尊重分开"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0063-c07",
+      "summary": "整理叔本华《争论的艺术》中的三十八种辩论策略，展示人们在交锋中如何借词义、情绪和权威取胜。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "列出偷换概念、夸大极端等三十八种辩论伎俩，帮你识破诡辩套路"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "看懂争吵时对方如何转移焦点或激怒你，避免被带进情绪陷阱"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0034-c05",
+      "summary": "拆解 Coinbase 从创业初期沉淀下来的三步决策法，明确参数、辩论和拍板责任以对抗组织迟疑。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "提供设参数、充分讨论再到果断拍板的三步框架，治好决策拖延"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "明确谁负责拍板与何时结束争论，让团队意见分歧不再空转"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "从高成长公司实践出发，平衡创业期的快速行动与信息透明"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0079-c05",
+      "summary": "以工具棚里的一束阳光作比，区分抽离分析的「盯着看」与置身其中的「顺着看」，反思科学还原论局限。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "区分抽离旁观的「盯着看」与置身其中的「顺着看」，修正过度理性化偏差"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "提醒你别把热爱与意义拆解成冰冷机制，保留亲自投入生活的视角"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0117-c02",
+      "summary": "借托尔斯泰小说场景剖开人群里无形的内部小圈子，警示追逐圈层接纳只会带来永无止境的虚荣消耗。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "剖开职场与社交场里无形的「核心圈」，看清潜规则背后的归属焦虑"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "点破挤进圈子后的空虚循环，帮人摆脱为了被接纳而迎合的消耗"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "提示以热爱之事本身为锚，而非靠进入某个小圈子确认自我价值"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0046-c05",
+      "summary": "汇集一百条关于睡眠、运动、远离麻烦制造者与少看政治噪音的简短生活提示，几乎每一条都能立刻上手。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "一百条极简生活提醒，帮你把精力从无谓消耗拉回睡眠运动等基本盘"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "劝你远离消耗型的人和不可控的宏大争吵，给情绪及时止损"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "涵盖饮食、金钱、效率与人际的实用清单，随时挑一条就能改善日常"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0109-c03",
+      "summary": "在长篇访谈中分析资本如何制造并靠城市大建设吸收过剩，并指出不先改变惯常思维就难以改变世界。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "从资本过剩与城市化扩张的逻辑出发，看懂当代经济波动与社会撕裂"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "指出想回应现实困局，不能只抱怨结构，还要先更新自己惯常的思维预设"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0081-c05",
+      "summary": "追踪戴比尔斯如何化解南非巨量钻矿带来的跌价危机，靠控制全球供应与营销叙事编织出钻石稀缺神话。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "揭开戴比尔斯如何用垄断与营销制造钻石稀缺神话，看穿消费叙事的运作"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "提醒你分辨真实资产价值与被刻意包装的情感溢价，少为幻觉买单"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0004-c04",
+      "summary": "给出一套从选书、做批注到间隔回顾的阅读流程，提醒别把被动吞下信息误当成真正长进了知识。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "指出信息消费不等于真正学会，给出选书、批注与复盘的实操流程"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "教你有取舍地选书和重读，不再被读过就忘的愧疚感追着跑"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0056-c03",
+      "summary": "剖析高频刷新闻为何不仅没让人更懂世界，反而因碎片化和刻意渲染的冲突把注意力拽入迷失。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "解释高频刷热点如何制造虚假的掌控感与信息过载，劝你主动戒断噪音"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "看清新闻碎片只呈现局部戏剧冲突，别拿瞬时资讯代替底层规律思考"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "腾出原本喂给热搜的注意力，转向能经得起时间检验的深度阅读"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0072-c06",
+      "summary": "纪录片大师怀斯曼在访谈中讲述五十年不靠旁白与采访的工作方式：先沉浸观察，在剪辑里才找到主题。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "展示不预设结论、先沉浸观察再通过剪辑发现结构的创作工作法"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "看一位工作半世纪仍每年交出长片的创作者，如何靠持久好奇心保持节奏"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0096-c04",
+      "summary": "借古城冲突现场与考古发掘见闻，探讨共同经历的震撼或重复仪式如何塑造人群内部凝聚与对外界限。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "从人类学视角拆解共同仪式如何塑造群体认同，并解释族群对立为何顽固"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "理解共同经历或日常仪式感为何能把陌生人拧成关系紧密的共同体"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0020-c05",
+      "summary": "以二十多岁遭遇退学、连换数份工作又储蓄归零的经历说明，年轻人靠死省存不下安全感，关键在增收。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "money",
+          "weight": "primary",
+          "reason": "以屡次清零的亲身经历点明，只靠省钱攒不出安全感，关键在提升赚钱能力"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "给二十多岁经历退学或失业的人打气，一次挫败不代表整条路就此封死"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0035-c05",
+      "summary": "梳理脑科学新近研究，打破抑郁症只是血清素偏低的流行误区，呈现基因、环境与慢性炎症等复合机制。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "用前沿脑科学破除「单纯缺乏血清素」的误解，更客观地理解情绪低谷"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "借助「止痛药有效不等于缺止痛药」的类比，澄清因果误区与伪科普"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0119-c04",
+      "summary": "国际象棋特级大师回望与棋盘相伴的数十年，谈及自己停在世界百强门外后的坦然、专注与责任感。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "在天赋有限与「B计划」之间和解，展示不靠世俗登顶也能建立深沉热爱"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "从特级大师二十年摆弄棋子的细节里，体会把注意力真正交付给手头之事"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "安抚「没做到世界顶尖算不算白忙」的执念，重新定义竞技之外的价值"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0052-c06",
+      "summary": "通过巴布亚新几内亚尤普诺人按山势高低来指代过去与未来的田野观察，揭示文化怎样重塑人的时间直觉。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "借尤普诺人按山势指向昨天与明天的现象，打破「时间只能向前」的唯一隐喻"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "展示语言、地理与文化如何悄悄塑造人类最底层的空间与时间直觉"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0026-c05",
+      "summary": "把大脑里的信念比作公司员工，区分追求真知的「实用信念」与专门经营社交印象的「朋党信念」。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "区分追求准确的「实用信念」与讨好社交的「朋党信念」，揪出脑中关系户"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "看懂为什么人们嘴上高喊宏大观点却不敢拿真金白银打赌，减少无效争辩"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0031-c05",
+      "summary": "用 SIR 与 SIS 网络传染模型模拟流行病、风尚和城市增长，直观解释传播是如何跨过临界阈值爆发的。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "用网络传染模型直观解释流行文化、疫情与城市爆发为何总卡在临界阈值"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "帮做产品或运营社区的人看清节点密度与传播率如何共同决定裂变成败"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0044-c06",
+      "summary": "将社会地位分为靠恐惧维持的支配型与靠他人敬意赢得的声望型，解析人们为什么愿意追随某些榜样。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "拆解压迫型「支配地位」与赢得尊敬的「声望地位」，看透职场层级游戏"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "解释人们为什么会钦佩并主动追随某些人，理清社交里的敬意来源"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "帮你在地位焦虑中分清，别人看重的究竟是你的虚张声势还是盟友价值"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0047-c07",
+      "summary": "反驳广告靠偷偷洗脑个体的说法，提出广告真正改变的是公开社会里的文化意义与群体共识景观。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "提出广告并非单纯情绪催眠，而是通过公开广播改写整个社会的文化符号"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "让你看清自己买单的往往不是产品功能，而是它在旁人眼里的文化标签"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0075-c04",
+      "summary": "跳出美是纯主观还是纯客观的争论，将美还原为生物欲望与刻意吸引之间共同演化的生态双人游戏。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "跳出主观与客观的死胡同，把「美」放进欲望与演化博弈的生态图景里理解"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "澄清讨论审美分歧时常犯的概念混淆，区分自然吸引与刻意营造的信号"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0077-c07",
+      "summary": "用人类学「部落」视角剖析创业公司的凝聚力、扁平文化以及为何团队规模一旦变大就会出现管理水土不服。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "用「原始部落」框架解读早期创业团队为何高度凝聚，又为何在扩张时瓦解"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "说明不同规模组织适配不同管理方式，避免把大厂制度生搬进小团队"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "帮初创公司新人快速看懂不成文的部落气氛，少在文化磨合期踩雷"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0080-c05",
+      "summary": "坦然接受宇宙本无终极意义，并卸下「必须自己造个伟大意义」的压力，把人生当作尽兴起舞的一支曲子。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "替「找不到终极人生意义」松绑，把生活当成不必奔向终点的音乐与舞蹈"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "消解「必须自己创造伟大意义」的二次焦虑，允许自己坦然享受当下过程"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0109-c01",
+      "summary": "从国界到细胞膜，用热力学和生态博弈解释为什么任何想拥有能动性的系统都必须守住跨界筛选权。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "用细胞膜与系统论比喻个人边界，说明想守住自主权就必须学会筛选与拒绝"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "帮总是被迫接单、不懂设限的人理解，保护边界并非冷漠而是生存必需"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "从热力学与博弈论视角，看懂组织、国家与生命体为何都在维护边界"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0095-c04",
+      "summary": "借经济学与动物界「昂贵信号」理论说明言语廉价而易伪造，唯有付出高昂差异化成本的信号才真可信。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "借生物学「昂贵信号」理论，教你别轻信廉价口头承诺，转而看行动代价"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "帮你识别人际和商业宣传里哪些表态成本太低、哪些信号才真正可信"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0061-c05",
+      "summary": "以法学院毕业生纠结转行学厨等日常抉择切入，教你辨别哪些追求来自模仿他人，从而找回真实所欲。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "帮你辨认哪些目标只是模仿他人眼光，从虚浮的攀比里筛出真正想要的事"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "在热门体面路径与个人真实兴趣冲突时，提供检验欲望来源的对照方法"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0055-c07",
+      "summary": "结合哲学博士转身修摩托的切身体验，批驳轻视蓝领与实作技艺的偏见，重申动手劳作带来的踏实智力满足。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "对比抽象白领工作与实体手艺修理，解释为什么「看不到具体成果」会让人倦怠"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "重新肯定动手实践的尊严与智力含量，给厌倦格子间的人打开另一条路"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "反思当代教育过度推崇纯符号劳动而轻视实作技艺背后的社会偏见"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0004-c07",
+      "summary": "Canva 创始人逐一回应澳洲创业论坛的二十一个问题，还原公司前十年从融资碰壁到稳住产品节奏的起伏。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "用二十一个问答复盘Canva从屡遭融资拒绝到破局起飞的早期创业实况"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "展示在漫长冷启动期如何顶住质疑、决定什么时候坚持又什么时候调整打法"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0024-c06",
+      "summary": "续写 Canva 迈过十周年节点的成长历程，分享创始人如何在规模扩大后处理新挑战与组织协作课题。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "记录Canva跨过十年节点后在产品扩张与团队成长上的真实踩坑和收获"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "呈现创始人如何随着公司体量变大，同步迭代组织协作方式与自身领导角色"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0045-c07",
+      "summary": "罗列许多低成本甚至免费的越界尝试，比如随机在地图挑地方出发或以物易物，打破「这事我做不到」的默认限制。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "一份可立刻试的行动清单，打开你以为做不到的事"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "用雇人、以物易物等方式扩大你能做的事"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0067-c04",
+      "summary": "深入剖析为何只读论文很难真正掌握一个领域，给出靠师徒带教、现场示范与外部交流积累隐性知识的路径。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "点破只靠啃论文书本学不精的瓶颈，详解师徒制、观摩实操等隐性知识习得法"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "帮人在入门新领域时跳过闭门造车，通过贴近核心圈实践加速做出像样成果"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0056-c04",
+      "summary": "把帕累托二八法则直接套进日常工作与赚钱选择，教人狠心剔除八成低收益琐事，专攻真正拉动结果的关键项。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "用二八法则砍掉八成低回报杂务，把时间集中到真正决定结果的二成关键动作"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "指出收入并非按工时线性增长，学会识别高杠杆产出才能从穷忙里脱身"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "拆解「越努力越成功」的勤奋幻觉，减少用长时间低效忙碌换来的心理安慰"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0057-c04",
+      "summary": "详述手写索引卡片如何把平时读书划下的重点按主题串联起来，支撑作者在三年内高效写出三本畅销书。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "展示把阅读批注转成主题索引卡片的方法，让写稿时随时有现成弹药可调"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "解决读过很多书却记不住也用不上的困境，打通输入和长期输出之间的管道"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0035-c04",
+      "summary": "哈佛认知科学家以语言作窗口，演示有限词汇与语法如何表达无穷思想、促成合作并暴露人类心智构造。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "把语言当作观察心智的窗口，帮人觉察日常措辞里藏着的思维结构与盲点"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "说明人类如何靠共享语言符号协调合作，看清表达背后微妙的人际意图"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0115-c01",
+      "summary": "梳理人类暴力持续下降的六次历史转折，用跨千年尺度证明看似动荡的当代其实正处于罕见的和平期。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "用跨千年长周期证据梳理暴力下降的六次转折，校正「世界越来越坏」的偏见"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "把目光从每日冲突新闻拉远到历史尺度，缓解对时代失控的过度恐慌"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0026-c06",
+      "summary": "提出文明由时尚、商业、基建、治理、文化到自然的六个快慢层级构成，快层负责试错而慢层负责吸收冲击。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "提出文明运转的六层快慢结构，看懂激进创新与稳固制度如何互相制衡"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "提醒判断变化时区分「表层潮流」与「慢层根基」，不因短期风向轻易押注"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0075-c03",
+      "summary": "以平原、可航行河流与海岸线解释区域盛衰，指出历史不是随机上演，而是被地理棋盘悄悄划定了上限。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "以河流、平原和海岸线为线索，揭示地理条件如何像棋盘一样约束帝国与经济兴衰"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "提醒你跳出把成败全归因于勤劳或口号的表面叙事，去找更硬的底层限制"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0094-c06",
+      "summary": "以放下完美主义直接动笔的经历引出感知觉察练习：痛苦多来自头脑自编故事，退回感官即可拆穿无形牢笼。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "指出痛苦常源于脑内停不下来的故事编排，给出退回原始感官的觉察练法"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "开篇自白如何放下「必须写得完美」的顾虑直接动笔，示范打破完美主义卡顿"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "帮你分辨眼前真实发生的感官事实，和大脑自己添油加醋的解释叙事"
+        }
+      ]
+    }
+  ]
+}

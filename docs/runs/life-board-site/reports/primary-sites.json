@@ -1,0 +1,6919 @@
+{
+  "bucket_counts": {
+    "unique_top": 378,
+    "tie_unresolved": 27,
+    "tie_break_website": 13,
+    "website_only": 12,
+    "none": 5,
+    "reference_only": 1,
+    "website_only_ambiguous": 2
+  },
+  "authors": [
+    {
+      "author_id": "37signals",
+      "name": "37signals",
+      "article_count": 1,
+      "candidate": "basecamp.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "basecamp.com": 1
+      },
+      "website_hosts": [
+        "37signals.com"
+      ]
+    },
+    {
+      "author_id": "aaron-swartz",
+      "name": "Aaron Swartz",
+      "article_count": 1,
+      "candidate": "aaronsw.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "aaronsw.com": 1
+      },
+      "website_hosts": [
+        "aaronsw.com"
+      ]
+    },
+    {
+      "author_id": "aatish-bhatia",
+      "name": "Aatish Bhatia",
+      "article_count": 1,
+      "candidate": "aatishb.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "aatishb.com": 1
+      },
+      "website_hosts": [
+        "aatishb.com",
+        "nytimes.com"
+      ]
+    },
+    {
+      "author_id": "abram-demski",
+      "name": "Abram Demski",
+      "article_count": 1,
+      "candidate": "lesswrong.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: lesswrong.com"
+      ],
+      "domain_counts": {
+        "lesswrong.com": 1
+      },
+      "website_hosts": [
+        "lesswrong.com"
+      ]
+    },
+    {
+      "author_id": "ada-palmer",
+      "name": "Ada Palmer",
+      "article_count": 1,
+      "candidate": "exurbe.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "exurbe.com": 1
+      },
+      "website_hosts": [
+        "adapalmer.com"
+      ]
+    },
+    {
+      "author_id": "adam-elkus",
+      "name": "Adam Elkus",
+      "article_count": 1,
+      "candidate": "ribbonfarm.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ribbonfarm.com": 1
+      },
+      "website_hosts": [
+        "adamelkus.com",
+        "rethinkingsecurity.tumblr.com"
+      ]
+    },
+    {
+      "author_id": "adam-garfinkle",
+      "name": "Adam Garfinkle",
+      "article_count": 1,
+      "candidate": "nationalaffairs.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nationalaffairs.com": 1
+      },
+      "website_hosts": [
+        "the-american-interest.com"
+      ]
+    },
+    {
+      "author_id": "adam-grant",
+      "name": "Adam Grant",
+      "article_count": 1,
+      "candidate": "podcasts.happyscribe.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "podcasts.happyscribe.com": 1
+      },
+      "website_hosts": [
+        "adamgrant.net"
+      ]
+    },
+    {
+      "author_id": "adam-mastroianni",
+      "name": "Adam Mastroianni",
+      "article_count": 3,
+      "candidate": "experimental-history.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "experimental-history.com": 2,
+        "substack.com": 1
+      },
+      "website_hosts": [
+        "experimental-history.com"
+      ]
+    },
+    {
+      "author_id": "adam-thirlwell",
+      "name": "Adam Thirlwell",
+      "article_count": 1,
+      "candidate": "theparisreview.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "theparisreview.org": 1
+      },
+      "website_hosts": [
+        "adamthirlwell.com",
+        "rsliterature.org"
+      ]
+    },
+    {
+      "author_id": "agnes-callard",
+      "name": "Agnes Callard",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: libertiesjournal.com, thepointmag.com"
+      ],
+      "domain_counts": {
+        "libertiesjournal.com": 1,
+        "thepointmag.com": 1
+      },
+      "website_hosts": [
+        "agnescallard.substack.com"
+      ]
+    },
+    {
+      "author_id": "agnes-varda",
+      "name": "Agnès Varda",
+      "article_count": 1,
+      "candidate": "off-grid.net",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "off-grid.net": 1
+      },
+      "website_hosts": [
+        "cine-tamaris.fr"
+      ]
+    },
+    {
+      "author_id": "alan-jacobs",
+      "name": "Alan Jacobs",
+      "article_count": 1,
+      "candidate": "blog.ayjay.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "blog.ayjay.org": 1
+      },
+      "website_hosts": [
+        "blog.ayjay.org",
+        "honors.baylor.edu"
+      ]
+    },
+    {
+      "author_id": "alan-kay",
+      "name": "艾伦·凯",
+      "article_count": 3,
+      "candidate": "futuretextpublishing.com",
+      "rule": "tie_break_via_website",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "ecotopia.com": 1,
+        "futuretextpublishing.com": 1,
+        "fastcompany.com": 1
+      },
+      "website_hosts": [
+        "futuretextpublishing.com",
+        "vpri.org"
+      ]
+    },
+    {
+      "author_id": "alan-watts",
+      "name": "Alan Watts",
+      "article_count": 4,
+      "candidate": "organism.earth",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "organism.earth": 4
+      },
+      "website_hosts": [
+        "alanwatts.org"
+      ]
+    },
+    {
+      "author_id": "alex-danco",
+      "name": "Alex Danco",
+      "article_count": 2,
+      "candidate": "danco.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: danco.substack.com"
+      ],
+      "domain_counts": {
+        "danco.substack.com": 2
+      },
+      "website_hosts": [
+        "alexdanco.com",
+        "danco.substack.com"
+      ]
+    },
+    {
+      "author_id": "alex-mccann",
+      "name": "Alex McCann",
+      "article_count": 1,
+      "candidate": "thestillwandering.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: thestillwandering.substack.com"
+      ],
+      "domain_counts": {
+        "thestillwandering.substack.com": 1
+      },
+      "website_hosts": [
+        "thestillwandering.substack.com"
+      ]
+    },
+    {
+      "author_id": "alex-murrell",
+      "name": "Alex Murrell",
+      "article_count": 1,
+      "candidate": "alexmurrell.co.uk",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "alexmurrell.co.uk": 1
+      },
+      "website_hosts": [
+        "alexmurrell.co.uk"
+      ]
+    },
+    {
+      "author_id": "alex-ross",
+      "name": "Alex Ross",
+      "article_count": 1,
+      "candidate": "newyorker.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "newyorker.com": 1
+      },
+      "website_hosts": [
+        "newyorker.com",
+        "therestisnoise.com"
+      ]
+    },
+    {
+      "author_id": "alex-soojung-kim-pang",
+      "name": "Alex Soojung-Kim Pang",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: psyche.co, nautil.us"
+      ],
+      "domain_counts": {
+        "psyche.co": 1,
+        "nautil.us": 1
+      },
+      "website_hosts": [
+        "askpang.com"
+      ]
+    },
+    {
+      "author_id": "alexander-rose",
+      "name": "Alexander Rose",
+      "article_count": 1,
+      "candidate": "edge.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "edge.org": 1
+      },
+      "website_hosts": [
+        "longnow.org",
+        "rosefutures.com"
+      ]
+    },
+    {
+      "author_id": "alexandra-schwartz",
+      "name": "Alexandra Schwartz",
+      "article_count": 1,
+      "candidate": "newyorker.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "newyorker.com": 1
+      },
+      "website_hosts": [
+        "newyorker.com"
+      ]
+    },
+    {
+      "author_id": "alexey-guzey",
+      "name": "Alexey Guzey",
+      "article_count": 1,
+      "candidate": "guzey.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "guzey.com": 1
+      },
+      "website_hosts": [
+        "guzey.com"
+      ]
+    },
+    {
+      "author_id": "alisa-cohn",
+      "name": "Alisa Cohn",
+      "article_count": 1,
+      "candidate": "youtube.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "youtube.com": 1
+      },
+      "website_hosts": [
+        "alisacohn.com"
+      ]
+    },
+    {
+      "author_id": "alison-gopnik",
+      "name": "Alison Gopnik",
+      "article_count": 1,
+      "candidate": "theatlantic.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "theatlantic.com": 1
+      },
+      "website_hosts": [
+        "alisongopnik.com"
+      ]
+    },
+    {
+      "author_id": "alkjash",
+      "name": "alkjash",
+      "article_count": 1,
+      "candidate": "lesswrong.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: lesswrong.com"
+      ],
+      "domain_counts": {
+        "lesswrong.com": 1
+      },
+      "website_hosts": [
+        "lesswrong.com",
+        "radimentary.wordpress.com"
+      ]
+    },
+    {
+      "author_id": "allen-zhang",
+      "name": "张小龙",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: yicai.com, m.xiaohuasheng.cn"
+      ],
+      "domain_counts": {
+        "yicai.com": 1,
+        "m.xiaohuasheng.cn": 1
+      },
+      "website_hosts": [
+        "tencent.com"
+      ]
+    },
+    {
+      "author_id": "amy-hoy",
+      "name": "Amy Hoy",
+      "article_count": 1,
+      "candidate": "stackingthebricks.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "stackingthebricks.com": 1
+      },
+      "website_hosts": [
+        "stackingthebricks.com"
+      ]
+    },
+    {
+      "author_id": "andrew-abbott",
+      "name": "安德鲁·阿伯特",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: wzb.eu, college.uchicago.edu"
+      ],
+      "domain_counts": {
+        "wzb.eu": 1,
+        "college.uchicago.edu": 1
+      },
+      "website_hosts": [
+        "home.uchicago.edu"
+      ]
+    },
+    {
+      "author_id": "andrew-huberman",
+      "name": "Andrew Huberman",
+      "article_count": 3,
+      "candidate": "hubermanlab.com",
+      "rule": "tie_break_via_website",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "youtube.com": 1,
+        "scripod.com": 1,
+        "hubermanlab.com": 1
+      },
+      "website_hosts": [
+        "hubermanlab.com"
+      ]
+    },
+    {
+      "author_id": "andrew-mcluhan",
+      "name": "Andrew McLuhan",
+      "article_count": 1,
+      "candidate": "substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: substack.com"
+      ],
+      "domain_counts": {
+        "substack.com": 1
+      },
+      "website_hosts": [
+        "andrewmcluhan.com",
+        "mcluhan.substack.com",
+        "themcluhaninstitute.com"
+      ]
+    },
+    {
+      "author_id": "andrew-solomon",
+      "name": "安德鲁·所罗门",
+      "article_count": 1,
+      "candidate": "ted.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ted.com": 1
+      },
+      "website_hosts": [
+        "andrewsolomon.com"
+      ]
+    },
+    {
+      "author_id": "andy-masley",
+      "name": "Andy Masley",
+      "article_count": 1,
+      "candidate": "andymasley.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: andymasley.substack.com"
+      ],
+      "domain_counts": {
+        "andymasley.substack.com": 1
+      },
+      "website_hosts": [
+        "andymasley.com"
+      ]
+    },
+    {
+      "author_id": "andy-matuschak",
+      "name": "Andy Matuschak",
+      "article_count": 1,
+      "candidate": "andymatuschak.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "andymatuschak.org": 1
+      },
+      "website_hosts": [
+        "andymatuschak.org",
+        "notes.andymatuschak.org"
+      ]
+    },
+    {
+      "author_id": "andy-weir",
+      "name": "Andy Weir",
+      "article_count": 1,
+      "candidate": "galactanet.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "galactanet.com": 1
+      },
+      "website_hosts": [
+        "andyweirauthor.com",
+        "galactanet.com"
+      ]
+    },
+    {
+      "author_id": "anne-laure-le-cunff",
+      "name": "Anne-Laure Le Cunff",
+      "article_count": 1,
+      "candidate": "nesslabs.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nesslabs.com": 1
+      },
+      "website_hosts": [
+        "nesslabs.com"
+      ]
+    },
+    {
+      "author_id": "anne-marie-slaughter",
+      "name": "Anne-Marie Slaughter",
+      "article_count": 1,
+      "candidate": "theatlantic.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "theatlantic.com": 1
+      },
+      "website_hosts": [
+        "slaughter.scholar.princeton.edu"
+      ]
+    },
+    {
+      "author_id": "anne-raimondi",
+      "name": "Anne Raimondi",
+      "article_count": 1,
+      "candidate": "review.firstround.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "review.firstround.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "applied-divinity-studies",
+      "name": "Applied Divinity Studies",
+      "article_count": 1,
+      "candidate": "applieddivinitystudies.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "applieddivinitystudies.com": 1
+      },
+      "website_hosts": [
+        "applieddivinitystudies.com",
+        "buttondown.com"
+      ]
+    },
+    {
+      "author_id": "arnold-bennett",
+      "name": "Arnold Bennett",
+      "article_count": 1,
+      "candidate": "artofmanliness.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "artofmanliness.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "arthur-schopenhauer",
+      "name": "亚瑟·叔本华",
+      "article_count": 1,
+      "candidate": "mnei.nl",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "mnei.nl": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "atul-gawande",
+      "name": "Atul Gawande",
+      "article_count": 2,
+      "candidate": "newyorker.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "newyorker.com": 2
+      },
+      "website_hosts": [
+        "atulgawande.com"
+      ]
+    },
+    {
+      "author_id": "autotranslucence",
+      "name": "Autotranslucence",
+      "article_count": 1,
+      "candidate": "autotranslucence.wordpress.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: autotranslucence.wordpress.com"
+      ],
+      "domain_counts": {
+        "autotranslucence.wordpress.com": 1
+      },
+      "website_hosts": [
+        "autotranslucence.wordpress.com"
+      ]
+    },
+    {
+      "author_id": "barry-schwartz",
+      "name": "Barry Schwartz",
+      "article_count": 1,
+      "candidate": "bschwartz.domains.swarthmore.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "bschwartz.domains.swarthmore.edu": 1
+      },
+      "website_hosts": [
+        "swarthmore.edu"
+      ]
+    },
+    {
+      "author_id": "ben-horowitz",
+      "name": "Ben Horowitz",
+      "article_count": 1,
+      "candidate": "a16z.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "a16z.com": 1
+      },
+      "website_hosts": [
+        "a16z.com"
+      ]
+    },
+    {
+      "author_id": "ben-kuhn",
+      "name": "Ben Kuhn",
+      "article_count": 1,
+      "candidate": "benkuhn.net",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "benkuhn.net": 1
+      },
+      "website_hosts": [
+        "benkuhn.net"
+      ]
+    },
+    {
+      "author_id": "ben-lesswrong-ben-lang",
+      "name": "Ben (LessWrong ben-lang)",
+      "article_count": 1,
+      "candidate": "lesswrong.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: lesswrong.com"
+      ],
+      "domain_counts": {
+        "lesswrong.com": 1
+      },
+      "website_hosts": [
+        "lesswrong.com"
+      ]
+    },
+    {
+      "author_id": "ben-southwood",
+      "name": "Ben Southwood",
+      "article_count": 1,
+      "candidate": "ukfoundations.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ukfoundations.co": 1
+      },
+      "website_hosts": [
+        "about.bensouthwood.co.uk",
+        "bensouthwood.co.uk",
+        "worksinprogress.co"
+      ]
+    },
+    {
+      "author_id": "ben-thompson",
+      "name": "Ben Thompson",
+      "article_count": 2,
+      "candidate": "stratechery.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "stratechery.com": 2
+      },
+      "website_hosts": [
+        "stratechery.com"
+      ]
+    },
+    {
+      "author_id": "benjamin-hardy",
+      "name": "Benjamin Hardy",
+      "article_count": 1,
+      "candidate": "medium.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: medium.com"
+      ],
+      "domain_counts": {
+        "medium.com": 1
+      },
+      "website_hosts": [
+        "benjaminhardy.com",
+        "medium.com"
+      ]
+    },
+    {
+      "author_id": "benn-steil",
+      "name": "Benn Steil",
+      "article_count": 1,
+      "candidate": "cfr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "cfr.org": 1
+      },
+      "website_hosts": [
+        "cfr.org"
+      ]
+    },
+    {
+      "author_id": "bertrand-russell",
+      "name": "伯特兰·罗素",
+      "article_count": 4,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: bbc.co.uk, harpers.org, nobelprize.org, picciolettabarca.com"
+      ],
+      "domain_counts": {
+        "bbc.co.uk": 1,
+        "harpers.org": 1,
+        "nobelprize.org": 1,
+        "picciolettabarca.com": 1
+      },
+      "website_hosts": [
+        "plato.stanford.edu"
+      ]
+    },
+    {
+      "author_id": "bill-gates",
+      "name": "比尔·盖茨",
+      "article_count": 1,
+      "candidate": "mp.weixin.qq.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "mp.weixin.qq.com": 1
+      },
+      "website_hosts": [
+        "gatesnotes.com"
+      ]
+    },
+    {
+      "author_id": "bill-george",
+      "name": "Bill George",
+      "article_count": 1,
+      "candidate": "projects.iq.harvard.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "projects.iq.harvard.edu": 1
+      },
+      "website_hosts": [
+        "billgeorge.org"
+      ]
+    },
+    {
+      "author_id": "blaise-pascal",
+      "name": "布莱兹·帕斯卡尔",
+      "article_count": 1,
+      "candidate": "plato.stanford.edu",
+      "rule": "website_only",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {},
+      "website_hosts": [
+        "plato.stanford.edu"
+      ]
+    },
+    {
+      "author_id": "bowen-h-mccoy",
+      "name": "Bowen H. McCoy",
+      "article_count": 1,
+      "candidate": "pubmed.ncbi.nlm.nih.gov",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "pubmed.ncbi.nlm.nih.gov": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "brandon-chu",
+      "name": "Brandon Chu",
+      "article_count": 2,
+      "candidate": "blackboxofpm.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "blackboxofpm.com": 2
+      },
+      "website_hosts": [
+        "blackboxofpm.com",
+        "brandonmchu.com"
+      ]
+    },
+    {
+      "author_id": "brene-brown",
+      "name": "布琳·布朗",
+      "article_count": 2,
+      "candidate": "brenebrown.com",
+      "rule": "tie_break_via_website",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ted.com": 1,
+        "brenebrown.com": 1
+      },
+      "website_hosts": [
+        "brenebrown.com"
+      ]
+    },
+    {
+      "author_id": "bret-victor",
+      "name": "Bret Victor",
+      "article_count": 1,
+      "candidate": "bilibili.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "bilibili.com": 1
+      },
+      "website_hosts": [
+        "worrydream.com"
+      ]
+    },
+    {
+      "author_id": "brian-armstrong",
+      "name": "Brian Armstrong",
+      "article_count": 1,
+      "candidate": "barmstrong.medium.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: barmstrong.medium.com"
+      ],
+      "domain_counts": {
+        "barmstrong.medium.com": 1
+      },
+      "website_hosts": [
+        "brianarmstrong.org"
+      ]
+    },
+    {
+      "author_id": "brian-chesky",
+      "name": "Brian Chesky",
+      "article_count": 1,
+      "candidate": "youtube.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "youtube.com": 1
+      },
+      "website_hosts": [
+        "news.airbnb.com",
+        "ycombinator.com"
+      ]
+    },
+    {
+      "author_id": "brian-eno",
+      "name": "Brian Eno",
+      "article_count": 2,
+      "candidate": "enoweb.co.uk",
+      "rule": "tie_break_via_website",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "enoweb.co.uk": 1,
+        "edge.org": 1
+      },
+      "website_hosts": [
+        "brian-eno.net",
+        "enoweb.co.uk"
+      ]
+    },
+    {
+      "author_id": "brie-wolfson",
+      "name": "Brie Wolfson",
+      "article_count": 1,
+      "candidate": "are.na",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "are.na": 1
+      },
+      "website_hosts": [
+        "briewolfson.com"
+      ]
+    },
+    {
+      "author_id": "bronwyn-fryer",
+      "name": "Bronwyn Fryer",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "bronwynfryer.com"
+      ]
+    },
+    {
+      "author_id": "c-s-lewis",
+      "name": "C. S. Lewis",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: cutsinger.net, lewissociety.org"
+      ],
+      "domain_counts": {
+        "cutsinger.net": 1,
+        "lewissociety.org": 1
+      },
+      "website_hosts": [
+        "cslewis.com"
+      ]
+    },
+    {
+      "author_id": "c-thi-nguyen",
+      "name": "C. Thi Nguyen",
+      "article_count": 1,
+      "candidate": "cambridge.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "cambridge.org": 1
+      },
+      "website_hosts": [
+        "objectionable.net"
+      ]
+    },
+    {
+      "author_id": "camille-ricketts",
+      "name": "Camille Ricketts",
+      "article_count": 1,
+      "candidate": "podcasts.apple.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "podcasts.apple.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "carl-rogers",
+      "name": "卡尔·罗杰斯",
+      "article_count": 1,
+      "candidate": "apa.org",
+      "rule": "website_only",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {},
+      "website_hosts": [
+        "apa.org"
+      ]
+    },
+    {
+      "author_id": "cate-hall",
+      "name": "Cate Hall",
+      "article_count": 1,
+      "candidate": "usefulfictions.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: usefulfictions.substack.com"
+      ],
+      "domain_counts": {
+        "usefulfictions.substack.com": 1
+      },
+      "website_hosts": [
+        "catehall.com",
+        "usefulfictions.substack.com"
+      ]
+    },
+    {
+      "author_id": "catherine-mccarthy",
+      "name": "Catherine McCarthy",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "bigspeak.com"
+      ]
+    },
+    {
+      "author_id": "cedric-chin",
+      "name": "Cedric Chin",
+      "article_count": 3,
+      "candidate": "commoncog.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "commoncog.com": 3
+      },
+      "website_hosts": [
+        "commoncog.com"
+      ]
+    },
+    {
+      "author_id": "celine-nguyen",
+      "name": "Celine Nguyen",
+      "article_count": 1,
+      "candidate": "personalcanon.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "personalcanon.com": 1
+      },
+      "website_hosts": [
+        "personalcanon.com"
+      ]
+    },
+    {
+      "author_id": "charlie-munger",
+      "name": "查理·芒格",
+      "article_count": 5,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: worldlypartners.com, jamesclear.com"
+      ],
+      "domain_counts": {
+        "worldlypartners.com": 2,
+        "jamesclear.com": 2,
+        "mungerarchive.com": 1
+      },
+      "website_hosts": [
+        "mungerarchive.com"
+      ]
+    },
+    {
+      "author_id": "chen-jiaying",
+      "name": "陈嘉映",
+      "article_count": 1,
+      "candidate": "thepaper.cn",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "thepaper.cn": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "chip-huyen",
+      "name": "Chip Huyen",
+      "article_count": 1,
+      "candidate": "huyenchip.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "huyenchip.com": 1
+      },
+      "website_hosts": [
+        "huyenchip.com"
+      ]
+    },
+    {
+      "author_id": "chip-wilson",
+      "name": "Chip Wilson",
+      "article_count": 1,
+      "candidate": "karagoldin.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "karagoldin.com": 1
+      },
+      "website_hosts": [
+        "chipwilson.com"
+      ]
+    },
+    {
+      "author_id": "chris-anderson",
+      "name": "Chris Anderson",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "chris-kempes",
+      "name": "Chris Kempes",
+      "article_count": 1,
+      "candidate": "aeon.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "aeon.co": 1
+      },
+      "website_hosts": [
+        "aeon.co",
+        "santafe.edu"
+      ]
+    },
+    {
+      "author_id": "christopher-alexander",
+      "name": "克里斯托弗·亚历山大",
+      "article_count": 2,
+      "candidate": "patternlanguage.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "patternlanguage.com": 2
+      },
+      "website_hosts": [
+        "patternlanguage.com"
+      ]
+    },
+    {
+      "author_id": "claude-shannon",
+      "name": "克劳德·香农",
+      "article_count": 1,
+      "candidate": "jamesclear.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "jamesclear.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "clay-christensen",
+      "name": "Clayton Christensen",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "claytonchristensen.com"
+      ]
+    },
+    {
+      "author_id": "clay-shirky",
+      "name": "Clay Shirky",
+      "article_count": 2,
+      "candidate": "shirky.com",
+      "rule": "tie_break_via_website",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "mascontext.com": 1,
+        "shirky.com": 1
+      },
+      "website_hosts": [
+        "shirky.com"
+      ]
+    },
+    {
+      "author_id": "clifford-geertz",
+      "name": "Clifford Geertz",
+      "article_count": 1,
+      "candidate": "amacad.org",
+      "rule": "website_only",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {},
+      "website_hosts": [
+        "amacad.org"
+      ]
+    },
+    {
+      "author_id": "conor-barnes",
+      "name": "Conor Barnes",
+      "article_count": 1,
+      "candidate": "lesswrong.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: lesswrong.com"
+      ],
+      "domain_counts": {
+        "lesswrong.com": 1
+      },
+      "website_hosts": [
+        "ideopunk.com"
+      ]
+    },
+    {
+      "author_id": "craig-mod",
+      "name": "Craig Mod",
+      "article_count": 1,
+      "candidate": "craigmod.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "craigmod.com": 1
+      },
+      "website_hosts": [
+        "craigmod.com"
+      ]
+    },
+    {
+      "author_id": "cyril-northcote-parkinson",
+      "name": "Cyril Northcote Parkinson",
+      "article_count": 1,
+      "candidate": "conniff.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "conniff.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "dai-jinhua",
+      "name": "戴锦华",
+      "article_count": 1,
+      "candidate": "wzr-share.wzqmt.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "wzr-share.wzqmt.com": 1
+      },
+      "website_hosts": [
+        "yuanpei.pku.edu.cn"
+      ]
+    },
+    {
+      "author_id": "dan-falk",
+      "name": "Dan Falk",
+      "article_count": 1,
+      "candidate": "nautil.us",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nautil.us": 1
+      },
+      "website_hosts": [
+        "danfalk.ca"
+      ]
+    },
+    {
+      "author_id": "dan-luu",
+      "name": "Dan Luu",
+      "article_count": 1,
+      "candidate": "danluu.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "danluu.com": 1
+      },
+      "website_hosts": [
+        "danluu.com"
+      ]
+    },
+    {
+      "author_id": "dan-shipper",
+      "name": "Dan Shipper",
+      "article_count": 1,
+      "candidate": "medium.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: medium.com"
+      ],
+      "domain_counts": {
+        "medium.com": 1
+      },
+      "website_hosts": [
+        "danshipper.com",
+        "every.to"
+      ]
+    },
+    {
+      "author_id": "dan-silvestre",
+      "name": "Dan Silvestre",
+      "article_count": 2,
+      "candidate": "dansilvestre.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "dansilvestre.com": 2
+      },
+      "website_hosts": [
+        "dansilvestre.com",
+        "oneproductivity.substack.com"
+      ]
+    },
+    {
+      "author_id": "dan-wang",
+      "name": "Dan Wang",
+      "article_count": 2,
+      "candidate": "danwang.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "danwang.co": 2
+      },
+      "website_hosts": [
+        "danwang.co"
+      ]
+    },
+    {
+      "author_id": "daniel-duane",
+      "name": "Daniel Duane",
+      "article_count": 1,
+      "candidate": "huffpost.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "huffpost.com": 1
+      },
+      "website_hosts": [
+        "danielduanetherapy.com"
+      ]
+    },
+    {
+      "author_id": "daniel-ek",
+      "name": "Daniel Ek",
+      "article_count": 1,
+      "candidate": "blakeir.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "blakeir.com": 1
+      },
+      "website_hosts": [
+        "investors.spotify.com"
+      ]
+    },
+    {
+      "author_id": "daniel-f-chambliss",
+      "name": "Daniel F. Chambliss",
+      "article_count": 1,
+      "candidate": "people.hamilton.edu",
+      "rule": "website_only",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {},
+      "website_hosts": [
+        "people.hamilton.edu"
+      ]
+    },
+    {
+      "author_id": "daniel-goleman",
+      "name": "Daniel Goleman",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "danielgoleman.info"
+      ]
+    },
+    {
+      "author_id": "daniel-jeffries",
+      "name": "Daniel Jeffries",
+      "article_count": 2,
+      "candidate": "medium.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: medium.com"
+      ],
+      "domain_counts": {
+        "medium.com": 2
+      },
+      "website_hosts": [
+        "danieljeffries.substack.com",
+        "medium.com"
+      ]
+    },
+    {
+      "author_id": "daniel-kahneman",
+      "name": "丹尼尔·卡尼曼",
+      "article_count": 1,
+      "candidate": "mp.weixin.qq.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "mp.weixin.qq.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "david-brooks",
+      "name": "David Brooks",
+      "article_count": 2,
+      "candidate": "theatlantic.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "theatlantic.com": 2
+      },
+      "website_hosts": [
+        "theatlantic.com"
+      ]
+    },
+    {
+      "author_id": "david-c-krakauer",
+      "name": "David C Krakauer",
+      "article_count": 1,
+      "candidate": "aeon.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "aeon.co": 1
+      },
+      "website_hosts": [
+        "davidckrakauer.com",
+        "santafe.edu"
+      ]
+    },
+    {
+      "author_id": "david-chapman",
+      "name": "David Chapman",
+      "article_count": 1,
+      "candidate": "meaningness.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "meaningness.com": 1
+      },
+      "website_hosts": [
+        "meaningness.com",
+        "meaningness.substack.com"
+      ]
+    },
+    {
+      "author_id": "david-dunning",
+      "name": "David Dunning",
+      "article_count": 1,
+      "candidate": "psmag.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "psmag.com": 1
+      },
+      "website_hosts": [
+        "lsa.umich.edu"
+      ]
+    },
+    {
+      "author_id": "david-foster-wallace",
+      "name": "大卫·福斯特·华莱士",
+      "article_count": 1,
+      "candidate": "kenyon.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "kenyon.edu": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "david-graeber",
+      "name": "大卫·格雷伯",
+      "article_count": 2,
+      "candidate": "strikemag.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "strikemag.org": 2
+      },
+      "website_hosts": [
+        "davidgraeber.org"
+      ]
+    },
+    {
+      "author_id": "david-harvey",
+      "name": "David Harvey",
+      "article_count": 1,
+      "candidate": "lefteast.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "lefteast.org": 1
+      },
+      "website_hosts": [
+        "davidharvey.org"
+      ]
+    },
+    {
+      "author_id": "david-manheim",
+      "name": "David Manheim",
+      "article_count": 1,
+      "candidate": "ribbonfarm.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ribbonfarm.com": 1
+      },
+      "website_hosts": [
+        "davidmanheim.com"
+      ]
+    },
+    {
+      "author_id": "david-perell",
+      "name": "David Perell",
+      "article_count": 6,
+      "candidate": "perell.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "perell.com": 6
+      },
+      "website_hosts": [
+        "perell.com"
+      ]
+    },
+    {
+      "author_id": "david-robson",
+      "name": "David Robson",
+      "article_count": 1,
+      "candidate": "wired.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "wired.com": 1
+      },
+      "website_hosts": [
+        "davidrobson.me"
+      ]
+    },
+    {
+      "author_id": "debbie-sorensen",
+      "name": "Debbie Sorensen",
+      "article_count": 1,
+      "candidate": "psyche.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "psyche.co": 1
+      },
+      "website_hosts": [
+        "drdebbiesorensen.com"
+      ]
+    },
+    {
+      "author_id": "deborah-m-gordon",
+      "name": "Deborah M Gordon",
+      "article_count": 1,
+      "candidate": "aeon.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "aeon.co": 1
+      },
+      "website_hosts": [
+        "web.stanford.edu"
+      ]
+    },
+    {
+      "author_id": "delian-asparouhov",
+      "name": "Delian Asparouhov",
+      "article_count": 1,
+      "candidate": "delian.io",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "delian.io": 1
+      },
+      "website_hosts": [
+        "delian.io"
+      ]
+    },
+    {
+      "author_id": "devin-kelly",
+      "name": "Devin Kelly",
+      "article_count": 1,
+      "candidate": "longreads.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "longreads.com": 1
+      },
+      "website_hosts": [
+        "pw.org"
+      ]
+    },
+    {
+      "author_id": "donald-l-wass",
+      "name": "Donald L. Wass",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "donella-meadows",
+      "name": "多内拉·梅多斯",
+      "article_count": 2,
+      "candidate": "donellameadows.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "donellameadows.org": 2
+      },
+      "website_hosts": [
+        "donellameadows.org"
+      ]
+    },
+    {
+      "author_id": "douglas-engelbart",
+      "name": "Douglas Engelbart",
+      "article_count": 1,
+      "candidate": "dougengelbart.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "dougengelbart.org": 1
+      },
+      "website_hosts": [
+        "dougengelbart.org"
+      ]
+    },
+    {
+      "author_id": "douglas-r-hofstadter",
+      "name": "Douglas R. Hofstadter",
+      "article_count": 1,
+      "candidate": "worrydream.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "worrydream.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "drew-austin",
+      "name": "Drew Austin",
+      "article_count": 1,
+      "candidate": "summerofprotocols.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "summerofprotocols.com": 1
+      },
+      "website_hosts": [
+        "kneelingbus.net",
+        "kneelingbus.substack.com"
+      ]
+    },
+    {
+      "author_id": "drew-houston",
+      "name": "德鲁·休斯顿",
+      "article_count": 1,
+      "candidate": "news.mit.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "news.mit.edu": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "duan-yongping",
+      "name": "段永平",
+      "article_count": 1,
+      "candidate": null,
+      "rule": "none",
+      "needs_review": true,
+      "review_reasons": [
+        "无可用主站点线索"
+      ],
+      "domain_counts": {},
+      "website_hosts": []
+    },
+    {
+      "author_id": "duncan-sabien",
+      "name": "Duncan Sabien",
+      "article_count": 1,
+      "candidate": "lesswrong.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: lesswrong.com"
+      ],
+      "domain_counts": {
+        "lesswrong.com": 1
+      },
+      "website_hosts": [
+        "homosabiens.substack.com",
+        "medium.com"
+      ]
+    },
+    {
+      "author_id": "dylan-field",
+      "name": "Dylan Field",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: podcasts.apple.com, youtube.com"
+      ],
+      "domain_counts": {
+        "podcasts.apple.com": 1,
+        "youtube.com": 1
+      },
+      "website_hosts": [
+        "figma.com"
+      ]
+    },
+    {
+      "author_id": "dynomight",
+      "name": "dynomight",
+      "article_count": 1,
+      "candidate": "dynomight.net",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "dynomight.net": 1
+      },
+      "website_hosts": [
+        "dynomight.net",
+        "dynomight.substack.com"
+      ]
+    },
+    {
+      "author_id": "e-m-forster",
+      "name": "E. M. 福斯特",
+      "article_count": 1,
+      "candidate": "en.wikisource.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "en.wikisource.org": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "edward-jay-epstein",
+      "name": "Edward Jay Epstein",
+      "article_count": 1,
+      "candidate": "theatlantic.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "theatlantic.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "eli-dourado",
+      "name": "Eli Dourado",
+      "article_count": 1,
+      "candidate": "elidourado.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "elidourado.com": 1
+      },
+      "website_hosts": [
+        "elidourado.com"
+      ]
+    },
+    {
+      "author_id": "eliezer-yudkowsky",
+      "name": "Eliezer Yudkowsky",
+      "article_count": 3,
+      "candidate": "lesswrong.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: lesswrong.com",
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "readthesequences.com": 1,
+        "lesswrong.com": 2
+      },
+      "website_hosts": [
+        "yudkowsky.net"
+      ]
+    },
+    {
+      "author_id": "elna-schutz",
+      "name": "Elna Schütz",
+      "article_count": 1,
+      "candidate": "psyche.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "psyche.co": 1
+      },
+      "website_hosts": [
+        "elnaschutz.com",
+        "psyche.co"
+      ]
+    },
+    {
+      "author_id": "elon-musk",
+      "name": "埃隆·马斯克",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: youtube.com, electrek.co"
+      ],
+      "domain_counts": {
+        "youtube.com": 1,
+        "electrek.co": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "ephrat-livni",
+      "name": "Ephrat Livni",
+      "article_count": 1,
+      "candidate": "qz.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "qz.com": 1
+      },
+      "website_hosts": [
+        "nytimes.com",
+        "qz.com"
+      ]
+    },
+    {
+      "author_id": "eric-norden",
+      "name": "Eric Norden",
+      "article_count": 1,
+      "candidate": "scrapsfromtheloft.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "scrapsfromtheloft.com": 1
+      },
+      "website_hosts": [
+        "isfdb.org",
+        "sf-encyclopedia.com"
+      ]
+    },
+    {
+      "author_id": "erich-fromm",
+      "name": "埃里希·弗洛姆",
+      "article_count": 1,
+      "candidate": null,
+      "rule": "reference_only",
+      "needs_review": true,
+      "review_reasons": [
+        "只有维基等参考类站点"
+      ],
+      "domain_counts": {},
+      "website_hosts": []
+    },
+    {
+      "author_id": "ethan-evans",
+      "name": "Ethan Evans",
+      "article_count": 1,
+      "candidate": "lennysnewsletter.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "lennysnewsletter.com": 1
+      },
+      "website_hosts": [
+        "levelupwithethanevans.substack.com"
+      ]
+    },
+    {
+      "author_id": "ethan-morse",
+      "name": "Ethan Morse",
+      "article_count": 1,
+      "candidate": "lesswrong.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: lesswrong.com"
+      ],
+      "domain_counts": {
+        "lesswrong.com": 1
+      },
+      "website_hosts": [
+        "ethanmorse.github.io",
+        "nomagicpill.github.io"
+      ]
+    },
+    {
+      "author_id": "eugene-wei",
+      "name": "Eugene Wei",
+      "article_count": 2,
+      "candidate": "eugenewei.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "eugenewei.com": 2
+      },
+      "website_hosts": [
+        "eugenewei.com",
+        "eugenewei.substack.com"
+      ]
+    },
+    {
+      "author_id": "ev-williams",
+      "name": "Ev Williams",
+      "article_count": 1,
+      "candidate": "ev.medium.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: ev.medium.com"
+      ],
+      "domain_counts": {
+        "ev.medium.com": 1
+      },
+      "website_hosts": [
+        "obvious.com"
+      ]
+    },
+    {
+      "author_id": "evan-thompson",
+      "name": "Evan Thompson",
+      "article_count": 1,
+      "candidate": "aeon.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "aeon.co": 1
+      },
+      "website_hosts": [
+        "evanthompson.me"
+      ]
+    },
+    {
+      "author_id": "ezra-klein",
+      "name": "Ezra Klein",
+      "article_count": 1,
+      "candidate": "nytimes.com",
+      "rule": "website_only",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {},
+      "website_hosts": [
+        "nytimes.com"
+      ]
+    },
+    {
+      "author_id": "farnam-street",
+      "name": "Farnam Street",
+      "article_count": 2,
+      "candidate": "fs.blog",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "fs.blog": 2
+      },
+      "website_hosts": [
+        "fs.blog"
+      ]
+    },
+    {
+      "author_id": "first-round-review",
+      "name": "First Round Review",
+      "article_count": 1,
+      "candidate": "review.firstround.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "review.firstround.com": 1
+      },
+      "website_hosts": [
+        "review.firstround.com"
+      ]
+    },
+    {
+      "author_id": "frank-slootman",
+      "name": "弗兰克·斯洛特曼",
+      "article_count": 1,
+      "candidate": "linkedin.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "linkedin.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "fred-kofman",
+      "name": "Fred Kofman",
+      "article_count": 1,
+      "candidate": "thesystemsthinker.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "thesystemsthinker.com": 1
+      },
+      "website_hosts": [
+        "cbcinternational.org",
+        "fredkofman.org"
+      ]
+    },
+    {
+      "author_id": "fred-ramsdell",
+      "name": "Fred Ramsdell",
+      "article_count": 1,
+      "candidate": "nobelprize.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nobelprize.org": 1
+      },
+      "website_hosts": [
+        "nobelprize.org"
+      ]
+    },
+    {
+      "author_id": "frederic-laloux",
+      "name": "Frederic Laloux",
+      "article_count": 1,
+      "candidate": "reinventingorganizationswiki.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "reinventingorganizationswiki.com": 1
+      },
+      "website_hosts": [
+        "reinventingorganizations.com"
+      ]
+    },
+    {
+      "author_id": "frederick-wiseman",
+      "name": "Frederick Wiseman",
+      "article_count": 1,
+      "candidate": "theparisreview.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "theparisreview.org": 1
+      },
+      "website_hosts": [
+        "zipporahfilms.com"
+      ]
+    },
+    {
+      "author_id": "freeman-dyson",
+      "name": "弗里曼·戴森",
+      "article_count": 1,
+      "candidate": "ams.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ams.org": 1
+      },
+      "website_hosts": [
+        "ias.edu"
+      ]
+    },
+    {
+      "author_id": "friedrich-hayek",
+      "name": "弗里德里希·哈耶克",
+      "article_count": 1,
+      "candidate": "uni-kassel.de",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "uni-kassel.de": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "friedrich-nietzsche",
+      "name": "弗里德里希·尼采",
+      "article_count": 1,
+      "candidate": "plato.stanford.edu",
+      "rule": "website_only",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {},
+      "website_hosts": [
+        "plato.stanford.edu"
+      ]
+    },
+    {
+      "author_id": "fu-sheng",
+      "name": "傅盛",
+      "article_count": 1,
+      "candidate": "cj.sina.com.cn",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "cj.sina.com.cn": 1
+      },
+      "website_hosts": [
+        "baike.baidu.com"
+      ]
+    },
+    {
+      "author_id": "gabe-whaley",
+      "name": "Gabe Whaley",
+      "article_count": 1,
+      "candidate": "jacksondahl.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "jacksondahl.com": 1
+      },
+      "website_hosts": [
+        "businessoffashion.com"
+      ]
+    },
+    {
+      "author_id": "gail-saltz",
+      "name": "Gail Saltz",
+      "article_count": 1,
+      "candidate": "bigthink.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "bigthink.com": 1
+      },
+      "website_hosts": [
+        "drgailsaltz.com"
+      ]
+    },
+    {
+      "author_id": "gareth-jones",
+      "name": "Gareth Jones",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "creativemanagementassociates.com",
+        "thinkers50.com"
+      ]
+    },
+    {
+      "author_id": "george-kedenburg",
+      "name": "George Kedenburg III",
+      "article_count": 1,
+      "candidate": "gk3fyi.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: gk3fyi.substack.com"
+      ],
+      "domain_counts": {
+        "gk3fyi.substack.com": 1
+      },
+      "website_hosts": [
+        "gk3.website",
+        "gk3fyi.substack.com"
+      ]
+    },
+    {
+      "author_id": "george-mack",
+      "name": "George Mack",
+      "article_count": 1,
+      "candidate": "highagency.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "highagency.com": 1
+      },
+      "website_hosts": [
+        "essays.highagency.com",
+        "george-mack.com"
+      ]
+    },
+    {
+      "author_id": "george-r-r-martin",
+      "name": "George R. R. Martin",
+      "article_count": 1,
+      "candidate": "georgerrmartin.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "georgerrmartin.com": 1
+      },
+      "website_hosts": [
+        "georgerrmartin.com"
+      ]
+    },
+    {
+      "author_id": "george-soros",
+      "name": "乔治·索罗斯",
+      "article_count": 1,
+      "candidate": "tandfonline.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "tandfonline.com": 1
+      },
+      "website_hosts": [
+        "georgesoros.com"
+      ]
+    },
+    {
+      "author_id": "georges-perec",
+      "name": "Georges Perec",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: are.na, summitsguide.wordpress.com"
+      ],
+      "domain_counts": {
+        "are.na": 1,
+        "summitsguide.wordpress.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "glenna-gerard",
+      "name": "Glenna Gerard",
+      "article_count": 1,
+      "candidate": "thesystemsthinker.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "thesystemsthinker.com": 1
+      },
+      "website_hosts": [
+        "interactioninstitute.org"
+      ]
+    },
+    {
+      "author_id": "graham-duncan",
+      "name": "Graham Duncan",
+      "article_count": 2,
+      "candidate": "grahamduncan.blog",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "grahamduncan.blog": 2
+      },
+      "website_hosts": [
+        "grahamduncan.blog"
+      ]
+    },
+    {
+      "author_id": "graydon-hoare",
+      "name": "Graydon Hoare",
+      "article_count": 1,
+      "candidate": "graydon.livejournal.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "graydon.livejournal.com": 1
+      },
+      "website_hosts": [
+        "graydon2.dreamwidth.org",
+        "rust-lang.org"
+      ]
+    },
+    {
+      "author_id": "guan-jie-fung",
+      "name": "Guan Jie Fung",
+      "article_count": 1,
+      "candidate": "commoncog.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "commoncog.com": 1
+      },
+      "website_hosts": [
+        "commoncog.com",
+        "guanjiefung.com"
+      ]
+    },
+    {
+      "author_id": "gurwinder-bhogal",
+      "name": "Gurwinder Bhogal",
+      "article_count": 2,
+      "candidate": "gurwinder.blog",
+      "rule": "tie_break_via_website",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "gurwinder.blog": 1,
+        "substack.com": 1
+      },
+      "website_hosts": [
+        "gurwinder.blog"
+      ]
+    },
+    {
+      "author_id": "guy-debord",
+      "name": "Guy Debord",
+      "article_count": 1,
+      "candidate": "rohandrape.net",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "rohandrape.net": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "harry-f-harlow",
+      "name": "Harry F. Harlow",
+      "article_count": 1,
+      "candidate": "psychclassics.yorku.ca",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "psychclassics.yorku.ca": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "harry-frankfurt",
+      "name": "Harry Frankfurt",
+      "article_count": 1,
+      "candidate": "math.mcgill.ca",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "math.mcgill.ca": 1
+      },
+      "website_hosts": [
+        "press.princeton.edu"
+      ]
+    },
+    {
+      "author_id": "harvey-whitehouse",
+      "name": "Harvey Whitehouse",
+      "article_count": 1,
+      "candidate": "aeon.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "aeon.co": 1
+      },
+      "website_hosts": [
+        "anthro.ox.ac.uk"
+      ]
+    },
+    {
+      "author_id": "haseeb-qureshi",
+      "name": "Haseeb Qureshi",
+      "article_count": 1,
+      "candidate": "haseebq.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "haseebq.com": 1
+      },
+      "website_hosts": [
+        "haseebq.com"
+      ]
+    },
+    {
+      "author_id": "helen-fisher",
+      "name": "Helen Fisher",
+      "article_count": 1,
+      "candidate": "bigthink.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "bigthink.com": 1
+      },
+      "website_hosts": [
+        "helenfisher.com"
+      ]
+    },
+    {
+      "author_id": "helen-pluckrose",
+      "name": "Helen Pluckrose",
+      "article_count": 1,
+      "candidate": null,
+      "rule": "none",
+      "needs_review": true,
+      "review_reasons": [
+        "无可用主站点线索"
+      ],
+      "domain_counts": {},
+      "website_hosts": []
+    },
+    {
+      "author_id": "henrik-karlsson",
+      "name": "Henrik Karlsson",
+      "article_count": 5,
+      "candidate": "henrikkarlsson.xyz",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "henrikkarlsson.xyz": 5
+      },
+      "website_hosts": [
+        "henrikkarlsson.xyz"
+      ]
+    },
+    {
+      "author_id": "henrik-werdelin",
+      "name": "Henrik Werdelin",
+      "article_count": 1,
+      "candidate": "medium.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: medium.com"
+      ],
+      "domain_counts": {
+        "medium.com": 1
+      },
+      "website_hosts": [
+        "prehype.com",
+        "werdelin.substack.com"
+      ]
+    },
+    {
+      "author_id": "herbert-simon",
+      "name": "赫伯特·西蒙",
+      "article_count": 3,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: onlinelibrary.wiley.com, hbr.org, iiif.library.cmu.edu"
+      ],
+      "domain_counts": {
+        "onlinelibrary.wiley.com": 1,
+        "hbr.org": 1,
+        "iiif.library.cmu.edu": 1
+      },
+      "website_hosts": [
+        "cs.cmu.edu",
+        "nobelprize.org"
+      ]
+    },
+    {
+      "author_id": "howard-h-stevenson",
+      "name": "Howard H. Stevenson",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "hbs.edu"
+      ]
+    },
+    {
+      "author_id": "howard-marks",
+      "name": "Howard Marks",
+      "article_count": 1,
+      "candidate": "oaktreecapital.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "oaktreecapital.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "howard-raiffa",
+      "name": "Howard Raiffa",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "howard-schubiner",
+      "name": "Howard Schubiner",
+      "article_count": 1,
+      "candidate": "ifs-institute.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ifs-institute.com": 1
+      },
+      "website_hosts": [
+        "unlearnyourpain.com"
+      ]
+    },
+    {
+      "author_id": "isaac-asimov",
+      "name": "Isaac Asimov",
+      "article_count": 2,
+      "candidate": "asimovonline.com",
+      "rule": "tie_break_via_website",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "wcarss.ca": 1,
+        "asimovonline.com": 1
+      },
+      "website_hosts": [
+        "asimovonline.com"
+      ]
+    },
+    {
+      "author_id": "isaiah-berlin",
+      "name": "以赛亚·伯林",
+      "article_count": 1,
+      "candidate": "arvindguptatoys.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "arvindguptatoys.com": 1
+      },
+      "website_hosts": [
+        "berlin.wolf.ox.ac.uk"
+      ]
+    },
+    {
+      "author_id": "italo-calvino",
+      "name": "伊塔洛·卡尔维诺",
+      "article_count": 1,
+      "candidate": "nybooks.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nybooks.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "ivan-zhao",
+      "name": "Ivan Zhao",
+      "article_count": 1,
+      "candidate": "x.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "x.com": 1
+      },
+      "website_hosts": [
+        "forbes.com"
+      ]
+    },
+    {
+      "author_id": "ivaylo-durmonski",
+      "name": "Ivaylo Durmonski",
+      "article_count": 1,
+      "candidate": "durmonski.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "durmonski.com": 1
+      },
+      "website_hosts": [
+        "durmonski.com"
+      ]
+    },
+    {
+      "author_id": "j-b-s-haldane",
+      "name": "J. B. S. Haldane",
+      "article_count": 1,
+      "candidate": null,
+      "rule": "none",
+      "needs_review": true,
+      "review_reasons": [
+        "无可用主站点线索"
+      ],
+      "domain_counts": {},
+      "website_hosts": []
+    },
+    {
+      "author_id": "j-p-koning",
+      "name": "J.P. Koning",
+      "article_count": 1,
+      "candidate": "moneyness.ca",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "moneyness.ca": 1
+      },
+      "website_hosts": [
+        "aier.org",
+        "moneyness.ca"
+      ]
+    },
+    {
+      "author_id": "j-robert-oppenheimer",
+      "name": "罗伯特·奥本海默",
+      "article_count": 1,
+      "candidate": "archives.ias.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "archives.ias.edu": 1
+      },
+      "website_hosts": [
+        "ias.edu"
+      ]
+    },
+    {
+      "author_id": "jacob-falkovich",
+      "name": "Jacob Falkovich",
+      "article_count": 1,
+      "candidate": "read.mantaoshiguang.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "read.mantaoshiguang.com": 1
+      },
+      "website_hosts": [
+        "putanumonit.com",
+        "secondperson.dating"
+      ]
+    },
+    {
+      "author_id": "jakub-jilek",
+      "name": "Jakub Jílek",
+      "article_count": 1,
+      "candidate": "scotthyoung.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "scotthyoung.com": 1
+      },
+      "website_hosts": [
+        "jakub-jilek.com",
+        "scotthyoung.com"
+      ]
+    },
+    {
+      "author_id": "james-a-lindsay",
+      "name": "James A. Lindsay",
+      "article_count": 1,
+      "candidate": "newdiscourses.com",
+      "rule": "website_only",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {},
+      "website_hosts": [
+        "newdiscourses.com"
+      ]
+    },
+    {
+      "author_id": "james-altucher",
+      "name": "James Altucher",
+      "article_count": 1,
+      "candidate": "thought.is",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "thought.is": 1
+      },
+      "website_hosts": [
+        "jamesaltucher.com"
+      ]
+    },
+    {
+      "author_id": "james-carse",
+      "name": "James Carse",
+      "article_count": 1,
+      "candidate": "podcasts.happyscribe.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "podcasts.happyscribe.com": 1
+      },
+      "website_hosts": [
+        "jamescarse.com"
+      ]
+    },
+    {
+      "author_id": "james-clear",
+      "name": "James Clear",
+      "article_count": 5,
+      "candidate": "jamesclear.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "jamesclear.com": 4
+      },
+      "website_hosts": [
+        "jamesclear.com"
+      ]
+    },
+    {
+      "author_id": "james-currier",
+      "name": "James Currier",
+      "article_count": 1,
+      "candidate": "nfx.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nfx.com": 1
+      },
+      "website_hosts": [
+        "nfx.com"
+      ]
+    },
+    {
+      "author_id": "james-fallows",
+      "name": "James Fallows",
+      "article_count": 1,
+      "candidate": "fallows.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: fallows.substack.com"
+      ],
+      "domain_counts": {
+        "fallows.substack.com": 1
+      },
+      "website_hosts": [
+        "fallows.substack.com"
+      ]
+    },
+    {
+      "author_id": "james-somers",
+      "name": "James Somers",
+      "article_count": 1,
+      "candidate": "jsomers.net",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "jsomers.net": 1
+      },
+      "website_hosts": [
+        "jsomers.net",
+        "newyorker.com"
+      ]
+    },
+    {
+      "author_id": "janani-ramanathan",
+      "name": "Janani Ramanathan",
+      "article_count": 1,
+      "candidate": "cadmusjournal.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "cadmusjournal.org": 1
+      },
+      "website_hosts": [
+        "thepopmovement.org"
+      ]
+    },
+    {
+      "author_id": "jason-crawford",
+      "name": "Jason Crawford",
+      "article_count": 1,
+      "candidate": "blog.rootsofprogress.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "blog.rootsofprogress.org": 1
+      },
+      "website_hosts": [
+        "jasoncrawford.org",
+        "rootsofprogress.org"
+      ]
+    },
+    {
+      "author_id": "jason-del-rey",
+      "name": "Jason Del Rey",
+      "article_count": 1,
+      "candidate": "vox.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "vox.com": 1
+      },
+      "website_hosts": [
+        "readtheaisle.com"
+      ]
+    },
+    {
+      "author_id": "jason-ho",
+      "name": "Jason Ho",
+      "article_count": 1,
+      "candidate": "qaboom.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "qaboom.com": 1
+      },
+      "website_hosts": [
+        "qaboom.com"
+      ]
+    },
+    {
+      "author_id": "jason-pargin",
+      "name": "Jason Pargin",
+      "article_count": 2,
+      "candidate": "cracked.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "cracked.com": 1
+      },
+      "website_hosts": [
+        "jasonpargin.substack.com",
+        "johndiesattheend.com"
+      ]
+    },
+    {
+      "author_id": "javier-grillo-marxuach",
+      "name": "Javier Grillo-Marxuach",
+      "article_count": 1,
+      "candidate": "okbjgm.weebly.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "okbjgm.weebly.com": 1
+      },
+      "website_hosts": [
+        "okbjgm.weebly.com"
+      ]
+    },
+    {
+      "author_id": "jeff-bezos",
+      "name": "杰夫·贝索斯",
+      "article_count": 4,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: bishoprockcap.com, businessinsider.com, economicclub.org"
+      ],
+      "domain_counts": {
+        "bishoprockcap.com": 1,
+        "businessinsider.com": 1,
+        "economicclub.org": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "jensen-huang",
+      "name": "黄仁勋",
+      "article_count": 1,
+      "candidate": "youtube.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "youtube.com": 1
+      },
+      "website_hosts": [
+        "blogs.nvidia.com",
+        "nvidia.com"
+      ]
+    },
+    {
+      "author_id": "jeremy-bernstein",
+      "name": "Jeremy Bernstein",
+      "article_count": 1,
+      "candidate": "kubrickarticles.blogspot.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: kubrickarticles.blogspot.com"
+      ],
+      "domain_counts": {
+        "kubrickarticles.blogspot.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "jerry-chen",
+      "name": "Jerry Chen",
+      "article_count": 1,
+      "candidate": "greylock.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "greylock.com": 1
+      },
+      "website_hosts": [
+        "greylock.com"
+      ]
+    },
+    {
+      "author_id": "jerry-neumann",
+      "name": "Jerry Neumann",
+      "article_count": 3,
+      "candidate": "reactionwheel.net",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "reactionwheel.net": 3
+      },
+      "website_hosts": [
+        "reactionwheel.net"
+      ]
+    },
+    {
+      "author_id": "jessica-livingston",
+      "name": "Jessica Livingston",
+      "article_count": 1,
+      "candidate": "ycombinator.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ycombinator.com": 1
+      },
+      "website_hosts": [
+        "foundersatwork.posthaven.com"
+      ]
+    },
+    {
+      "author_id": "jim-dethmer",
+      "name": "Jim Dethmer",
+      "article_count": 1,
+      "candidate": "conscious.is",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "conscious.is": 1
+      },
+      "website_hosts": [
+        "conscious.is"
+      ]
+    },
+    {
+      "author_id": "jimmy-soni",
+      "name": "Jimmy Soni",
+      "article_count": 1,
+      "candidate": "aeon.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "aeon.co": 1
+      },
+      "website_hosts": [
+        "aeon.co"
+      ]
+    },
+    {
+      "author_id": "joan-didion",
+      "name": "Joan Didion",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: vogue.com, sanmiguelwritersconference.org"
+      ],
+      "domain_counts": {
+        "vogue.com": 1,
+        "sanmiguelwritersconference.org": 1
+      },
+      "website_hosts": [
+        "penguinrandomhouse.com"
+      ]
+    },
+    {
+      "author_id": "joanna-thompson",
+      "name": "Joanna Thompson",
+      "article_count": 1,
+      "candidate": "quantamagazine.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "quantamagazine.org": 1
+      },
+      "website_hosts": [
+        "joannathompson.work",
+        "quantamagazine.org"
+      ]
+    },
+    {
+      "author_id": "joe-zadeh",
+      "name": "Joe Zadeh",
+      "article_count": 1,
+      "candidate": "noemamag.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "noemamag.com": 1
+      },
+      "website_hosts": [
+        "joezadeh.com"
+      ]
+    },
+    {
+      "author_id": "joel-mokyr",
+      "name": "Joel Mokyr",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: a16zcrypto.com, nobelprize.org"
+      ],
+      "domain_counts": {
+        "a16zcrypto.com": 1,
+        "nobelprize.org": 1
+      },
+      "website_hosts": [
+        "economics.northwestern.edu",
+        "sites.northwestern.edu"
+      ]
+    },
+    {
+      "author_id": "john-brockman",
+      "name": "John Brockman",
+      "article_count": 1,
+      "candidate": "edge.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "edge.org": 1
+      },
+      "website_hosts": [
+        "edge.org",
+        "penguinrandomhouse.com"
+      ]
+    },
+    {
+      "author_id": "john-clarke",
+      "name": "John Clarke",
+      "article_count": 1,
+      "candidate": "nobelprize.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nobelprize.org": 1
+      },
+      "website_hosts": [
+        "nobelprize.org",
+        "physics.berkeley.edu"
+      ]
+    },
+    {
+      "author_id": "john-cleese",
+      "name": "John Cleese",
+      "article_count": 1,
+      "candidate": "timotijhof.net",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "timotijhof.net": 1
+      },
+      "website_hosts": [
+        "johncleese.com"
+      ]
+    },
+    {
+      "author_id": "john-gardner",
+      "name": "John W. Gardner",
+      "article_count": 1,
+      "candidate": "pbs.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "pbs.org": 1
+      },
+      "website_hosts": [
+        "pbs.org"
+      ]
+    },
+    {
+      "author_id": "john-j-gabarro",
+      "name": "John J. Gabarro",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "alumni.hbs.edu"
+      ]
+    },
+    {
+      "author_id": "john-m-martinis",
+      "name": "John M. Martinis",
+      "article_count": 1,
+      "candidate": "nobelprize.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nobelprize.org": 1
+      },
+      "website_hosts": [
+        "nobelprize.org",
+        "physics.ucsb.edu",
+        "qolab.ai"
+      ]
+    },
+    {
+      "author_id": "john-odonohue",
+      "name": "John O’Donohue",
+      "article_count": 1,
+      "candidate": "onbeing.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "onbeing.org": 1
+      },
+      "website_hosts": [
+        "johnodonohue.com"
+      ]
+    },
+    {
+      "author_id": "john-p-kotter",
+      "name": "John P. Kotter",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "hbs.edu"
+      ]
+    },
+    {
+      "author_id": "john-r-boyd",
+      "name": "John R. Boyd",
+      "article_count": 1,
+      "candidate": "coljohnboyd.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "coljohnboyd.com": 1
+      },
+      "website_hosts": [
+        "coljohnboyd.com"
+      ]
+    },
+    {
+      "author_id": "john-rosengren",
+      "name": "John Rosengren",
+      "article_count": 1,
+      "candidate": "johnrosengren.net",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "johnrosengren.net": 1
+      },
+      "website_hosts": [
+        "johnrosengren.net"
+      ]
+    },
+    {
+      "author_id": "john-s-hammond",
+      "name": "John S. Hammond",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "hbrtaiwan.com"
+      ]
+    },
+    {
+      "author_id": "john-salvatier",
+      "name": "John Salvatier",
+      "article_count": 1,
+      "candidate": "johnsalvatier.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "johnsalvatier.org": 1
+      },
+      "website_hosts": [
+        "johnsalvatier.org"
+      ]
+    },
+    {
+      "author_id": "john-tierney",
+      "name": "John Tierney",
+      "article_count": 1,
+      "candidate": "nytimes.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nytimes.com": 1
+      },
+      "website_hosts": [
+        "city-journal.org"
+      ]
+    },
+    {
+      "author_id": "johnny-uzan",
+      "name": "Johnny Uzan",
+      "article_count": 1,
+      "candidate": "hackernoon.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hackernoon.com": 1
+      },
+      "website_hosts": [
+        "medium.com"
+      ]
+    },
+    {
+      "author_id": "jon-ronson",
+      "name": "Jon Ronson",
+      "article_count": 1,
+      "candidate": "theguardian.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "theguardian.com": 1
+      },
+      "website_hosts": [
+        "jonronson.com"
+      ]
+    },
+    {
+      "author_id": "jonathan-rowson",
+      "name": "Jonathan Rowson",
+      "article_count": 1,
+      "candidate": "aeon.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "aeon.co": 1
+      },
+      "website_hosts": [
+        "jonathanrowson.me"
+      ]
+    },
+    {
+      "author_id": "jonathan-simon",
+      "name": "Jonathan Simon",
+      "article_count": 1,
+      "candidate": "psyche.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "psyche.co": 1
+      },
+      "website_hosts": [
+        "jonsimon.net"
+      ]
+    },
+    {
+      "author_id": "jordan-fisher-smith",
+      "name": "Jordan Fisher Smith",
+      "article_count": 1,
+      "candidate": "psyche.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "psyche.co": 1
+      },
+      "website_hosts": [
+        "jordanfishersmith.com"
+      ]
+    },
+    {
+      "author_id": "jordan-hall",
+      "name": "Jordan Hall",
+      "article_count": 2,
+      "candidate": "medium.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: medium.com"
+      ],
+      "domain_counts": {
+        "medium.com": 2
+      },
+      "website_hosts": [
+        "medium.com"
+      ]
+    },
+    {
+      "author_id": "joseph-brodsky",
+      "name": "Joseph Brodsky",
+      "article_count": 1,
+      "candidate": "static1.squarespace.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "static1.squarespace.com": 1
+      },
+      "website_hosts": [
+        "nobelprize.org"
+      ]
+    },
+    {
+      "author_id": "joseph-henrich",
+      "name": "Joseph Henrich",
+      "article_count": 1,
+      "candidate": "edge.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "edge.org": 1
+      },
+      "website_hosts": [
+        "henrich.fas.harvard.edu"
+      ]
+    },
+    {
+      "author_id": "joshua-rothman",
+      "name": "Joshua Rothman",
+      "article_count": 1,
+      "candidate": "newyorker.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "newyorker.com": 1
+      },
+      "website_hosts": [
+        "newyorker.com"
+      ]
+    },
+    {
+      "author_id": "joshua-wolf-shenk",
+      "name": "Joshua Wolf Shenk",
+      "article_count": 1,
+      "candidate": "theatlantic.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "theatlantic.com": 1
+      },
+      "website_hosts": [
+        "shenk.net"
+      ]
+    },
+    {
+      "author_id": "jovana",
+      "name": "Jovana",
+      "article_count": 1,
+      "candidate": null,
+      "rule": "none",
+      "needs_review": true,
+      "review_reasons": [
+        "无可用主站点线索"
+      ],
+      "domain_counts": {},
+      "website_hosts": []
+    },
+    {
+      "author_id": "julian-lehr",
+      "name": "Julian Lehr",
+      "article_count": 1,
+      "candidate": "julian.digital",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "julian.digital": 1
+      },
+      "website_hosts": [
+        "julian.digital",
+        "substack.com"
+      ]
+    },
+    {
+      "author_id": "julian-shapiro",
+      "name": "Julian Shapiro",
+      "article_count": 2,
+      "candidate": "julian.com",
+      "rule": "tie_break_via_website",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "julian.com": 1,
+        "blogdice.com": 1
+      },
+      "website_hosts": [
+        "julian.com"
+      ]
+    },
+    {
+      "author_id": "julie-beck",
+      "name": "Julie Beck",
+      "article_count": 1,
+      "candidate": "theatlantic.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "theatlantic.com": 1
+      },
+      "website_hosts": [
+        "juliebeck.net",
+        "julieebeck.beehiiv.com",
+        "theatlantic.com"
+      ]
+    },
+    {
+      "author_id": "junichiro-tanizaki",
+      "name": "谷崎润一郎",
+      "article_count": 1,
+      "candidate": "ndl.go.jp",
+      "rule": "website_only",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {},
+      "website_hosts": [
+        "ndl.go.jp"
+      ]
+    },
+    {
+      "author_id": "jurgen-schmidhuber",
+      "name": "Jürgen Schmidhuber",
+      "article_count": 1,
+      "candidate": "arxiv.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "arxiv.org": 1
+      },
+      "website_hosts": [
+        "people.idsia.ch"
+      ]
+    },
+    {
+      "author_id": "kaj-sotala",
+      "name": "Kaj Sotala",
+      "article_count": 1,
+      "candidate": "lesswrong.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: lesswrong.com"
+      ],
+      "domain_counts": {
+        "lesswrong.com": 1
+      },
+      "website_hosts": [
+        "kajsotala.substack.com",
+        "lesswrong.com"
+      ]
+    },
+    {
+      "author_id": "karri-saarinen",
+      "name": "Karri Saarinen",
+      "article_count": 1,
+      "candidate": "lennysnewsletter.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "lennysnewsletter.com": 1
+      },
+      "website_hosts": [
+        "karrisaarinen.com"
+      ]
+    },
+    {
+      "author_id": "kazuo-inamori",
+      "name": "稻盛和夫",
+      "article_count": 1,
+      "candidate": "163.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "163.com": 1
+      },
+      "website_hosts": [
+        "global.kyocera.com",
+        "kyocera.co.jp"
+      ]
+    },
+    {
+      "author_id": "kensy-cooperrider",
+      "name": "Kensy Cooperrider",
+      "article_count": 1,
+      "candidate": "scientificamerican.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "scientificamerican.com": 1
+      },
+      "website_hosts": [
+        "aeon.co",
+        "kensycooperrider.com"
+      ]
+    },
+    {
+      "author_id": "kevin-kelly",
+      "name": "凯文·凯利",
+      "article_count": 4,
+      "candidate": "kk.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "news.qq.com": 1,
+        "kk.org": 2,
+        "kevinkelly.substack.com": 1
+      },
+      "website_hosts": [
+        "kk.org"
+      ]
+    },
+    {
+      "author_id": "kevin-kwok",
+      "name": "Kevin Kwok",
+      "article_count": 1,
+      "candidate": "kwokchain.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "kwokchain.com": 1
+      },
+      "website_hosts": [
+        "kwokchain.com"
+      ]
+    },
+    {
+      "author_id": "kevin-simler",
+      "name": "Kevin Simler",
+      "article_count": 9,
+      "candidate": "meltingasphalt.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "meltingasphalt.com": 7,
+        "ribbonfarm.com": 2
+      },
+      "website_hosts": [
+        "meltingasphalt.com"
+      ]
+    },
+    {
+      "author_id": "kurt-armstrong",
+      "name": "Kurt Armstrong",
+      "article_count": 1,
+      "candidate": "comment.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "comment.org": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "lars-doucet",
+      "name": "Lars Doucet",
+      "article_count": 1,
+      "candidate": "astralcodexten.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "astralcodexten.com": 1
+      },
+      "website_hosts": [
+        "fortressofdoors.com"
+      ]
+    },
+    {
+      "author_id": "laura-nash",
+      "name": "Laura Nash",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "hbs.edu"
+      ]
+    },
+    {
+      "author_id": "lawrence-yeo",
+      "name": "Lawrence Yeo",
+      "article_count": 6,
+      "candidate": "moretothat.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "moretothat.com": 6
+      },
+      "website_hosts": [
+        "moretothat.com"
+      ]
+    },
+    {
+      "author_id": "lee-bressler",
+      "name": "Lee Bressler",
+      "article_count": 1,
+      "candidate": "leebressler.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: leebressler.substack.com"
+      ],
+      "domain_counts": {
+        "leebressler.substack.com": 1
+      },
+      "website_hosts": [
+        "leebressler.substack.com"
+      ]
+    },
+    {
+      "author_id": "lee-fischman",
+      "name": "Lee Fischman",
+      "article_count": 1,
+      "candidate": "uxdesign.cc",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "uxdesign.cc": 1
+      },
+      "website_hosts": [
+        "medium.com"
+      ]
+    },
+    {
+      "author_id": "lei-jun",
+      "name": "雷军",
+      "article_count": 1,
+      "candidate": "finance.sina.cn",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "finance.sina.cn": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "lenny-rachitsky",
+      "name": "Lenny Rachitsky",
+      "article_count": 1,
+      "candidate": "youtube.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "youtube.com": 1
+      },
+      "website_hosts": [
+        "lennyrachitsky.com",
+        "lennysnewsletter.com"
+      ]
+    },
+    {
+      "author_id": "leonard-e-read",
+      "name": "Leonard E. Read",
+      "article_count": 1,
+      "candidate": "fee.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "fee.org": 1
+      },
+      "website_hosts": [
+        "fee.org"
+      ]
+    },
+    {
+      "author_id": "lera-boroditsky",
+      "name": "Lera Boroditsky",
+      "article_count": 1,
+      "candidate": "edge.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "edge.org": 1
+      },
+      "website_hosts": [
+        "cogsci.ucsd.edu",
+        "language.ucsd.edu"
+      ]
+    },
+    {
+      "author_id": "lewis-waller",
+      "name": "Lewis Waller",
+      "article_count": 1,
+      "candidate": "thenandnow.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "thenandnow.co": 1
+      },
+      "website_hosts": [
+        "lewwaller.com",
+        "thenandnow.co"
+      ]
+    },
+    {
+      "author_id": "lex-fridman",
+      "name": "Lex Fridman",
+      "article_count": 1,
+      "candidate": "youtube.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "youtube.com": 1
+      },
+      "website_hosts": [
+        "lexfridman.com"
+      ]
+    },
+    {
+      "author_id": "li-jin",
+      "name": "Li Jin",
+      "article_count": 1,
+      "candidate": "lisnewsletter.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "lisnewsletter.com": 1
+      },
+      "website_hosts": [
+        "atelierventures.co",
+        "lisnewsletter.com"
+      ]
+    },
+    {
+      "author_id": "li-ka-shing",
+      "name": "李嘉诚",
+      "article_count": 1,
+      "candidate": "lksf.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "lksf.org": 1
+      },
+      "website_hosts": [
+        "lksf.org"
+      ]
+    },
+    {
+      "author_id": "li-xiang",
+      "name": "李想",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: ithome.com, m.autohome.com.cn"
+      ],
+      "domain_counts": {
+        "ithome.com": 1,
+        "m.autohome.com.cn": 1
+      },
+      "website_hosts": [
+        "ir.lixiang.com"
+      ]
+    },
+    {
+      "author_id": "linda-ellinor",
+      "name": "Linda Ellinor",
+      "article_count": 1,
+      "candidate": "thesystemsthinker.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "thesystemsthinker.com": 1
+      },
+      "website_hosts": [
+        "actiondialoguegroup.com"
+      ]
+    },
+    {
+      "author_id": "luis-von-ahn",
+      "name": "Luis von Ahn",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: npr.org, youtube.com"
+      ],
+      "domain_counts": {
+        "npr.org": 1,
+        "youtube.com": 1
+      },
+      "website_hosts": [
+        "cs.cmu.edu",
+        "investors.duolingo.com"
+      ]
+    },
+    {
+      "author_id": "luke-burgis",
+      "name": "Luke Burgis",
+      "article_count": 1,
+      "candidate": "psyche.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "psyche.co": 1
+      },
+      "website_hosts": [
+        "lukeburgis.com"
+      ]
+    },
+    {
+      "author_id": "malcolm-ocean",
+      "name": "Malcolm Ocean",
+      "article_count": 1,
+      "candidate": "ribbonfarm.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ribbonfarm.com": 1
+      },
+      "website_hosts": [
+        "malcolmocean.com"
+      ]
+    },
+    {
+      "author_id": "marc-andreessen",
+      "name": "马克·安德森",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: pmarca.substack.com, a16z.com"
+      ],
+      "domain_counts": {
+        "pmarca.substack.com": 1,
+        "a16z.com": 1
+      },
+      "website_hosts": [
+        "a16z.com",
+        "pmarca.substack.com"
+      ]
+    },
+    {
+      "author_id": "marc-randolph",
+      "name": "Marc Randolph",
+      "article_count": 1,
+      "candidate": "marcrandolph.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "marcrandolph.com": 1
+      },
+      "website_hosts": [
+        "marcrandolph.com"
+      ]
+    },
+    {
+      "author_id": "maria-konnikova",
+      "name": "Maria Konnikova",
+      "article_count": 1,
+      "candidate": "archive.nytimes.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "archive.nytimes.com": 1
+      },
+      "website_hosts": [
+        "mariakonnikova.com"
+      ]
+    },
+    {
+      "author_id": "mariam-mahmoud",
+      "name": "Mariam Mahmoud",
+      "article_count": 1,
+      "candidate": "kasurian.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "kasurian.com": 1
+      },
+      "website_hosts": [
+        "kasurian.com"
+      ]
+    },
+    {
+      "author_id": "marilyn-paul",
+      "name": "Marilyn Paul",
+      "article_count": 1,
+      "candidate": "thesystemsthinker.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "thesystemsthinker.com": 1
+      },
+      "website_hosts": [
+        "marilynpaul.com"
+      ]
+    },
+    {
+      "author_id": "mario-gabriele",
+      "name": "Mario Gabriele",
+      "article_count": 1,
+      "candidate": "thegeneralist.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: thegeneralist.substack.com"
+      ],
+      "domain_counts": {
+        "thegeneralist.substack.com": 1
+      },
+      "website_hosts": [
+        "generalist.com"
+      ]
+    },
+    {
+      "author_id": "mark-leary",
+      "name": "Mark Leary",
+      "article_count": 1,
+      "candidate": "greatergood.berkeley.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "greatergood.berkeley.edu": 1
+      },
+      "website_hosts": [
+        "scholars.duke.edu",
+        "sites.duke.edu"
+      ]
+    },
+    {
+      "author_id": "mark-manson",
+      "name": "Mark Manson",
+      "article_count": 1,
+      "candidate": "markmanson.net",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "markmanson.net": 1
+      },
+      "website_hosts": [
+        "markmanson.net"
+      ]
+    },
+    {
+      "author_id": "mark-marchenko",
+      "name": "Mark Marchenko",
+      "article_count": 1,
+      "candidate": null,
+      "rule": "website_only_ambiguous",
+      "needs_review": true,
+      "review_reasons": [
+        "多个 website 无文章域名: markmarchenko.medium.com, mmarchenko.cargo.site, world.hey.com"
+      ],
+      "domain_counts": {},
+      "website_hosts": [
+        "markmarchenko.medium.com",
+        "mmarchenko.cargo.site",
+        "world.hey.com"
+      ]
+    },
+    {
+      "author_id": "mark-monmonier",
+      "name": "Mark Monmonier",
+      "article_count": 1,
+      "candidate": "bibliovault.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "bibliovault.org": 1
+      },
+      "website_hosts": [
+        "markmonmonier.com",
+        "maxwell.syr.edu"
+      ]
+    },
+    {
+      "author_id": "mark-zuckerberg",
+      "name": "马克·扎克伯格",
+      "article_count": 1,
+      "candidate": "ycombinator.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ycombinator.com": 1
+      },
+      "website_hosts": [
+        "meta.com"
+      ]
+    },
+    {
+      "author_id": "marshall-mcluhan",
+      "name": "马歇尔·麦克卢汉",
+      "article_count": 1,
+      "candidate": "hannemyr.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hannemyr.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "mary-e-brunkow",
+      "name": "Mary E. Brunkow",
+      "article_count": 1,
+      "candidate": "nobelprize.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nobelprize.org": 1
+      },
+      "website_hosts": [
+        "isbscience.org",
+        "nobelprize.org"
+      ]
+    },
+    {
+      "author_id": "matt-mochary",
+      "name": "Matt Mochary",
+      "article_count": 1,
+      "candidate": "app.notion.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "app.notion.com": 1
+      },
+      "website_hosts": [
+        "github.com",
+        "mocharymethod.com"
+      ]
+    },
+    {
+      "author_id": "matthew-b-crawford",
+      "name": "Matthew B. Crawford",
+      "article_count": 1,
+      "candidate": "thenewatlantis.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "thenewatlantis.com": 1
+      },
+      "website_hosts": [
+        "matthewbcrawford.com",
+        "mcrawford.substack.com"
+      ]
+    },
+    {
+      "author_id": "maxwell-neely-cohen",
+      "name": "Maxwell Neely-Cohen",
+      "article_count": 1,
+      "candidate": "longreads.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "longreads.com": 1
+      },
+      "website_hosts": [
+        "maxy.world"
+      ]
+    },
+    {
+      "author_id": "melanie-perkins",
+      "name": "Melanie Perkins",
+      "article_count": 2,
+      "candidate": "canva.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "canva.com": 2
+      },
+      "website_hosts": [
+        "canva.com"
+      ]
+    },
+    {
+      "author_id": "mencius",
+      "name": "孟子",
+      "article_count": 1,
+      "candidate": "ctext.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ctext.org": 1
+      },
+      "website_hosts": [
+        "plato.stanford.edu"
+      ]
+    },
+    {
+      "author_id": "michael-grothaus",
+      "name": "Michael Grothaus",
+      "article_count": 1,
+      "candidate": "fastcompany.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "fastcompany.com": 1
+      },
+      "website_hosts": [
+        "michaelgrothaus.com"
+      ]
+    },
+    {
+      "author_id": "michael-hudson",
+      "name": "Michael Hudson",
+      "article_count": 1,
+      "candidate": "nakedcapitalism.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nakedcapitalism.com": 1
+      },
+      "website_hosts": [
+        "michael-hudson.com"
+      ]
+    },
+    {
+      "author_id": "michael-j-prietula",
+      "name": "Michael J. Prietula",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "goizueta.emory.edu",
+        "ihmc.us"
+      ]
+    },
+    {
+      "author_id": "michael-manapat",
+      "name": "Michael Manapat",
+      "article_count": 1,
+      "candidate": "lennysnewsletter.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "lennysnewsletter.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "michael-mauboussin",
+      "name": "Michael Mauboussin",
+      "article_count": 1,
+      "candidate": "youtube.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "youtube.com": 1
+      },
+      "website_hosts": [
+        "michaelmauboussin.com"
+      ]
+    },
+    {
+      "author_id": "michael-nielsen",
+      "name": "Michael Nielsen",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: augmentingcognition.com, cs.unh.edu"
+      ],
+      "domain_counts": {
+        "augmentingcognition.com": 1,
+        "cs.unh.edu": 1
+      },
+      "website_hosts": [
+        "michaelnotebook.com"
+      ]
+    },
+    {
+      "author_id": "michael-porter",
+      "name": "迈克尔·波特",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "hbs.edu",
+        "isc.hbs.edu"
+      ]
+    },
+    {
+      "author_id": "michael-simmons",
+      "name": "Michael Simmons",
+      "article_count": 1,
+      "candidate": "medium.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: medium.com"
+      ],
+      "domain_counts": {
+        "medium.com": 1
+      },
+      "website_hosts": [
+        "blockbuster.thoughtleader.school",
+        "michaeldsimmons.com",
+        "michaeldsimmons.medium.com"
+      ]
+    },
+    {
+      "author_id": "michel-h-devoret",
+      "name": "Michel H. Devoret",
+      "article_count": 1,
+      "candidate": "nobelprize.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nobelprize.org": 1
+      },
+      "website_hosts": [
+        "nobelprize.org",
+        "physics.yale.edu",
+        "ucsb.edu"
+      ]
+    },
+    {
+      "author_id": "michele-gelfand",
+      "name": "Michele Gelfand",
+      "article_count": 1,
+      "candidate": "medium.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: medium.com"
+      ],
+      "domain_counts": {
+        "medium.com": 1
+      },
+      "website_hosts": [
+        "michelegelfand.com"
+      ]
+    },
+    {
+      "author_id": "mihir-a-desai",
+      "name": "Mihir A. Desai",
+      "article_count": 1,
+      "candidate": "thecrimson.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "thecrimson.com": 1
+      },
+      "website_hosts": [
+        "mihirdesai.org"
+      ]
+    },
+    {
+      "author_id": "mike-cannon-brookes",
+      "name": "迈克·坎农-布鲁克斯",
+      "article_count": 1,
+      "candidate": "tomwhitenoise.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "tomwhitenoise.com": 1
+      },
+      "website_hosts": [
+        "investors.atlassian.com"
+      ]
+    },
+    {
+      "author_id": "mike-caulfield",
+      "name": "Mike Caulfield",
+      "article_count": 1,
+      "candidate": "hapgood.us",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hapgood.us": 1
+      },
+      "website_hosts": [
+        "hapgood.us"
+      ]
+    },
+    {
+      "author_id": "mike-travers",
+      "name": "Mike Travers",
+      "article_count": 1,
+      "candidate": "ribbonfarm.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ribbonfarm.com": 1
+      },
+      "website_hosts": [
+        "hyperphor.com",
+        "omniorthogonal.blogspot.com"
+      ]
+    },
+    {
+      "author_id": "mikkel-aaland",
+      "name": "Mikkel Aaland",
+      "article_count": 1,
+      "candidate": "mikkelaaland.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "mikkelaaland.com": 1
+      },
+      "website_hosts": [
+        "mikkelaaland.com"
+      ]
+    },
+    {
+      "author_id": "milan-cvitkovic",
+      "name": "Milan Cvitkovic",
+      "article_count": 1,
+      "candidate": "milan.cvitkovic.net",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "milan.cvitkovic.net": 1
+      },
+      "website_hosts": [
+        "milan.cvitkovic.net"
+      ]
+    },
+    {
+      "author_id": "monica-l-smith",
+      "name": "Monica L. Smith",
+      "article_count": 1,
+      "candidate": "edge.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "edge.org": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "morgan-housel",
+      "name": "Morgan Housel",
+      "article_count": 3,
+      "candidate": "collabfund.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "collabfund.com": 3
+      },
+      "website_hosts": [
+        "collabfund.com"
+      ]
+    },
+    {
+      "author_id": "morgan-shipley",
+      "name": "Morgan Shipley",
+      "article_count": 1,
+      "candidate": "psyche.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "psyche.co": 1
+      },
+      "website_hosts": [
+        "directory.cal.msu.edu"
+      ]
+    },
+    {
+      "author_id": "morris-chang",
+      "name": "张忠谋",
+      "article_count": 1,
+      "candidate": "businessweekly.com.tw",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "businessweekly.com.tw": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "mortimer-j-adler",
+      "name": "Mortimer J. Adler",
+      "article_count": 1,
+      "candidate": "socrates.acadiau.ca",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "socrates.acadiau.ca": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "mrcbarbier",
+      "name": "mrcbarbier",
+      "article_count": 1,
+      "candidate": "lesswrong.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: lesswrong.com"
+      ],
+      "domain_counts": {
+        "lesswrong.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "murray-gell-mann",
+      "name": "Murray Gell-Mann",
+      "article_count": 1,
+      "candidate": "europhysicsnews.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "europhysicsnews.org": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "n-gregory-mankiw",
+      "name": "N. Gregory Mankiw",
+      "article_count": 1,
+      "candidate": "gregmankiw.blogspot.com",
+      "rule": "website_only",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: gregmankiw.blogspot.com"
+      ],
+      "domain_counts": {},
+      "website_hosts": [
+        "gregmankiw.blogspot.com"
+      ]
+    },
+    {
+      "author_id": "nabeel-qureshi",
+      "name": "Nabeel S. Qureshi",
+      "article_count": 1,
+      "candidate": "nabeelqu.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: nabeelqu.substack.com"
+      ],
+      "domain_counts": {
+        "nabeelqu.substack.com": 1
+      },
+      "website_hosts": [
+        "nabeelqu.co"
+      ]
+    },
+    {
+      "author_id": "nadia-asparouhova",
+      "name": "Nadia Asparouhova",
+      "article_count": 1,
+      "candidate": "nadia.xyz",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nadia.xyz": 1
+      },
+      "website_hosts": [
+        "nadia.xyz"
+      ]
+    },
+    {
+      "author_id": "nassim-taleb",
+      "name": "纳西姆·塔勒布",
+      "article_count": 1,
+      "candidate": "edge.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "edge.org": 1
+      },
+      "website_hosts": [
+        "fooledbyrandomness.com"
+      ]
+    },
+    {
+      "author_id": "nate-soares",
+      "name": "Nate Soares",
+      "article_count": 1,
+      "candidate": "mindingourway.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "mindingourway.com": 1
+      },
+      "website_hosts": [
+        "mindingourway.com"
+      ]
+    },
+    {
+      "author_id": "nathan-barry",
+      "name": "Nathan Barry",
+      "article_count": 1,
+      "candidate": "nathanbarry.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nathanbarry.com": 1
+      },
+      "website_hosts": [
+        "nathanbarry.com"
+      ]
+    },
+    {
+      "author_id": "naval-ravikant",
+      "name": "纳瓦尔",
+      "article_count": 7,
+      "candidate": "nav.al",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "nav.al": 7
+      },
+      "website_hosts": [
+        "nav.al"
+      ]
+    },
+    {
+      "author_id": "neil-kakkar",
+      "name": "Neil Kakkar",
+      "article_count": 1,
+      "candidate": "neilkakkar.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "neilkakkar.com": 1
+      },
+      "website_hosts": [
+        "neilkakkar.com"
+      ]
+    },
+    {
+      "author_id": "neil-postman",
+      "name": "Neil Postman",
+      "article_count": 1,
+      "candidate": "web.williams.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "web.williams.edu": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "neil-shen",
+      "name": "沈南鹏",
+      "article_count": 1,
+      "candidate": "nbd.com.cn",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nbd.com.cn": 1
+      },
+      "website_hosts": [
+        "hongshan.com"
+      ]
+    },
+    {
+      "author_id": "nicholas-carr",
+      "name": "Nicholas Carr",
+      "article_count": 2,
+      "candidate": "newcartographies.com",
+      "rule": "tie_break_via_website",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "roughtype.com": 1,
+        "newcartographies.com": 1
+      },
+      "website_hosts": [
+        "newcartographies.com",
+        "nicholascarr.com"
+      ]
+    },
+    {
+      "author_id": "nintil",
+      "name": "Nintil",
+      "article_count": 1,
+      "candidate": "nintil.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nintil.com": 1
+      },
+      "website_hosts": [
+        "nintil.com",
+        "ricon.xyz"
+      ]
+    },
+    {
+      "author_id": "nir-eyal",
+      "name": "Nir Eyal",
+      "article_count": 1,
+      "candidate": "psyche.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "psyche.co": 1
+      },
+      "website_hosts": [
+        "nirandfar.com"
+      ]
+    },
+    {
+      "author_id": "oliver-burkeman",
+      "name": "Oliver Burkeman",
+      "article_count": 1,
+      "candidate": "theguardian.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "theguardian.com": 1
+      },
+      "website_hosts": [
+        "oliverburkeman.com"
+      ]
+    },
+    {
+      "author_id": "omar-yaghi",
+      "name": "Omar Yaghi",
+      "article_count": 1,
+      "candidate": "nobelprize.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nobelprize.org": 1
+      },
+      "website_hosts": [
+        "chemistry.berkeley.edu",
+        "nobelprize.org"
+      ]
+    },
+    {
+      "author_id": "ozy-brennan",
+      "name": "Ozy Brennan",
+      "article_count": 1,
+      "candidate": "thingofthings.wordpress.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: thingofthings.wordpress.com"
+      ],
+      "domain_counts": {
+        "thingofthings.wordpress.com": 1
+      },
+      "website_hosts": [
+        "thingofthings.substack.com"
+      ]
+    },
+    {
+      "author_id": "packy-mccormick",
+      "name": "Packy McCormick",
+      "article_count": 7,
+      "candidate": "notboring.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "notboring.co": 7
+      },
+      "website_hosts": [
+        "notboring.co"
+      ]
+    },
+    {
+      "author_id": "paras-chopra",
+      "name": "Paras Chopra",
+      "article_count": 1,
+      "candidate": "invertedpassion.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "invertedpassion.com": 1
+      },
+      "website_hosts": [
+        "invertedpassion.com",
+        "lossfunk.com"
+      ]
+    },
+    {
+      "author_id": "patrick-collison",
+      "name": "Patrick Collison",
+      "article_count": 3,
+      "candidate": "patrickcollison.com",
+      "rule": "tie_break_via_website",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "medium.com": 1,
+        "foundx.jp": 1,
+        "patrickcollison.com": 1
+      },
+      "website_hosts": [
+        "patrickcollison.com"
+      ]
+    },
+    {
+      "author_id": "patrick-ewers",
+      "name": "Patrick Ewers",
+      "article_count": 1,
+      "candidate": "mindmaven.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "mindmaven.com": 1
+      },
+      "website_hosts": [
+        "mindmaven.com"
+      ]
+    },
+    {
+      "author_id": "patrick-oshaughnessy",
+      "name": "Patrick O'Shaughnessy",
+      "article_count": 1,
+      "candidate": "colossus.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "colossus.com": 1
+      },
+      "website_hosts": [
+        "colossus.com"
+      ]
+    },
+    {
+      "author_id": "paul-buchheit",
+      "name": "Paul Buchheit",
+      "article_count": 1,
+      "candidate": "paulbuchheit.blogspot.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: paulbuchheit.blogspot.com"
+      ],
+      "domain_counts": {
+        "paulbuchheit.blogspot.com": 1
+      },
+      "website_hosts": [
+        "paulbuchheit.blogspot.com"
+      ]
+    },
+    {
+      "author_id": "paul-graham",
+      "name": "保罗·格雷厄姆",
+      "article_count": 16,
+      "candidate": "paulgraham.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "paulgraham.com": 16
+      },
+      "website_hosts": [
+        "paulgraham.com"
+      ]
+    },
+    {
+      "author_id": "paul-nurse",
+      "name": "Paul Nurse",
+      "article_count": 1,
+      "candidate": "bigthink.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "bigthink.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "peter-drucker",
+      "name": "彼得·德鲁克",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: hbr.org, pubmed.ncbi.nlm.nih.gov"
+      ],
+      "domain_counts": {
+        "hbr.org": 1,
+        "pubmed.ncbi.nlm.nih.gov": 1
+      },
+      "website_hosts": [
+        "drucker.institute"
+      ]
+    },
+    {
+      "author_id": "peter-howitt",
+      "name": "Peter Howitt",
+      "article_count": 1,
+      "candidate": "nobelprize.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nobelprize.org": 1
+      },
+      "website_hosts": [
+        "economics.brown.edu",
+        "nobelprize.org"
+      ]
+    },
+    {
+      "author_id": "peter-kaufman",
+      "name": "彼得·考夫曼",
+      "article_count": 1,
+      "candidate": "latticeworkinvesting.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "latticeworkinvesting.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "philippe-aghion",
+      "name": "Philippe Aghion",
+      "article_count": 1,
+      "candidate": "nobelprize.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nobelprize.org": 1
+      },
+      "website_hosts": [
+        "insead.edu"
+      ]
+    },
+    {
+      "author_id": "piotr-wozniak",
+      "name": "Piotr Wozniak",
+      "article_count": 1,
+      "candidate": "supermemo.guru",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "supermemo.guru": 1
+      },
+      "website_hosts": [
+        "supermemo.guru"
+      ]
+    },
+    {
+      "author_id": "plato",
+      "name": "柏拉图",
+      "article_count": 1,
+      "candidate": "perseus.tufts.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "perseus.tufts.edu": 1
+      },
+      "website_hosts": [
+        "plato.stanford.edu"
+      ]
+    },
+    {
+      "author_id": "polina-pompliano",
+      "name": "Polina Pompliano",
+      "article_count": 1,
+      "candidate": "readtheprofile.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "readtheprofile.com": 1
+      },
+      "website_hosts": [
+        "readtheprofile.com"
+      ]
+    },
+    {
+      "author_id": "qu-fang",
+      "name": "瞿芳",
+      "article_count": 1,
+      "candidate": "t.cj.sina.cn",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "t.cj.sina.cn": 1
+      },
+      "website_hosts": [
+        "baike.baidu.com",
+        "xiaohongshu.com"
+      ]
+    },
+    {
+      "author_id": "rafael-nunez",
+      "name": "Rafael Núñez",
+      "article_count": 1,
+      "candidate": "scientificamerican.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "scientificamerican.com": 1
+      },
+      "website_hosts": [
+        "profiles.ucsd.edu"
+      ]
+    },
+    {
+      "author_id": "rahul-vohra",
+      "name": "Rahul Vohra",
+      "article_count": 1,
+      "candidate": "blog.superhuman.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "blog.superhuman.com": 1
+      },
+      "website_hosts": [
+        "about.me",
+        "review.firstround.com"
+      ]
+    },
+    {
+      "author_id": "ralph-l-keeney",
+      "name": "Ralph L. Keeney",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "ralphkeeney.com"
+      ]
+    },
+    {
+      "author_id": "ramit-sethi",
+      "name": "Ramit Sethi",
+      "article_count": 1,
+      "candidate": "iwillteachyoutoberich.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "iwillteachyoutoberich.com": 1
+      },
+      "website_hosts": [
+        "iwillteachyoutoberich.com"
+      ]
+    },
+    {
+      "author_id": "randy-pausch",
+      "name": "兰迪·波许",
+      "article_count": 2,
+      "candidate": "cs.cmu.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "cs.cmu.edu": 2
+      },
+      "website_hosts": [
+        "cs.cmu.edu"
+      ]
+    },
+    {
+      "author_id": "ray-dalio",
+      "name": "瑞·达利欧",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: economicprinciples.org, youtube.com"
+      ],
+      "domain_counts": {
+        "economicprinciples.org": 1,
+        "youtube.com": 1
+      },
+      "website_hosts": [
+        "principles.com"
+      ]
+    },
+    {
+      "author_id": "renee-mauborgne",
+      "name": "Renée Mauborgne",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "blueoceanstrategy.com",
+        "insead.edu"
+      ]
+    },
+    {
+      "author_id": "richard-dawkins",
+      "name": "理查德·道金斯",
+      "article_count": 3,
+      "candidate": "richarddawkins.com",
+      "rule": "tie_break_via_website",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "richarddawkins.com": 1,
+        "edge.org": 1,
+        "quillette.com": 1
+      },
+      "website_hosts": [
+        "richarddawkins.com"
+      ]
+    },
+    {
+      "author_id": "richard-feynman",
+      "name": "理查德·费曼",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: fs.blog, learning.media.mit.edu"
+      ],
+      "domain_counts": {
+        "fs.blog": 1,
+        "learning.media.mit.edu": 1
+      },
+      "website_hosts": [
+        "richardfeynman.com"
+      ]
+    },
+    {
+      "author_id": "richard-hamming",
+      "name": "理查德·汉明",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: docin.com, youtube.com"
+      ],
+      "domain_counts": {
+        "docin.com": 1,
+        "youtube.com": 1
+      },
+      "website_hosts": [
+        "savage.nps.edu"
+      ]
+    },
+    {
+      "author_id": "richard-i-cook",
+      "name": "Richard I. Cook",
+      "article_count": 1,
+      "candidate": "how.complexsystems.fail",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "how.complexsystems.fail": 1
+      },
+      "website_hosts": [
+        "adaptivecapacitylabs.com",
+        "biologicalsciences.uchicago.edu"
+      ]
+    },
+    {
+      "author_id": "richard-lewis",
+      "name": "Richard Lewis",
+      "article_count": 1,
+      "candidate": null,
+      "rule": "website_only_ambiguous",
+      "needs_review": true,
+      "review_reasons": [
+        "多个 website 无文章域名: businessinsider.com, crossculture.com"
+      ],
+      "domain_counts": {},
+      "website_hosts": [
+        "businessinsider.com",
+        "crossculture.com"
+      ]
+    },
+    {
+      "author_id": "richard-meadows",
+      "name": "Richard Meadows",
+      "article_count": 1,
+      "candidate": "thedeepdish.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "thedeepdish.org": 1
+      },
+      "website_hosts": [
+        "thedeepdish.org"
+      ]
+    },
+    {
+      "author_id": "richard-robson",
+      "name": "Richard Robson",
+      "article_count": 1,
+      "candidate": "nobelprize.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nobelprize.org": 1
+      },
+      "website_hosts": [
+        "nobelprize.org",
+        "unimelb.edu.au"
+      ]
+    },
+    {
+      "author_id": "richard-schwartz",
+      "name": "Richard Schwartz",
+      "article_count": 1,
+      "candidate": "ifs-institute.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ifs-institute.com": 1
+      },
+      "website_hosts": [
+        "ifs-institute.com",
+        "richardschwartzphd.com"
+      ]
+    },
+    {
+      "author_id": "rob-goodman",
+      "name": "Rob Goodman",
+      "article_count": 1,
+      "candidate": "aeon.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "aeon.co": 1
+      },
+      "website_hosts": [
+        "aeon.co"
+      ]
+    },
+    {
+      "author_id": "robert-breedlove",
+      "name": "Robert Breedlove",
+      "article_count": 1,
+      "candidate": "breedlove22.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: breedlove22.substack.com"
+      ],
+      "domain_counts": {
+        "breedlove22.substack.com": 1
+      },
+      "website_hosts": [
+        "breedlove22.substack.com"
+      ]
+    },
+    {
+      "author_id": "robert-cialdini",
+      "name": "罗伯特·西奥迪尼",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "cialdini.com",
+        "influenceatwork.com"
+      ]
+    },
+    {
+      "author_id": "robert-goffee",
+      "name": "Robert Goffee",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "london.edu"
+      ]
+    },
+    {
+      "author_id": "robin-sloan",
+      "name": "Robin Sloan",
+      "article_count": 1,
+      "candidate": "snarkmarket.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "snarkmarket.com": 1
+      },
+      "website_hosts": [
+        "robinsloan.com"
+      ]
+    },
+    {
+      "author_id": "ronald-coase",
+      "name": "罗纳德·科斯",
+      "article_count": 1,
+      "candidate": "chicagounbound.uchicago.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "chicagounbound.uchicago.edu": 1
+      },
+      "website_hosts": [
+        "nobelprize.org"
+      ]
+    },
+    {
+      "author_id": "ronald-siegel",
+      "name": "Ronald Siegel",
+      "article_count": 1,
+      "candidate": "ifs-institute.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ifs-institute.com": 1
+      },
+      "website_hosts": [
+        "drronsiegel.com",
+        "psychotherapynetworker.org"
+      ]
+    },
+    {
+      "author_id": "ronald-w-dworkin",
+      "name": "罗纳德·W·德沃金",
+      "article_count": 1,
+      "candidate": "aeon.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "aeon.co": 1
+      },
+      "website_hosts": [
+        "ronaldwdworkin.com"
+      ]
+    },
+    {
+      "author_id": "rory-sutherland",
+      "name": "Rory Sutherland",
+      "article_count": 1,
+      "candidate": "edge.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "edge.org": 1
+      },
+      "website_hosts": [
+        "ted.com"
+      ]
+    },
+    {
+      "author_id": "rosie-spinks",
+      "name": "Rosie Spinks",
+      "article_count": 1,
+      "candidate": "rojospinks.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: rojospinks.substack.com"
+      ],
+      "domain_counts": {
+        "rojospinks.substack.com": 1
+      },
+      "website_hosts": [
+        "rojospinks.substack.com"
+      ]
+    },
+    {
+      "author_id": "russell-ackoff",
+      "name": "Russell Ackoff",
+      "article_count": 1,
+      "candidate": "thesystemsthinker.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "thesystemsthinker.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "russell-roberts",
+      "name": "Russell Roberts",
+      "article_count": 1,
+      "candidate": "econlib.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "econlib.org": 1
+      },
+      "website_hosts": [
+        "russroberts.info"
+      ]
+    },
+    {
+      "author_id": "ryan-holiday",
+      "name": "Ryan Holiday",
+      "article_count": 1,
+      "candidate": "ryanholiday.net",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ryanholiday.net": 1
+      },
+      "website_hosts": [
+        "ryanholiday.net"
+      ]
+    },
+    {
+      "author_id": "sam-altman",
+      "name": "Sam Altman",
+      "article_count": 2,
+      "candidate": "blog.samaltman.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "blog.samaltman.com": 2
+      },
+      "website_hosts": [
+        "blog.samaltman.com",
+        "startupclass.samaltman.com"
+      ]
+    },
+    {
+      "author_id": "sam-bowman",
+      "name": "Sam Bowman",
+      "article_count": 1,
+      "candidate": "ukfoundations.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ukfoundations.co": 1
+      },
+      "website_hosts": [
+        "about.sambowman.co",
+        "sambowman.co",
+        "worksinprogress.co"
+      ]
+    },
+    {
+      "author_id": "samuel-h-scudder",
+      "name": "Samuel H. Scudder",
+      "article_count": 1,
+      "candidate": "philosophy.lander.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "philosophy.lander.edu": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "samuel-hughes",
+      "name": "Samuel Hughes",
+      "article_count": 1,
+      "candidate": "ukfoundations.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ukfoundations.co": 1
+      },
+      "website_hosts": [
+        "cps.org.uk",
+        "worksinprogress.co"
+      ]
+    },
+    {
+      "author_id": "santiago-ramon-y-cajal",
+      "name": "圣地亚哥·拉蒙·卡哈尔",
+      "article_count": 1,
+      "candidate": "santiagoramonycajal.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "santiagoramonycajal.org": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "sarah-cooper",
+      "name": "Sarah Cooper",
+      "article_count": 1,
+      "candidate": "medium.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: medium.com"
+      ],
+      "domain_counts": {
+        "medium.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "sarah-perry",
+      "name": "Sarah Perry",
+      "article_count": 5,
+      "candidate": "ribbonfarm.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "ribbonfarm.com": 5
+      },
+      "website_hosts": [
+        "ribbonfarm.com"
+      ]
+    },
+    {
+      "author_id": "sascha-fast",
+      "name": "Sascha Fast",
+      "article_count": 1,
+      "candidate": "zettelkasten.de",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "zettelkasten.de": 1
+      },
+      "website_hosts": [
+        "zettelkasten.de"
+      ]
+    },
+    {
+      "author_id": "sb-tang",
+      "name": "Sb Tang",
+      "article_count": 1,
+      "candidate": "thecricketmonthly.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "thecricketmonthly.com": 1
+      },
+      "website_hosts": [
+        "astraightbat.wordpress.com"
+      ]
+    },
+    {
+      "author_id": "scott-aaronson",
+      "name": "Scott Aaronson",
+      "article_count": 1,
+      "candidate": "scottaaronson.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "scottaaronson.com": 1
+      },
+      "website_hosts": [
+        "scottaaronson.blog"
+      ]
+    },
+    {
+      "author_id": "scott-adams",
+      "name": "Scott Adams",
+      "article_count": 1,
+      "candidate": "wsj.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "wsj.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "scott-alexander",
+      "name": "Scott Alexander",
+      "article_count": 8,
+      "candidate": "slatestarcodex.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "slatestarcodex.com": 7,
+        "lesswrong.com": 1
+      },
+      "website_hosts": [
+        "astralcodexten.com",
+        "slatestarcodex.com"
+      ]
+    },
+    {
+      "author_id": "scott-young",
+      "name": "Scott H. Young",
+      "article_count": 2,
+      "candidate": "scotthyoung.com",
+      "rule": "tie_break_via_website",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "scotthyoung.com": 1,
+        "calnewport.com": 1
+      },
+      "website_hosts": [
+        "scotthyoung.com"
+      ]
+    },
+    {
+      "author_id": "seth-godin",
+      "name": "Seth Godin",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: ted.com, ideas.ted.com"
+      ],
+      "domain_counts": {
+        "ted.com": 1,
+        "ideas.ted.com": 1
+      },
+      "website_hosts": [
+        "seths.blog"
+      ]
+    },
+    {
+      "author_id": "shawn-wang",
+      "name": "Shawn Wang（swyx）",
+      "article_count": 1,
+      "candidate": "swyx.io",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "swyx.io": 1
+      },
+      "website_hosts": [
+        "swyx.io"
+      ]
+    },
+    {
+      "author_id": "shimon-sakaguchi",
+      "name": "Shimon Sakaguchi",
+      "article_count": 1,
+      "candidate": "nobelprize.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nobelprize.org": 1
+      },
+      "website_hosts": [
+        "nobelprize.org",
+        "osaka-u.ac.jp"
+      ]
+    },
+    {
+      "author_id": "shuji-nakamura",
+      "name": "中村修二",
+      "article_count": 1,
+      "candidate": "finance.ifeng.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "finance.ifeng.com": 1
+      },
+      "website_hosts": [
+        "nobelprize.org",
+        "ucsb.edu"
+      ]
+    },
+    {
+      "author_id": "simon-sarris",
+      "name": "Simon Sarris",
+      "article_count": 2,
+      "candidate": "map.simonsarris.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "map.simonsarris.com": 2
+      },
+      "website_hosts": [
+        "map.simonsarris.com",
+        "simonsarris.com"
+      ]
+    },
+    {
+      "author_id": "simon-sinek",
+      "name": "Simon Sinek",
+      "article_count": 1,
+      "candidate": "ted.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ted.com": 1
+      },
+      "website_hosts": [
+        "simonsinek.com"
+      ]
+    },
+    {
+      "author_id": "sonal-chokshi",
+      "name": "Sonal Chokshi",
+      "article_count": 1,
+      "candidate": "a16zcrypto.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "a16zcrypto.com": 1
+      },
+      "website_hosts": [
+        "a16zfrontier.com"
+      ]
+    },
+    {
+      "author_id": "stanley-kubrick",
+      "name": "斯坦利·库布里克",
+      "article_count": 1,
+      "candidate": "kubrickarticles.blogspot.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: kubrickarticles.blogspot.com"
+      ],
+      "domain_counts": {
+        "kubrickarticles.blogspot.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "stefano-zorzi",
+      "name": "Stefano Zorzi",
+      "article_count": 1,
+      "candidate": "ribbonfarm.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "ribbonfarm.com": 1
+      },
+      "website_hosts": [
+        "ribbonfarm.com"
+      ]
+    },
+    {
+      "author_id": "stephen-miran",
+      "name": "Stephen Miran",
+      "article_count": 1,
+      "candidate": "whitehouse.gov",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "whitehouse.gov": 1
+      },
+      "website_hosts": [
+        "federalreservehistory.org"
+      ]
+    },
+    {
+      "author_id": "stephen-schwarzman",
+      "name": "苏世民",
+      "article_count": 1,
+      "candidate": "nbd.com.cn",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nbd.com.cn": 1
+      },
+      "website_hosts": [
+        "blackstone.com"
+      ]
+    },
+    {
+      "author_id": "stephen-wolfram",
+      "name": "Stephen Wolfram",
+      "article_count": 2,
+      "candidate": "writings.stephenwolfram.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "writings.stephenwolfram.com": 2
+      },
+      "website_hosts": [
+        "stephenwolfram.com",
+        "writings.stephenwolfram.com"
+      ]
+    },
+    {
+      "author_id": "steve-jobs",
+      "name": "史蒂夫·乔布斯",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: davidsheff.com, danielscrivner.com"
+      ],
+      "domain_counts": {
+        "davidsheff.com": 1,
+        "danielscrivner.com": 1
+      },
+      "website_hosts": [
+        "stevejobsarchive.com"
+      ]
+    },
+    {
+      "author_id": "steve-pavlina",
+      "name": "Steve Pavlina",
+      "article_count": 1,
+      "candidate": "stevepavlina.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "stevepavlina.com": 1
+      },
+      "website_hosts": [
+        "stevepavlina.com"
+      ]
+    },
+    {
+      "author_id": "steven-pinker",
+      "name": "史蒂芬·平克",
+      "article_count": 2,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: youtube.com, edge.org"
+      ],
+      "domain_counts": {
+        "youtube.com": 1,
+        "edge.org": 1
+      },
+      "website_hosts": [
+        "stevenpinker.com"
+      ]
+    },
+    {
+      "author_id": "stewart-brand",
+      "name": "Stewart Brand",
+      "article_count": 1,
+      "candidate": "jods.mitpress.mit.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "jods.mitpress.mit.edu": 1
+      },
+      "website_hosts": [
+        "sb.longnow.org"
+      ]
+    },
+    {
+      "author_id": "stewart-butterfield",
+      "name": "Stewart Butterfield",
+      "article_count": 2,
+      "candidate": "medium.com",
+      "rule": "tie_break_via_website",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: medium.com"
+      ],
+      "domain_counts": {
+        "medium.com": 1,
+        "podcasts.apple.com": 1
+      },
+      "website_hosts": [
+        "medium.com"
+      ]
+    },
+    {
+      "author_id": "susan-sontag",
+      "name": "苏珊·桑塔格",
+      "article_count": 1,
+      "candidate": "monoskop.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "monoskop.org": 1
+      },
+      "website_hosts": [
+        "susansontag.com"
+      ]
+    },
+    {
+      "author_id": "susumu-kitagawa",
+      "name": "Susumu Kitagawa",
+      "article_count": 1,
+      "candidate": "nobelprize.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "nobelprize.org": 1
+      },
+      "website_hosts": [
+        "kuias.kyoto-u.ac.jp",
+        "nobelprize.org"
+      ]
+    },
+    {
+      "author_id": "suzi-travis",
+      "name": "Suzi Travis",
+      "article_count": 1,
+      "candidate": "suzitravis.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: suzitravis.substack.com"
+      ],
+      "domain_counts": {
+        "suzitravis.substack.com": 1
+      },
+      "website_hosts": [
+        "suzitravis.com",
+        "suzitravis.substack.com"
+      ]
+    },
+    {
+      "author_id": "sven-schnieders",
+      "name": "Sven Schnieders",
+      "article_count": 1,
+      "candidate": "unfashionable.blog",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "unfashionable.blog": 1
+      },
+      "website_hosts": [
+        "svenschnieders.com",
+        "unfashionable.blog"
+      ]
+    },
+    {
+      "author_id": "taylor-pearson",
+      "name": "Taylor Pearson",
+      "article_count": 3,
+      "candidate": "taylorpearson.me",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "taylorpearson.me": 3
+      },
+      "website_hosts": [
+        "taylorpearson.me"
+      ]
+    },
+    {
+      "author_id": "ted-chiang",
+      "name": "Ted Chiang",
+      "article_count": 3,
+      "candidate": "newyorker.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "newyorker.com": 3
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "ted-fischer",
+      "name": "Ted Fischer",
+      "article_count": 1,
+      "candidate": "bigthink.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "bigthink.com": 1
+      },
+      "website_hosts": [
+        "tedfischer.org"
+      ]
+    },
+    {
+      "author_id": "teppo-felin",
+      "name": "Teppo Felin",
+      "article_count": 1,
+      "candidate": "aeon.co",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "aeon.co": 1
+      },
+      "website_hosts": [
+        "teppofelin.com"
+      ]
+    },
+    {
+      "author_id": "theodore-levitt",
+      "name": "Theodore Levitt",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "thom-hartmann",
+      "name": "Thom Hartmann",
+      "article_count": 1,
+      "candidate": "hunterinafarmersworld.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hunterinafarmersworld.com": 1
+      },
+      "website_hosts": [
+        "hunterinafarmersworld.com",
+        "thomhartmann.com"
+      ]
+    },
+    {
+      "author_id": "thomas-waschenfelder",
+      "name": "Thomas Waschenfelder",
+      "article_count": 1,
+      "candidate": "wealest.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "wealest.com": 1
+      },
+      "website_hosts": [
+        "twaschenfelder.gumroad.com",
+        "wealest.com"
+      ]
+    },
+    {
+      "author_id": "tiago-forte",
+      "name": "Tiago Forte",
+      "article_count": 5,
+      "candidate": "fortelabs.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "fortelabs.com": 4,
+        "ribbonfarm.com": 1
+      },
+      "website_hosts": [
+        "fortelabs.com"
+      ]
+    },
+    {
+      "author_id": "tim-brown",
+      "name": "Tim Brown",
+      "article_count": 1,
+      "candidate": "readings.design",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "readings.design": 1
+      },
+      "website_hosts": [
+        "ideo.com"
+      ]
+    },
+    {
+      "author_id": "tim-cahill",
+      "name": "Tim Cahill",
+      "article_count": 1,
+      "candidate": "scrapsfromtheloft.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "scrapsfromtheloft.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "tim-francis",
+      "name": "Tim Francis",
+      "article_count": 1,
+      "candidate": "profitfactory.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "profitfactory.com": 1
+      },
+      "website_hosts": [
+        "profitfactory.com",
+        "realtimfrancis.com"
+      ]
+    },
+    {
+      "author_id": "tim-ingold",
+      "name": "Tim Ingold",
+      "article_count": 1,
+      "candidate": "soc.kuleuven.be",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "soc.kuleuven.be": 1
+      },
+      "website_hosts": [
+        "abdn.ac.uk"
+      ]
+    },
+    {
+      "author_id": "tim-urban",
+      "name": "Tim Urban",
+      "article_count": 6,
+      "candidate": "waitbutwhy.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "waitbutwhy.com": 6
+      },
+      "website_hosts": [
+        "waitbutwhy.com"
+      ]
+    },
+    {
+      "author_id": "tobi-lutke",
+      "name": "Tobi Lütke",
+      "article_count": 1,
+      "candidate": "tobi.lutke.com",
+      "rule": "website_only",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {},
+      "website_hosts": [
+        "tobi.lutke.com"
+      ]
+    },
+    {
+      "author_id": "tom-morgan",
+      "name": "Tom Morgan",
+      "article_count": 1,
+      "candidate": "podcasts.apple.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "podcasts.apple.com": 1
+      },
+      "website_hosts": [
+        "newsletter.theleading-edge.org",
+        "theleading-edge.org"
+      ]
+    },
+    {
+      "author_id": "tomas-pueyo",
+      "name": "Tomas Pueyo",
+      "article_count": 1,
+      "candidate": "unchartedterritories.tomaspueyo.com",
+      "rule": "website_only",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {},
+      "website_hosts": [
+        "unchartedterritories.tomaspueyo.com"
+      ]
+    },
+    {
+      "author_id": "tony-schwartz",
+      "name": "Tony Schwartz",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "theenergyproject.com"
+      ]
+    },
+    {
+      "author_id": "tulika-bahadur",
+      "name": "Tulika Bahadur",
+      "article_count": 1,
+      "candidate": "onartandaesthetics.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "onartandaesthetics.com": 1
+      },
+      "website_hosts": [
+        "onartandaesthetics.com"
+      ]
+    },
+    {
+      "author_id": "tyler-cowen",
+      "name": "Tyler Cowen",
+      "article_count": 1,
+      "candidate": "conversationswithtyler.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "conversationswithtyler.com": 1
+      },
+      "website_hosts": [
+        "marginalrevolution.com",
+        "tylercowen.com"
+      ]
+    },
+    {
+      "author_id": "unreal",
+      "name": "Unreal",
+      "article_count": 1,
+      "candidate": "lesswrong.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: lesswrong.com"
+      ],
+      "domain_counts": {
+        "lesswrong.com": 1
+      },
+      "website_hosts": [
+        "lesswrong.com"
+      ]
+    },
+    {
+      "author_id": "utsav-mamoria",
+      "name": "Utsav Mamoria",
+      "article_count": 1,
+      "candidate": "utsavmamoria.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: utsavmamoria.substack.com"
+      ],
+      "domain_counts": {
+        "utsavmamoria.substack.com": 1
+      },
+      "website_hosts": [
+        "utsavmamoria.substack.com"
+      ]
+    },
+    {
+      "author_id": "vannevar-bush",
+      "name": "Vannevar Bush",
+      "article_count": 1,
+      "candidate": "theatlantic.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "theatlantic.com": 1
+      },
+      "website_hosts": [
+        "lemelson.mit.edu"
+      ]
+    },
+    {
+      "author_id": "venkatesh-rao",
+      "name": "Venkatesh Rao",
+      "article_count": 22,
+      "candidate": "ribbonfarm.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "高产作者（≥3 篇），抽查主站点"
+      ],
+      "domain_counts": {
+        "ribbonfarm.com": 19,
+        "contraptions.venkateshrao.com": 3
+      },
+      "website_hosts": [
+        "contraptions.venkateshrao.com",
+        "ribbonfarm.com",
+        "venkateshrao.com"
+      ]
+    },
+    {
+      "author_id": "visakan-veerasamy",
+      "name": "Visakan Veerasamy",
+      "article_count": 1,
+      "candidate": "visakanv.substack.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": true,
+      "review_reasons": [
+        "落在平台域名: visakanv.substack.com"
+      ],
+      "domain_counts": {
+        "visakanv.substack.com": 1
+      },
+      "website_hosts": [
+        "visakanv.com",
+        "visakanv.substack.com"
+      ]
+    },
+    {
+      "author_id": "w-chan-kim",
+      "name": "W. Chan Kim",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": [
+        "blueoceanstrategy.com",
+        "insead.edu"
+      ]
+    },
+    {
+      "author_id": "wang-xing",
+      "name": "王兴",
+      "article_count": 1,
+      "candidate": "money.163.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "money.163.com": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "warren-buffett",
+      "name": "沃伦·巴菲特",
+      "article_count": 1,
+      "candidate": "rbcpa.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "rbcpa.com": 1
+      },
+      "website_hosts": [
+        "berkshirehathaway.com"
+      ]
+    },
+    {
+      "author_id": "william-deresiewicz",
+      "name": "William Deresiewicz",
+      "article_count": 2,
+      "candidate": "theamericanscholar.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "theamericanscholar.org": 2
+      },
+      "website_hosts": [
+        "billderesiewicz.com"
+      ]
+    },
+    {
+      "author_id": "william-h-mcraven",
+      "name": "William H. McRaven",
+      "article_count": 1,
+      "candidate": "news.utexas.edu",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "news.utexas.edu": 1
+      },
+      "website_hosts": [
+        "lbj.utexas.edu"
+      ]
+    },
+    {
+      "author_id": "william-james",
+      "name": "William James",
+      "article_count": 1,
+      "candidate": "plato.stanford.edu",
+      "rule": "website_only",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {},
+      "website_hosts": [
+        "plato.stanford.edu"
+      ]
+    },
+    {
+      "author_id": "william-oncken-jr",
+      "name": "William Oncken Jr.",
+      "article_count": 1,
+      "candidate": "hbr.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "hbr.org": 1
+      },
+      "website_hosts": []
+    },
+    {
+      "author_id": "wu-guosheng",
+      "name": "吴国盛",
+      "article_count": 1,
+      "candidate": "etthink.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "etthink.com": 1
+      },
+      "website_hosts": [
+        "blog.sina.com.cn",
+        "xyc.tsinghua.edu.cn"
+      ]
+    },
+    {
+      "author_id": "xiang-biao",
+      "name": "项飙",
+      "article_count": 3,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: jiemian.com, thepaper.cn, nfcmag.com"
+      ],
+      "domain_counts": {
+        "jiemian.com": 1,
+        "thepaper.cn": 1,
+        "nfcmag.com": 1
+      },
+      "website_hosts": [
+        "eth.mpg.de"
+      ]
+    },
+    {
+      "author_id": "yanik",
+      "name": "Yanik",
+      "article_count": 1,
+      "candidate": null,
+      "rule": "none",
+      "needs_review": true,
+      "review_reasons": [
+        "无可用主站点线索"
+      ],
+      "domain_counts": {},
+      "website_hosts": []
+    },
+    {
+      "author_id": "yi-fu-tuan",
+      "name": "段义孚",
+      "article_count": 1,
+      "candidate": "yifutuan.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "yifutuan.org": 1
+      },
+      "website_hosts": [
+        "yifutuan.org"
+      ]
+    },
+    {
+      "author_id": "zack-savitsky",
+      "name": "Zack Savitsky",
+      "article_count": 1,
+      "candidate": "quantamagazine.org",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "quantamagazine.org": 1
+      },
+      "website_hosts": [
+        "quantamagazine.org",
+        "zacksavitsky.com"
+      ]
+    },
+    {
+      "author_id": "zhang-kaifu",
+      "name": "张凯夫",
+      "article_count": 1,
+      "candidate": "36kr.com",
+      "rule": "unique_top_article_domain",
+      "needs_review": false,
+      "review_reasons": [],
+      "domain_counts": {
+        "36kr.com": 1
+      },
+      "website_hosts": [
+        "scholar.google.com"
+      ]
+    },
+    {
+      "author_id": "zhang-yiming",
+      "name": "张一鸣",
+      "article_count": 3,
+      "candidate": null,
+      "rule": "tie_unresolved",
+      "needs_review": true,
+      "review_reasons": [
+        "并列域名无法消歧: jingji.cntv.cn, sourcecodecap.com, mp.weixin.qq.com"
+      ],
+      "domain_counts": {
+        "jingji.cntv.cn": 1,
+        "sourcecodecap.com": 1,
+        "mp.weixin.qq.com": 1
+      },
+      "website_hosts": [
+        "bytedance.com"
+      ]
+    }
+  ],
+  "review_count": 102,
+  "review_author_ids": [
+    "abram-demski",
+    "adam-mastroianni",
+    "agnes-callard",
+    "alan-kay",
+    "alan-watts",
+    "alex-danco",
+    "alex-mccann",
+    "alex-soojung-kim-pang",
+    "alkjash",
+    "allen-zhang",
+    "andrew-abbott",
+    "andrew-huberman",
+    "andrew-mcluhan",
+    "andy-masley",
+    "autotranslucence",
+    "ben-lesswrong-ben-lang",
+    "benjamin-hardy",
+    "bertrand-russell",
+    "brian-armstrong",
+    "c-s-lewis",
+    "cate-hall",
+    "cedric-chin",
+    "charlie-munger",
+    "conor-barnes",
+    "dan-shipper",
+    "daniel-jeffries",
+    "david-perell",
+    "duan-yongping",
+    "duncan-sabien",
+    "dylan-field",
+    "eliezer-yudkowsky",
+    "elon-musk",
+    "erich-fromm",
+    "ethan-morse",
+    "ev-williams",
+    "george-kedenburg",
+    "georges-perec",
+    "helen-pluckrose",
+    "henrik-karlsson",
+    "henrik-werdelin",
+    "herbert-simon",
+    "j-b-s-haldane",
+    "james-clear",
+    "james-fallows",
+    "jeff-bezos",
+    "jeremy-bernstein",
+    "jerry-neumann",
+    "joan-didion",
+    "joel-mokyr",
+    "jordan-hall",
+    "jovana",
+    "kaj-sotala",
+    "kevin-kelly",
+    "kevin-simler",
+    "lawrence-yeo",
+    "lee-bressler",
+    "li-xiang",
+    "luis-von-ahn",
+    "marc-andreessen",
+    "mario-gabriele",
+    "mark-marchenko",
+    "michael-nielsen",
+    "michael-simmons",
+    "michele-gelfand",
+    "morgan-housel",
+    "mrcbarbier",
+    "n-gregory-mankiw",
+    "nabeel-qureshi",
+    "naval-ravikant",
+    "ozy-brennan",
+    "packy-mccormick",
+    "patrick-collison",
+    "paul-buchheit",
+    "paul-graham",
+    "peter-drucker",
+    "ray-dalio",
+    "richard-dawkins",
+    "richard-feynman",
+    "richard-hamming",
+    "richard-lewis",
+    "robert-breedlove",
+    "rosie-spinks",
+    "sarah-cooper",
+    "sarah-perry",
+    "scott-alexander",
+    "seth-godin",
+    "stanley-kubrick",
+    "steve-jobs",
+    "steven-pinker",
+    "stewart-butterfield",
+    "suzi-travis",
+    "taylor-pearson",
+    "ted-chiang",
+    "tiago-forte",
+    "tim-urban",
+    "unreal",
+    "utsav-mamoria",
+    "venkatesh-rao",
+    "visakan-veerasamy",
+    "xiang-biao",
+    "yanik",
+    "zhang-yiming"
+  ]
+}

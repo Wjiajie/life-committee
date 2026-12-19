@@ -1,0 +1,3287 @@
+{
+  "version": 4,
+  "note": "synced from ink files after killing zombie rebuilds",
+  "updated": "2026-11-28T02:38:49.239918+00:00",
+  "avatars": {
+    "venkatesh-rao": {
+      "status": "ok",
+      "name": "Venkatesh Rao",
+      "name_en": "Venkatesh Rao",
+      "path": "/avatars/venkatesh-rao-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "paul-graham": {
+      "status": "ok",
+      "name": "保罗·格雷厄姆",
+      "name_en": "Paul Graham",
+      "path": "/avatars/paul-graham-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "kevin-simler": {
+      "status": "not_found",
+      "name": "Kevin Simler",
+      "name_en": "Kevin Simler",
+      "path": null,
+      "source": null
+    },
+    "scott-alexander": {
+      "status": "not_found",
+      "name": "Scott Alexander",
+      "name_en": "Scott Alexander",
+      "path": null,
+      "source": null
+    },
+    "naval-ravikant": {
+      "status": "ok",
+      "name": "纳瓦尔",
+      "name_en": "Naval Ravikant",
+      "path": "/avatars/naval-ravikant-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "packy-mccormick": {
+      "status": "not_found",
+      "name": "Packy McCormick",
+      "name_en": "Packy McCormick",
+      "path": null,
+      "source": null
+    },
+    "david-perell": {
+      "status": "not_found",
+      "name": "David Perell",
+      "name_en": "David Perell",
+      "path": null,
+      "source": null
+    },
+    "lawrence-yeo": {
+      "status": "not_found",
+      "name": "Lawrence Yeo",
+      "name_en": "Lawrence Yeo",
+      "path": null,
+      "source": null
+    },
+    "tim-urban": {
+      "status": "ok",
+      "name": "Tim Urban",
+      "name_en": "Tim Urban",
+      "path": "/avatars/tim-urban-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "charlie-munger": {
+      "status": "ok",
+      "name": "查理·芒格",
+      "name_en": "Charlie Munger",
+      "path": "/avatars/charlie-munger-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "henrik-karlsson": {
+      "status": "not_found",
+      "name": "Henrik Karlsson",
+      "name_en": "Henrik Karlsson",
+      "path": null,
+      "source": null
+    },
+    "james-clear": {
+      "status": "ok",
+      "name": "James Clear",
+      "name_en": "James Clear",
+      "path": "/avatars/james-clear-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "sarah-perry": {
+      "status": "not_found",
+      "name": "Sarah Perry",
+      "name_en": "Sarah Perry",
+      "path": null,
+      "source": null
+    },
+    "tiago-forte": {
+      "status": "not_found",
+      "name": "Tiago Forte",
+      "name_en": "Tiago Forte",
+      "path": null,
+      "source": null
+    },
+    "alan-watts": {
+      "status": "ok",
+      "name": "Alan Watts",
+      "name_en": "Alan Watts",
+      "path": "/avatars/alan-watts-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "bertrand-russell": {
+      "status": "ok",
+      "name": "伯特兰·罗素",
+      "name_en": "Bertrand Russell",
+      "path": "/avatars/bertrand-russell-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "jeff-bezos": {
+      "status": "ok",
+      "name": "杰夫·贝索斯",
+      "name_en": "Jeff Bezos",
+      "path": "/avatars/jeff-bezos-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "kevin-kelly": {
+      "status": "ok",
+      "name": "凯文·凯利",
+      "name_en": "Kevin Kelly",
+      "path": "/avatars/kevin-kelly-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "adam-mastroianni": {
+      "status": "not_found",
+      "name": "Adam Mastroianni",
+      "name_en": "Adam Mastroianni",
+      "path": null,
+      "source": null
+    },
+    "alan-kay": {
+      "status": "not_found",
+      "name": "艾伦·凯",
+      "name_en": "Alan Kay",
+      "path": null,
+      "source": null
+    },
+    "andrew-huberman": {
+      "status": "ok",
+      "name": "Andrew Huberman",
+      "name_en": "Andrew Huberman",
+      "path": "/avatars/andrew-huberman-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "cedric-chin": {
+      "status": "not_found",
+      "name": "Cedric Chin",
+      "name_en": "Cedric Chin",
+      "path": null,
+      "source": null
+    },
+    "eliezer-yudkowsky": {
+      "status": "not_found",
+      "name": "Eliezer Yudkowsky",
+      "name_en": "Eliezer Yudkowsky",
+      "path": null,
+      "source": null
+    },
+    "herbert-simon": {
+      "status": "ok",
+      "name": "赫伯特·西蒙",
+      "name_en": "Herbert A. Simon",
+      "path": "/avatars/herbert-simon-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "jerry-neumann": {
+      "status": "not_found",
+      "name": "Jerry Neumann",
+      "name_en": "Jerry Neumann",
+      "path": null,
+      "source": null
+    },
+    "morgan-housel": {
+      "status": "not_found",
+      "name": "Morgan Housel",
+      "name_en": "Morgan Housel",
+      "path": null,
+      "source": null
+    },
+    "patrick-collison": {
+      "status": "ok",
+      "name": "Patrick Collison",
+      "name_en": "Patrick Collison",
+      "path": "/avatars/patrick-collison-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "richard-dawkins": {
+      "status": "ok",
+      "name": "理查德·道金斯",
+      "name_en": "Richard Dawkins",
+      "path": "/avatars/richard-dawkins-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "taylor-pearson": {
+      "status": "ok",
+      "name": "Taylor Pearson",
+      "name_en": "Taylor Pearson",
+      "path": "/avatars/taylor-pearson-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "ted-chiang": {
+      "status": "not_found",
+      "name": "Ted Chiang",
+      "name_en": "Ted Chiang",
+      "path": null,
+      "source": null
+    },
+    "xiang-biao": {
+      "status": "not_found",
+      "name": "项飙",
+      "name_en": "Xiang Biao",
+      "path": null,
+      "source": null
+    },
+    "zhang-yiming": {
+      "status": "not_found",
+      "name": "张一鸣",
+      "name_en": "Zhang Yiming",
+      "path": null,
+      "source": null
+    },
+    "agnes-callard": {
+      "status": "not_found",
+      "name": "Agnes Callard",
+      "name_en": "Agnes Callard",
+      "path": null,
+      "source": null
+    },
+    "alex-danco": {
+      "status": "ok",
+      "name": "Alex Danco",
+      "name_en": "Alex Danco",
+      "path": "/avatars/alex-danco-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "alex-soojung-kim-pang": {
+      "status": "not_found",
+      "name": "Alex Soojung-Kim Pang",
+      "name_en": "Alex Soojung-Kim Pang",
+      "path": null,
+      "source": null
+    },
+    "allen-zhang": {
+      "status": "not_found",
+      "name": "张小龙",
+      "name_en": "Allen Zhang",
+      "path": null,
+      "source": null
+    },
+    "andrew-abbott": {
+      "status": "not_found",
+      "name": "安德鲁·阿伯特",
+      "name_en": "Andrew Abbott",
+      "path": null,
+      "source": null
+    },
+    "atul-gawande": {
+      "status": "not_found",
+      "name": "Atul Gawande",
+      "name_en": "Atul Gawande",
+      "path": null,
+      "source": null
+    },
+    "ben-thompson": {
+      "status": "ok",
+      "name": "Ben Thompson",
+      "name_en": "Ben Thompson",
+      "path": "/avatars/ben-thompson-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "brandon-chu": {
+      "status": "not_found",
+      "name": "Brandon Chu",
+      "name_en": "Brandon Chu",
+      "path": null,
+      "source": null
+    },
+    "brene-brown": {
+      "status": "ok",
+      "name": "布琳·布朗",
+      "name_en": "Brené Brown",
+      "path": "/avatars/brene-brown-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "brian-eno": {
+      "status": "not_found",
+      "name": "Brian Eno",
+      "name_en": "Brian Eno",
+      "path": null,
+      "source": null
+    },
+    "c-s-lewis": {
+      "status": "not_found",
+      "name": "C. S. Lewis",
+      "name_en": "C. S. Lewis",
+      "path": null,
+      "source": null
+    },
+    "christopher-alexander": {
+      "status": "not_found",
+      "name": "克里斯托弗·亚历山大",
+      "name_en": "Christopher Alexander",
+      "path": null,
+      "source": null
+    },
+    "clay-shirky": {
+      "status": "not_found",
+      "name": "Clay Shirky",
+      "name_en": "Clay Shirky",
+      "path": null,
+      "source": null
+    },
+    "dan-silvestre": {
+      "status": "ok",
+      "name": "Dan Silvestre",
+      "name_en": "Dan Silvestre",
+      "path": "/avatars/dan-silvestre-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "dan-wang": {
+      "status": "not_found",
+      "name": "Dan Wang",
+      "name_en": "Dan Wang",
+      "path": null,
+      "source": null
+    },
+    "daniel-jeffries": {
+      "status": "ok",
+      "name": "Daniel Jeffries",
+      "name_en": "Daniel Jeffries",
+      "path": "/avatars/daniel-jeffries-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "david-brooks": {
+      "status": "not_found",
+      "name": "David Brooks",
+      "name_en": "David Brooks",
+      "path": null,
+      "source": null
+    },
+    "david-graeber": {
+      "status": "not_found",
+      "name": "大卫·格雷伯",
+      "name_en": "David Graeber",
+      "path": null,
+      "source": null
+    },
+    "donella-meadows": {
+      "status": "not_found",
+      "name": "多内拉·梅多斯",
+      "name_en": "Donella Meadows",
+      "path": null,
+      "source": null
+    },
+    "dylan-field": {
+      "status": "not_found",
+      "name": "Dylan Field",
+      "name_en": "Dylan Field",
+      "path": null,
+      "source": null
+    },
+    "elon-musk": {
+      "status": "ok",
+      "name": "埃隆·马斯克",
+      "name_en": "Elon Musk",
+      "path": "/avatars/elon-musk-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "eugene-wei": {
+      "status": "ok",
+      "name": "Eugene Wei",
+      "name_en": "Eugene Wei",
+      "path": "/avatars/eugene-wei-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "georges-perec": {
+      "status": "not_found",
+      "name": "Georges Perec",
+      "name_en": "Georges Perec",
+      "path": null,
+      "source": null
+    },
+    "graham-duncan": {
+      "status": "ok",
+      "name": "Graham Duncan",
+      "name_en": "Graham Duncan",
+      "path": "/avatars/graham-duncan-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "gurwinder-bhogal": {
+      "status": "not_found",
+      "name": "Gurwinder Bhogal",
+      "name_en": "Gurwinder Bhogal",
+      "path": null,
+      "source": null
+    },
+    "isaac-asimov": {
+      "status": "ok",
+      "name": "Isaac Asimov",
+      "name_en": "Isaac Asimov",
+      "path": "/avatars/isaac-asimov-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "jason-pargin": {
+      "status": "ok",
+      "name": "Jason Pargin",
+      "name_en": "Jason Pargin",
+      "path": "/avatars/jason-pargin-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "joan-didion": {
+      "status": "ok",
+      "name": "Joan Didion",
+      "name_en": "Joan Didion",
+      "path": "/avatars/joan-didion-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "joel-mokyr": {
+      "status": "not_found",
+      "name": "Joel Mokyr",
+      "name_en": "Joel Mokyr",
+      "path": null,
+      "source": null
+    },
+    "jordan-hall": {
+      "status": "not_found",
+      "name": "Jordan Hall",
+      "name_en": "Jordan Hall",
+      "path": null,
+      "source": null
+    },
+    "julian-shapiro": {
+      "status": "not_found",
+      "name": "Julian Shapiro",
+      "name_en": "Julian Shapiro",
+      "path": null,
+      "source": null
+    },
+    "li-xiang": {
+      "status": "not_found",
+      "name": "李想",
+      "name_en": "Li Xiang",
+      "path": null,
+      "source": null
+    },
+    "luis-von-ahn": {
+      "status": "not_found",
+      "name": "Luis von Ahn",
+      "name_en": "Luis von Ahn",
+      "path": null,
+      "source": null
+    },
+    "marc-andreessen": {
+      "status": "ok",
+      "name": "马克·安德森",
+      "name_en": "Marc Andreessen",
+      "path": "/avatars/marc-andreessen-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "melanie-perkins": {
+      "status": "ok",
+      "name": "Melanie Perkins",
+      "name_en": "Melanie Perkins",
+      "path": "/avatars/melanie-perkins-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "michael-nielsen": {
+      "status": "not_found",
+      "name": "Michael Nielsen",
+      "name_en": "Michael Nielsen",
+      "path": null,
+      "source": null
+    },
+    "nicholas-carr": {
+      "status": "ok",
+      "name": "Nicholas Carr",
+      "name_en": "Nicholas Carr",
+      "path": "/avatars/nicholas-carr-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "peter-drucker": {
+      "status": "ok",
+      "name": "彼得·德鲁克",
+      "name_en": "Peter Drucker",
+      "path": "/avatars/peter-drucker-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "randy-pausch": {
+      "status": "not_found",
+      "name": "兰迪·波许",
+      "name_en": "Randy Pausch",
+      "path": null,
+      "source": null
+    },
+    "ray-dalio": {
+      "status": "not_found",
+      "name": "瑞·达利欧",
+      "name_en": "Ray Dalio",
+      "path": null,
+      "source": null
+    },
+    "richard-feynman": {
+      "status": "not_found",
+      "name": "理查德·费曼",
+      "name_en": "Richard Feynman",
+      "path": null,
+      "source": null
+    },
+    "richard-hamming": {
+      "status": "not_found",
+      "name": "理查德·汉明",
+      "name_en": "Richard Hamming",
+      "path": null,
+      "source": null
+    },
+    "sam-altman": {
+      "status": "not_found",
+      "name": "Sam Altman",
+      "name_en": "Sam Altman",
+      "path": null,
+      "source": null
+    },
+    "scott-young": {
+      "status": "not_found",
+      "name": "Scott H. Young",
+      "name_en": "Scott H. Young",
+      "path": null,
+      "source": null
+    },
+    "seth-godin": {
+      "status": "not_found",
+      "name": "Seth Godin",
+      "name_en": "Seth Godin",
+      "path": null,
+      "source": null
+    },
+    "simon-sarris": {
+      "status": "not_found",
+      "name": "Simon Sarris",
+      "name_en": "Simon Sarris",
+      "path": null,
+      "source": null
+    },
+    "stephen-wolfram": {
+      "status": "not_found",
+      "name": "Stephen Wolfram",
+      "name_en": "Stephen Wolfram",
+      "path": null,
+      "source": null
+    },
+    "steve-jobs": {
+      "status": "ok",
+      "name": "史蒂夫·乔布斯",
+      "name_en": "Steve Jobs",
+      "path": "/avatars/steve-jobs-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "steven-pinker": {
+      "status": "not_found",
+      "name": "史蒂芬·平克",
+      "name_en": "Steven Pinker",
+      "path": null,
+      "source": null
+    },
+    "stewart-butterfield": {
+      "status": "not_found",
+      "name": "Stewart Butterfield",
+      "name_en": "Stewart Butterfield",
+      "path": null,
+      "source": null
+    },
+    "william-deresiewicz": {
+      "status": "not_found",
+      "name": "William Deresiewicz",
+      "name_en": "William Deresiewicz",
+      "path": null,
+      "source": null
+    },
+    "aaron-swartz": {
+      "status": "not_found",
+      "name": "Aaron Swartz",
+      "name_en": "Aaron Swartz",
+      "path": null,
+      "source": null
+    },
+    "aatish-bhatia": {
+      "status": "not_found",
+      "name": "Aatish Bhatia",
+      "name_en": "Aatish Bhatia",
+      "path": null,
+      "source": null
+    },
+    "abram-demski": {
+      "status": "not_found",
+      "name": "Abram Demski",
+      "name_en": "Abram Demski",
+      "path": null,
+      "source": null
+    },
+    "ada-palmer": {
+      "status": "ok",
+      "name": "Ada Palmer",
+      "name_en": "Ada Palmer",
+      "path": "/avatars/ada-palmer-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "adam-elkus": {
+      "status": "not_found",
+      "name": "Adam Elkus",
+      "name_en": "Adam Elkus",
+      "path": null,
+      "source": null
+    },
+    "adam-garfinkle": {
+      "status": "not_found",
+      "name": "Adam Garfinkle",
+      "name_en": "Adam Garfinkle",
+      "path": null,
+      "source": null
+    },
+    "adam-grant": {
+      "status": "not_found",
+      "name": "Adam Grant",
+      "name_en": "Adam Grant",
+      "path": null,
+      "source": null
+    },
+    "adam-thirlwell": {
+      "status": "ok",
+      "name": "Adam Thirlwell",
+      "name_en": "Adam Thirlwell",
+      "path": "/avatars/adam-thirlwell-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "agnes-varda": {
+      "status": "ok",
+      "name": "Agnès Varda",
+      "name_en": "Agnès Varda",
+      "path": "/avatars/agnes-varda-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "alan-jacobs": {
+      "status": "not_found",
+      "name": "Alan Jacobs",
+      "name_en": "Alan Jacobs",
+      "path": null,
+      "source": null
+    },
+    "alex-mccann": {
+      "status": "not_found",
+      "name": "Alex McCann",
+      "name_en": "Alex McCann",
+      "path": null,
+      "source": null
+    },
+    "alex-murrell": {
+      "status": "not_found",
+      "name": "Alex Murrell",
+      "name_en": "Alex Murrell",
+      "path": null,
+      "source": null
+    },
+    "alex-ross": {
+      "status": "ok",
+      "name": "Alex Ross",
+      "name_en": "Alex Ross",
+      "path": "/avatars/alex-ross-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "alexander-rose": {
+      "status": "ok",
+      "name": "Alexander Rose",
+      "name_en": "Alexander Rose",
+      "path": "/avatars/alexander-rose-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "alexandra-schwartz": {
+      "status": "not_found",
+      "name": "Alexandra Schwartz",
+      "name_en": "Alexandra Schwartz",
+      "path": null,
+      "source": null
+    },
+    "alexey-guzey": {
+      "status": "not_found",
+      "name": "Alexey Guzey",
+      "name_en": "Alexey Guzey",
+      "path": null,
+      "source": null
+    },
+    "alisa-cohn": {
+      "status": "not_found",
+      "name": "Alisa Cohn",
+      "name_en": "Alisa Cohn",
+      "path": null,
+      "source": null
+    },
+    "alison-gopnik": {
+      "status": "ok",
+      "name": "Alison Gopnik",
+      "name_en": "Alison Gopnik",
+      "path": "/avatars/alison-gopnik-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "alkjash": {
+      "status": "not_found",
+      "name": "alkjash",
+      "name_en": "alkjash",
+      "path": null,
+      "source": null
+    },
+    "amy-hoy": {
+      "status": "not_found",
+      "name": "Amy Hoy",
+      "name_en": "Amy Hoy",
+      "path": null,
+      "source": null
+    },
+    "andrew-mcluhan": {
+      "status": "not_found",
+      "name": "Andrew McLuhan",
+      "name_en": "Andrew McLuhan",
+      "path": null,
+      "source": null
+    },
+    "andrew-solomon": {
+      "status": "not_found",
+      "name": "安德鲁·所罗门",
+      "name_en": "Andrew Solomon",
+      "path": null,
+      "source": null
+    },
+    "andy-masley": {
+      "status": "not_found",
+      "name": "Andy Masley",
+      "name_en": "Andy Masley",
+      "path": null,
+      "source": null
+    },
+    "andy-matuschak": {
+      "status": "not_found",
+      "name": "Andy Matuschak",
+      "name_en": "Andy Matuschak",
+      "path": null,
+      "source": null
+    },
+    "andy-weir": {
+      "status": "not_found",
+      "name": "Andy Weir",
+      "name_en": "Andy Weir",
+      "path": null,
+      "source": null
+    },
+    "anne-raimondi": {
+      "status": "not_found",
+      "name": "Anne Raimondi",
+      "name_en": "Anne Raimondi",
+      "path": null,
+      "source": null
+    },
+    "anne-laure-le-cunff": {
+      "status": "not_found",
+      "name": "Anne-Laure Le Cunff",
+      "name_en": "Anne-Laure Le Cunff",
+      "path": null,
+      "source": null
+    },
+    "anne-marie-slaughter": {
+      "status": "not_found",
+      "name": "Anne-Marie Slaughter",
+      "name_en": "Anne-Marie Slaughter",
+      "path": null,
+      "source": null
+    },
+    "arnold-bennett": {
+      "status": "not_found",
+      "name": "Arnold Bennett",
+      "name_en": "Arnold Bennett",
+      "path": null,
+      "source": null
+    },
+    "arthur-schopenhauer": {
+      "status": "not_found",
+      "name": "亚瑟·叔本华",
+      "name_en": "Arthur Schopenhauer",
+      "path": null,
+      "source": null
+    },
+    "autotranslucence": {
+      "status": "not_found",
+      "name": "Autotranslucence",
+      "name_en": "Autotranslucence",
+      "path": null,
+      "source": null
+    },
+    "barry-schwartz": {
+      "status": "not_found",
+      "name": "Barry Schwartz",
+      "name_en": "Barry Schwartz",
+      "path": null,
+      "source": null
+    },
+    "ben-lesswrong-ben-lang": {
+      "status": "not_found",
+      "name": "Ben (LessWrong ben-lang)",
+      "name_en": "Ben (LessWrong ben-lang)",
+      "path": null,
+      "source": null
+    },
+    "ben-horowitz": {
+      "status": "not_found",
+      "name": "Ben Horowitz",
+      "name_en": "Ben Horowitz",
+      "path": null,
+      "source": null
+    },
+    "ben-kuhn": {
+      "status": "not_found",
+      "name": "Ben Kuhn",
+      "name_en": "Ben Kuhn",
+      "path": null,
+      "source": null
+    },
+    "ben-southwood": {
+      "status": "ok",
+      "name": "Ben Southwood",
+      "name_en": "Ben Southwood",
+      "path": "/avatars/ben-southwood-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "benjamin-hardy": {
+      "status": "not_found",
+      "name": "Benjamin Hardy",
+      "name_en": "Benjamin Hardy",
+      "path": null,
+      "source": null
+    },
+    "benn-steil": {
+      "status": "not_found",
+      "name": "Benn Steil",
+      "name_en": "Benn Steil",
+      "path": null,
+      "source": null
+    },
+    "bill-gates": {
+      "status": "ok",
+      "name": "比尔·盖茨",
+      "name_en": "Bill Gates",
+      "path": "/avatars/bill-gates-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "bill-george": {
+      "status": "ok",
+      "name": "Bill George",
+      "name_en": "Bill George",
+      "path": "/avatars/bill-george-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "blaise-pascal": {
+      "status": "not_found",
+      "name": "布莱兹·帕斯卡尔",
+      "name_en": "Blaise Pascal",
+      "path": null,
+      "source": null
+    },
+    "bowen-h-mccoy": {
+      "status": "not_found",
+      "name": "Bowen H. McCoy",
+      "name_en": "Bowen H. McCoy",
+      "path": null,
+      "source": null
+    },
+    "bret-victor": {
+      "status": "not_found",
+      "name": "Bret Victor",
+      "name_en": "Bret Victor",
+      "path": null,
+      "source": null
+    },
+    "brian-armstrong": {
+      "status": "ok",
+      "name": "Brian Armstrong",
+      "name_en": "Brian Armstrong",
+      "path": "/avatars/brian-armstrong-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "brian-chesky": {
+      "status": "ok",
+      "name": "Brian Chesky",
+      "name_en": "Brian Chesky",
+      "path": "/avatars/brian-chesky-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "brie-wolfson": {
+      "status": "not_found",
+      "name": "Brie Wolfson",
+      "name_en": "Brie Wolfson",
+      "path": null,
+      "source": null
+    },
+    "bronwyn-fryer": {
+      "status": "not_found",
+      "name": "Bronwyn Fryer",
+      "name_en": "Bronwyn Fryer",
+      "path": null,
+      "source": null
+    },
+    "c-thi-nguyen": {
+      "status": "ok",
+      "name": "C. Thi Nguyen",
+      "name_en": "C. Thi Nguyen",
+      "path": "/avatars/c-thi-nguyen-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "camille-ricketts": {
+      "status": "not_found",
+      "name": "Camille Ricketts",
+      "name_en": "Camille Ricketts",
+      "path": null,
+      "source": null
+    },
+    "carl-rogers": {
+      "status": "not_found",
+      "name": "卡尔·罗杰斯",
+      "name_en": "Carl Rogers",
+      "path": null,
+      "source": null
+    },
+    "cate-hall": {
+      "status": "not_found",
+      "name": "Cate Hall",
+      "name_en": "Cate Hall",
+      "path": null,
+      "source": null
+    },
+    "catherine-mccarthy": {
+      "status": "ok",
+      "name": "Catherine McCarthy",
+      "name_en": "Catherine McCarthy",
+      "path": "/avatars/catherine-mccarthy-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "celine-nguyen": {
+      "status": "not_found",
+      "name": "Celine Nguyen",
+      "name_en": "Celine Nguyen",
+      "path": null,
+      "source": null
+    },
+    "chen-jiaying": {
+      "status": "not_found",
+      "name": "陈嘉映",
+      "name_en": "Chen Jiaying",
+      "path": null,
+      "source": null
+    },
+    "chip-huyen": {
+      "status": "not_found",
+      "name": "Chip Huyen",
+      "name_en": "Chip Huyen",
+      "path": null,
+      "source": null
+    },
+    "chip-wilson": {
+      "status": "not_found",
+      "name": "Chip Wilson",
+      "name_en": "Chip Wilson",
+      "path": null,
+      "source": null
+    },
+    "chris-anderson": {
+      "status": "ok",
+      "name": "Chris Anderson",
+      "name_en": "Chris Anderson",
+      "path": "/avatars/chris-anderson-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "chris-kempes": {
+      "status": "ok",
+      "name": "Chris Kempes",
+      "name_en": "Chris Kempes",
+      "path": "/avatars/chris-kempes-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "claude-shannon": {
+      "status": "ok",
+      "name": "克劳德·香农",
+      "name_en": "Claude Shannon",
+      "path": "/avatars/claude-shannon-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "clay-christensen": {
+      "status": "ok",
+      "name": "Clayton Christensen",
+      "name_en": "Clayton Christensen",
+      "path": "/avatars/clay-christensen-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "clifford-geertz": {
+      "status": "ok",
+      "name": "Clifford Geertz",
+      "name_en": "Clifford Geertz",
+      "path": "/avatars/clifford-geertz-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "conor-barnes": {
+      "status": "not_found",
+      "name": "Conor Barnes",
+      "name_en": "Conor Barnes",
+      "path": null,
+      "source": null
+    },
+    "craig-mod": {
+      "status": "not_found",
+      "name": "Craig Mod",
+      "name_en": "Craig Mod",
+      "path": null,
+      "source": null
+    },
+    "cyril-northcote-parkinson": {
+      "status": "ok",
+      "name": "Cyril Northcote Parkinson",
+      "name_en": "Cyril Northcote Parkinson",
+      "path": "/avatars/cyril-northcote-parkinson-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "dai-jinhua": {
+      "status": "ok",
+      "name": "戴锦华",
+      "name_en": "Dai Jinhua",
+      "path": "/avatars/dai-jinhua-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "dan-falk": {
+      "status": "not_found",
+      "name": "Dan Falk",
+      "name_en": "Dan Falk",
+      "path": null,
+      "source": null
+    },
+    "dan-luu": {
+      "status": "not_found",
+      "name": "Dan Luu",
+      "name_en": "Dan Luu",
+      "path": null,
+      "source": null
+    },
+    "dan-shipper": {
+      "status": "not_found",
+      "name": "Dan Shipper",
+      "name_en": "Dan Shipper",
+      "path": null,
+      "source": null
+    },
+    "daniel-duane": {
+      "status": "not_found",
+      "name": "Daniel Duane",
+      "name_en": "Daniel Duane",
+      "path": null,
+      "source": null
+    },
+    "daniel-ek": {
+      "status": "ok",
+      "name": "Daniel Ek",
+      "name_en": "Daniel Ek",
+      "path": "/avatars/daniel-ek-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "daniel-f-chambliss": {
+      "status": "not_found",
+      "name": "Daniel F. Chambliss",
+      "name_en": "Daniel F. Chambliss",
+      "path": null,
+      "source": null
+    },
+    "daniel-goleman": {
+      "status": "not_found",
+      "name": "Daniel Goleman",
+      "name_en": "Daniel Goleman",
+      "path": null,
+      "source": null
+    },
+    "daniel-kahneman": {
+      "status": "not_found",
+      "name": "丹尼尔·卡尼曼",
+      "name_en": "Daniel Kahneman",
+      "path": null,
+      "source": null
+    },
+    "david-c-krakauer": {
+      "status": "ok",
+      "name": "David C Krakauer",
+      "name_en": "David C Krakauer",
+      "path": "/avatars/david-c-krakauer-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "david-chapman": {
+      "status": "not_found",
+      "name": "David Chapman",
+      "name_en": "David Chapman",
+      "path": null,
+      "source": null
+    },
+    "david-dunning": {
+      "status": "not_found",
+      "name": "David Dunning",
+      "name_en": "David Dunning",
+      "path": null,
+      "source": null
+    },
+    "david-foster-wallace": {
+      "status": "ok",
+      "name": "大卫·福斯特·华莱士",
+      "name_en": "David Foster Wallace",
+      "path": "/avatars/david-foster-wallace-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "david-harvey": {
+      "status": "ok",
+      "name": "David Harvey",
+      "name_en": "David Harvey",
+      "path": "/avatars/david-harvey-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "david-manheim": {
+      "status": "not_found",
+      "name": "David Manheim",
+      "name_en": "David Manheim",
+      "path": null,
+      "source": null
+    },
+    "david-robson": {
+      "status": "not_found",
+      "name": "David Robson",
+      "name_en": "David Robson",
+      "path": null,
+      "source": null
+    },
+    "debbie-sorensen": {
+      "status": "not_found",
+      "name": "Debbie Sorensen",
+      "name_en": "Debbie Sorensen",
+      "path": null,
+      "source": null
+    },
+    "deborah-m-gordon": {
+      "status": "not_found",
+      "name": "Deborah M Gordon",
+      "name_en": "Deborah M Gordon",
+      "path": null,
+      "source": null
+    },
+    "delian-asparouhov": {
+      "status": "not_found",
+      "name": "Delian Asparouhov",
+      "name_en": "Delian Asparouhov",
+      "path": null,
+      "source": null
+    },
+    "devin-kelly": {
+      "status": "not_found",
+      "name": "Devin Kelly",
+      "name_en": "Devin Kelly",
+      "path": null,
+      "source": null
+    },
+    "donald-l-wass": {
+      "status": "not_found",
+      "name": "Donald L. Wass",
+      "name_en": "Donald L. Wass",
+      "path": null,
+      "source": null
+    },
+    "douglas-engelbart": {
+      "status": "ok",
+      "name": "Douglas Engelbart",
+      "name_en": "Douglas Engelbart",
+      "path": "/avatars/douglas-engelbart-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "douglas-r-hofstadter": {
+      "status": "not_found",
+      "name": "Douglas R. Hofstadter",
+      "name_en": "Douglas R. Hofstadter",
+      "path": null,
+      "source": null
+    },
+    "drew-austin": {
+      "status": "not_found",
+      "name": "Drew Austin",
+      "name_en": "Drew Austin",
+      "path": null,
+      "source": null
+    },
+    "drew-houston": {
+      "status": "not_found",
+      "name": "德鲁·休斯顿",
+      "name_en": "Drew Houston",
+      "path": null,
+      "source": null
+    },
+    "duan-yongping": {
+      "status": "not_found",
+      "name": "段永平",
+      "name_en": "Duan Yongping",
+      "path": null,
+      "source": null
+    },
+    "duncan-sabien": {
+      "status": "not_found",
+      "name": "Duncan Sabien",
+      "name_en": "Duncan Sabien",
+      "path": null,
+      "source": null
+    },
+    "dynomight": {
+      "status": "not_found",
+      "name": "dynomight",
+      "name_en": "dynomight",
+      "path": null,
+      "source": null
+    },
+    "e-m-forster": {
+      "status": "not_found",
+      "name": "E. M. 福斯特",
+      "name_en": "E. M. Forster",
+      "path": null,
+      "source": null
+    },
+    "edward-jay-epstein": {
+      "status": "not_found",
+      "name": "Edward Jay Epstein",
+      "name_en": "Edward Jay Epstein",
+      "path": null,
+      "source": null
+    },
+    "eli-dourado": {
+      "status": "ok",
+      "name": "Eli Dourado",
+      "name_en": "Eli Dourado",
+      "path": "/avatars/eli-dourado-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "elna-schutz": {
+      "status": "not_found",
+      "name": "Elna Schütz",
+      "name_en": "Elna Schütz",
+      "path": null,
+      "source": null
+    },
+    "ephrat-livni": {
+      "status": "not_found",
+      "name": "Ephrat Livni",
+      "name_en": "Ephrat Livni",
+      "path": null,
+      "source": null
+    },
+    "eric-norden": {
+      "status": "not_found",
+      "name": "Eric Norden",
+      "name_en": "Eric Norden",
+      "path": null,
+      "source": null
+    },
+    "erich-fromm": {
+      "status": "not_found",
+      "name": "埃里希·弗洛姆",
+      "name_en": "Erich Fromm",
+      "path": null,
+      "source": null
+    },
+    "ethan-evans": {
+      "status": "not_found",
+      "name": "Ethan Evans",
+      "name_en": "Ethan Evans",
+      "path": null,
+      "source": null
+    },
+    "ethan-morse": {
+      "status": "not_found",
+      "name": "Ethan Morse",
+      "name_en": "Ethan Morse",
+      "path": null,
+      "source": null
+    },
+    "ev-williams": {
+      "status": "ok",
+      "name": "Ev Williams",
+      "name_en": "Ev Williams",
+      "path": "/avatars/ev-williams-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "evan-thompson": {
+      "status": "ok",
+      "name": "Evan Thompson",
+      "name_en": "Evan Thompson",
+      "path": "/avatars/evan-thompson-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "ezra-klein": {
+      "status": "not_found",
+      "name": "Ezra Klein",
+      "name_en": "Ezra Klein",
+      "path": null,
+      "source": null
+    },
+    "frank-slootman": {
+      "status": "ok",
+      "name": "弗兰克·斯洛特曼",
+      "name_en": "Frank Slootman",
+      "path": "/avatars/frank-slootman-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "fred-kofman": {
+      "status": "not_found",
+      "name": "Fred Kofman",
+      "name_en": "Fred Kofman",
+      "path": null,
+      "source": null
+    },
+    "fred-ramsdell": {
+      "status": "ok",
+      "name": "Fred Ramsdell",
+      "name_en": "Fred Ramsdell",
+      "path": "/avatars/fred-ramsdell-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "frederic-laloux": {
+      "status": "not_found",
+      "name": "Frederic Laloux",
+      "name_en": "Frederic Laloux",
+      "path": null,
+      "source": null
+    },
+    "frederick-wiseman": {
+      "status": "not_found",
+      "name": "Frederick Wiseman",
+      "name_en": "Frederick Wiseman",
+      "path": null,
+      "source": null
+    },
+    "freeman-dyson": {
+      "status": "ok",
+      "name": "弗里曼·戴森",
+      "name_en": "Freeman Dyson",
+      "path": "/avatars/freeman-dyson-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "friedrich-hayek": {
+      "status": "not_found",
+      "name": "弗里德里希·哈耶克",
+      "name_en": "Friedrich Hayek",
+      "path": null,
+      "source": null
+    },
+    "friedrich-nietzsche": {
+      "status": "ok",
+      "name": "弗里德里希·尼采",
+      "name_en": "Friedrich Nietzsche",
+      "path": "/avatars/friedrich-nietzsche-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "fu-sheng": {
+      "status": "not_found",
+      "name": "傅盛",
+      "name_en": "Fu Sheng",
+      "path": null,
+      "source": null
+    },
+    "gabe-whaley": {
+      "status": "not_found",
+      "name": "Gabe Whaley",
+      "name_en": "Gabe Whaley",
+      "path": null,
+      "source": null
+    },
+    "gail-saltz": {
+      "status": "not_found",
+      "name": "Gail Saltz",
+      "name_en": "Gail Saltz",
+      "path": null,
+      "source": null
+    },
+    "gareth-jones": {
+      "status": "not_found",
+      "name": "Gareth Jones",
+      "name_en": "Gareth Jones",
+      "path": null,
+      "source": null
+    },
+    "george-kedenburg": {
+      "status": "not_found",
+      "name": "George Kedenburg III",
+      "name_en": "George Kedenburg III",
+      "path": null,
+      "source": null
+    },
+    "george-mack": {
+      "status": "not_found",
+      "name": "George Mack",
+      "name_en": "George Mack",
+      "path": null,
+      "source": null
+    },
+    "george-r-r-martin": {
+      "status": "not_found",
+      "name": "George R. R. Martin",
+      "name_en": "George R. R. Martin",
+      "path": null,
+      "source": null
+    },
+    "george-soros": {
+      "status": "not_found",
+      "name": "乔治·索罗斯",
+      "name_en": "George Soros",
+      "path": null,
+      "source": null
+    },
+    "glenna-gerard": {
+      "status": "ok",
+      "name": "Glenna Gerard",
+      "name_en": "Glenna Gerard",
+      "path": "/avatars/glenna-gerard-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "graydon-hoare": {
+      "status": "not_found",
+      "name": "Graydon Hoare",
+      "name_en": "Graydon Hoare",
+      "path": null,
+      "source": null
+    },
+    "guan-jie-fung": {
+      "status": "not_found",
+      "name": "Guan Jie Fung",
+      "name_en": "Guan Jie Fung",
+      "path": null,
+      "source": null
+    },
+    "guy-debord": {
+      "status": "not_found",
+      "name": "Guy Debord",
+      "name_en": "Guy Debord",
+      "path": null,
+      "source": null
+    },
+    "harry-f-harlow": {
+      "status": "ok",
+      "name": "Harry F. Harlow",
+      "name_en": "Harry F. Harlow",
+      "path": "/avatars/harry-f-harlow-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "harry-frankfurt": {
+      "status": "not_found",
+      "name": "Harry Frankfurt",
+      "name_en": "Harry Frankfurt",
+      "path": null,
+      "source": null
+    },
+    "harvey-whitehouse": {
+      "status": "ok",
+      "name": "Harvey Whitehouse",
+      "name_en": "Harvey Whitehouse",
+      "path": "/avatars/harvey-whitehouse-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "haseeb-qureshi": {
+      "status": "ok",
+      "name": "Haseeb Qureshi",
+      "name_en": "Haseeb Qureshi",
+      "path": "/avatars/haseeb-qureshi-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "helen-fisher": {
+      "status": "not_found",
+      "name": "Helen Fisher",
+      "name_en": "Helen Fisher",
+      "path": null,
+      "source": null
+    },
+    "helen-pluckrose": {
+      "status": "ok",
+      "name": "Helen Pluckrose",
+      "name_en": "Helen Pluckrose",
+      "path": "/avatars/helen-pluckrose-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "henrik-werdelin": {
+      "status": "ok",
+      "name": "Henrik Werdelin",
+      "name_en": "Henrik Werdelin",
+      "path": "/avatars/henrik-werdelin-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "howard-h-stevenson": {
+      "status": "not_found",
+      "name": "Howard H. Stevenson",
+      "name_en": "Howard H. Stevenson",
+      "path": null,
+      "source": null
+    },
+    "howard-marks": {
+      "status": "not_found",
+      "name": "Howard Marks",
+      "name_en": "Howard Marks",
+      "path": null,
+      "source": null
+    },
+    "howard-raiffa": {
+      "status": "not_found",
+      "name": "Howard Raiffa",
+      "name_en": "Howard Raiffa",
+      "path": null,
+      "source": null
+    },
+    "howard-schubiner": {
+      "status": "not_found",
+      "name": "Howard Schubiner",
+      "name_en": "Howard Schubiner",
+      "path": null,
+      "source": null
+    },
+    "isaiah-berlin": {
+      "status": "not_found",
+      "name": "以赛亚·伯林",
+      "name_en": "Isaiah Berlin",
+      "path": null,
+      "source": null
+    },
+    "italo-calvino": {
+      "status": "not_found",
+      "name": "伊塔洛·卡尔维诺",
+      "name_en": "Italo Calvino",
+      "path": null,
+      "source": null
+    },
+    "ivan-zhao": {
+      "status": "not_found",
+      "name": "Ivan Zhao",
+      "name_en": "Ivan Zhao",
+      "path": null,
+      "source": null
+    },
+    "ivaylo-durmonski": {
+      "status": "ok",
+      "name": "Ivaylo Durmonski",
+      "name_en": "Ivaylo Durmonski",
+      "path": "/avatars/ivaylo-durmonski-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "j-b-s-haldane": {
+      "status": "not_found",
+      "name": "J. B. S. Haldane",
+      "name_en": "J. B. S. Haldane",
+      "path": null,
+      "source": null
+    },
+    "j-robert-oppenheimer": {
+      "status": "ok",
+      "name": "罗伯特·奥本海默",
+      "name_en": "J. Robert Oppenheimer",
+      "path": "/avatars/j-robert-oppenheimer-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "j-p-koning": {
+      "status": "not_found",
+      "name": "J.P. Koning",
+      "name_en": "J.P. Koning",
+      "path": null,
+      "source": null
+    },
+    "jacob-falkovich": {
+      "status": "ok",
+      "name": "Jacob Falkovich",
+      "name_en": "Jacob Falkovich",
+      "path": "/avatars/jacob-falkovich-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "jakub-jilek": {
+      "status": "ok",
+      "name": "Jakub Jílek",
+      "name_en": "Jakub Jílek",
+      "path": "/avatars/jakub-jilek-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "james-a-lindsay": {
+      "status": "ok",
+      "name": "James A. Lindsay",
+      "name_en": "James A. Lindsay",
+      "path": "/avatars/james-a-lindsay-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "james-altucher": {
+      "status": "not_found",
+      "name": "James Altucher",
+      "name_en": "James Altucher",
+      "path": null,
+      "source": null
+    },
+    "james-carse": {
+      "status": "ok",
+      "name": "James Carse",
+      "name_en": "James Carse",
+      "path": "/avatars/james-carse-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "james-currier": {
+      "status": "not_found",
+      "name": "James Currier",
+      "name_en": "James Currier",
+      "path": null,
+      "source": null
+    },
+    "james-fallows": {
+      "status": "not_found",
+      "name": "James Fallows",
+      "name_en": "James Fallows",
+      "path": null,
+      "source": null
+    },
+    "james-somers": {
+      "status": "not_found",
+      "name": "James Somers",
+      "name_en": "James Somers",
+      "path": null,
+      "source": null
+    },
+    "janani-ramanathan": {
+      "status": "ok",
+      "name": "Janani Ramanathan",
+      "name_en": "Janani Ramanathan",
+      "path": "/avatars/janani-ramanathan-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "jason-crawford": {
+      "status": "not_found",
+      "name": "Jason Crawford",
+      "name_en": "Jason Crawford",
+      "path": null,
+      "source": null
+    },
+    "jason-del-rey": {
+      "status": "not_found",
+      "name": "Jason Del Rey",
+      "name_en": "Jason Del Rey",
+      "path": null,
+      "source": null
+    },
+    "jason-ho": {
+      "status": "not_found",
+      "name": "Jason Ho",
+      "name_en": "Jason Ho",
+      "path": null,
+      "source": null
+    },
+    "javier-grillo-marxuach": {
+      "status": "not_found",
+      "name": "Javier Grillo-Marxuach",
+      "name_en": "Javier Grillo-Marxuach",
+      "path": null,
+      "source": null
+    },
+    "jensen-huang": {
+      "status": "not_found",
+      "name": "黄仁勋",
+      "name_en": "Jensen Huang",
+      "path": null,
+      "source": null
+    },
+    "jeremy-bernstein": {
+      "status": "not_found",
+      "name": "Jeremy Bernstein",
+      "name_en": "Jeremy Bernstein",
+      "path": null,
+      "source": null
+    },
+    "jerry-chen": {
+      "status": "not_found",
+      "name": "Jerry Chen",
+      "name_en": "Jerry Chen",
+      "path": null,
+      "source": null
+    },
+    "jessica-livingston": {
+      "status": "not_found",
+      "name": "Jessica Livingston",
+      "name_en": "Jessica Livingston",
+      "path": null,
+      "source": null
+    },
+    "jim-dethmer": {
+      "status": "not_found",
+      "name": "Jim Dethmer",
+      "name_en": "Jim Dethmer",
+      "path": null,
+      "source": null
+    },
+    "jimmy-soni": {
+      "status": "not_found",
+      "name": "Jimmy Soni",
+      "name_en": "Jimmy Soni",
+      "path": null,
+      "source": null
+    },
+    "joanna-thompson": {
+      "status": "not_found",
+      "name": "Joanna Thompson",
+      "name_en": "Joanna Thompson",
+      "path": null,
+      "source": null
+    },
+    "joe-zadeh": {
+      "status": "not_found",
+      "name": "Joe Zadeh",
+      "name_en": "Joe Zadeh",
+      "path": null,
+      "source": null
+    },
+    "john-brockman": {
+      "status": "not_found",
+      "name": "John Brockman",
+      "name_en": "John Brockman",
+      "path": null,
+      "source": null
+    },
+    "john-clarke": {
+      "status": "ok",
+      "name": "John Clarke",
+      "name_en": "John Clarke",
+      "path": "/avatars/john-clarke-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "john-cleese": {
+      "status": "ok",
+      "name": "John Cleese",
+      "name_en": "John Cleese",
+      "path": "/avatars/john-cleese-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "john-j-gabarro": {
+      "status": "not_found",
+      "name": "John J. Gabarro",
+      "name_en": "John J. Gabarro",
+      "path": null,
+      "source": null
+    },
+    "john-m-martinis": {
+      "status": "not_found",
+      "name": "John M. Martinis",
+      "name_en": "John M. Martinis",
+      "path": null,
+      "source": null
+    },
+    "john-odonohue": {
+      "status": "not_found",
+      "name": "John O’Donohue",
+      "name_en": "John O’Donohue",
+      "path": null,
+      "source": null
+    },
+    "john-p-kotter": {
+      "status": "not_found",
+      "name": "John P. Kotter",
+      "name_en": "John P. Kotter",
+      "path": null,
+      "source": null
+    },
+    "john-r-boyd": {
+      "status": "not_found",
+      "name": "John R. Boyd",
+      "name_en": "John R. Boyd",
+      "path": null,
+      "source": null
+    },
+    "john-rosengren": {
+      "status": "not_found",
+      "name": "John Rosengren",
+      "name_en": "John Rosengren",
+      "path": null,
+      "source": null
+    },
+    "john-s-hammond": {
+      "status": "ok",
+      "name": "John S. Hammond",
+      "name_en": "John S. Hammond",
+      "path": "/avatars/john-s-hammond-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "john-salvatier": {
+      "status": "not_found",
+      "name": "John Salvatier",
+      "name_en": "John Salvatier",
+      "path": null,
+      "source": null
+    },
+    "john-tierney": {
+      "status": "not_found",
+      "name": "John Tierney",
+      "name_en": "John Tierney",
+      "path": null,
+      "source": null
+    },
+    "john-gardner": {
+      "status": "not_found",
+      "name": "John W. Gardner",
+      "name_en": "John W. Gardner",
+      "path": null,
+      "source": null
+    },
+    "johnny-uzan": {
+      "status": "not_found",
+      "name": "Johnny Uzan",
+      "name_en": "Johnny Uzan",
+      "path": null,
+      "source": null
+    },
+    "jon-ronson": {
+      "status": "not_found",
+      "name": "Jon Ronson",
+      "name_en": "Jon Ronson",
+      "path": null,
+      "source": null
+    },
+    "jonathan-rowson": {
+      "status": "not_found",
+      "name": "Jonathan Rowson",
+      "name_en": "Jonathan Rowson",
+      "path": null,
+      "source": null
+    },
+    "jonathan-simon": {
+      "status": "not_found",
+      "name": "Jonathan Simon",
+      "name_en": "Jonathan Simon",
+      "path": null,
+      "source": null
+    },
+    "jordan-fisher-smith": {
+      "status": "not_found",
+      "name": "Jordan Fisher Smith",
+      "name_en": "Jordan Fisher Smith",
+      "path": null,
+      "source": null
+    },
+    "joseph-brodsky": {
+      "status": "not_found",
+      "name": "Joseph Brodsky",
+      "name_en": "Joseph Brodsky",
+      "path": null,
+      "source": null
+    },
+    "joseph-henrich": {
+      "status": "not_found",
+      "name": "Joseph Henrich",
+      "name_en": "Joseph Henrich",
+      "path": null,
+      "source": null
+    },
+    "joshua-rothman": {
+      "status": "not_found",
+      "name": "Joshua Rothman",
+      "name_en": "Joshua Rothman",
+      "path": null,
+      "source": null
+    },
+    "joshua-wolf-shenk": {
+      "status": "not_found",
+      "name": "Joshua Wolf Shenk",
+      "name_en": "Joshua Wolf Shenk",
+      "path": null,
+      "source": null
+    },
+    "jovana": {
+      "status": "not_found",
+      "name": "Jovana",
+      "name_en": "Jovana",
+      "path": null,
+      "source": null
+    },
+    "julian-lehr": {
+      "status": "not_found",
+      "name": "Julian Lehr",
+      "name_en": "Julian Lehr",
+      "path": null,
+      "source": null
+    },
+    "julie-beck": {
+      "status": "not_found",
+      "name": "Julie Beck",
+      "name_en": "Julie Beck",
+      "path": null,
+      "source": null
+    },
+    "junichiro-tanizaki": {
+      "status": "not_found",
+      "name": "谷崎润一郎",
+      "name_en": "Jun'ichirō Tanizaki",
+      "path": null,
+      "source": null
+    },
+    "jurgen-schmidhuber": {
+      "status": "not_found",
+      "name": "Jürgen Schmidhuber",
+      "name_en": "Jürgen Schmidhuber",
+      "path": null,
+      "source": null
+    },
+    "kaj-sotala": {
+      "status": "ok",
+      "name": "Kaj Sotala",
+      "name_en": "Kaj Sotala",
+      "path": "/avatars/kaj-sotala-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "karri-saarinen": {
+      "status": "not_found",
+      "name": "Karri Saarinen",
+      "name_en": "Karri Saarinen",
+      "path": null,
+      "source": null
+    },
+    "kazuo-inamori": {
+      "status": "not_found",
+      "name": "稻盛和夫",
+      "name_en": "Kazuo Inamori",
+      "path": null,
+      "source": null
+    },
+    "kensy-cooperrider": {
+      "status": "not_found",
+      "name": "Kensy Cooperrider",
+      "name_en": "Kensy Cooperrider",
+      "path": null,
+      "source": null
+    },
+    "kevin-kwok": {
+      "status": "ok",
+      "name": "Kevin Kwok",
+      "name_en": "Kevin Kwok",
+      "path": "/avatars/kevin-kwok-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "kurt-armstrong": {
+      "status": "not_found",
+      "name": "Kurt Armstrong",
+      "name_en": "Kurt Armstrong",
+      "path": null,
+      "source": null
+    },
+    "lars-doucet": {
+      "status": "not_found",
+      "name": "Lars Doucet",
+      "name_en": "Lars Doucet",
+      "path": null,
+      "source": null
+    },
+    "laura-nash": {
+      "status": "not_found",
+      "name": "Laura Nash",
+      "name_en": "Laura Nash",
+      "path": null,
+      "source": null
+    },
+    "lee-bressler": {
+      "status": "ok",
+      "name": "Lee Bressler",
+      "name_en": "Lee Bressler",
+      "path": "/avatars/lee-bressler-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "lee-fischman": {
+      "status": "not_found",
+      "name": "Lee Fischman",
+      "name_en": "Lee Fischman",
+      "path": null,
+      "source": null
+    },
+    "lei-jun": {
+      "status": "not_found",
+      "name": "雷军",
+      "name_en": "Lei Jun",
+      "path": null,
+      "source": null
+    },
+    "lenny-rachitsky": {
+      "status": "not_found",
+      "name": "Lenny Rachitsky",
+      "name_en": "Lenny Rachitsky",
+      "path": null,
+      "source": null
+    },
+    "leonard-e-read": {
+      "status": "not_found",
+      "name": "Leonard E. Read",
+      "name_en": "Leonard E. Read",
+      "path": null,
+      "source": null
+    },
+    "lera-boroditsky": {
+      "status": "not_found",
+      "name": "Lera Boroditsky",
+      "name_en": "Lera Boroditsky",
+      "path": null,
+      "source": null
+    },
+    "lewis-waller": {
+      "status": "not_found",
+      "name": "Lewis Waller",
+      "name_en": "Lewis Waller",
+      "path": null,
+      "source": null
+    },
+    "lex-fridman": {
+      "status": "not_found",
+      "name": "Lex Fridman",
+      "name_en": "Lex Fridman",
+      "path": null,
+      "source": null
+    },
+    "li-jin": {
+      "status": "ok",
+      "name": "Li Jin",
+      "name_en": "Li Jin",
+      "path": "/avatars/li-jin-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "li-ka-shing": {
+      "status": "not_found",
+      "name": "李嘉诚",
+      "name_en": "Li Ka-shing",
+      "path": null,
+      "source": null
+    },
+    "linda-ellinor": {
+      "status": "not_found",
+      "name": "Linda Ellinor",
+      "name_en": "Linda Ellinor",
+      "path": null,
+      "source": null
+    },
+    "luke-burgis": {
+      "status": "ok",
+      "name": "Luke Burgis",
+      "name_en": "Luke Burgis",
+      "path": "/avatars/luke-burgis-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "malcolm-ocean": {
+      "status": "not_found",
+      "name": "Malcolm Ocean",
+      "name_en": "Malcolm Ocean",
+      "path": null,
+      "source": null
+    },
+    "marc-randolph": {
+      "status": "ok",
+      "name": "Marc Randolph",
+      "name_en": "Marc Randolph",
+      "path": "/avatars/marc-randolph-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "maria-konnikova": {
+      "status": "not_found",
+      "name": "Maria Konnikova",
+      "name_en": "Maria Konnikova",
+      "path": null,
+      "source": null
+    },
+    "mariam-mahmoud": {
+      "status": "not_found",
+      "name": "Mariam Mahmoud",
+      "name_en": "Mariam Mahmoud",
+      "path": null,
+      "source": null
+    },
+    "marilyn-paul": {
+      "status": "not_found",
+      "name": "Marilyn Paul",
+      "name_en": "Marilyn Paul",
+      "path": null,
+      "source": null
+    },
+    "mario-gabriele": {
+      "status": "not_found",
+      "name": "Mario Gabriele",
+      "name_en": "Mario Gabriele",
+      "path": null,
+      "source": null
+    },
+    "mark-leary": {
+      "status": "ok",
+      "name": "Mark Leary",
+      "name_en": "Mark Leary",
+      "path": "/avatars/mark-leary-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "mark-manson": {
+      "status": "ok",
+      "name": "Mark Manson",
+      "name_en": "Mark Manson",
+      "path": "/avatars/mark-manson-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "mark-marchenko": {
+      "status": "not_found",
+      "name": "Mark Marchenko",
+      "name_en": "Mark Marchenko",
+      "path": null,
+      "source": null
+    },
+    "mark-monmonier": {
+      "status": "not_found",
+      "name": "Mark Monmonier",
+      "name_en": "Mark Monmonier",
+      "path": null,
+      "source": null
+    },
+    "mark-zuckerberg": {
+      "status": "ok",
+      "name": "马克·扎克伯格",
+      "name_en": "Mark Zuckerberg",
+      "path": "/avatars/mark-zuckerberg-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "marshall-mcluhan": {
+      "status": "ok",
+      "name": "马歇尔·麦克卢汉",
+      "name_en": "Marshall McLuhan",
+      "path": "/avatars/marshall-mcluhan-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "mary-e-brunkow": {
+      "status": "ok",
+      "name": "Mary E. Brunkow",
+      "name_en": "Mary E. Brunkow",
+      "path": "/avatars/mary-e-brunkow-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "matt-mochary": {
+      "status": "not_found",
+      "name": "Matt Mochary",
+      "name_en": "Matt Mochary",
+      "path": null,
+      "source": null
+    },
+    "matthew-b-crawford": {
+      "status": "not_found",
+      "name": "Matthew B. Crawford",
+      "name_en": "Matthew B. Crawford",
+      "path": null,
+      "source": null
+    },
+    "maxwell-neely-cohen": {
+      "status": "not_found",
+      "name": "Maxwell Neely-Cohen",
+      "name_en": "Maxwell Neely-Cohen",
+      "path": null,
+      "source": null
+    },
+    "mencius": {
+      "status": "not_found",
+      "name": "孟子",
+      "name_en": "Mencius",
+      "path": null,
+      "source": null
+    },
+    "michael-grothaus": {
+      "status": "not_found",
+      "name": "Michael Grothaus",
+      "name_en": "Michael Grothaus",
+      "path": null,
+      "source": null
+    },
+    "michael-hudson": {
+      "status": "ok",
+      "name": "Michael Hudson",
+      "name_en": "Michael Hudson",
+      "path": "/avatars/michael-hudson-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "michael-j-prietula": {
+      "status": "not_found",
+      "name": "Michael J. Prietula",
+      "name_en": "Michael J. Prietula",
+      "path": null,
+      "source": null
+    },
+    "michael-manapat": {
+      "status": "not_found",
+      "name": "Michael Manapat",
+      "name_en": "Michael Manapat",
+      "path": null,
+      "source": null
+    },
+    "michael-mauboussin": {
+      "status": "not_found",
+      "name": "Michael Mauboussin",
+      "name_en": "Michael Mauboussin",
+      "path": null,
+      "source": null
+    },
+    "michael-porter": {
+      "status": "not_found",
+      "name": "迈克尔·波特",
+      "name_en": "Michael Porter",
+      "path": null,
+      "source": null
+    },
+    "michael-simmons": {
+      "status": "ok",
+      "name": "Michael Simmons",
+      "name_en": "Michael Simmons",
+      "path": "/avatars/michael-simmons-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "michel-h-devoret": {
+      "status": "ok",
+      "name": "Michel H. Devoret",
+      "name_en": "Michel H. Devoret",
+      "path": "/avatars/michel-h-devoret-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "michele-gelfand": {
+      "status": "not_found",
+      "name": "Michele Gelfand",
+      "name_en": "Michele Gelfand",
+      "path": null,
+      "source": null
+    },
+    "mihir-a-desai": {
+      "status": "not_found",
+      "name": "Mihir A. Desai",
+      "name_en": "Mihir A. Desai",
+      "path": null,
+      "source": null
+    },
+    "mike-cannon-brookes": {
+      "status": "ok",
+      "name": "迈克·坎农-布鲁克斯",
+      "name_en": "Mike Cannon-Brookes",
+      "path": "/avatars/mike-cannon-brookes-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "mike-caulfield": {
+      "status": "ok",
+      "name": "Mike Caulfield",
+      "name_en": "Mike Caulfield",
+      "path": "/avatars/mike-caulfield-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "mike-travers": {
+      "status": "not_found",
+      "name": "Mike Travers",
+      "name_en": "Mike Travers",
+      "path": null,
+      "source": null
+    },
+    "mikkel-aaland": {
+      "status": "not_found",
+      "name": "Mikkel Aaland",
+      "name_en": "Mikkel Aaland",
+      "path": null,
+      "source": null
+    },
+    "milan-cvitkovic": {
+      "status": "not_found",
+      "name": "Milan Cvitkovic",
+      "name_en": "Milan Cvitkovic",
+      "path": null,
+      "source": null
+    },
+    "monica-l-smith": {
+      "status": "not_found",
+      "name": "Monica L. Smith",
+      "name_en": "Monica L. Smith",
+      "path": null,
+      "source": null
+    },
+    "morgan-shipley": {
+      "status": "ok",
+      "name": "Morgan Shipley",
+      "name_en": "Morgan Shipley",
+      "path": "/avatars/morgan-shipley-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "morris-chang": {
+      "status": "not_found",
+      "name": "张忠谋",
+      "name_en": "Morris Chang",
+      "path": null,
+      "source": null
+    },
+    "mortimer-j-adler": {
+      "status": "not_found",
+      "name": "Mortimer J. Adler",
+      "name_en": "Mortimer J. Adler",
+      "path": null,
+      "source": null
+    },
+    "mrcbarbier": {
+      "status": "not_found",
+      "name": "mrcbarbier",
+      "name_en": "mrcbarbier",
+      "path": null,
+      "source": null
+    },
+    "murray-gell-mann": {
+      "status": "not_found",
+      "name": "Murray Gell-Mann",
+      "name_en": "Murray Gell-Mann",
+      "path": null,
+      "source": null
+    },
+    "n-gregory-mankiw": {
+      "status": "not_found",
+      "name": "N. Gregory Mankiw",
+      "name_en": "N. Gregory Mankiw",
+      "path": null,
+      "source": null
+    },
+    "nabeel-qureshi": {
+      "status": "not_found",
+      "name": "Nabeel S. Qureshi",
+      "name_en": "Nabeel S. Qureshi",
+      "path": null,
+      "source": null
+    },
+    "nadia-asparouhova": {
+      "status": "not_found",
+      "name": "Nadia Asparouhova",
+      "name_en": "Nadia Asparouhova",
+      "path": null,
+      "source": null
+    },
+    "nassim-taleb": {
+      "status": "not_found",
+      "name": "纳西姆·塔勒布",
+      "name_en": "Nassim Nicholas Taleb",
+      "path": null,
+      "source": null
+    },
+    "nate-soares": {
+      "status": "not_found",
+      "name": "Nate Soares",
+      "name_en": "Nate Soares",
+      "path": null,
+      "source": null
+    },
+    "nathan-barry": {
+      "status": "not_found",
+      "name": "Nathan Barry",
+      "name_en": "Nathan Barry",
+      "path": null,
+      "source": null
+    },
+    "neil-kakkar": {
+      "status": "not_found",
+      "name": "Neil Kakkar",
+      "name_en": "Neil Kakkar",
+      "path": null,
+      "source": null
+    },
+    "neil-postman": {
+      "status": "not_found",
+      "name": "Neil Postman",
+      "name_en": "Neil Postman",
+      "path": null,
+      "source": null
+    },
+    "neil-shen": {
+      "status": "ok",
+      "name": "沈南鹏",
+      "name_en": "Neil Shen",
+      "path": "/avatars/neil-shen-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "nintil": {
+      "status": "not_found",
+      "name": "Nintil",
+      "name_en": "Nintil",
+      "path": null,
+      "source": null
+    },
+    "nir-eyal": {
+      "status": "not_found",
+      "name": "Nir Eyal",
+      "name_en": "Nir Eyal",
+      "path": null,
+      "source": null
+    },
+    "oliver-burkeman": {
+      "status": "not_found",
+      "name": "Oliver Burkeman",
+      "name_en": "Oliver Burkeman",
+      "path": null,
+      "source": null
+    },
+    "omar-yaghi": {
+      "status": "ok",
+      "name": "Omar Yaghi",
+      "name_en": "Omar Yaghi",
+      "path": "/avatars/omar-yaghi-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "ozy-brennan": {
+      "status": "not_found",
+      "name": "Ozy Brennan",
+      "name_en": "Ozy Brennan",
+      "path": null,
+      "source": null
+    },
+    "paras-chopra": {
+      "status": "not_found",
+      "name": "Paras Chopra",
+      "name_en": "Paras Chopra",
+      "path": null,
+      "source": null
+    },
+    "patrick-ewers": {
+      "status": "not_found",
+      "name": "Patrick Ewers",
+      "name_en": "Patrick Ewers",
+      "path": null,
+      "source": null
+    },
+    "patrick-oshaughnessy": {
+      "status": "not_found",
+      "name": "Patrick O'Shaughnessy",
+      "name_en": "Patrick O'Shaughnessy",
+      "path": null,
+      "source": null
+    },
+    "paul-buchheit": {
+      "status": "ok",
+      "name": "Paul Buchheit",
+      "name_en": "Paul Buchheit",
+      "path": "/avatars/paul-buchheit-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "paul-nurse": {
+      "status": "not_found",
+      "name": "Paul Nurse",
+      "name_en": "Paul Nurse",
+      "path": null,
+      "source": null
+    },
+    "peter-howitt": {
+      "status": "ok",
+      "name": "Peter Howitt",
+      "name_en": "Peter Howitt",
+      "path": "/avatars/peter-howitt-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "peter-kaufman": {
+      "status": "not_found",
+      "name": "彼得·考夫曼",
+      "name_en": "Peter Kaufman",
+      "path": null,
+      "source": null
+    },
+    "philippe-aghion": {
+      "status": "not_found",
+      "name": "Philippe Aghion",
+      "name_en": "Philippe Aghion",
+      "path": null,
+      "source": null
+    },
+    "piotr-wozniak": {
+      "status": "not_found",
+      "name": "Piotr Wozniak",
+      "name_en": "Piotr Wozniak",
+      "path": null,
+      "source": null
+    },
+    "plato": {
+      "status": "ok",
+      "name": "柏拉图",
+      "name_en": "Plato",
+      "path": "/avatars/plato-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "polina-pompliano": {
+      "status": "not_found",
+      "name": "Polina Pompliano",
+      "name_en": "Polina Pompliano",
+      "path": null,
+      "source": null
+    },
+    "qu-fang": {
+      "status": "not_found",
+      "name": "瞿芳",
+      "name_en": "Qu Fang",
+      "path": null,
+      "source": null
+    },
+    "rafael-nunez": {
+      "status": "not_found",
+      "name": "Rafael Núñez",
+      "name_en": "Rafael Núñez",
+      "path": null,
+      "source": null
+    },
+    "rahul-vohra": {
+      "status": "not_found",
+      "name": "Rahul Vohra",
+      "name_en": "Rahul Vohra",
+      "path": null,
+      "source": null
+    },
+    "ralph-l-keeney": {
+      "status": "not_found",
+      "name": "Ralph L. Keeney",
+      "name_en": "Ralph L. Keeney",
+      "path": null,
+      "source": null
+    },
+    "ramit-sethi": {
+      "status": "not_found",
+      "name": "Ramit Sethi",
+      "name_en": "Ramit Sethi",
+      "path": null,
+      "source": null
+    },
+    "renee-mauborgne": {
+      "status": "not_found",
+      "name": "Renée Mauborgne",
+      "name_en": "Renée Mauborgne",
+      "path": null,
+      "source": null
+    },
+    "richard-i-cook": {
+      "status": "not_found",
+      "name": "Richard I. Cook",
+      "name_en": "Richard I. Cook",
+      "path": null,
+      "source": null
+    },
+    "richard-lewis": {
+      "status": "ok",
+      "name": "Richard Lewis",
+      "name_en": "Richard Lewis",
+      "path": "/avatars/richard-lewis-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "richard-meadows": {
+      "status": "not_found",
+      "name": "Richard Meadows",
+      "name_en": "Richard Meadows",
+      "path": null,
+      "source": null
+    },
+    "richard-robson": {
+      "status": "ok",
+      "name": "Richard Robson",
+      "name_en": "Richard Robson",
+      "path": "/avatars/richard-robson-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "richard-schwartz": {
+      "status": "not_found",
+      "name": "Richard Schwartz",
+      "name_en": "Richard Schwartz",
+      "path": null,
+      "source": null
+    },
+    "rob-goodman": {
+      "status": "not_found",
+      "name": "Rob Goodman",
+      "name_en": "Rob Goodman",
+      "path": null,
+      "source": null
+    },
+    "robert-cialdini": {
+      "status": "not_found",
+      "name": "罗伯特·西奥迪尼",
+      "name_en": "Robert B. Cialdini",
+      "path": null,
+      "source": null
+    },
+    "robert-breedlove": {
+      "status": "not_found",
+      "name": "Robert Breedlove",
+      "name_en": "Robert Breedlove",
+      "path": null,
+      "source": null
+    },
+    "robert-goffee": {
+      "status": "not_found",
+      "name": "Robert Goffee",
+      "name_en": "Robert Goffee",
+      "path": null,
+      "source": null
+    },
+    "robin-sloan": {
+      "status": "not_found",
+      "name": "Robin Sloan",
+      "name_en": "Robin Sloan",
+      "path": null,
+      "source": null
+    },
+    "ronald-coase": {
+      "status": "ok",
+      "name": "罗纳德·科斯",
+      "name_en": "Ronald Coase",
+      "path": "/avatars/ronald-coase-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "ronald-siegel": {
+      "status": "ok",
+      "name": "Ronald Siegel",
+      "name_en": "Ronald Siegel",
+      "path": "/avatars/ronald-siegel-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "ronald-w-dworkin": {
+      "status": "not_found",
+      "name": "罗纳德·W·德沃金",
+      "name_en": "Ronald W. Dworkin",
+      "path": null,
+      "source": null
+    },
+    "rory-sutherland": {
+      "status": "ok",
+      "name": "Rory Sutherland",
+      "name_en": "Rory Sutherland",
+      "path": "/avatars/rory-sutherland-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "rosie-spinks": {
+      "status": "not_found",
+      "name": "Rosie Spinks",
+      "name_en": "Rosie Spinks",
+      "path": null,
+      "source": null
+    },
+    "russell-ackoff": {
+      "status": "ok",
+      "name": "Russell Ackoff",
+      "name_en": "Russell Ackoff",
+      "path": "/avatars/russell-ackoff-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "russell-roberts": {
+      "status": "ok",
+      "name": "Russell Roberts",
+      "name_en": "Russell Roberts",
+      "path": "/avatars/russell-roberts-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "ryan-holiday": {
+      "status": "not_found",
+      "name": "Ryan Holiday",
+      "name_en": "Ryan Holiday",
+      "path": null,
+      "source": null
+    },
+    "sam-bowman": {
+      "status": "not_found",
+      "name": "Sam Bowman",
+      "name_en": "Sam Bowman",
+      "path": null,
+      "source": null
+    },
+    "samuel-h-scudder": {
+      "status": "not_found",
+      "name": "Samuel H. Scudder",
+      "name_en": "Samuel H. Scudder",
+      "path": null,
+      "source": null
+    },
+    "samuel-hughes": {
+      "status": "not_found",
+      "name": "Samuel Hughes",
+      "name_en": "Samuel Hughes",
+      "path": null,
+      "source": null
+    },
+    "santiago-ramon-y-cajal": {
+      "status": "ok",
+      "name": "圣地亚哥·拉蒙·卡哈尔",
+      "name_en": "Santiago Ramón y Cajal",
+      "path": "/avatars/santiago-ramon-y-cajal-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "sarah-cooper": {
+      "status": "not_found",
+      "name": "Sarah Cooper",
+      "name_en": "Sarah Cooper",
+      "path": null,
+      "source": null
+    },
+    "sascha-fast": {
+      "status": "not_found",
+      "name": "Sascha Fast",
+      "name_en": "Sascha Fast",
+      "path": null,
+      "source": null
+    },
+    "sb-tang": {
+      "status": "not_found",
+      "name": "Sb Tang",
+      "name_en": "Sb Tang",
+      "path": null,
+      "source": null
+    },
+    "scott-aaronson": {
+      "status": "not_found",
+      "name": "Scott Aaronson",
+      "name_en": "Scott Aaronson",
+      "path": null,
+      "source": null
+    },
+    "scott-adams": {
+      "status": "ok",
+      "name": "Scott Adams",
+      "name_en": "Scott Adams",
+      "path": "/avatars/scott-adams-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "shawn-wang": {
+      "status": "not_found",
+      "name": "Shawn Wang（swyx）",
+      "name_en": "Shawn Wang",
+      "path": null,
+      "source": null
+    },
+    "shimon-sakaguchi": {
+      "status": "ok",
+      "name": "Shimon Sakaguchi",
+      "name_en": "Shimon Sakaguchi",
+      "path": "/avatars/shimon-sakaguchi-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "shuji-nakamura": {
+      "status": "ok",
+      "name": "中村修二",
+      "name_en": "Shuji Nakamura",
+      "path": "/avatars/shuji-nakamura-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "simon-sinek": {
+      "status": "ok",
+      "name": "Simon Sinek",
+      "name_en": "Simon Sinek",
+      "path": "/avatars/simon-sinek-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "sonal-chokshi": {
+      "status": "ok",
+      "name": "Sonal Chokshi",
+      "name_en": "Sonal Chokshi",
+      "path": "/avatars/sonal-chokshi-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "stanley-kubrick": {
+      "status": "not_found",
+      "name": "斯坦利·库布里克",
+      "name_en": "Stanley Kubrick",
+      "path": null,
+      "source": null
+    },
+    "stefano-zorzi": {
+      "status": "not_found",
+      "name": "Stefano Zorzi",
+      "name_en": "Stefano Zorzi",
+      "path": null,
+      "source": null
+    },
+    "stephen-schwarzman": {
+      "status": "not_found",
+      "name": "苏世民",
+      "name_en": "Stephen A. Schwarzman",
+      "path": null,
+      "source": null
+    },
+    "stephen-miran": {
+      "status": "not_found",
+      "name": "Stephen Miran",
+      "name_en": "Stephen Miran",
+      "path": null,
+      "source": null
+    },
+    "steve-pavlina": {
+      "status": "not_found",
+      "name": "Steve Pavlina",
+      "name_en": "Steve Pavlina",
+      "path": null,
+      "source": null
+    },
+    "stewart-brand": {
+      "status": "not_found",
+      "name": "Stewart Brand",
+      "name_en": "Stewart Brand",
+      "path": null,
+      "source": null
+    },
+    "susan-sontag": {
+      "status": "not_found",
+      "name": "苏珊·桑塔格",
+      "name_en": "Susan Sontag",
+      "path": null,
+      "source": null
+    },
+    "susumu-kitagawa": {
+      "status": "not_found",
+      "name": "Susumu Kitagawa",
+      "name_en": "Susumu Kitagawa",
+      "path": null,
+      "source": null
+    },
+    "suzi-travis": {
+      "status": "not_found",
+      "name": "Suzi Travis",
+      "name_en": "Suzi Travis",
+      "path": null,
+      "source": null
+    },
+    "sven-schnieders": {
+      "status": "not_found",
+      "name": "Sven Schnieders",
+      "name_en": "Sven Schnieders",
+      "path": null,
+      "source": null
+    },
+    "ted-fischer": {
+      "status": "not_found",
+      "name": "Ted Fischer",
+      "name_en": "Ted Fischer",
+      "path": null,
+      "source": null
+    },
+    "teppo-felin": {
+      "status": "not_found",
+      "name": "Teppo Felin",
+      "name_en": "Teppo Felin",
+      "path": null,
+      "source": null
+    },
+    "theodore-levitt": {
+      "status": "not_found",
+      "name": "Theodore Levitt",
+      "name_en": "Theodore Levitt",
+      "path": null,
+      "source": null
+    },
+    "thom-hartmann": {
+      "status": "not_found",
+      "name": "Thom Hartmann",
+      "name_en": "Thom Hartmann",
+      "path": null,
+      "source": null
+    },
+    "thomas-waschenfelder": {
+      "status": "ok",
+      "name": "Thomas Waschenfelder",
+      "name_en": "Thomas Waschenfelder",
+      "path": "/avatars/thomas-waschenfelder-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "tim-brown": {
+      "status": "not_found",
+      "name": "Tim Brown",
+      "name_en": "Tim Brown",
+      "path": null,
+      "source": null
+    },
+    "tim-cahill": {
+      "status": "not_found",
+      "name": "Tim Cahill",
+      "name_en": "Tim Cahill",
+      "path": null,
+      "source": null
+    },
+    "tim-francis": {
+      "status": "not_found",
+      "name": "Tim Francis",
+      "name_en": "Tim Francis",
+      "path": null,
+      "source": null
+    },
+    "tim-ingold": {
+      "status": "not_found",
+      "name": "Tim Ingold",
+      "name_en": "Tim Ingold",
+      "path": null,
+      "source": null
+    },
+    "tobi-lutke": {
+      "status": "not_found",
+      "name": "Tobi Lütke",
+      "name_en": "Tobi Lütke",
+      "path": null,
+      "source": null
+    },
+    "tom-morgan": {
+      "status": "not_found",
+      "name": "Tom Morgan",
+      "name_en": "Tom Morgan",
+      "path": null,
+      "source": null
+    },
+    "tomas-pueyo": {
+      "status": "not_found",
+      "name": "Tomas Pueyo",
+      "name_en": "Tomas Pueyo",
+      "path": null,
+      "source": null
+    },
+    "tony-schwartz": {
+      "status": "ok",
+      "name": "Tony Schwartz",
+      "name_en": "Tony Schwartz",
+      "path": "/avatars/tony-schwartz-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "tulika-bahadur": {
+      "status": "ok",
+      "name": "Tulika Bahadur",
+      "name_en": "Tulika Bahadur",
+      "path": "/avatars/tulika-bahadur-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "tyler-cowen": {
+      "status": "ok",
+      "name": "Tyler Cowen",
+      "name_en": "Tyler Cowen",
+      "path": "/avatars/tyler-cowen-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "unreal": {
+      "status": "not_found",
+      "name": "Unreal",
+      "name_en": "Unreal",
+      "path": null,
+      "source": null
+    },
+    "utsav-mamoria": {
+      "status": "not_found",
+      "name": "Utsav Mamoria",
+      "name_en": "Utsav Mamoria",
+      "path": null,
+      "source": null
+    },
+    "vannevar-bush": {
+      "status": "ok",
+      "name": "Vannevar Bush",
+      "name_en": "Vannevar Bush",
+      "path": "/avatars/vannevar-bush-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "visakan-veerasamy": {
+      "status": "not_found",
+      "name": "Visakan Veerasamy",
+      "name_en": "Visakan Veerasamy",
+      "path": null,
+      "source": null
+    },
+    "w-chan-kim": {
+      "status": "not_found",
+      "name": "W. Chan Kim",
+      "name_en": "W. Chan Kim",
+      "path": null,
+      "source": null
+    },
+    "wang-xing": {
+      "status": "not_found",
+      "name": "王兴",
+      "name_en": "Wang Xing",
+      "path": null,
+      "source": null
+    },
+    "warren-buffett": {
+      "status": "ok",
+      "name": "沃伦·巴菲特",
+      "name_en": "Warren Buffett",
+      "path": "/avatars/warren-buffett-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    },
+    "william-h-mcraven": {
+      "status": "not_found",
+      "name": "William H. McRaven",
+      "name_en": "William H. McRaven",
+      "path": null,
+      "source": null
+    },
+    "william-james": {
+      "status": "not_found",
+      "name": "William James",
+      "name_en": "William James",
+      "path": null,
+      "source": null
+    },
+    "william-oncken-jr": {
+      "status": "not_found",
+      "name": "William Oncken Jr.",
+      "name_en": "William Oncken Jr.",
+      "path": null,
+      "source": null
+    },
+    "wu-guosheng": {
+      "status": "not_found",
+      "name": "吴国盛",
+      "name_en": "Wu Guosheng",
+      "path": null,
+      "source": null
+    },
+    "yanik": {
+      "status": "not_found",
+      "name": "Yanik",
+      "name_en": "Yanik",
+      "path": null,
+      "source": null
+    },
+    "yi-fu-tuan": {
+      "status": "not_found",
+      "name": "段义孚",
+      "name_en": "Yi-Fu Tuan",
+      "path": null,
+      "source": null
+    },
+    "zack-savitsky": {
+      "status": "not_found",
+      "name": "Zack Savitsky",
+      "name_en": "Zack Savitsky",
+      "path": null,
+      "source": null
+    },
+    "zhang-kaifu": {
+      "status": "ok",
+      "name": "张凯夫",
+      "name_en": "Zhang Kaifu",
+      "path": "/avatars/zhang-kaifu-ink.png",
+      "source": {
+        "provider": "restored"
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "decided": "2026-11-28",
+  "note": "id 一经发布不改；改名只改 name / example。校验：每困境 ≥8 位主要命中委员（实现期检查）。",
+  "groups": [
+    {
+      "id": "self",
+      "name": "关于自己",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "name": "迷失方向",
+          "example": "不知道这辈子要做什么，怕虚度"
+        },
+        {
+          "id": "anxious",
+          "name": "焦虑内耗",
+          "example": "总对自己不满意，停不下来地想"
+        },
+        {
+          "id": "overwhelmed",
+          "name": "忙乱拖延",
+          "example": "事情做不完，越忙越累"
+        },
+        {
+          "id": "money",
+          "name": "钱的不安",
+          "example": "对钱没有安全感，不知如何打理"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "name": "关于工作",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "name": "工作倦怠",
+          "example": "工作越来越没意义，想逃"
+        },
+        {
+          "id": "office",
+          "name": "看不懂职场",
+          "example": "规则、权力、晋升让人困惑"
+        },
+        {
+          "id": "leading",
+          "name": "带人之难",
+          "example": "刚开始管人，或团队不顺"
+        },
+        {
+          "id": "venture",
+          "name": "想自己干",
+          "example": "想创业、做产品、做一人公司"
+        }
+      ]
+    },
+    {
+      "id": "mind",
+      "name": "关于头脑",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "name": "想不清楚",
+          "example": "容易被偏见和情绪带偏"
+        },
+        {
+          "id": "deciding",
+          "name": "难以抉择",
+          "example": "面前有个难做的决定"
+        },
+        {
+          "id": "plateau",
+          "name": "学而不进",
+          "example": "学了很多却没长进，被信息淹没"
+        },
+        {
+          "id": "blocked",
+          "name": "创作卡壳",
+          "example": "想写、想做作品却下不了笔"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "关于世界与他人",
+      "dilemmas": [
+        {
+          "id": "people",
+          "name": "关系困扰",
+          "example": "孤独、朋友变少、亲密关系里的摩擦"
+        },
+        {
+          "id": "world",
+          "name": "看不懂世界",
+          "example": "世界变得太快（AI、社会、经济）"
+        }
+      ]
+    }
+  ]
+}

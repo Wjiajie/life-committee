@@ -1,7 +1,7 @@
 [project]
 name = "life-committee"
-version = "0.1.0"
-description = "把「参考答案」epub 整理成按作者汇总的文章与信息源目录"
+version = "0.2.0"
+description = "人生董事会：纯静态思想者索引网站与 Agent Skill"
 requires-python = ">=3.12"
 dependencies = []
 
@@ -15,16 +15,27 @@ package = false
 testpaths = ["tests"]
 
 [tool.importlinter]
-root_package = "catalog"
+root_packages = ["catalog", "lifeboard"]
 
 [[tool.importlinter.contracts]]
-name = "领域核心不依赖适配器和编排层"
+name = "catalog 领域核心不依赖适配器和编排层"
 type = "forbidden"
 source_modules = ["catalog.core"]
 forbidden_modules = ["catalog.adapters", "catalog.build", "catalog.__main__"]
 
 [[tool.importlinter.contracts]]
-name = "适配器不依赖编排层"
+name = "catalog 适配器不依赖编排层"
 type = "forbidden"
 source_modules = ["catalog.adapters"]
 forbidden_modules = ["catalog.build", "catalog.__main__"]
+
+[[tool.importlinter.contracts]]
+name = "lifeboard 领域核心不依赖适配器和编排层"
+type = "forbidden"
+source_modules = ["lifeboard.core"]
+forbidden_modules = ["lifeboard.adapters", "lifeboard.scripts", "lifeboard.__main__"]
+
+[[tool.importlinter.contracts]]
+name = "catalog 与 lifeboard 互不导入"
+type = "independence"
+modules = ["catalog", "lifeboard"]

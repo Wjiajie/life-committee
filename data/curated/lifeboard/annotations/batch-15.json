@@ -1,0 +1,713 @@
+{
+  "batch": "batch-15",
+  "articles": [
+    {
+      "article_id": "vol0041-c07",
+      "summary": "以亲身经历探讨亲密关系的退出伦理，指出单方面不经讨论就彻底切断联系，本质上是对共同记忆与精神联结的施暴。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "单方面断交为何伤人：关系也需要退出的伦理"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "解释为何多年后仍会想念那段被切断的联系"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0049-c06",
+      "summary": "结合文学名作与教学经验阐述艺术并非只用来歌颂良善，其深层价值在于撕开日常温情表象，让人直视痛苦、背叛与邪恶。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "破除艺术只求治愈善良的偏见，看见审美如何帮助人承受真实世界的残酷"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "当你习惯用美好叙事粉饰现实，帮你校准对人性复杂面与恶的判断力"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0114-c01",
+      "summary": "借古代宫廷弄臣的角色演变，说明任何制度与权威一旦容不下荒诞幽默和自我嘲讽，就会失去凡人自觉并滑向危险僵化。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "提醒你警惕绝对严肃的权威与教条，幽默是防止组织和制度失控的安全阀"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "当团队或管理者把自己端得太高时，需要容纳逆耳戏谑来保持清醒"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0114-c02",
+      "summary": "区分把事做好的投入与死板较真，借戏谑者视角指出自然万物与社会角色皆如音乐舞蹈，为过程本身而非终点而存在。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "当你把人生每件事都变成必须达标的苦差事，教你用游戏感松绑紧绷神经"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "帮你跳出单一固定的社会身份剧本，重拾像百搭牌一样切换角色的自由"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0114-c03",
+      "summary": "从小丑视角剖析超脱与沉溺的反转，指出真正迷路的是把生活规则当宇宙中心的古板人，而游戏也能既轻盈又真诚。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "为你拆解过度较真带来的精神内耗，理解投入却不执着才是舒缓焦虑的解法"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "翻转你对超脱与沉迷的直觉认知，看清谁才是被表象困住的人"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0114-c04",
+      "summary": "把生死比作波峰与波谷的交替节奏，指出恐惧源于担心空白之后再无回响，其实焦虑的战栗与开怀大笑本是同一种震动。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "直面人对未知间隔与终结的深层恐惧，用循环往复的生命节律安抚心神"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "当你害怕人生停滞或失去后续时，看懂休止符与低谷本就是波形的一部分"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0059-c04",
+      "summary": "梳理自助书籍与自我提升狂热的时代脉络，批判将人异化为待优化项目的完美主义文化，呼吁理解并接纳自身局限。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "当你被永无止境的自我升级清单榨干精力时，帮你识别并退出内卷式自律"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "拆穿比较与完美标准如何制造精神折磨，让达不到理想形象的羞耻感降温"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "从消费主义与社会变迁角度，看懂人人都该自我改造的集体焦虑从何而来"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0072-c08",
+      "summary": "拆解不对称机会与保留选择权的流行神话，指出供需均衡、幂律分布和幸存者偏差会抹平便宜，且人生亏损往往不封顶。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "当你总想既要又要、用保留选择权推迟下注时，逼你直面机会成本与真实赔率"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "打破金融期权思维的盲区，看清所谓低风险高收益投资背后被忽略的负期望值"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "提醒创业者别迷信无痛试错，很多现实投入一旦失败承受的损失并没有上限"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0004-c05",
+      "summary": "1959年BBC访谈精华，87岁的罗素留给千年后人类的两条核心叮嘱：智识上只问事实本身，道德上明白爱比恨更明智。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "在观点撕裂的时代，提供跨越千年的理性与善意坐标，提醒人类勿因疯狂自毁"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "教你用只问事实而非立场偏好的智识诚实，摆脱偏见与宣传的裹挟"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0021-c04",
+      "summary": "质疑把无止境劳作当作美德的传统伦理，指出过度工作制造了失业与疲惫，而人类科学、艺术与文明进步恰恰孕育自闲暇。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "当你一停下来休息就产生道德负罪感时，彻底松绑忙碌即正义的精神枷锁"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "从经济分配与劳动伦理视角，反思为什么技术越进步人们却反而越忙越累"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0046-c03",
+      "summary": "罗素1950年诺奖演讲，剖析饥饿之外真正左右历史与日常政治的四重心理欲望——占欲、虚荣、竞争与权力欲。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "超越干瘪的经济数字，用人类心理欲望的底层结构看懂社会冲突与组织政治"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "想要预测或理解身边人的真实行动，先看清驱动他们的欲望构成与强弱次序"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0105-c02",
+      "summary": "辨析无聊作为人类独有情绪的驱动力，指出若逃避一切枯燥刺激就会消耗神经，成就大事的人往往能耐受单调积累。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "当你耐不住日复一日的平淡重复而频频半途而废时，重新认识单调训练的必要"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "戒掉靠不断刷新高频刺激来躲避无聊的习惯，为内心留出恢复平静的缓冲期"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0008-c08",
+      "summary": "通过尼泊尔雪山偶遇垂危苦行僧却无人停步救助的真实经历，拷问高压目标驱动下个人底线与集体责任分散的组织伦理难题。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "当团队为达成业务指标而对身边人的困境视而不见时，审视领导者的伦理担当"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "在时间紧、成本高的突发两难里，识别自己究竟把什么放在了最底线的位置"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "看清组织口号背后的真实潜规则，观察团队在压力下究竟默许和赞许怎样的行为"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0046-c06",
+      "summary": "从自制五十种气味收藏箱的经历谈起，对比视觉语言与匮乏的嗅觉词汇，点出活在变化中的体验永远跑在概念定义之前。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "提醒你别因为给不出精确标签就否定直觉体验，先打开感官再谈归纳定义"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "用气味与微小感官刺激打破麻木日常，找回对生活质地的好奇与敏感"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0073-c04",
+      "summary": "对比建筑师的事先精确蓝图与园丁的播种照料模式，提出由下至上的生成式创作观，学会放手让好系统自己长出惊喜。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "当你因追求一步到位的设计蓝图而迟迟不敢动手时，改用撒种子试错的园丁法"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "给习惯事无巨细微观管控的管理者换个思路：搭建土壤与机制，而非遥控每一步"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0008-c04",
+      "summary": "香农在贝尔实验室的经典演讲，阐释经验、智力与动机如何催生创造力，并给出简化、类比、泛化、逆向等六种解题方法。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "简化、类比、逆向等六法，打开卡住的问题"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "培训、智力之外，动机如何驱动创造"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0117-c03",
+      "summary": "追溯亚文化从核心小圈子萌芽到走红后被乌合之众与投机者入侵消解的过程，解释当代文化创造力为何难以延续。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "看懂互联网时代小众审美与亚文化为何总是迅速爆发、又迅速变味凋零"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "做社区或产品早期的核心用户群体，扩张时如何警惕跟风者稀释原本的调性"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0078-c06",
+      "summary": "提出每个人都是独自成型的微文化载体，教人用陈述在我的文化里替代情绪指责，把隐性的期待与禁忌摊在桌面上沟通。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "当你觉得对方越界或不体谅时，先识别彼此从小长大的隐性规范本就不同"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "学会在团队协作里平和地说明自己的工作边界与偏好，避免把习惯差异当成敌意"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0029-c03",
+      "summary": "提出地位即服务框架，解析社交网络如何利用工作量证明机制制造稀缺社会资本，并实现社会资本与金融资本的双向流转。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "拆解社交与内容产品设计底层逻辑，帮你看清用户真正愿为之付出心力的激励"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "透视现代人沉迷社交平台与追逐流量背后的心理动力，理解声望经济的运转"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0084-c06",
+      "summary": "延续对短视频算法的剖析，拆解极简全屏交互与音效模板等设计如何为算法提供高密度反馈信号，降低机器理解内容的门槛。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "产品与算法从不割裂，看懂如何用极简界面设计帮推荐系统更快读懂用户偏好"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "理解短视频为何比传统社交更精准抓人，看穿其反馈回路背后的技术设计逻辑"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0002-c07",
+      "summary": "提炼领导企业高速增长的核心原则，警醒管理者戒掉同时抓很多重点的拖延症，通过拉高标准与极度聚焦对抗组织平庸。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "当团队什么都想做却全都平平无奇时，逼自己砍掉次要事项、拉高执行标准"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "帮你识别列出多个优先级背后的逃避心理，练习做出少数关键的艰难取舍"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "精简待办事项的个人心法，分辨什么是当下真正重要且能产生冲击力的事"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0097-c01",
+      "summary": "阐释情境主义核心概念漂移，说明如何暂时放下工作与社交惯性，在城市中结合游戏感与心理地理规律感知空间磁场。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "当你日复一日按固定通勤路线麻木运转时，用一场不带功利目的的漫游重启感知"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "打破把城市只当作功能地图的视角，觉察街道、建筑氛围如何潜移默化塑造心境"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0014-c06",
+      "summary": "1955年经典电视访谈记录，奥本海默谈及高等研究院氛围、科学探索与核武伦理，强调重大决策必须诚实面对自身无知。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "面对影响深远却充满不确定性的抉择，学会把我还不知道写进决策前提里"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "思索技术力量超越掌控边界时，科学家与普通公民该如何承担道义责任"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0029-c07",
+      "summary": "复盘 AI 时代的商业壁垒演变，指出开源与大模型降低了单点技术门槛，创业公司持久护城河仍是记录系统、网络效应与工作流。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "当所有人都在套壳调用同类模型时，帮你找准能长出长期壁垒的产品锚点"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "剥离对 AI 颠覆一切的泛泛渲染，用经典商业护城河框架冷静评估行业格局"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0050-c05",
+      "summary": "借以色列假释法官审批率随时间骤降等实验，揭示决策疲劳如何悄然耗空意志力，解释为何疲惫时更容易妥协、冲动或发怒。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "提醒你别把关键决定留到精力耗尽的傍晚，学会为重要判断保留清醒大脑"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "理解为什么琐碎选择太多会隐形消耗心力，靠简化日常决策节省宝贵精力"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "解释吃饱再减肥和深夜崩溃的生理心理原因，减少对自己自控力的无谓苛责"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0095-c02",
+      "summary": "通俗拆解心理学家尤金·简德林提出的体感概念，用具体联想案例帮人识别这种说不清却真实存在的内在印象，并转为可用技能。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "当纯逻辑分析怎么也理不顺纠结情绪时，借体感捕捉尚未言明的真实卡点"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "提供回到身体感受与内在氛围的着陆点，让你不再被脑内反复打转的念头绑架"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0037-c04",
+      "summary": "结合数字基础设施普及与人类自主需求，阐述工作如何从传统全职雇佣关系中被拆解出来，催生独立创作者与自由职业新生态。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "看清独立开发、创作者经济与一人公司兴起的结构红利，找准个人技能变现路径"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "当你质疑是否只能靠一份固定工牌换取安全感时，打开雇佣之外的职业想象"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "理解个体如何借助数字平台放大专业能力，把单一死工资拆成多元收入来源"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0002-c06",
+      "summary": "从工业化以来的就业与工资历史反驳 AI 致失业论，重点指出医疗、教育等受强监管垄断的领域反而成为抵御技术替代的壁垒。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "跳出简单的机器替人恐慌，从制度监管与产业利益格局重新评估 AI 冲击节奏"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "用数百年技术演进中岗位与薪酬同步增长的历史，缓解面对AI变革的群体焦虑"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0010-c04",
+      "summary": "系统申明技术乐观派立场，阐述 AI 在科学、医疗、教育与日常生产中扩大人类智能边界的潜力，逐一回应毁灭论担忧。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "在末日悲观叙事之外，看清人工智能作为通用工具增进社会丰裕的正面图景"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "帮助创业者与从业者放下对技术的恐惧，思考如何把 AI 视为自己能力的外挂"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0020-c03",
+      "summary": "1969年《花花公子》长篇深访实录，麦克卢汉以探索姿态阐明媒介是人的延伸、冷热媒介等洞见，揭示技术环境对人的隐形重塑。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "看穿新媒介如何悄然改写感知方式与社会结构，而不只停留在讨论内容好坏"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "警惕用过去已成定局的后视镜概念解释眼前剧变，保持探索者的开放视角"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0054-c06",
+      "summary": "对比社交媒体溪流式实时滚动与花园式持续修订的结构差异，解释为什么碎片信息流越刷越浅，而沉淀型写作才能建立真知。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "当你被热搜、推送与信息流冲得头昏脑胀时，找回慢下来整理与沉淀的节奏"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "看懂为什么光看实时观点永远拼不出全貌，需要把零散笔记连成可迭代的网络"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "反思当代互联网的激励结构，理解为什么平台偏爱即时喧嚣而非深度思考"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0023-c06",
+      "summary": "以亲身跃迁路径为蓝本，拆解从时间换钱、非标服务、标准化服务到产品化与指数业务的赚钱阶梯，点明每一级该补的关键技能。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "money",
+          "weight": "primary",
+          "reason": "帮你定位自己当前所处的收入层级，看清下一步如何摆脱纯靠体力加班换钱"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "从自由职业过渡到产品化或软件创业时，提供少踩坑的逐级过渡路线图"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "理解跨阶跃迁时收入可能暂时回落，提前攒够过渡现金并攻克新阶段的核心技能"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0064-c05",
+      "summary": "结合新婚体悟与一百对夫妻的真实婚姻忠告，打破结婚问题就自动消失的幻想，提出把爱当成需要反复练习与打磨的相处技能。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "打破对婚姻自动美满的滤镜，学会在共同生活里持续更新沟通与相处方式"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "帮助正考虑步入长期关系或婚姻的人，看清承诺背后真正需要承担的日常功课"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0057-c05",
+      "summary": "以三十岁搬家后朋友圈缩水的个人困惑为引，剖析现代孤独症结不在缺少联系，而在于失去了无需预约、自然发生的琐碎线下相处。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "当你感慨成年后交朋友越来越难、聚会全靠提前数周日程预约时，看懂问题出在哪"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "安抚都市迁徙或成家生子后的孤立无援感，鼓励你从建立微小具体的附近联系开始"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0093-c04",
+      "summary": "2025年白宫贸易政策公开演讲，从全球公共产品成本视角辩护关税与金融调整，阐释美元储备地位与贸易逆差之间的结构张力。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "提供理解国际经贸摩擦与逆全球化政策动向的一手官方逻辑，而不止看情绪化口号"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "有助于做跨境业务或宏观投资的人，预判关税与汇率博弈背后的长期政策取向"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0006-c03",
+      "summary": "1985年乔布斯离开苹果前夕的《花花公子》长访，坦陈创业早期的艰难与计算机未来的愿景，展现颠覆者如何看待细节与未知。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "站在科技爆发前夜看早期创业者如何在不确定的细节里锚定方向、推动行业破局"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "透过乔布斯低谷前夕的坦诚自白，思考个人理想与庞大公司现实冲突时如何自处"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0025-c03",
+      "summary": "1995年遗失的访谈实录，乔布斯剖析大公司如何因迷信流程而扼杀创新，提出好产品来自不停追问为什么并汲取多元养分。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "警醒扩张中的团队别把形式化的严谨流程当作护身符，丢掉对产品本质的追问"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "教你识破职场里那句最危险的我们向来这样做，保持独立思考的锐度"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "鼓励跨领域大量吸收一流作品与思想，把多元养分融合为自己的原创表达"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0126-c03",
+      "summary": "厘清民族志与人类学的根本差异，论证人类学并非居高临下的数据归纳科学，而是带着包容与比较态度和他人共同探究生命可能性的艺术。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "打破只有一种活法的狭隘视野，承认社会每个瞬间都是无数关系交织的产物"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "提醒你别急着用一把标准尺子把复杂现实框死，保持开放探究才看得到新出路"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0130-c20",
+      "summary": "借切斯特顿房东与将军更该关心对方哲学的妙喻开篇，指出真正决定人行动的是每个人对宇宙与生命意义的深层感受，而非书本教条。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "帮你意识到个人底层信念并非虚无缥缈的清谈，而是悄然引导人生长远选择的舵"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "摆脱把哲学当成枯燥术语的误区，用更贴近日常体验的方式整理自己的价值观"
+        }
+      ]
+    }
+  ]
+}

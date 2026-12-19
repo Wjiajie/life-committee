@@ -1,0 +1,365 @@
+{
+  "batch": "batch-02",
+  "articles": [
+    {
+      "article_id": "vol0029-c06",
+      "summary": "探讨数字设备如何重塑信息接收与思维方式，剖析深度阅读能力退化对个人认知、教育及文化生态的长期影响。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "plateau", "weight": "primary", "reason": "点破碎片阅读如何侵蚀深度理解，提醒你守住长程思考力"},
+        {"id": "world", "weight": "secondary", "reason": "借媒介演变视角看清信息加速时代对人类心智结构的冲击"}
+      ]
+    },
+    {
+      "article_id": "vol0036-c07",
+      "summary": "作者记录连续十四天每晚仅睡四小时的认知自测过程，借测试任务检验睡眠剥夺影响，展现不盲从常规的实证思考路径。",
+      "help": "exemplar",
+      "dilemmas": [
+        {"id": "muddled", "weight": "primary", "reason": "示范如何用可控自我实验检验常识，而非全盘照搬二手结论"},
+        {"id": "overwhelmed", "weight": "secondary", "reason": "为想挤出时间的人提供反常规的精力测试样本与谨慎参照"}
+      ]
+    },
+    {
+      "article_id": "vol0070-c03",
+      "summary": "拆解人们对写日记的抗拒心理，指出日记的价值在于书写过程中的自我梳理与享受，而非写出给他人看的漂亮文章。",
+      "help": "solace",
+      "dilemmas": [
+        {"id": "blocked", "weight": "primary", "reason": "破除写不好与怕被看的顾虑，把表达拉回像说话一样自然"},
+        {"id": "anxious", "weight": "secondary", "reason": "借私密书写把模糊担忧落到纸面，缓解积压在心里的不安"}
+      ]
+    },
+    {
+      "article_id": "vol0064-c06",
+      "summary": "介绍 Bret Victor 经典的「依原则而创造」演讲脉络，展现即时反馈的界面构想如何启发软件工具与产品设计革新。",
+      "help": "exemplar",
+      "dilemmas": [
+        {"id": "venture", "weight": "primary", "reason": "以界面原型先锋的创作信条，启发做产品的人回到核心原则"},
+        {"id": "lost", "weight": "secondary", "reason": "示范创作者如何用明确的个人信条串联起长期作品与选择"}
+      ]
+    },
+    {
+      "article_id": "vol0096-c01",
+      "summary": "通过一九五八年巴厘岛乡村田野调查的亲历开篇，借斗鸡仪式折射当地人的面子、社群边界与象征性社会秩序。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "world", "weight": "primary", "reason": "教你在看似荒诞的群体习俗背后，读懂社会运转的潜规则"},
+        {"id": "people", "weight": "secondary", "reason": "借局外人融入村庄的微妙过程，理解人际边界与信任破冰"}
+      ]
+    },
+    {
+      "article_id": "vol0005-c04",
+      "summary": "借两条小鱼不知水的寓言，探讨成年后如何在日复一日的琐碎与疲惫中保持清醒觉察，夺回对自身注意力的选择权。",
+      "help": "solace",
+      "dilemmas": [
+        {"id": "burnout", "weight": "primary", "reason": "直面成年生活日复一日的庸常消耗，帮你找回麻木之外的觉察"},
+        {"id": "anxious", "weight": "secondary", "reason": "提醒你跳出以自我为中心的默认视角，减轻堵车与琐事引发的躁郁"}
+      ]
+    },
+    {
+      "article_id": "vol0118-c04",
+      "summary": "以百年前的科幻寓言描绘被全能「大机器」圈养在蜂巢隔间里的人类，警示技术便利如何悄然取代真实体验与联结。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "world", "weight": "primary", "reason": "百年前即预言算法与屏幕圈养下的生活，照见技术依赖的隐忧"},
+        {"id": "people", "weight": "secondary", "reason": "揭示远程通讯越发达、人与人面对面接触却越被排斥的孤独悖论"}
+      ]
+    },
+    {
+      "article_id": "vol0088-c07",
+      "summary": "阐释「青色组织」以自我管理与动态角色替代僵化层级的运行逻辑，说明团队如何靠倾听共同使命而非上级命令协作。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "leading", "weight": "primary", "reason": "提供跳出预测与控制层级的新管理视野，探索团队自组织协作"},
+        {"id": "office", "weight": "secondary", "reason": "帮你识别不同组织形态的底层规则，理解职场摩擦根源"}
+      ]
+    },
+    {
+      "article_id": "vol0113-c01",
+      "summary": "从分析哲学视角界定「胡扯」的本质，辨析它与普通撒谎的区别，揭示现代文化中不在乎真假的语言通胀如何产生。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "muddled", "weight": "primary", "reason": "教你分辨真伪之外的第三种语言陷阱——只顾造势而无视事实"},
+        {"id": "office", "weight": "secondary", "reason": "看穿职场汇报与公共讨论里包装华丽却空洞无物的语言泡沫"}
+      ]
+    },
+    {
+      "article_id": "vol0110-c03",
+      "summary": "剖析科学、理性与法治等现代性根基如何在左右两端极端思潮的夹击下被撕裂，揭示二元对立叙事对温和理性的挤压。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "world", "weight": "primary", "reason": "拆解公共舆论为何不断滑向两极站队，看清现代价值的脆弱处"},
+        {"id": "muddled", "weight": "secondary", "reason": "警惕被激进话语逼进非此即彼的假二选一，守住理性中间地带"}
+      ]
+    },
+    {
+      "article_id": "vol0074-c07",
+      "summary": "作者回望五十年成长轨迹，将内在探索拆解为自我提升、质疑心灵等关键阶段，为陷入成长瓶颈的人标出进阶路标。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "lost", "weight": "primary", "reason": "用个人灵性成长的三段路标，帮你定位自己正处在人生哪一程"},
+        {"id": "plateau", "weight": "secondary", "reason": "解释为何靠读书上课拼命提升自我到一定阶段后，必须转向内在质疑"}
+      ]
+    },
+    {
+      "article_id": "vol0121-c04",
+      "summary": "记叙作者受邀探访斯坦利·库布里克遗留档案室的经历，从一通神秘来电切入，逐步揭开这位隐居大师多年闭门筹备的真相。",
+      "help": "exemplar",
+      "dilemmas": [
+        {"id": "blocked", "weight": "primary", "reason": "近距离看见顶级创作者极度苛求与隐秘考据背后的真实创作状态"},
+        {"id": "world", "weight": "secondary", "reason": "以纪实叙事示范如何带着好奇追踪细节，还原公众人物的另一面"}
+      ]
+    },
+    {
+      "article_id": "vol0027-c06",
+      "summary": "稻盛和夫在盛和塾告别演讲中回顾京瓷与日航经验，强调经营哲学不是提升业绩的工具，而须以员工幸福为初心并率先垂范。",
+      "help": "method",
+      "dilemmas": [
+        {"id": "leading", "weight": "primary", "reason": "解答管理者讲文化总被员工抵触的难题：动机须纯粹且老板先践行"},
+        {"id": "venture", "weight": "secondary", "reason": "以实业创立与企业重建经历，说明创业长青为何需要超越赚钱的信念"}
+      ]
+    },
+    {
+      "article_id": "vol0041-c06",
+      "summary": "区分对话与争辩的本质差异，结合组织管理范式转型提出暂停判断、深度倾听等实操方法，帮助个人与团队打破沟通僵局。",
+      "help": "method",
+      "dilemmas": [
+        {"id": "people", "weight": "primary", "reason": "对话与争吵的差别在技巧：暂停判断、共建理解"},
+        {"id": "leading", "weight": "secondary", "reason": "组织从牛顿式到量子式，靠对话撑起协作"}
+      ]
+    },
+    {
+      "article_id": "vol0074-c05",
+      "summary": "拆解恐惧与愤怒如何暗中劫持日常决策，给出情绪上头时立刻停手抽离或反向行动的极简操作准则，减少事后懊悔。",
+      "help": "method",
+      "dilemmas": [
+        {"id": "anxious", "weight": "primary", "reason": "帮你在恐惧和怒气上头前踩下刹车，不按情绪出的馊主意行动"},
+        {"id": "deciding", "weight": "secondary", "reason": "为高压下的关键判断提供止损法则：抽离情绪后再做决定"}
+      ]
+    },
+    {
+      "article_id": "vol0049-c07",
+      "summary": "梳理人类汗蒸洗浴的历史传统与生理机制，说明受控升温如何像温和运动一样激活身体器官并带来身心松弛与修复。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "burnout", "weight": "primary", "reason": "从古老出汗仪式里找回身体感知，帮长期紧绷的人重启身心活力"},
+        {"id": "overwhelmed", "weight": "secondary", "reason": "提醒忙乱人群通过有意识的流汗与热浴给过载的神经降噪"}
+      ]
+    },
+    {
+      "article_id": "vol0045-c03",
+      "summary": "站在计算机浪潮兴起前夜发出冷静追问，借行业术语壁垒与信息过剩现象，警示盲目崇拜技术效率而忽略意义与判断。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "world", "weight": "primary", "reason": "放在AI浪潮下依然刺耳的预言：看清技术狂热背后谁在掌握话语权"},
+        {"id": "plateau", "weight": "secondary", "reason": "点破信息越多越好的幻觉，追问海量资讯究竟解决了什么真问题"}
+      ]
+    },
+    {
+      "article_id": "vol0001-c06",
+      "summary": "阐释致富所需的「可测量性」与「可放大性」双要素，指出仅靠计件式勤奋无法突破上限，高回报往往伴随决策杠杆与风险。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "money", "weight": "primary", "reason": "拆解劳动回报差距的底层机制：衡量贡献与放大杠杆缺一不可"},
+        {"id": "venture", "weight": "secondary", "reason": "解释为什么安稳打工难获超额回报，鼓励寻找能放大决策的工作"}
+      ]
+    },
+    {
+      "article_id": "vol0003-c06",
+      "summary": "归纳独立思考者的三项特质——挑剔真相、拒受摆布与旺盛好奇心，并给出筛选信息圈子与对抗从众心理的实用练习。",
+      "help": "method",
+      "dilemmas": [
+        {"id": "muddled", "weight": "primary", "reason": "教你建起质疑过滤网并亲近异见者，摆脱人云亦云的从众思维"},
+        {"id": "plateau", "weight": "secondary", "reason": "把座右铭从喜欢换成好奇，借挑剔求真的习惯持续发现新想法"}
+      ]
+    },
+    {
+      "article_id": "vol0006-c04",
+      "summary": "区分「天生聪明」与「产生重要新思想」的本质差别，引导读者把注意力从不可控的智商转移到可刻意培养的创造品质。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "plateau", "weight": "primary", "reason": "打破唯智商论，让你把精力投向真正能产出新点子的可控习惯"},
+        {"id": "anxious", "weight": "secondary", "reason": "缓解自己不够聪明的自我怀疑，把焦点放回具体的思考与创作"}
+      ]
+    },
+    {
+      "article_id": "vol0007-c04",
+      "summary": "提出好文章的核心配方在于「有用且准确」，反对用模棱两可的话术掩饰无知，并说明写作本身就是挖掘潜在新想法的工具。",
+      "help": "method",
+      "dilemmas": [
+        {"id": "blocked", "weight": "primary", "reason": "用有用且真实校准写作目标，帮你摆脱假大空与下笔犹豫"},
+        {"id": "muddled", "weight": "secondary", "reason": "把写作当成理清模糊直觉的探针，逼自己把复杂问题说透"}
+      ]
+    },
+    {
+      "article_id": "vol0010-c06",
+      "summary": "反直觉指出财富多损于错误投资而非挥霍，时间多耗在「假工作」而非玩乐，因为看似努力的伪装最容易麻痹警觉心。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "money", "weight": "primary", "reason": "提醒拥有一定积蓄的人警惕隐蔽的理财陷阱，守财比省吃俭用更难"},
+        {"id": "overwhelmed", "weight": "secondary", "reason": "撕开忙忙碌碌却无产出的假工作面具，停止无效自我感动"}
+      ]
+    },
+    {
+      "article_id": "vol0016-c06",
+      "summary": "剖析「管理者时间表」与「创造者时间表」的根本冲突，解释零碎会议为何会摧毁半天心流，并给出保护整块创作时间的解法。",
+      "help": "method",
+      "dilemmas": [
+        {"id": "overwhelmed", "weight": "primary", "reason": "看清零散日程为何总让你做不成大事，学会把会议集中成块"},
+        {"id": "blocked", "weight": "secondary", "reason": "为写作者与开发者争取至少半天的免打扰时段，渡过创作热身期"}
+      ]
+    },
+    {
+      "article_id": "vol0032-c04",
+      "summary": "批判学校教育养成的「为分数而学」与应试钻营习惯，指出这种只求过关的思维惯性会在毕业后继续阻碍真实成长。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "plateau", "weight": "primary", "reason": "点破刷题式学习为什么到了真实世界就失效，重拾真问题导向"},
+        {"id": "office", "weight": "secondary", "reason": "帮习惯了等标准答案与考核指标的人，理解职场里无人打分的现实"}
+      ]
+    },
+    {
+      "article_id": "vol0034-c04",
+      "summary": "反对凭空头脑风暴找点子，主张从自己亲身遇到且能亲手解决的真实痛点出发，在少有人注意的角落寻找创业契机。",
+      "help": "method",
+      "dilemmas": [
+        {"id": "venture", "weight": "primary", "reason": "给想创业却没方向的人指路：先找自己迫切想用且能做出来的东西"},
+        {"id": "deciding", "weight": "secondary", "reason": "提供检验创业点子真伪的三条标尺，避免一头扎进伪需求"}
+      ]
+    },
+    {
+      "article_id": "vol0036-c04",
+      "summary": "界定「创业公司」的真正标准在于高速增长而非成立时间或融资标签，把增长视为校准产品方向与日常决策的指南针。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "venture", "weight": "primary", "reason": "帮创业者分清普通小生意与高速成长项目的本质差异及决策准绳"},
+        {"id": "deciding", "weight": "secondary", "reason": "在纷繁的创业杂务中确立唯一核心指标，辅助产品与运营取舍"}
+      ]
+    },
+    {
+      "article_id": "vol0039-c03",
+      "summary": "借育儿与失去至亲的体悟将抽象时间具象为有限周末，呼吁对真正想做之事保持不耐烦，别把重要的人和事拖到以后。",
+      "help": "solace",
+      "dilemmas": [
+        {"id": "lost", "weight": "primary", "reason": "用有限周末的直观冲击唤醒时间紧迫感，帮你在犹豫里立刻迈步"},
+        {"id": "people", "weight": "secondary", "reason": "提醒趁早去见在意的人，别让日常忙碌酿成无法挽回的遗憾"}
+      ]
+    },
+    {
+      "article_id": "vol0040-c03",
+      "summary": "拆解童年教育在「工作」与「乐趣」之间划下的裂痕，剖析高薪名声陷阱，探讨如何透过持续创造找到真正热爱的事。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "lost", "weight": "primary", "reason": "帮你识别体面高薪背后的虚荣陷阱，重新发现真正能沉浸的工作"},
+        {"id": "burnout", "weight": "secondary", "reason": "解释为什么把工作当纯谋生苦差必然疲惫，指引向创造型工作转型"}
+      ]
+    },
+    {
+      "article_id": "vol0051-c03",
+      "summary": "借天文学与航空设计典故论证好品味并非纯主观偏好，提炼优秀创造背后的共性法则，指导如何打磨出众的产品。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "venture", "weight": "primary", "reason": "为做产品与做设计的人建立审美标尺，解释为何好看往往意味着好用"},
+        {"id": "plateau", "weight": "secondary", "reason": "帮卡在模仿阶段的人理解何为高级品味，通过刻意审美训练突破瓶颈"}
+      ]
+    },
+    {
+      "article_id": "vol0063-c06",
+      "summary": "点明所有杰作都源于惨不忍睹的草稿，指出拖延中的煎熬并不比动手修改更省力，唯有接纳初期的笨拙才能真正开始创造。",
+      "help": "solace",
+      "dilemmas": [
+        {"id": "blocked", "weight": "primary", "reason": "卸下一出手就必须完美的心理包袱，勇敢允许自己先写出烂草稿"},
+        {"id": "overwhelmed", "weight": "secondary", "reason": "看清在焦虑拖延中内耗其实同样耗神，不如立刻动手进入迭代"}
+      ]
+    },
+    {
+      "article_id": "vol0068-c03",
+      "summary": "剖析纽约、波士顿与硅谷等城市向居民传递的隐形价值观信号，强调外部环境对个人志向的深层塑造力，建议主动择城而居。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "deciding", "weight": "primary", "reason": "当面临城市迁移或工作地选择时，提供一套观察环境气质的标尺"},
+        {"id": "lost", "weight": "secondary", "reason": "解释为何个人意志常敌不过周围氛围，鼓励去能激发自己野心的地方"}
+      ]
+    },
+    {
+      "article_id": "vol0108-c04",
+      "summary": "预测人工智能将大幅消解职场强制写作的压力，揭示写作之所以困难源于思考本身，未来社会将分化为能写与不能写两群人。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "world", "weight": "primary", "reason": "点出AI代写普及后人类思考能力分化的远景，警醒人别外包思维"},
+        {"id": "blocked", "weight": "secondary", "reason": "直言写不出来的根源往往是没想清楚，把写作卡顿归因于思维训练"}
+      ]
+    },
+    {
+      "article_id": "vol0117-c01",
+      "summary": "从加州车库创业传奇切入，分析低成本「边缘空间」如何降低试错门槛，让未经主流认可的怪想法得以自由生长与孵化。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "venture", "weight": "primary", "reason": "启发想折腾新事的人主动营造低成本试错角落，不必先求外界批准"},
+        {"id": "world", "weight": "secondary", "reason": "从地理气候与空间成本的独特角度，解释为何特定地方更容易孕育创新"}
+      ]
+    },
+    {
+      "article_id": "vol0011-c05",
+      "summary": "以 Superhuman 实战历程为例，把抽象的「产品市场匹配」拆解为可追踪调研指标，示范如何依用户反馈定向迭代。",
+      "help": "method",
+      "dilemmas": [
+        {"id": "venture", "weight": "primary", "reason": "给早期做产品的人提供可量化的PMF诊断引擎，告别盲目猜测"},
+        {"id": "deciding", "weight": "secondary", "reason": "用核心用户满意比例指导功能取舍，明确下一步该修哪里、服务谁"}
+      ]
+    },
+    {
+      "article_id": "vol0051-c05",
+      "summary": "从敞篷车、年份威士忌与辣椒差价等生活细节入手，通俗揭示价格由市场供需共同塑造的机制，破除商家单方定价误区。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "world", "weight": "primary", "reason": "用鲜活生活实例讲透供需定价与税收转嫁，建立日常经济学直觉"},
+        {"id": "money", "weight": "secondary", "reason": "帮你在消费与谈薪时看懂价格与工资背后的稀缺和供求博弈"}
+      ]
+    },
+    {
+      "article_id": "vol0019-c07",
+      "summary": "借切片面包问世十五年却无人问津的往事，说明好产品不会自动流行，唯有精准打动愿意分享的先锋人群才能引爆传播。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "venture", "weight": "primary", "reason": "破除酒香不怕巷子深执念，提醒做产品的人同样要设计传播力"},
+        {"id": "world", "weight": "secondary", "reason": "解释为什么优质理念也会被埋没，教你读懂大众采纳新事物的节奏"}
+      ]
+    },
+    {
+      "article_id": "vol0076-c07",
+      "summary": "批判职场把共情、担当与连接力贬低为「软技能」的偏见，指出这些难以被表格量化的真本事才是决定团队成败的关键。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "office", "weight": "primary", "reason": "重新定义职场核心竞争力，别在只盯着硬指标时忽略了人际与担当"},
+        {"id": "leading", "weight": "secondary", "reason": "说明技能相似的团队为何产出悬殊，指引管理者看重真正的团队粘合剂"}
+      ]
+    },
+    {
+      "article_id": "vol0012-c07",
+      "summary": "以三个学期修完四年大学学分的亲身挑战为引，强调时间管理的前提是目标清晰，核心不是苦行自律而是立刻去做热爱之事。",
+      "help": "method",
+      "dilemmas": [
+        {"id": "overwhelmed", "weight": "primary", "reason": "纠偏把效率当苦行的误区，用明确目标和立刻行动打破拖延循环"},
+        {"id": "lost", "weight": "secondary", "reason": "点明没有方向感时谈效率都是空耗，先弄清自己真正想追的目标"}
+      ]
+    },
+    {
+      "article_id": "vol0077-c06",
+      "summary": "借网友讨论提出看待金钱的新隐喻：把钱视作类似电流的流动能量而非死物囤积，从而卸下对匮乏的恐惧，重塑消费与投资观。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "money", "weight": "primary", "reason": "打破只攒不动才安全的匮乏焦虑，理解金钱在交换中才释放价值"},
+        {"id": "anxious", "weight": "secondary", "reason": "松解对缺钱的紧绷心态，把打理财务视作能量流转而非零和争夺"}
+      ]
+    },
+    {
+      "article_id": "vol0015-c07",
+      "summary": "从技术哲学维度梳理技术比科学更原初的地位，剖析现代技术「普遍化、控制性与自我封闭」特征如何消减世界的意义。",
+      "help": "perspective",
+      "dilemmas": [
+        {"id": "world", "weight": "primary", "reason": "从文明与哲学根底看清技术时代：技术不只是中立工具，也在塑造人"},
+        {"id": "lost", "weight": "secondary", "reason": "提醒在效率与控制理性统治一切的年代，追问人与世界的本真意义"}
+      ]
+    }
+  ]
+}

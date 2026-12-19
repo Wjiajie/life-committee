@@ -1,0 +1,730 @@
+{
+  "batch": "batch-06",
+  "articles": [
+    {
+      "article_id": "vol0116-c02",
+      "summary": "透过匈牙利作家拉斯洛的创作谱系，拆解看似压抑繁复的末世长句背后，如何藏着有分寸的幽默与语言节律。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "面对宏大主题不敢下笔时，看他如何把密集思辨编织成有呼吸感的句子"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "借东欧转型与时代动荡中的文学书写，体会人如何在混乱世界里守住精神尺度"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0044-c04",
+      "summary": "拆解擅长者学新技能总想放弃的心理根源，提出不必全能精通，用几项普通技能搭配核心长板即可打造职业弹性。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "总在短板技能上受挫放弃时，教你降低完美主义门槛并借长板组合突破"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "不再逼自己样样拿第一，帮你甩掉学什么都要精通的无谓精神消耗"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "独立做事往往需要跨界能力，用及格线技能拼图足以支撑小团队或个人产品"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0106-c03",
+      "summary": "拨开办公室福利与价值观标语的迷雾，指出真正决定组织走向的文化，藏在领导者每次关键取舍与行为标准里。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "带团队光靠写价值观墙贴没用，得用每次奖惩和取舍立住真实的行为准则"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "创业初期别把福利误当文化，看清哪些日常习惯会在扩张后决定公司生死"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0010-c07",
+      "summary": "基于多年人际关系研究指出，刻意麻痹痛苦会连带切断快乐，唯有放下完美防备允许自己被看见，才能建立真实联结。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "在关系里习惯伪装强硬时，帮你理解适度袒露脆弱才是让彼此走近的起点"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "总为不够完美而自我攻击时，学会把脆弱当成正常人性而非个人缺陷"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0049-c05",
+      "summary": "用弹珠罐比喻与 BRAVING 七维框架拆解信任如何由日常小事积累，并强调一切对外信任的前提是先学会信任自己。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "说不清为什么渐渐不信任某人时，提供界限、可靠等七个维度的具体排查尺"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "团队信任不是靠团建一次换来的，而是靠日常守约和守密一颗颗攒进弹珠罐"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "先建立对自己的信任，减少遇事反复怀疑自身判断与自我拆台的内耗"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0054-c07",
+      "summary": "精准辨析“认识论泡沫”与“回音室”的机制差异：前者只是漏听了外面的声音，后者却会让人主动免疫并排斥一切反证。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "自以为信息全面却依然固执己见时，对照这套概念检查自己的信任过滤机制"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "看懂舆论极化为何越辩越僵，不再把复杂的社会信任危机简单归咎于别人蠢"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "提醒自己打破信息茧房不能只靠多刷资讯，还得重建对异质信源的基本开放"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0015-c06",
+      "summary": "戴锦华在对话中反思媒介简化、屏幕自恋与偶像现象，认为人无法直接教化他人，只能从改变自己出发寻找生命乐趣。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "在学历与内卷压力下找不到活着的热情时，提醒你别等别人指路而要寻找本心之乐"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "拆解屏幕文化如何制造虚假自恋，帮你在快速变化的舆论场里保持清醒距离"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "做老师或长辈总想说服别人时，明白影响他人的力量来自人格示范而非说教"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0098-c04",
+      "summary": "临床心理学家结合自身在医院团队耗竭的经历，给出调低不切实际期望、设立工作边界与重建支持的倦怠恢复路径。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "对原本热爱的工作变得麻木易怒时，带你识别倦怠症状并用设定边界逐步复原"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "同时被工作杂务与家庭责任挤满时，学会对额外要求说不而不是继续硬吞"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0001-c03",
+      "summary": "在对话中阐释第一性原理与持续纠错心态：把假设自己有错当成常态，才能在重大工程与决策里不断逼近正确方向。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "第一性原理 + 永远假设自己有错，减少认知傲慢"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "持续迭代纠错，而不是固守已有结论"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0039-c05",
+      "summary": "在写给特斯拉全员的效率邮件中直指无意义会议的浪费，主张一旦无法在会议中贡献价值就果断离开，夺回专注时间。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "会议没有贡献就该离开：对低效协作的直接规则"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "用退出会议夺回时间，而不是硬撑"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0062-c07",
+      "summary": "转述未来学家理查德·沃森的慢阅读习惯，说明戒掉高频刷热点改用长周期信息源，反而能筛掉噪音看懂长期趋势。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "天天看资讯却毫无长进时，学会砍掉即时新闻源并把注意力留给能沉淀的深度阅读"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "被突发消息牵着情绪走时，用几个月后是否还重要这把尺子滤掉无谓焦虑"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0130-c12",
+      "summary": "节选自《悲剧的诞生》，借象征清晰秩序的日神与象征狂欢融合的酒神两股冲动，阐明伟大创造如何在理性与本能的碰撞中诞生。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "创作过度追求工整或陷入纯情绪发泄时，帮你找回形式控制与原始冲动的平衡"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "对人生的矛盾与非理性感到困惑时，提供超越非黑即白道德说教的审美视角"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0013-c07",
+      "summary": "身兼多家公司创始人与父亲的作者，分享他统筹工作、家庭与自我成长的 8+1 生活框架，演示如何有意识地分配精力。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "同时想做好好几件事却天天救火时，给你一套把时间和精力分区托管的实操结构"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "担心在事业里狂奔却搞砸健康与家庭时，帮你定期校准生活各个板块的比重"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0025-c04",
+      "summary": "梳理英美自由放任学派与德国李斯特学派的百年分歧，借东亚工业崛起案例解释不同国家经济体制背后的底层逻辑差异。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "面对各国产业补贴与自由贸易之争一头雾水时，帮你建立看懂宏观博弈的历史框架"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "破除“全世界只有一种标准经济规则”的预设，学会用多套坐标理解现实现象"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0116-c03",
+      "summary": "2025 年诺贝尔物理学奖揭晓后的即时访谈，约翰·克拉克反复致敬四十年前伯克利实验室的同伴，还原长跑式科研的协作温度。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "看到顶尖学者在最高荣誉时刻念念不忘四十年前的战友，感受真正的同行情谊"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "基础研究需要几十年才被世界听见，给正在冷门长跑里怀疑意义的人一份笃定"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0105-c01",
+      "summary": "布罗茨基在毕业典礼上逆向忠告学生：学校从不教人如何对抗无聊，而焦虑、麻木与颓废本质上都是生活重复感引发的病症。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "莫名陷入焦躁、倦怠或沉迷新鲜刺激时，帮你认出背后作祟的其实是生命中的重复"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "看透日常工作和生活总有单调重复的一面，不再一感到无趣就急着全盘推翻"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "走出校园或进入稳定期却突然觉得空虚时，提供一份不敷衍的清醒心理预防针"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0109-c05",
+      "summary": "长篇解读亨利·乔治经典《进步与贫困》，揭示为何工业与科技越发达普通人生活成本越高，还原地租吞噬劳动红利的机制。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "搞不懂技术明明进步了为何生活压力更大时，从土地与地租结构看清背后的分配逻辑"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "帮你跳出只怪自己不够努力的单一归因，理解房租与资产价格如何重塑个人财务处境"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0020-c04",
+      "summary": "在播客对谈中回顾从发明验证码、用 reCAPTCHA 数字化图书到创办多邻国的创业历程，展示如何将小灵感做成亿级产品。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "看懂创业者怎么把学术点子接上真实商业模式，甚至把免费产品跑成高估值公司"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "面对卖掉项目还是开启完全陌生的新事业时，看他如何权衡使命感与商业机会"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0036-c03",
+      "summary": "剖析多邻国如何在满是短视频甜点的手机里推销学习这盘西兰花，通过免费模式与游戏化心理学把坚持变成有意义的习惯。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "学外语或新技能总是三分钟热度时，看懂产品团队如何用即时反馈设计让人停不下来"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "做教育或工具产品愁留存时，拆解多邻国借用社交媒体成瘾机制却服务长期价值的做法"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "总被手机娱乐夺走注意力时，对比刷两小时短视频与微学习带来的意义感差异"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0051-c04",
+      "summary": "探讨现代人普遍遭遇的“时间贫困”现象，说明缺时间与缺钱、多线承压一旦叠加，会怎样持续放大焦虑并拖垮生活秩序。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "天天像在跟截止日期赛跑时，看清时间匮乏如何形成恶性循环并拖垮日常掌控感"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "不再只用银行余额衡量富足，把时间自由和注意力主权也算进个人的真实资产表"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "理解为何明明没做什么大错却总是喘不过气，减轻时间不足带来的自责感"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0044-c05",
+      "summary": "以 Wait But Why 的 Tim Urban 为例，拆解碎片阅读时代下，深度长文为何反而更能打动聪明读者并自发破圈传播。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "担心自己写得太长没人看而不敢动笔时，用真实案例证明好长文自有它的硬核受众"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "做独立自媒体或内容产品不想陷入标题党内卷时，看清长周期深度内容的护城河"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0019-c04",
+      "summary": "整理自张忠谋的企业策略课程讲义，涵盖创始人主动塑造文化、明确核心优势，以及管理者为何不应追求做个“可爱”的好人。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "带团队总怕得罪人而和稀泥时，看清好管理者为什么往往不可爱却能立住规则"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "公司刚起步别指望文化自动变好，从一开始就得由创始人明确行为准则与核心优势"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "面对复杂经营判断拿不准时，学会把长期积累的管理直觉和客观数据验证结合起来"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0048-c05",
+      "summary": "精炼梳理《Models》的亲密关系框架，指出魅力并非话术套路，而是源于立足自我价值的低需求感、真实表达与接纳脆弱。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "在找伴侣时总忍不住讨好伪装或陷入计算时，帮你把重心拉回真诚展示与情绪连接"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "过度在意别人怎么看自己时，练习减少向外索取认可的高需求感，稳住自我边界"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0112-c01",
+      "summary": "“电力技术栈”系列开篇，借能量、智能与行动三要素的互补关系，对比中美在闭源模型与开源加硬件落地之间的战略押注。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "只盯着大模型参数竞赛看不懂产业走势时，帮你把能源和制造动作拉回同一张棋盘"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "用“把互补品商品化”的商业原则，看清 AI 创业里究竟哪一层更容易握住筹码"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0112-c02",
+      "summary": "从法拉第、麦克斯韦到洛伦兹的电磁学演进讲起，追溯物理基础如何一步步铺就现代电机、电网与电气化工业的底层技术栈。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "想理解为什么西方重振制造业要从电力抓起时，从物理史源头看清电气化的底座"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "跳出零碎行业新闻，用从基础科学到工业应用的长链条视角升级认知坐标系"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0112-c03",
+      "summary": "拆解电机为何是电力技术栈的心脏，解释 1983 年钕磁铁突破与全球九成稀土产能格局如何成为电动车和机器人的卡脖子关键。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "新闻总提稀土卡脖子却不知为何如此致命时，一口气讲透永磁铁在现代电机里的不可替代性"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "投身硬件、无人机或具身智能前，提前看清供应链最底层的材料与产能约束"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0112-c04",
+      "summary": "聚焦逆变器与功率半导体等电力电子器件，说明能毫秒级精准编排电流波形的“周围神经系统”如何以大幅降本重写现代工业。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "只知算力芯片不知功率器件时，看懂电力电子如何像神经系统一样让能源听懂指令"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "用具体成本下降曲线理解硬件领域的隐形复利，不再只盯着消费软件里的指数变化"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0112-c05",
+      "summary": "区分吸睛的 GPU 与决定机器可靠运转的微控制器，指出在电气化与物理世界落地中，确定性控制与嵌入式算力比通用智能更关键。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "被算力炒作晃花眼时，分清训练大模型的芯片与驱动现实机器的嵌入式芯片有何不同"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "破除“AI 够聪明就能解决一切物理问题”的幻觉，看清工程落地对确定性的刚需"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0112-c06",
+      "summary": "总结全系列观察：当开源浪潮把智能变成唾手可得的日用品后，真正决定竞争胜负的是谁能最快把想法大规模制造为实物。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "面对开源大模型追平前沿实验室的新格局，重新评估算力垄断与制造落地谁更有后劲"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "提醒创业者别只追逐日益平价的模型智力，去寻找把技术快速变成实物的落地优势"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0124-c01",
+      "summary": "借重读《安娜·卡列尼娜》后的空落感发出宣言：科技进步不断扩充人类的“手段”，但“意义”的答案只能从我们自己身上找。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "好不容易实现目标却突然茫然不知“那又如何”时，帮你分清人生手段与终极意义"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "在加速狂奔的技术乐观叙事里踩一脚刹车，思考效率提升之后人究竟想过怎样的生活"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0015-c04",
+      "summary": "帕特里克·科里森在斯坦福对谈中复盘 Stripe 起步经过，分享找首批用户、筛选产品需求及从技术骨干转型管理者的思考。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "想做开发者工具或底层服务时，看 Stripe 如何从副业痛点切入并找到第一批种子用户"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "写代码出身的创始人不知怎么带大团队时，参考他从几个人小作坊转型的真实体验"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0018-c04",
+      "summary": "回顾 Stripe 从写出第一行代码到耗时近两年公开发布的 0 到 1 历程，详解早期产品打磨、用户反馈与组织搭建经验。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "从延迟发布到找用户的实操：Stripe 早期怎么长出来"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "组织与反馈回路在 0→1 阶段怎么建"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0041-c08",
+      "summary": "公开 Stripe 创始人在日常业务之外长期追踪的一组跨学科问题清单，示范如何用好问题牵引长期观察而不只是低头解决问题。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "天天刷碎片信息却没有主线思考时，对照一份顶级创业者的问题清单学会自己立题"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "纠结眼前琐事找不到重点时，提醒自己有时提出一个好问题比急着解十道小题更关键"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0036-c05",
+      "summary": "回溯“摘录本”这一古老知识工具，说明为什么把读到的金句、笔记和念头存进可检索的个人库里反复搅拌，能让创意持续复利。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "看了很多好内容却依然输出干瘪时，给你一套把分散笔记连成网络的具体存钱方法"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "写东西总觉得大脑空空没素材时，先从建立属于自己的摘录本开始积攒碰撞原料"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0076-c05",
+      "summary": "揭穿各种“只管去做”鸡汤无效的真相：很多人迟迟不动笔或拖延，不是懒惰，而是骨子里总能找借口说服自己“我的事没那么重要”。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "点子兴奋了半天却因为怕不够好而永远不发布时，先学会认真对待自己的表达冲动"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "老觉得别人的期望才算正事、自己的渴望不值一提时，给你一次温和却清醒的自我确认"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "时间总是被“不得不做”的事情填满时，停下来看看是不是在借忙碌逃避真正想做的事"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0030-c05",
+      "summary": "公开自己打磨几十年的极客级个人基础设施：从带电脑的跑步机、全量历史邮件笔记归档到自建联系人系统，拆解高产背后的系统工程。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "每天被琐事与联系人信息搞得手忙脚乱时，参考顶级极客如何用工具替代大脑死记"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "想把长期积累的笔记和数据变成可用资产时，见识一套跨越几十年的个人数字档案架构"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0042-c05",
+      "summary": "论述“计算”作为继语言、数学与逻辑之后的新形式化范式，如何借助计算不可约性等概念重新解释人工智能、宇宙规则与问题求解。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "觉得人工智能与复杂系统难以捉摸时，换上“万物皆可计算推演”的底层世界观"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "总想用简单公式一眼看穿复杂事物时，了解“计算不可约性”为何意味着有些结果只能跑出来"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0092-c06",
+      "summary": "从“大脑是信息处理机”的常见比喻出发，对比香农信息论与物理世界中的信息定义，带你看清思考、计算与记忆背后的真实成本。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "整天用“信息”这个词却说不清它指什么时，帮你把数学定义与物理实体拆解清楚"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "对 AI、神经科学和意识的底层边界好奇时，用一杯水、一块电路就能懂的直觉入门"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0118-c03",
+      "summary": "泰勒·科文专访 83 岁的《全球概览》创办人斯图尔特·布兰德，探讨老年保持好奇、亚文化与创新土壤，以及转向长期“维护”的文明智慧。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "害怕随着年纪增长失去探索热情时，看 83 岁的布兰德如何依然对世界保持旺盛好奇"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "在人人追捧颠覆与速度的科技文化里，重新看见“长期维护”与制度建设的重量"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0017-c05",
+      "summary": "用极简框架拆解市场的三大核心支柱：信息不对称创造撮合价值，正外部性留住多方参与，市场深度则决定交易活力与规模上限。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "想做双边平台或撮合生意却没人来时，用这三要素逐一排查产品机制到底卡在哪"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "天天跟着别人谈市场却概念模糊时，建立一套直观可检视的经济学底层定义"
+        }
+      ]
+    }
+  ]
+}

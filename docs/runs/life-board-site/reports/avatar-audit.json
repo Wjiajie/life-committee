@@ -1,0 +1,362 @@
+{
+  "bad": [
+    {
+      "id": "lewis-waller",
+      "reason": "too_small bytes=6525 512x512",
+      "provider": "website"
+    }
+  ],
+  "duplicate_byte_groups": {},
+  "top50": [
+    {
+      "id": "venkatesh-rao",
+      "status": "ok",
+      "provider": "override",
+      "title": null,
+      "path": "/avatars/venkatesh-rao-ink.png"
+    },
+    {
+      "id": "paul-graham",
+      "status": "ok",
+      "provider": "wikipedia",
+      "title": "Paul Graham (programmer)",
+      "path": "/avatars/paul-graham-ink.png"
+    },
+    {
+      "id": "kevin-simler",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "scott-alexander",
+      "status": "ok",
+      "provider": "website",
+      "title": null,
+      "path": "/avatars/scott-alexander-ink.png"
+    },
+    {
+      "id": "naval-ravikant",
+      "status": "ok",
+      "provider": "wikipedia",
+      "title": "Naval Ravikant",
+      "path": "/avatars/naval-ravikant-ink.png"
+    },
+    {
+      "id": "packy-mccormick",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "david-perell",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "lawrence-yeo",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "tim-urban",
+      "status": "ok",
+      "provider": "wikipedia",
+      "title": "Tim Urban (author)",
+      "path": "/avatars/tim-urban-ink.png"
+    },
+    {
+      "id": "charlie-munger",
+      "status": "ok",
+      "provider": "wikipedia",
+      "title": "Charlie Munger",
+      "path": "/avatars/charlie-munger-ink.png"
+    },
+    {
+      "id": "henrik-karlsson",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "james-clear",
+      "status": "ok",
+      "provider": "wikipedia",
+      "title": "James Clear",
+      "path": "/avatars/james-clear-ink.png"
+    },
+    {
+      "id": "sarah-perry",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "tiago-forte",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "alan-watts",
+      "status": "ok",
+      "provider": "wikipedia",
+      "title": "Alan Watts",
+      "path": "/avatars/alan-watts-ink.png"
+    },
+    {
+      "id": "bertrand-russell",
+      "status": "ok",
+      "provider": "wikipedia",
+      "title": "Bertrand Russell",
+      "path": "/avatars/bertrand-russell-ink.png"
+    },
+    {
+      "id": "jeff-bezos",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "kevin-kelly",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "adam-mastroianni",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "alan-kay",
+      "status": "ok",
+      "provider": "wikipedia",
+      "title": "Alan Kay",
+      "path": "/avatars/alan-kay-ink.png"
+    },
+    {
+      "id": "andrew-huberman",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "cedric-chin",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "eliezer-yudkowsky",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "herbert-simon",
+      "status": "ok",
+      "provider": "wikipedia",
+      "title": "Herbert A. Simon",
+      "path": "/avatars/herbert-simon-ink.png"
+    },
+    {
+      "id": "jerry-neumann",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "morgan-housel",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "patrick-collison",
+      "status": "ok",
+      "provider": "wikipedia",
+      "title": "Patrick Collison",
+      "path": "/avatars/patrick-collison-ink.png"
+    },
+    {
+      "id": "richard-dawkins",
+      "status": "ok",
+      "provider": "wikipedia",
+      "title": "Richard Dawkins",
+      "path": "/avatars/richard-dawkins-ink.png"
+    },
+    {
+      "id": "taylor-pearson",
+      "status": "ok",
+      "provider": "website",
+      "title": null,
+      "path": "/avatars/taylor-pearson-ink.png"
+    },
+    {
+      "id": "ted-chiang",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "xiang-biao",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "zhang-yiming",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "agnes-callard",
+      "status": "ok",
+      "provider": "website",
+      "title": null,
+      "path": "/avatars/agnes-callard-ink.png"
+    },
+    {
+      "id": "alex-danco",
+      "status": "ok",
+      "provider": "website",
+      "title": null,
+      "path": "/avatars/alex-danco-ink.png"
+    },
+    {
+      "id": "alex-soojung-kim-pang",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "allen-zhang",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "andrew-abbott",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "atul-gawande",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "ben-thompson",
+      "status": "ok",
+      "provider": "wikipedia",
+      "title": "Ben Thompson (analyst)",
+      "path": "/avatars/ben-thompson-ink.png"
+    },
+    {
+      "id": "brandon-chu",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "brene-brown",
+      "status": "ok",
+      "provider": "website",
+      "title": null,
+      "path": "/avatars/brene-brown-ink.png"
+    },
+    {
+      "id": "brian-eno",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "c-s-lewis",
+      "status": "ok",
+      "provider": "website",
+      "title": null,
+      "path": "/avatars/c-s-lewis-ink.png"
+    },
+    {
+      "id": "christopher-alexander",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "clay-shirky",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "dan-silvestre",
+      "status": "ok",
+      "provider": "website",
+      "title": null,
+      "path": "/avatars/dan-silvestre-ink.png"
+    },
+    {
+      "id": "dan-wang",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "daniel-jeffries",
+      "status": "ok",
+      "provider": "website",
+      "title": null,
+      "path": "/avatars/daniel-jeffries-ink.png"
+    },
+    {
+      "id": "david-brooks",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    },
+    {
+      "id": "david-graeber",
+      "status": "not_found",
+      "provider": null,
+      "title": null,
+      "path": null
+    }
+  ]
+}

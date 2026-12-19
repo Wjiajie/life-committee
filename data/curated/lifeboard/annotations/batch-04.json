@@ -1,0 +1,740 @@
+{
+  "batch": "batch-04",
+  "articles": [
+    {
+      "article_id": "vol0027-c04",
+      "summary": "作者在五十岁陷入婚姻危机与抑郁时，借追索休谟与佛教哲学的历史渊源，在智识探索中走出低谷。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "五十岁陷入抑郁与危机时，如何用求知欲对抗无力感"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "当旧有生活坐标崩塌，重新寻找智识上的精神锚点"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "用严谨的档案考据代替空转，把困惑变成可追索的问题"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0075-c05",
+      "summary": "借连环追问拆解人对结果的执念与恐惧，鼓励从童年想象般的自由视角重新盘点真正看重的生活。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "用假设问题剥离现实束缚，看清自己真正想要的生活"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "分清嘴上重视与内心真实在意，减少选择时的自欺"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "卸下对结果的紧盯，为非线性的尝试留出空间"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0038-c07",
+      "summary": "梳理品味如何从艺术领域走进产品、社交与招聘判断，并把它当作一种可以刻意积累的隐性知识。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "打破只会看标准答案的停滞，建立自己的鉴赏标尺"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "创作或选品拿不准好坏时，从日常偏好里训练直觉"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "把模糊的个人好恶梳理成可感知、可校验的判断依据"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0011-c04",
+      "summary": "指出多数现实技能缺乏固定规则，只靠模板和刻意练习很难掌握，真正关键是贴近高手习得隐性知识。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "解释为何背熟模板和道理依然停滞，指出学徒式模仿路径"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "职场复杂局面没有现成剧本，需从观察反馈中积累直觉"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0038-c06",
+      "summary": "质疑脱离现实的决策推演框架，说明很多关键信息只有在亲身踏入迷雾、采取行动后才会浮现。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "框架算不出的地方：先行动，信息才会来"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "规划有时是对未知的拖延，微笑也可启动状态"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0058-c06",
+      "summary": "将观察力视为可借冥想、写作与阅读主动锻炼的技能，帮助人在快节奏麻木中重新捕捉日常细节与线索。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "教你用「嗯」式观察，从日常细节里重新学会看见"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "慢下来观察，对抗信息爆炸里的麻木"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0059-c06",
+      "summary": "围绕目标模糊与量化考核的张力展开，揭示单一指标被过度追逐后如何扭曲组织和个人的原本方向。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "厘清手段指标与真实目的，避免为了漂亮数字而跑偏"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "提醒管理者设计考核时留心指标反噬与形式主义"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "看懂职场中围绕 KPI 产生的荒诞博弈从何而来"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0059-c05",
+      "summary": "梳理历史上复杂社会走向崩溃的常见模式，破除线性进步幻觉，提示组织与文明衰退的早期征兆。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "用历史上的制度退化案例，帮人看懂宏观动荡的深层诱因"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "跳出线性乐观预设，用更冷静的框架审视系统性风险"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0022-c03",
+      "summary": "借物理与数学史中的两类探索者作喻，说明宏观整合者与微观攻坚者各有价值，不必用单一标准自我否定。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "按自己天生的思维气质选位置，不必勉强模仿他人风格"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "认清自己是全局型还是深耕型，避开不擅长的成长路径"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "理解不同认知风格间的互补，减少无谓的路线优劣争论"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0126-c01",
+      "summary": "追问为何人们只被灾难与奇观吸引，倡导把注意力转回每日亲历却习以为常的生活现场与自身经验。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "在头条灾难与耸动消息之外，重新看见日常真实的重量"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "不必等重大题材，身边的普通琐事就是最好的写作起点"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0126-c02",
+      "summary": "记录作者在巴黎广场咖啡馆连续三天写下所有经过的行人、车辆与鸽子，演示如何用穷尽式注视对抗麻木。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "用定点静坐和流水账式白描，直接破除无从下笔的僵局"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "通过持续注视无事发生之处，重新磨利迟钝的感知力"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0071-c03",
+      "summary": "对比学校里有明确路径的结构化学习，阐明现实跨界为何必须依靠自己摸索路径的非结构化学习法。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "走出对教材和课程的依赖，在没有标准答案处重建学法"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "借作者跨界转行的经历，为想换赛道的人提供落地路径"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0130-c15",
+      "summary": "重温有限游戏与无限游戏的本质差异，指出领导者与普通人常误把没有终局的事业和生活当成零和竞赛。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "从一时的胜负焦虑抽身，重新定义人生长期的价值尺度"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "提醒带团队的人分清短期赢面与组织能否持续运转"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "放下非此即彼的竞赛心态，缓解无休止内卷带来的疲惫"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0056-c07",
+      "summary": "回溯标准时钟背后的权力与秩序演变，揭示精准计时在带来便利的同时如何压抑人的自然生理节律。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "看清日程表和时钟背后的社会规训，不再只怪自己不自律"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "反思用钟点切割饮食和作息后，精力与真实感受的枯竭"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "从计时工具的普及史，理解现代工业社会如何重塑生活"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0081-c07",
+      "summary": "借一个“时间倒流双胞胎”的思想实验，将看似私密的大脑意识体验一路追溯到早期宇宙的低熵秩序。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "把日常习以为常的意识放回物理学尺度，刷新对世界的认知"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "示范如何用一个严谨的思想实验追问看似理所当然的前提"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0021-c05",
+      "summary": "对比 Photoshop 与 Figma、Canva 的演化，指出新锐产品如何凭更贴合新场景的原子概念切开大公司护城河。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "为创业做产品找差异化切入点：重新定义核心工作流单元"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "看清 SaaS 时代软件巨头看似稳固的壁垒从何处松动"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0087-c05",
+      "summary": "提出问题不只是向别人索取答案的工具，学会暂时悬置并带着好问题生活，反而能照见隐藏的思维盲点。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "用悬置问题的思考空间，揪出自己平时没察觉的背景假设"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "放下非得立刻找到标准答案的急躁，与未知舒服共处"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "为创作和探索保留开放疑问，避免过早被结论框死"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0082-c06",
+      "summary": "从 IBM 早期磁盘实验室旧址出发，追问人类如何在介质迭代与遗忘浪潮中把数字和物质记忆留存百年。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "以存储硬件演变史为镜，看懂技术加速迭代背后的脆弱性"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "借百年时间尺度重新掂量当下哪些作品和记录值得留存"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0042-c04",
+      "summary": "系统分享用 Anki 建立长期记忆库和研读陌生领域论文的实操经验，并驳斥“检索时代不再需要记忆”的误区。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "给出深度读论文与制卡复习法，解决学得泛却留不住的问题"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "反驳外包记忆的偷懒心态，说明内化概念才是独立思考根基"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0043-c06",
+      "summary": "作者致自己的研究信条，围绕研究与生活的融合、自我打磨以及问题解决与创造两类风格，坦诚拆解科研理想。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "梳理研究者从打磨基本功到创造好问题的长期修炼原则"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "帮追求创造性工作的人看清自己更偏解题者还是提问者"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "揭示研究卡壳时如何借强烈动机与习惯维持创造输出"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0097-c02",
+      "summary": "从一百五十万年前的对称手斧讲起，借助考古长镜头追踪人类如何通过持久器物与公共设施把彼此织进城市网络。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "用考古学百万年尺度看懂现代城市与基础设施如何诞生"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "通过共享空间与器物的历史，理解陌生人何以聚居共生"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0062-c04",
+      "summary": "打破“科技偷走专注”的甩锅心理，指出刷手机只是逃避无聊、疲惫与不安的出口，治本先得直面内在触发因素。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "找出拖延和刷手机背后的情绪诱因，比硬扛更能恢复专注"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "看见自己借信息刺激掩盖的孤独或不安，停止自责内耗"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0120-c01",
+      "summary": "作者写给十岁女儿的一封长信，用望远镜与侦探破案作比，温和而坚定地讲解什么才算可靠的相信理由。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "教人用观测与证据检验观点，不被权威和传言轻易带偏"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "用朴素的科学求证思维，帮你在真假难辨的舆论里站稳"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0120-c02",
+      "summary": "追溯作者从非洲童年、寄宿学校偷看闲书到受家族博物传统熏陶的成长片段，呈现一位学者最初的好奇心起点。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "看一个人如何从童年阅读与环境耳濡目染中长出毕生志业"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "重温纯粹出于追问生命起源而读书的热情，找回求知初心"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0120-c03",
+      "summary": "在专访中与文学出身的主持人对话，探讨好的科学写作如何兼顾严谨逻辑与文学感染力，打破学科壁垒。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "拆解把硬核专业写得通透好读的诀窍，打破表达的干瘪感"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "鼓励非科班读者大胆阅读跨界好书，拓展思考的疆域"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0079-c07",
+      "summary": "用十八条简练命题剖析交通、医疗等复杂系统的风险本质，说明日常运行为什么靠人兜底、灾难又为何常是隐患叠加。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "出事别急着追责单个人，看清制度和流程里的多重漏洞"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "理解大组织为何看似稳固却常在细节处同时失灵"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "做高风险决策时预留安全边际，警惕过度依赖单一防线"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0100-c02",
+      "summary": "回忆初进阿加西教授实验室时被要求反复注视一条普通石鲈鱼的往事，展现扎实观察力如何从枯燥凝视中磨出。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "戒掉浅尝辄止的浮躁，示范从死磕一个具体对象获得真知"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "用聚焦单一物件的笨功夫，收敛面对庞杂领域时的慌乱"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0024-c03",
+      "summary": "不满于非黑即白的争论分级，搭建更细腻的辩论光谱，帮助人看清公共讨论和日常分歧为何总陷于低效互骂。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "拆解争论里的各种错位姿势，避免被情绪化和偷换概念带偏"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "看懂人和人吵架为何越吵越僵，找到更有建设性的沟通层"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0047-c04",
+      "summary": "借科幻“电线头”概念与神经科学发现，区分驱动人不断追求的“想要”与真正带来愉悦的“喜欢”。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "anxious",
+          "weight": "primary",
+          "reason": "分清多巴胺驱动的执念与真实愉悦，少追逐空虚的刺激"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "警惕把拼命想要的东西误当成能让自己真正幸福的终点"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0048-c07",
+      "summary": "指出鸡汤和忠告对不同性格的人往往效果相反，提供一份对照清单帮你反向筛查自己到底该听哪一派建议。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "选路听建议前先照镜子，识别自己需要加压还是松绑"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "跳出群体共鸣的回声室，用逆向检查过滤片面忠告"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0071-c07",
+      "summary": "以八种不同超能力药丸为寓言，映照出人在力量、读心、掌控与自由面前隐秘的欲望、恐惧与代价。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "借超能力假设反照内心真正害怕和渴望的人生状态"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "暴露直觉偏好里的盲点，帮你重新审视对成功的想象"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0081-c04",
+      "summary": "以金斯伯格诗中的“摩罗”作喻，剖析多方博弈下每个理性个体如何共同把系统推入人人受损的恶性内卷。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "用博弈论解释“人人都想变好却越卷越糟”的制度困局"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "看清过度竞争消耗来自结构性协调失灵，减轻无谓自责"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0084-c04",
+      "summary": "借斯科特《国家的视角》中科学林业等案例，揭示自上而下追求整齐可读的宏大改造为何常毁掉地方真实生态。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "看懂顶层统一规划为何常脱离现场复杂性并酿成反效果"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "警示管理与改革者尊重一线隐性经验，别只迷信整齐报表"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0110-c01",
+      "summary": "从切斯特顿小说里的“宽恕逻辑”切入，解释为何相似群体内部反而对微小分歧下手最狠、内耗最烈。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "看透小圈子和群体内部为何更容易互相挑刺、激化摩擦"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "理解团队派系与微妙的立场表态背后隐藏的社交机制"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0087-c06",
+      "summary": "反思“只要逻辑严密就该说服所有人”的念头，指出高明诡辩反而让人警惕论证，真正可靠仍要靠核查。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "警惕看似无懈可击的推理把你绕晕，学会分辨论证与事实"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "明白为什么硬用逻辑压倒别人只会引发防备而非真正信服"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0012-c05",
+      "summary": "Slack 发布前夕的全员备忘录，拆解团队真正要卖给用户的不是零散功能，而是更高效低耗的协作状态。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "帮创业者和做产品的人对焦核心价值，跳出只卖工具的局限"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "示范创始人如何在产品发布前用一封信统一团队的心智共识"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0023-c03",
+      "summary": "坦诚复盘 Slack 的崛起离不开时机运气，并分享其从忽视一线体验的传统企业软件中看见增长切口的经历。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "展示 B 端产品如何靠抓准真实使用者体验打开自然增长"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "戳破幸存者偏差，提醒创业者别把事后总结当成必胜公式"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0127-c02",
+      "summary": "借本雅明生前多张跨年代肖像的细致素描，追溯一位敏感沉思者在流亡与时代阴影下逐渐成形的精神气质。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "示范如何从几张旧照片出发，写出极富质感的人物批评"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "在土星式忧郁的共情描写中，安放敏感者对时代的不安"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "透过三十年代欧洲知识分子肖像，感受个体与历史的撞击"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0010-c05",
+      "summary": "反驳靠拉长工时硬撑的做法，从身体、情绪、思维与精神四个维度给出可立即落地的能量恢复方案。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "打破越加班越内疚的恶性循环，给出可持续工作的恢复节奏"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "把盲目塞满日程转为在关键时段集中高能量，提升单位效率"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0097-c03",
+      "summary": "作者在威斯康星大学科学馆的告别演讲稿，以温厚而带戏剧感的口吻回顾半世纪学术生涯与“空间、地方、归属”之问。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "在人在江湖身不由己的漂泊感中，重新安顿心与地方的连接"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "展示如何体面而真挚地向共事多年的同仁与学生告别"
+        }
+      ]
+    }
+  ]
+}

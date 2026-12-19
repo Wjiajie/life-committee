@@ -1,0 +1,663 @@
+{
+  "batch": "batch-07",
+  "articles": [
+    {
+      "article_id": "vol0033-c03",
+      "summary": "拆解人们把休息等同于躺平刷屏的常见误区，给出用跑步或绘画等主动心流恢复精神的实用方法。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "教你区分麻醉式摸鱼和主动恢复，通过刻意休息重新激活疲惫的身心状态"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "打破不休止忙碌才算努力的愧疚感，帮你把高质量休息放回日程表里"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0040-c08",
+      "summary": "以达尔文等创作者的日常作息为例，论证每天四小时高强度工作配合刻意休息与睡眠才是高创造力的真相。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "戳破每天硬熬八小时的神话，帮陷入精力透支的人接纳节制工作节奏"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "用创意工作的实际极限时长，缓解你没排满全天日程就自责的焦虑"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0123-c03",
+      "summary": "追溯麦克卢汉父子构思媒介四元律的经过，呈现用强化、淘汰、逆转、复现四问看透任何新技术影响的思维框架。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "提供四维观察工具，帮你在新技术浪潮里看清它放大了什么又淘汰了什么"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "跳出非黑即白的技术争论，用结构化视角梳理复杂工具对人感知的改变"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0117-c04",
+      "summary": "复盘个人博客百余篇文章的极端长尾传播数据，说明高产与持续试错才是遇见少数改变局面的异常值的前提。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "减轻你总想每篇都写出爆款的心理包袱，用平时九成平庸去换少数关键突破"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "帮你理解创作与积累的幂律分布，不在漫长平淡期过早怀疑自己停滞不前"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0009-c03",
+      "summary": "借 Notion 早期营销负责人的一手复盘，拆解如何通过刻意放慢扩张、控制社区密度并突出用户作品来培育品牌社区。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "为冷启动产品提供反直觉增长策略，靠高浓度种子社区替代盲目砸钱买量"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "解释人群规模过大反而稀释讨论氛围的规律，帮你守护小圈子的归属感"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0060-c05",
+      "summary": "借数学中的树与半格结构对比自然城市与人造规划，揭示真实有生命力的系统依赖功能交叠而非机械分区。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "让你看清为何很多看似整洁的现代规划和人造体系却让人觉得冷漠僵硬"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "提醒管理者别用死板的树状层级切碎协作，保留跨团队交叠生长的弹性"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0119-c03",
+      "summary": "收录建筑大师对软件工程界的演讲，反思为何过度切分孤立对象会丢失整体生命力，以及模式方法如何重建系统活力。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "跨越建筑与软件两个领域，帮你理解人造世界如何才能长出和谐的秩序感"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "校正只盯着局部零件而忽略整体关联的惯性思维，学会从系统上下文找解法"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0111-c02",
+      "summary": "结合物理、哲学与神经科学对时间的研究，解释为何大脑神经元网络的协同活动才是我们体验到时间流动的真正来源。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "带你从物理方程和大脑神经动力学的双重尺度，重新认识时间到底是什么"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "区分客观物理时间与大脑主观时间旅行，帮你摆脱把时间当单一时钟的刻板认知"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0033-c06",
+      "summary": "以娱乐和文学史上的真实案例说明，执着于凭空原创容易僵化，先认真模仿前辈再自然长出个性才是创新捷径。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "帮卡在起步阶段、害怕作品不够独特的人放下包袱，从模仿心仪范本开始动手"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "给出拆解高手表达并转化为自身风格的练习路径，助你突破手艺瓶颈"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0046-c07",
+      "summary": "长篇剖析彼得·蒂尔思想背后的竞争哲学与终局意识，解释他为何警惕同质化厮杀而专注构建不可替代的垄断优势。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "透过硅谷重要投资人的思想谱系，看懂竞争狂热如何绑架人群与商业格局"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "启发创业者别一头扎进热闹红海厮杀，而是从终局倒推差异化的生存位"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0058-c04",
+      "summary": "以微波炉食品比喻现代社会对便利与量化的盲从，提醒人警惕效率至上正悄悄吞噬生活中的新鲜感与精神丰盈。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "揭示现代经济把一切打包成标准化快餐的趋势，帮你察觉便利背后的同质化代价"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "提醒在效率竞赛里迷茫的人，留住那些无法量化却让人真正活着的美与情感"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0071-c04",
+      "summary": "批判把学习当成塞满信息的「杯中注水法」，指出三倍速刷内容只会加剧表面充实与深层焦虑，真学习需要慢下来消化。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "点破听书刷课无数却毫无长进的症结，教你把重心从输入速度拉回深度咀嚼"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "缓解生怕错过新知识而拼命加速的紧绷感，让你敢于放慢节奏稳稳吸收"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0082-c04",
+      "summary": "对比信息稀缺与信息泛滥两个时代，解析互联网土著如何同时撼动商业、教育与政治领域的旧权威格局。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "用一把钥匙同时解开商业、教育与政治集体洗牌的底层动因，看懂当下失序感"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "帮新入局者看清旧权威松动后的分发新规则，找到个人与小团队的崛起缝隙"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0094-c04",
+      "summary": "分享高性价比选书与信息筛选准则：避开热门畅销书与免费点击诱饵，广泛跨界涉猎冷门深料并用付费筛选良师。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "提供可照搬的选书与付费信息源策略，帮你从同质化畅销内容中突围成长"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "教你看清广告模式与订阅模式的利益差异，主动过滤喂到嘴边的噪音内容"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0101-c03",
+      "summary": "借没有中央指挥却高效运转的蚁群生态，阐明无论是自然界还是人类网络，系统活力往往源于敏捷的局部互动。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "颠覆万事必有顶层中枢的刻板印象，带你看见去中心化网络如何靠局部连接演化"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "启发团队管理者减少事无巨细的遥控，重点优化成员间直接协作的连接机制"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0020-c07",
+      "summary": "明确区分校验认知地图的「认识理性」与兑现个人价值的「工具理性」，打破把冷漠空谈等同于理性的误解。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "帮你校准脑中的认知地图与真实世界的偏差，不再拿错误信念指导行动"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "厘清看清事实和实现目标的关系，让你的行动选择真正对齐内心在意的结果"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0053-c07",
+      "summary": "凝练提出好奇心、放弃、轻盈、公正等十二条思维准则，教你如何坦然接受反例并随时修正脑中错误认知。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "好奇心、放弃、轻盈等十二项，校正被情绪带偏的思考"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0067-c05",
+      "summary": "对比死守单一原则的「法则式思维」与因地制宜的「工具箱式思维」，阐明两者如何从对立走向互补。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "治好非此即彼的思维教条，学会把原则当作方向锚点、把具体方法放进工具箱"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "面对复杂多变的实际难题时，帮你在坚守底线与灵活变通之间找到决策平衡"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0121-c02",
+      "summary": "回顾库布里克拍摄《2001：太空漫游》的不妥协之路，论证为何拒绝直接解释、保留形而上学留白才能成就经典体验。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "以顶住外界质疑坚持晦涩留白的创作实例，给不敢放开手脚做表达的你添底气"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "提醒你别用浅白解释扼杀深层感受，学会允许作品与思考保有一段模糊空间"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0006-c08",
+      "summary": "以认知四象限剖析为什么绝大多数人困在盲目自大里，强调企业与个人跨界破局的关键在于空杯心态与自我否定。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "帮你对照自身处于哪一层认知状态，识别阻碍继续成长的经验傲慢"
+        },
+        {
+          "id": "venture",
+          "weight": "secondary",
+          "reason": "点明行业剧变期带队突围的破局点，靠不断推翻既有套路跟上市场变化"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0037-c03",
+      "summary": "凝练二十五年面试千人的识人经验，提出看懂一个人的核心在于搞清他在玩什么人生游戏及过往经历留下的痕迹。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "给出一套超越表面履历的识人提问视角，帮你在选伙伴、老板或伴侣时少踩坑"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "协助管理者在招人与识人环节看穿伪装，把合适的人放进真正匹配的角色"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0037-c05",
+      "summary": "写给骤然暴富朋友的理财与心性忠告：警惕攀比和虚荣，用钱换回思考空间、识人自主权与反脆弱的生活系统。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "money",
+          "weight": "primary",
+          "reason": "教你把财富从攀比负担变成托举生活的工具，建立抗冲击的财务与能力护城河"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "帮你安顿面对资产波动与周围目光的不安，守住内心的平静与松弛感"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0031-c07",
+      "summary": "梳理资深投资人三十年来对宏观预测的质疑，用扎实论据揭露经济预测的幻觉本质，引导决策回归赔率与风险控制。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "帮你戒掉对确定性预测的依赖，学会在信息不全且无法预知未来时稳健下注"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "纠正追着宏观预言买进卖出的投资冲动，把关注点拉回自身安全边际"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0085-c05",
+      "summary": "剖析快速行动被忽视的复利效应：行动越快，大脑对后续任务的阻力估值越低，还能吸引他人更高频的正向协作反馈。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "解释为什么待办清单越拖越让人窒息，教你用提速和快速收尾重启行动力"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "用压低启动门槛的思路帮你克服完美主义拖延，先快速做完再通过练习提速"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0047-c05",
+      "summary": "由喜剧编剧亲授进入创意状态的实操方法：隔离出不受打扰的时间与空间，从追赶事务的封闭模式切换到开放玩耍心态。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "blocked",
+          "weight": "primary",
+          "reason": "给出构建创意时空的具体步骤，帮你解除紧绷状态、重新找回灵光与幽默感"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "提醒长期被紧急杂事推着走的你，别让封闭执行模式彻底挤死思考空间"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0106-c02",
+      "summary": "提出「文化大脑假说」，论证人类智识演进并不全靠基因单打独斗，而是累积性文化信息代际传递反过来重塑了大脑。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "从演化生物学高度解开人类为何能支配地球的谜底，看见文化传承的真实力量"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "让你明白个体聪明有限，善用人类代际积累的工具与知识库才是真正的加速器"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0019-c05",
+      "summary": "剖析追逐单一成功标准导致的「移动靶」困局，主张持久的成就感来自快乐、成就、意义与遗产四重维度的平衡。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "帮陷入不停冲刺却仍觉空虚的你跳出单一赛道，重新校准什么算过得好"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "解释为什么赢了一个又一个目标还是累，用「刚刚好」替代无限加码"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0094-c07",
+      "summary": "借文明典藏书库与古今学者书斋故事，呼吁把不被考核的研究与阅读请回日常生活，当作抵抗浮躁的精神休闲。",
+      "help": "solace",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "替把读书学成沉重苦差的你松绑，唤醒纯粹因为好奇和热爱去探索的初心"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "用跨越千年的书籍与文明长河感，抚平当下信息轰炸带来的急躁和短视焦虑"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0109-c04",
+      "summary": "追溯苏美尔、巴比伦等古文明的债务豁免传统，对照现代华尔街体系揭示复利债务膨胀如何掏空社会真实生产力。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "拉长到几千年的经济史尺度，帮你看清当今金融寡头与债务危机的历史重演"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "揭示普通人为何越努力还债反而感到财务被系统抽干，提升对债务杠杆的警惕"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0094-c08",
+      "summary": "倡导「在字里行间动笔」的主动阅读法，指出真正的拥有一本书不是供奉装帧，而是通过圈点批注把它吃进自己的思考里。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "提供可立刻上手的批注阅读动作，帮你告别书读了不少却过眼就忘的困局"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "把阅读变成与作者现场辩论的过程，顺手积累出属于自己的写作观点素材"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0075-c07",
+      "summary": "借诗歌与技术史反思工具与人的解耦过程，警示当自动化机器接管所有劳作，人类也在舒适便利中逐步沦为工具的附庸。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "深挖主奴隐喻如何扭曲技术发展方向，帮你看清工具越来越像人的时代隐忧"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "追问省力之后我们到底要拿生活去做什么，提醒别在便利里丢掉劳作的充实感"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0091-c06",
+      "summary": "重读控制论先驱维纳的警示，指出人工智能只忠实执行指令而非人类真正想要的意图，反思把判断权交给算法的危险。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "用控制论历史寓言刺破对 AI 全知全能的迷思，帮你看清技术狂飙下的治理风险"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "提醒你时刻分清工具给出的高效答案和自己真实想要的价值之间是否一致"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0077-c04",
+      "summary": "结合经济学经典梳理货币如何解决物物交换难题、靠网络效应确立共识，以及法币体系下货币干预如何稀释购买力。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "money",
+          "weight": "primary",
+          "reason": "用清晰易懂的逻辑讲透货币起源与购买力本质，帮你建立底层的金钱认知"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "帮你看懂货币政策与通胀如何作为隐形规则影响整个经济体的分工与分配"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0099-c01",
+      "summary": "讲述香农如何用「比特」统一电报、DNA 与互联网的通信底层，展现这位热爱杂耍与诗歌的工科天才如何重塑信息概念。",
+      "help": "exemplar",
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "通过信息论诞生的真实故事，让你理解支撑现代数字世界的底层逻辑从何而来"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "从香农跨越诗学与数学的好奇心中获得启发，打破死板的学科边界重新思考问题"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0014-c03",
+      "summary": "深入比较「第二大脑」与「卡片盒笔记法」的优势与适用场景，给出兼顾当下项目交付与长期知识复利的组合用法。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "理清两套主流笔记法的本质差异并给出结合方案，解决笔记越记越乱的痛点"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "帮你为工作资料和思考沉淀分别找到归宿，不再面对满屏未整理笔记感到无力"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0067-c03",
+      "summary": "以掷骰子对比俄罗斯轮盘赌讲透「遍历性」，说明群体统计里的平均收益绝不等于个体连续押注时不会中途出局。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "帮你在面临高风险重大选择时看穿均值幻觉，守住绝不触发归零毁灭的底线"
+        },
+        {
+          "id": "muddled",
+          "weight": "secondary",
+          "reason": "解释为什么有些看似保守拒绝冒险的选择，在概率和生存逻辑上其实极其理性"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0058-c07",
+      "summary": "分享亲身对抗职业倦怠的经验，清晰划出低耗电「恢复日」与能让人真正提神焕发的「休息日」边界及实践方法。",
+      "help": "method",
+      "dilemmas": [
+        {
+          "id": "burnout",
+          "weight": "primary",
+          "reason": "精准诊断为什么躺着看剧打游戏仍旧无法解乏，给出真正走出倦怠的休息方案"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "教你像守护宝贵资产一样划出不被琐事侵占的休息日，防止精力账户彻底透支"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0023-c04",
+      "summary": "直面「孤独与领导力」的悖论，指出摆脱社交媒体喧嚣、在独处和阅读中独立思考，才是关键时刻敢于做主并带人前行的底气。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "点醒只靠合群和迎合无法成为真正带路人，教你用独处锻炼独立决策的脊梁"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "帮你在外界掌声和履历竞赛里停下来，靠向内独处与好友深谈听清自己真实声音"
+        }
+      ]
+    },
+    {
+      "article_id": "vol0083-c07",
+      "summary": "由名校毕业却不知如何与水管工寒暄的切身窘境出发，犀利剖析精英教育如何让人陷入圈层封闭、功利迎合与共情退化。",
+      "help": "perspective",
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "戳破名校与光环带来的虚假优越感，促使你反思自己是否沦为只会顺从规则的优等生"
+        },
+        {
+          "id": "people",
+          "weight": "secondary",
+          "reason": "提醒你跳出单一的精英同温层，重新学着和不同背景的普通人建立真实交谈"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "note": "仅放「单人清晰正面/半身」直链；rebuild 会做人脸检测，不过检则丢弃。",
+  "avatars": {
+    "venkatesh-rao": {
+      "url": "https://venkateshrao.com/headshotVGR400.JPG",
+      "note": "curated direct"
+    },
+    "paul-graham": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Paulgraham_240x320.jpg",
+      "note": "curated direct"
+    },
+    "naval-ravikant": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Naval_Ravikant_%28cropped%29.jpg",
+      "note": "curated direct"
+    },
+    "james-clear": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/James_Clear_in_2010.jpg",
+      "note": "curated direct"
+    },
+    "charlie-munger": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Charlie_Munger_%28cropped%29.jpg",
+      "note": "curated direct"
+    },
+    "jeff-bezos": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Jeff_Bezos_visits_LAAFB_SMC_%2839086180125%29_%28cropped%29.jpg",
+      "note": "curated direct"
+    },
+    "elon-musk": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg",
+      "note": "curated direct"
+    },
+    "richard-dawkins": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Dinner_with_Richard_Dawkins_and_CFI..._like_a_candle_in_the_wind_%28cropped%29.jpg",
+      "note": "curated direct"
+    },
+    "bertrand-russell": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Bertrand_Russell_transparent_bg.png/440px-Bertrand_Russell_transparent_bg.png",
+      "note": "Wikimedia"
+    },
+    "alan-watts": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Alan_Watts.png/440px-Alan_Watts.png",
+      "note": "Wikimedia"
+    },
+    "steve-jobs": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Steve_Jobs_Headshot_2010-CROP_%28cropped_2%29.jpg",
+      "note": "curated direct"
+    },
+    "bill-gates": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Bill_Gates_2017_%28cropped%29.jpg",
+      "note": "curated direct"
+    },
+    "kevin-kelly": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Kevin_Kelly_in_2022.jpg",
+      "note": "curated direct"
+    },
+    "warren-buffett": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg",
+      "note": "curated direct"
+    },
+    "ray-dalio": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Web_Summit_2018_-_Forum_-_Day_2%2C_November_7_HM1_7481_%28cropped%29.jpg",
+      "note": "curated direct"
+    }
+  }
+}
