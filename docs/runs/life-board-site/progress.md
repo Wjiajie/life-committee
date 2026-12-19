@@ -12,9 +12,10 @@
 2. **数据充实（100% 覆盖，0 errors）**：
    - 基于本地 `fragments/` 与 `sources.json` 完成 15 批离线原创提炼，补齐全部 **438 位委员档案**（`role / bio / lens / when_to_consult / quote_hook / primary_dilemmas / primary_site / related`）与 **591 篇文章原创导读与困境标注**，移除旧模板草稿 `batch-draft-topic.json`。
    - `python -m lifeboard export` 同步输出至 `lifeboard/web/public/data/` 与 `skills/life-committee/references/`。
-3. **静态网站重设计**：
-   - 「纸上石庭 / 思想书阁」编辑排版风格，统一 4:5 水墨肖像（`mix-blend-multiply` 融纸）与藏书票印谱画框。
-   - 完整静态路由：首页（随机偶遇 + 14 座困境馆入口 + 精选/一文封神卷宗 + Skill 联动）、委员会全景（多维筛选 + 画廊/名录双视图）、438 篇委员人物志（含思想近邻与文章已读标记）、14 座困境专题馆、纯本地收藏夹（`localStorage` + `#v2.` 分享链接 + 撤销 + 本机私密备忘）、Skill 指南页、关于页、404 页。
+3. **静态网站双主题改版（「昼 · 策展画廊 / 夜 · 思想沙龙」）**：
+   - 亮色为精修 C（`#FAFAFA` 画布 + `#111110` 炭黑 + 策展红 `#A62626`）；暗色为精修 E（`#0D0D0F` 黑曜 + `#ECEBE4` 象牙 + 香槟暖金 `#D4A574`），统一 `2px–4px` 建筑微圆角，移除 `.paper-grain` 做旧纸纹。
+   - 零闪烁主题切换（`<meta name="color-scheme">` + 同步内联脚本 + `light-dark()` + 底层三态/顶栏两态还原逻辑）、暗房银盐肖像处理与瑞士策展 Monogram、原生 `<dialog closedby="any">` 全局 `⌘K` / `/` 检索（按需加载 107 KB `search-index.json`）、委员会名录索引悬停预览侧栏、滚动自动隐藏顶栏。
+   - 完整静态路由：首页、委员会全景（画廊/名录双视图）、438 篇委员人物志（精简 RSC 载荷，`out/` 体积从 84.38 MB 降至 78.21 MB）、14 座困境专题馆、纯本地收藏夹、远程直连版 Skill 指南页、关于页、404 页。
 4. **Agent Skill**：
    - 交付 `skills/life-committee/`（`SKILL.md`、`scripts/lookup.py`、`references/{members,dilemmas}.json`、`README.md`）。
 

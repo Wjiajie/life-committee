@@ -29,6 +29,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
   const [shuffleSeed, setShuffleSeed] = useState(1);
   const [viewMode, setViewMode] = useState<ViewMode>("gallery");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [hoveredId, setHoveredId] = useState<string | null>(null);
 
   const savedSet = useMemo(
     () => new Set(saved.members.map((m) => m.id)),
@@ -52,6 +53,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
         a.quote_hook,
         a.when_to_consult,
         a.lens.join(" "),
+        String(a.catalog_no || ""),
       ]
         .join(" ")
         .toLowerCase();
@@ -89,6 +91,11 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
   }, [authors, dilemmaId, onlyPortrait, onlySaved, query, savedSet, shuffleSeed, sortBy]);
 
   const visible = filtered.slice(0, visibleCount);
+  const previewMember =
+    (hoveredId ? visible.find((m) => m.id === hoveredId) : null) ??
+    visible[0] ??
+    null;
+
   const hasActiveFilters =
     query.trim() !== "" || dilemmaId !== "all" || onlyPortrait || onlySaved;
 
@@ -102,37 +109,37 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
 
   return (
     <div className="mx-auto max-w-6xl px-5 pb-16 pt-10">
-      <header className="border-b border-rule pb-6">
-        <p className="font-mono-num text-[11px] tracking-[0.18em] text-ink-3">
-          COMMITTEE DIRECTORY · 全部委员名录
+      <header className="border-b border-border pb-6">
+        <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
+          DIRECTORY · 全部委员名录
         </p>
         <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h1 className="font-serif text-3xl font-semibold text-ink sm:text-4xl">
+            <h1 className="text-3xl font-semibold tracking-tight text-text sm:text-4xl">
               委员会全景
             </h1>
-            <p className="mt-2 text-sm text-ink-2">
+            <p className="mt-2 text-sm text-text-2">
               共 {authors.length} 位委员，当前匹配{" "}
-              <span className="font-mono-num font-medium text-ink">
+              <span className="font-mono-num font-medium text-text">
                 {filtered.length}
               </span>{" "}
-              位。按困境、关键词或视角自由探索。
+              位。支持画廊浏览与年鉴名录悬停预览。
             </p>
           </div>
 
           <div
             role="group"
             aria-label="视图切换"
-            className="inline-flex rounded-[2px] border border-rule bg-paper-2 p-0.5 text-xs"
+            className="inline-flex rounded-[3px] border border-border bg-surface-2 p-0.5 text-xs"
           >
             <button
               type="button"
               onClick={() => setViewMode("gallery")}
               aria-pressed={viewMode === "gallery"}
-              className={`rounded-[1px] px-3 py-1.5 transition-colors ${
+              className={`min-h-8 rounded-[2px] px-3 transition-colors ${
                 viewMode === "gallery"
-                  ? "bg-paper font-medium text-ink"
-                  : "text-ink-2 hover:text-ink"
+                  ? "bg-surface font-medium text-text"
+                  : "text-text-2 hover:text-text"
               }`}
             >
               画廊卡片
@@ -141,10 +148,10 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
               type="button"
               onClick={() => setViewMode("index")}
               aria-pressed={viewMode === "index"}
-              className={`rounded-[1px] px-3 py-1.5 transition-colors ${
+              className={`min-h-8 rounded-[2px] px-3 transition-colors ${
                 viewMode === "index"
-                  ? "bg-paper font-medium text-ink"
-                  : "text-ink-2 hover:text-ink"
+                  ? "bg-surface font-medium text-text"
+                  : "text-text-2 hover:text-text"
               }`}
             >
               名录索引
@@ -153,23 +160,23 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
         </div>
       </header>
 
-      {/* 搜索与筛选控制栏 */}
-      <div className="mt-6 space-y-4 border-b border-rule pb-6">
+      {/* 筛选控制栏 */}
+      <div className="mt-6 space-y-4 border-b border-border pb-6">
         <div className="flex flex-col gap-3 md:flex-row md:items-center">
           <div className="relative flex-1">
             <label htmlFor="member-search" className="sr-only">
-              搜索委员姓名、身份、视角或核心主张
+              搜索委员姓名、编号、身份、视角或核心主张
             </label>
             <input
               id="member-search"
               type="search"
-              placeholder="搜索中英文名、身份、视角或关键词（如：职场、决策、创业、Paul Graham）"
+              placeholder="搜索中英文名、编号、身份或视角（如：职场、决策、Paul Graham）"
               value={query}
               onChange={(e) => {
                 setQuery(e.target.value);
                 setVisibleCount(PAGE_SIZE);
               }}
-              className="w-full rounded-[2px] border border-control bg-paper-2/70 px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-3 focus:border-cinnabar focus:outline-none"
+              className="min-h-10 w-full rounded-[3px] border border-control bg-surface px-3.5 py-2 text-sm text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
             />
           </div>
 
@@ -184,7 +191,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
                 setDilemmaId(e.target.value);
                 setVisibleCount(PAGE_SIZE);
               }}
-              className="rounded-[2px] border border-rule bg-paper px-3 py-2 text-xs text-ink"
+              className="min-h-10 rounded-[3px] border border-border bg-surface px-3 py-2 text-xs text-text"
             >
               <option value="all">全部 14 项困境</option>
               {groups.map((g) => (
@@ -209,7 +216,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
                 setSortBy(v);
                 if (v === "shuffle") setShuffleSeed((s) => s + 1);
               }}
-              className="rounded-[2px] border border-rule bg-paper px-3 py-2 text-xs text-ink"
+              className="min-h-10 rounded-[3px] border border-border bg-surface px-3 py-2 text-xs text-text"
             >
               <option value="featured">精选优先</option>
               <option value="articles">按收录篇数</option>
@@ -221,7 +228,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
               <button
                 type="button"
                 onClick={() => setShuffleSeed((s) => s + 1)}
-                className="rounded-[2px] border border-rule px-2.5 py-2 text-xs text-ink-2 hover:border-control hover:text-ink"
+                className="min-h-10 rounded-[3px] border border-border px-2.5 text-xs text-text-2 hover:border-control hover:text-text"
               >
                 再打乱 ↻
               </button>
@@ -237,13 +244,13 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
               setVisibleCount(PAGE_SIZE);
             }}
             aria-pressed={onlyPortrait}
-            className={`rounded-[2px] border px-2.5 py-1 transition-colors ${
+            className={`min-h-8 rounded-[3px] border px-3 transition-colors ${
               onlyPortrait
-                ? "border-ink bg-ink text-paper"
-                : "border-rule text-ink-2 hover:border-control"
+                ? "border-text bg-text text-bg font-medium"
+                : "border-border text-text-2 hover:border-control hover:text-text"
             }`}
           >
-            仅看水墨肖像
+            仅看黑白肖像
           </button>
           <button
             type="button"
@@ -252,10 +259,10 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
               setVisibleCount(PAGE_SIZE);
             }}
             aria-pressed={onlySaved}
-            className={`rounded-[2px] border px-2.5 py-1 transition-colors ${
+            className={`min-h-8 rounded-[3px] border px-3 transition-colors ${
               onlySaved
-                ? "border-cinnabar bg-cinnabar text-paper"
-                : "border-rule text-ink-2 hover:border-control"
+                ? "border-accent bg-accent font-medium text-accent-fg"
+                : "border-border text-text-2 hover:border-control hover:text-text"
             }`}
           >
             仅看已收藏 ({saved.members.length})
@@ -264,7 +271,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
             <button
               type="button"
               onClick={resetFilters}
-              className="ml-auto text-xs text-ink-3 underline hover:text-cinnabar"
+              className="ml-auto text-xs text-text-3 underline hover:text-accent"
             >
               重置筛选
             </button>
@@ -275,8 +282,10 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
       {/* 结果区 */}
       {!filtered.length ? (
         <div className="py-16 text-center">
-          <p className="font-serif text-xl text-ink">没有找到符合条件的委员</p>
-          <p className="mt-2 text-sm text-ink-2">
+          <p className="text-xl font-semibold text-text">
+            没有找到符合条件的委员
+          </p>
+          <p className="mt-2 text-sm text-text-2">
             试试换一个关键词、英文名，或放宽困境与收藏筛选。
           </p>
           <button
@@ -288,7 +297,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
           </button>
         </div>
       ) : viewMode === "gallery" ? (
-        <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {visible.map((member) => (
             <MemberCard
               key={member.id}
@@ -298,76 +307,125 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
           ))}
         </div>
       ) : (
-        <ul className="mt-6 divide-y divide-rule border-b border-rule">
-          {visible.map((member) => {
-            const isSaved = savedSet.has(member.id);
-            return (
-              <li
-                key={member.id}
-                className="flex flex-col gap-3 py-4 sm:flex-row sm:items-center sm:justify-between"
-              >
-                <div className="flex min-w-0 items-start gap-3.5">
-                  <Link
-                    href={`/members/${member.id}/`}
-                    className="shrink-0 no-underline"
-                  >
-                    <Mark
-                      mark={member.mark}
-                      avatar={member.avatar}
-                      name={member.name}
-                      saved={isSaved}
-                      variant="square"
-                      size={48}
-                    />
-                  </Link>
-                  <div className="min-w-0">
-                    <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
-                      <Link
-                        href={`/members/${member.id}/`}
-                        className="font-serif text-base font-semibold text-ink no-underline hover:underline"
-                      >
-                        {member.name}
-                      </Link>
-                      {member.name_en && member.name_en !== member.name ? (
-                        <span className="text-xs text-ink-3" lang="en">
-                          {member.name_en}
-                        </span>
-                      ) : null}
-                      <span className="font-mono-num text-[11px] text-ink-3">
-                        · {member.article_count} 篇
-                      </span>
+        <div className="mt-6 grid gap-8 lg:grid-cols-[minmax(0,1fr)_280px] lg:items-start">
+          <ul className="divide-y divide-border border-b border-border">
+            {visible.map((member) => {
+              const isSaved = savedSet.has(member.id);
+              const isPreviewed = previewMember?.id === member.id;
+              return (
+                <li
+                  key={member.id}
+                  onMouseEnter={() => setHoveredId(member.id)}
+                  onFocus={() => setHoveredId(member.id)}
+                  className={`cv-row flex flex-col gap-3 px-2 py-3.5 transition-colors sm:flex-row sm:items-center sm:justify-between ${
+                    isPreviewed ? "bg-surface-2/70" : "hover:bg-surface-2/40"
+                  }`}
+                >
+                  <div className="flex min-w-0 items-center gap-3.5">
+                    <span className="font-mono-num hidden w-14 shrink-0 text-[11px] text-text-3 sm:inline">
+                      {typeof member.catalog_no === "number"
+                        ? `NO.${String(member.catalog_no).padStart(3, "0")}`
+                        : "—"}
+                    </span>
+                    <Link
+                      href={`/members/${member.id}/`}
+                      className="shrink-0 no-underline"
+                    >
+                      <Mark
+                        mark={member.mark}
+                        avatar={member.avatar}
+                        name={member.name}
+                        saved={isSaved}
+                        variant="square"
+                        size={40}
+                      />
+                    </Link>
+                    <div className="min-w-0">
+                      <div className="flex flex-wrap items-baseline gap-x-2">
+                        <Link
+                          href={`/members/${member.id}/`}
+                          className="text-sm font-semibold text-text no-underline hover:underline"
+                        >
+                          {member.name}
+                        </Link>
+                        {member.name_en && member.name_en !== member.name ? (
+                          <span className="truncate text-xs text-text-3" lang="en">
+                            {member.name_en}
+                          </span>
+                        ) : null}
+                      </div>
+                      <p className="truncate text-xs text-text-2">{member.role}</p>
                     </div>
-                    <p className="mt-0.5 text-xs text-ink-2">{member.role}</p>
-                    {member.quote_hook ? (
-                      <p className="mt-1 line-clamp-1 text-xs text-ink-3">
-                        {member.quote_hook}
-                      </p>
-                    ) : null}
                   </div>
-                </div>
 
-                <div className="flex shrink-0 items-center justify-between gap-3 sm:justify-end">
-                  <div className="flex flex-wrap gap-1">
-                    {member.primary_dilemmas.slice(0, 2).map((did) => (
-                      <Link
-                        key={did}
-                        href={`/dilemmas/${did}/`}
-                        className="rounded-[1px] bg-paper-2 px-1.5 py-0.5 text-[11px] text-ink-3 no-underline hover:text-ink"
-                      >
-                        {dilemmaNames[did] || did}
-                      </Link>
-                    ))}
+                  <div className="flex shrink-0 items-center justify-between gap-3 sm:justify-end">
+                    <span className="font-mono-num text-[11px] text-text-3">
+                      {member.article_count} 篇
+                    </span>
+                    <SaveButton
+                      authorId={member.id}
+                      authorName={member.name}
+                      compact
+                    />
                   </div>
-                  <SaveButton
-                    authorId={member.id}
-                    authorName={member.name}
-                    compact
-                  />
-                </div>
-              </li>
-            );
-          })}
-        </ul>
+                </li>
+              );
+            })}
+          </ul>
+
+          {/* 桌面端固定策展预览侧栏 */}
+          {previewMember ? (
+            <aside
+              aria-label="委员速览"
+              className="hidden rounded-[3px] border border-border bg-surface p-5 lg:sticky lg:top-20 lg:block"
+            >
+              <Link
+                href={`/members/${previewMember.id}/`}
+                className="block no-underline"
+              >
+                <Mark
+                  mark={previewMember.mark}
+                  avatar={previewMember.avatar}
+                  name={previewMember.name}
+                  catalogNo={previewMember.catalog_no}
+                  articleCount={previewMember.article_count}
+                  saved={savedSet.has(previewMember.id)}
+                  variant="plate"
+                />
+              </Link>
+              <h2 className="mt-4 text-lg font-semibold leading-snug text-text">
+                {previewMember.name}
+              </h2>
+              <p className="mt-1 text-xs text-text-2">{previewMember.role}</p>
+              {previewMember.quote_hook ? (
+                <p className="mt-3 rounded-[2px] bg-surface-2 p-3 text-xs leading-relaxed text-text">
+                  {previewMember.quote_hook}
+                </p>
+              ) : null}
+              {previewMember.when_to_consult ? (
+                <p className="mt-3 text-xs leading-relaxed text-text-2">
+                  {previewMember.when_to_consult}
+                </p>
+              ) : null}
+              <div className="mt-4 flex flex-wrap gap-1">
+                {previewMember.primary_dilemmas.map((did) => (
+                  <span
+                    key={did}
+                    className="rounded-[2px] bg-surface-2 px-1.5 py-0.5 text-[11px] text-text-3"
+                  >
+                    {dilemmaNames[did] || did}
+                  </span>
+                ))}
+              </div>
+              <Link
+                href={`/members/${previewMember.id}/`}
+                className="mt-4 inline-block text-xs font-medium text-accent no-underline hover:underline"
+              >
+                翻开完整人物志 →
+              </Link>
+            </aside>
+          ) : null}
+        </div>
       )}
 
       {visible.length < filtered.length ? (
@@ -382,7 +440,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
           <button
             type="button"
             onClick={() => setVisibleCount(filtered.length)}
-            className="text-xs text-ink-3 underline hover:text-ink"
+            className="text-xs text-text-3 underline hover:text-text"
           >
             展开全部
           </button>

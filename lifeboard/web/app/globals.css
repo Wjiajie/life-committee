@@ -1,44 +1,129 @@
 @import "tailwindcss";
 
+/*
+ * 昼 · 策展画廊（精修 C） / 夜 · 思想沙龙（精修 E）
+ * 默认跟随系统偏好；<meta name="color-scheme"> 被 JS 更新后，
+ * :has() 同步切换 :root 的 color-scheme 与 --resolved-scheme。
+ */
 :root {
-  --paper: #f4f0e6;
-  --paper-2: #ebe5d8;
-  --paper-3: #e3dbc9;
-  --ink: #1e1c19;
-  --ink-2: #57524a;
-  --ink-3: #6b655a;
-  --cinnabar: #a8382a;
-  --cinnabar-soft: color-mix(in srgb, #a8382a 11%, transparent);
-  --moss: #4d5c41;
-  --moss-soft: color-mix(in srgb, #4d5c41 11%, transparent);
-  --rule: #d9d2c3;
-  --control: #8a8478;
-  --font-text: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "STZhongsong",
-    "STSong", "Georgia", "Times New Roman", serif;
+  /* 亮色原色（昼 · 策展画廊） */
+  --bg-l: #fafafa;
+  --surface-l: #ffffff;
+  --surface-2-l: #f1f1ee;
+  --text-l: #111110;
+  --text-2-l: #4a4a46;
+  --text-3-l: #63635e;
+  --accent-l: #a62626;
+  --accent-fg-l: #ffffff;
+  --read-l: #2f5e41;
+  --border-l: #e4e3de;
+  --control-l: #767670;
+  --portrait-mat-l: #f1f1ee;
+  --scroll-thumb-l: #6e6e68;
+  --scroll-track-l: #f1f1ee;
+  --backdrop-l: rgba(17, 17, 16, 0.36);
+
+  /* 暗色原色（夜 · 思想沙龙） */
+  --bg-d: #0d0d0f;
+  --surface-d: #141417;
+  --surface-2-d: #1b1b1f;
+  --text-d: #ecebe4;
+  --text-2-d: #b0aea6;
+  --text-3-d: #8e8c84;
+  --accent-d: #d4a574;
+  --accent-fg-d: #0d0d0f;
+  --read-d: #8fb996;
+  --border-d: #26262b;
+  --control-d: #67655e;
+  --portrait-mat-d: #1f1e23;
+  --scroll-thumb-d: #73716a;
+  --scroll-track-d: #151518;
+  --backdrop-d: rgba(0, 0, 0, 0.68);
+
+  /* 默认回退（无 light-dark() 浏览器） */
+  --bg: var(--bg-l);
+  --surface: var(--surface-l);
+  --surface-2: var(--surface-2-l);
+  --text: var(--text-l);
+  --text-2: var(--text-2-l);
+  --text-3: var(--text-3-l);
+  --accent: var(--accent-l);
+  --accent-fg: var(--accent-fg-l);
+  --read: var(--read-l);
+  --border: var(--border-l);
+  --control: var(--control-l);
+  --portrait-mat: var(--portrait-mat-l);
+  --scroll-thumb: var(--scroll-thumb-l);
+  --scroll-track: var(--scroll-track-l);
+  --backdrop: var(--backdrop-l);
+
+  --resolved-scheme: light;
+  color-scheme: light dark;
+
+  @media (prefers-color-scheme: dark) {
+    --resolved-scheme: dark;
+    --bg: var(--bg-d);
+    --surface: var(--surface-d);
+    --surface-2: var(--surface-2-d);
+    --text: var(--text-d);
+    --text-2: var(--text-2-d);
+    --text-3: var(--text-3-d);
+    --accent: var(--accent-d);
+    --accent-fg: var(--accent-fg-d);
+    --read: var(--read-d);
+    --border: var(--border-d);
+    --control: var(--control-d);
+    --portrait-mat: var(--portrait-mat-d);
+    --scroll-thumb: var(--scroll-thumb-d);
+    --scroll-track: var(--scroll-track-d);
+    --backdrop: var(--backdrop-d);
+  }
+
+  /* 将 <meta name="color-scheme"> 覆盖映射回 CSS color-scheme */
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+    --resolved-scheme: dark;
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+    --resolved-scheme: light;
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --bg: light-dark(var(--bg-l), var(--bg-d));
+    --surface: light-dark(var(--surface-l), var(--surface-d));
+    --surface-2: light-dark(var(--surface-2-l), var(--surface-2-d));
+    --text: light-dark(var(--text-l), var(--text-d));
+    --text-2: light-dark(var(--text-2-l), var(--text-2-d));
+    --text-3: light-dark(var(--text-3-l), var(--text-3-d));
+    --accent: light-dark(var(--accent-l), var(--accent-d));
+    --accent-fg: light-dark(var(--accent-fg-l), var(--accent-fg-d));
+    --read: light-dark(var(--read-l), var(--read-d));
+    --border: light-dark(var(--border-l), var(--border-d));
+    --control: light-dark(var(--control-l), var(--control-d));
+    --portrait-mat: light-dark(var(--portrait-mat-l), var(--portrait-mat-d));
+    --scroll-thumb: light-dark(var(--scroll-thumb-l), var(--scroll-thumb-d));
+    --scroll-track: light-dark(var(--scroll-track-l), var(--scroll-track-d));
+    --backdrop: light-dark(var(--backdrop-l), var(--backdrop-d));
+  }
+
+  /* 派生半透明色（使用 in oklab，绝不使用 in oklch） */
+  --accent-soft: color-mix(in oklab, var(--accent) 10%, transparent);
+  --read-soft: color-mix(in oklab, var(--read) 12%, transparent);
+  --selection-bg: color-mix(in oklab, var(--accent) 18%, transparent);
+
+  /* 字体与动效 */
   --font-ui: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI",
-    "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+    "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont,
+    "Helvetica Neue", sans-serif;
   --font-mono-stack: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas,
     monospace;
+  --radius-arch: 3px;
+  --radius-dialog: 8px;
   --ease: cubic-bezier(0.2, 0, 0, 1);
   --dur-micro: 160ms;
-  --dur-state: 320ms;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #14130f;
-    --paper-2: #1c1a16;
-    --paper-3: #25221d;
-    --ink: #e9e3d5;
-    --ink-2: #b3ab9d;
-    --ink-3: #928b7d;
-    --cinnabar: #e0705c;
-    --cinnabar-soft: color-mix(in srgb, #e0705c 14%, transparent);
-    --moss: #9cab8a;
-    --moss-soft: color-mix(in srgb, #9cab8a 14%, transparent);
-    --rule: #2e2b25;
-    --control: #6e685d;
-  }
+  --dur-state: 260ms;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -49,54 +134,56 @@
 }
 
 @theme inline {
-  --color-paper: var(--paper);
-  --color-paper-2: var(--paper-2);
-  --color-paper-3: var(--paper-3);
-  --color-ink: var(--ink);
-  --color-ink-2: var(--ink-2);
-  --color-ink-3: var(--ink-3);
-  --color-cinnabar: var(--cinnabar);
-  --color-moss: var(--moss);
-  --color-rule: var(--rule);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-text: var(--text);
+  --color-text-2: var(--text-2);
+  --color-text-3: var(--text-3);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-read: var(--read);
+  --color-border: var(--border);
   --color-control: var(--control);
   --font-sans: var(--font-ui);
-  --font-serif: var(--font-text);
   --font-mono: var(--font-mono-stack);
 }
 
 html {
+  container-type: scroll-state;
   scroll-behavior: smooth;
+  accent-color: var(--accent);
+  /* 保持 scrollbar-width: auto，不对 scrollbar-color 做 transition */
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
 }
 
 body {
-  background-color: var(--paper);
-  color: var(--ink);
+  background-color: var(--bg);
+  color: var(--text);
   font-family: var(--font-ui);
-  font-size: 16px;
-  line-height: 1.75;
+  font-size: 1rem;
+  line-height: 1.7;
+  text-align: start;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
-/* 极淡和纸纤维质感层，仅铺底色，不干扰文字阅读 */
-.paper-grain {
-  pointer-events: none;
-  position: fixed;
-  inset: 0;
-  z-index: 40;
-  opacity: 0.032;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
-  background-repeat: repeat;
+::selection {
+  background: var(--selection-bg);
+  color: var(--text);
 }
 
-@media (prefers-contrast: more) {
-  .paper-grain {
-    display: none;
-  }
+:target {
+  scroll-margin-top: 4.5rem;
 }
 
-.font-serif {
-  font-family: var(--font-text);
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+textarea {
+  resize: vertical;
 }
 
 .font-mono-num {
@@ -104,27 +191,42 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-:focus-visible {
-  outline: 2px solid var(--cinnabar);
-  outline-offset: 3px;
+/* 排版：流式大标题 + 定向换行优化 + 舒适行宽 */
+.hero-title {
+  font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.6rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
 }
 
-/* 主按钮：克制朱砂印章质感 */
+h1, h2, h3, h4 {
+  text-wrap: balance;
+}
+
+.prose-copy {
+  max-inline-size: 62ch;
+  line-height: 1.75;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+
+/* 按钮（不写死 height，改用 min-block-size） */
 .btn-primary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
-  background: var(--cinnabar);
-  color: var(--paper);
-  border: 1px solid var(--cinnabar);
-  padding: 0.6rem 1.35rem;
-  font-family: var(--font-ui);
-  font-size: 0.9rem;
+  min-block-size: 2.5rem;
+  padding: 0.55rem 1.25rem;
+  background: var(--accent);
+  color: var(--accent-fg);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-arch);
+  font-size: 0.875rem;
+  font-weight: 500;
   line-height: 1.3;
-  cursor: pointer;
-  border-radius: 2px;
   text-decoration: none;
+  cursor: pointer;
   transition: opacity var(--dur-micro) var(--ease),
     transform var(--dur-micro) var(--ease);
 }
@@ -138,33 +240,33 @@ body {
 }
 
 .btn-primary:disabled {
-  opacity: 0.35;
+  opacity: 0.38;
   cursor: not-allowed;
 }
 
-/* 次级按钮：细线宣纸框 */
 .btn-ghost {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
+  min-block-size: 2.5rem;
+  padding: 0.52rem 1.05rem;
   background: transparent;
   border: 1px solid var(--control);
-  color: var(--ink);
-  padding: 0.52rem 1.1rem;
+  color: var(--text);
+  border-radius: var(--radius-arch);
   font-size: 0.875rem;
   line-height: 1.3;
-  border-radius: 2px;
-  cursor: pointer;
   text-decoration: none;
+  cursor: pointer;
   transition: background-color var(--dur-micro) var(--ease),
     border-color var(--dur-micro) var(--ease),
     color var(--dur-micro) var(--ease);
 }
 
 .btn-ghost:hover:not(:disabled) {
-  background: var(--paper-2);
-  border-color: var(--ink-2);
+  background: var(--surface-2);
+  border-color: var(--text-2);
 }
 
 .btn-ghost:disabled {
@@ -172,36 +274,118 @@ body {
   cursor: not-allowed;
 }
 
-/* 肖像与暖纸融合（浅色模式用 multiply 消融白底） */
+/* 滚动去噪顶栏 */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: color-mix(in oklab, var(--surface) 92%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  transition: transform 220ms var(--ease);
+}
+
+@container scroll-state((scrolled: bottom) and (scrollable: top)) {
+  .site-header:not(:focus-within):not([data-menu-open="true"]) {
+    transform: translateY(-100%);
+  }
+}
+
+.site-header.is-hidden:not(:focus-within):not([data-menu-open="true"]) {
+  transform: translateY(-100%);
+}
+
+/* 双主题非颜色分支：同时保留 @media + :has 兜底，兼容所有浏览器 */
+.show-when-dark {
+  display: none;
+}
+
 .portrait-ink {
-  filter: grayscale(1) sepia(0.14) contrast(1.07) brightness(1.02);
   mix-blend-mode: multiply;
+  filter: grayscale(1) contrast(1.06) brightness(1.02);
+}
+
+.portrait-vignette {
+  display: none;
 }
 
 @media (prefers-color-scheme: dark) {
-  .portrait-ink {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) body {
+    letter-spacing: 0.01em;
+  }
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .show-when-light {
+    display: none;
+  }
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .show-when-dark {
+    display: inline-flex;
+  }
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .portrait-ink {
     mix-blend-mode: normal;
-    filter: grayscale(1) sepia(0.12) contrast(1.04) brightness(0.9);
-    opacity: 0.92;
+    filter: grayscale(1) sepia(0.08) contrast(1.06) brightness(0.76);
+  }
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .portrait-vignette {
+    display: block;
+    box-shadow: inset 0 0 36px rgba(13, 13, 15, 0.56);
   }
 }
 
-/* 盖印动效 */
-@keyframes stamp-press {
-  0% {
-    transform: scale(1.14);
-    opacity: 0.6;
-  }
-  100% {
-    transform: scale(1);
-    opacity: 1;
-  }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) body {
+  letter-spacing: 0.01em;
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .show-when-light {
+  display: none;
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .show-when-dark {
+  display: inline-flex;
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .portrait-ink {
+  mix-blend-mode: normal;
+  filter: grayscale(1) sepia(0.08) contrast(1.06) brightness(0.76);
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .portrait-vignette {
+  display: block;
+  box-shadow: inset 0 0 36px rgba(13, 13, 15, 0.56);
 }
 
-.animate-stamp {
-  animation: stamp-press var(--dur-state) var(--ease);
+/* 长列表渲染优化 */
+.cv-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 380px;
 }
 
+.cv-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 64px;
+}
+
+/* 原生 ⌘K 搜索弹窗（居中 + 顶部留白） */
+dialog.cmd-dialog {
+  width: min(92vw, 40rem);
+  max-height: 82vh;
+  margin: 10vh auto auto;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-dialog);
+  background: var(--surface);
+  color: var(--text);
+  overflow: hidden;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.24);
+}
+
+.cmd-input:focus-visible {
+  outline: none;
+}
+
+dialog.cmd-dialog:not([open]) {
+  display: none;
+}
+
+dialog.cmd-dialog::backdrop {
+  background: var(--backdrop);
+  backdrop-filter: blur(3px);
+}
+
+/* 轻微入场动效 */
 @keyframes plate-fade {
   from {
     opacity: 0;
@@ -214,12 +398,39 @@ body {
 }
 
 .animate-plate {
-  animation: plate-fade 240ms var(--ease);
+  animation: plate-fade 220ms var(--ease);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-stamp,
-  .animate-plate {
+  .animate-plate,
+  .site-header {
     animation: none;
+    transition: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media (forced-colors: active) {
+  .btn-primary,
+  .btn-ghost {
+    border: 1px solid ButtonText;
+  }
+  .portrait-vignette {
+    display: none;
+  }
+}
+
+@supports not (scrollbar-color: auto) {
+  html::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  html::-webkit-scrollbar-thumb {
+    background: var(--scroll-thumb);
+  }
+  html::-webkit-scrollbar-track {
+    background: var(--scroll-track);
   }
 }

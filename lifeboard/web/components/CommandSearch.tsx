@@ -1,0 +1,336 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+
+export const OPEN_SEARCH_EVENT = "lifeboard-open-search";
+
+type SearchDilemma = {
+  id: string;
+  name: string;
+  example: string;
+  group: string;
+};
+
+type SearchMember = {
+  id: string;
+  no: number;
+  name: string;
+  name_en: string;
+  role: string;
+  lens: string[];
+  dilemmas: string[];
+  n: number;
+};
+
+type SearchIndex = {
+  dilemmas: SearchDilemma[];
+  members: SearchMember[];
+};
+
+type ResultItem =
+  | { kind: "dilemma"; id: string; href: string; title: string; subtitle: string; badge: string }
+  | { kind: "member"; id: string; href: string; title: string; subtitle: string; badge: string };
+
+let cachedIndex: SearchIndex | null = null;
+let pendingFetch: Promise<SearchIndex> | null = null;
+
+function loadIndex(): Promise<SearchIndex> {
+  if (cachedIndex) return Promise.resolve(cachedIndex);
+  if (!pendingFetch) {
+    pendingFetch = fetch("/data/search-index.json")
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json() as Promise<SearchIndex>;
+      })
+      .then((data) => {
+        cachedIndex = data;
+        return data;
+      })
+      .catch((err) => {
+        pendingFetch = null;
+        throw err;
+      });
+  }
+  return pendingFetch;
+}
+
+export function openCommandSearch() {
+  if (typeof window !== "undefined") {
+    window.dispatchEvent(new Event(OPEN_SEARCH_EVENT));
+  }
+}
+
+export function CommandSearch() {
+  const router = useRouter();
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  const [index, setIndex] = useState<SearchIndex | null>(cachedIndex);
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [query, setQuery] = useState("");
+  const [activeIdx, setActiveIdx] = useState(0);
+
+  const openModal = useCallback(() => {
+    const dlg = dialogRef.current;
+    if (!dlg) return;
+    if (!dlg.open) {
+      dlg.showModal();
+    }
+    setQuery("");
+    setActiveIdx(0);
+    setLoadError(null);
+    if (!cachedIndex) {
+      loadIndex()
+        .then((data) => setIndex(data))
+        .catch(() => setLoadError("索引未能载入，请稍后重试。"));
+    }
+    window.requestAnimationFrame(() => {
+      inputRef.current?.focus();
+    });
+  }, []);
+
+  const closeModal = useCallback(() => {
+    const dlg = dialogRef.current;
+    if (dlg?.open) dlg.close();
+  }, []);
+
+  useEffect(() => {
+    const onOpenEvent = () => openModal();
+    const onKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      const inEditable =
+        target?.tagName === "INPUT" ||
+        target?.tagName === "TEXTAREA" ||
+        target?.tagName === "SELECT" ||
+        target?.isContentEditable;
+
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        if (dialogRef.current?.open) {
+          closeModal();
+        } else {
+          openModal();
+        }
+        return;
+      }
+      if (!inEditable && e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey) {
+        e.preventDefault();
+        openModal();
+      }
+    };
+
+    window.addEventListener(OPEN_SEARCH_EVENT, onOpenEvent);
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      window.removeEventListener(OPEN_SEARCH_EVENT, onOpenEvent);
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [closeModal, openModal]);
+
+  // Safari 等暂不支持 <dialog closedby="any"> 的点击遮罩轻关闭兜底
+  useEffect(() => {
+    const dlg = dialogRef.current;
+    if (!dlg || "closedBy" in HTMLDialogElement.prototype) return;
+    const onClick = (event: MouseEvent) => {
+      if (event.target !== dlg) return;
+      const rect = dlg.getBoundingClientRect();
+      const inside =
+        rect.top <= event.clientY &&
+        event.clientY <= rect.top + rect.height &&
+        rect.left <= event.clientX &&
+        event.clientX <= rect.left + rect.width;
+      if (!inside) dlg.close();
+    };
+    dlg.addEventListener("click", onClick);
+    return () => dlg.removeEventListener("click", onClick);
+  }, []);
+
+  const results = useMemo<ResultItem[]>(() => {
+    if (!index) return [];
+    const q = query.trim().toLowerCase();
+    const out: ResultItem[] = [];
+
+    if (!q) {
+      for (const m of index.members.slice(0, 6)) {
+        out.push({
+          kind: "member",
+          id: m.id,
+          href: `/members/${m.id}/`,
+          title: m.name,
+          subtitle: m.role,
+          badge: `NO.${String(m.no).padStart(3, "0")}`,
+        });
+      }
+      for (const d of index.dilemmas.slice(0, 4)) {
+        out.push({
+          kind: "dilemma",
+          id: d.id,
+          href: `/dilemmas/${d.id}/`,
+          title: d.name,
+          subtitle: d.example,
+          badge: "困境馆",
+        });
+      }
+      return out;
+    }
+
+    const matchedDilemmas = index.dilemmas
+      .filter((d) =>
+        `${d.name} ${d.example} ${d.group} ${d.id}`.toLowerCase().includes(q),
+      )
+      .slice(0, 4);
+
+    for (const d of matchedDilemmas) {
+      out.push({
+        kind: "dilemma",
+        id: d.id,
+        href: `/dilemmas/${d.id}/`,
+        title: d.name,
+        subtitle: d.example,
+        badge: d.group,
+      });
+    }
+
+    const matchedMembers = index.members
+      .filter((m) =>
+        `${m.name} ${m.name_en} ${m.id} ${m.role} ${m.lens.join(" ")} ${m.no}`
+          .toLowerCase()
+          .includes(q),
+      )
+      .slice(0, 8);
+
+    for (const m of matchedMembers) {
+      out.push({
+        kind: "member",
+        id: m.id,
+        href: `/members/${m.id}/`,
+        title: m.name_en && m.name_en !== m.name ? `${m.name} · ${m.name_en}` : m.name,
+        subtitle: m.role,
+        badge: `NO.${String(m.no).padStart(3, "0")}`,
+      });
+    }
+
+    return out;
+  }, [index, query]);
+
+  const safeActive = results.length ? Math.min(activeIdx, results.length - 1) : 0;
+
+  function navigateTo(href: string) {
+    closeModal();
+    router.push(href);
+  }
+
+  function handleInputKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      if (results.length) setActiveIdx((i) => (i + 1) % results.length);
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      if (results.length) setActiveIdx((i) => (i - 1 + results.length) % results.length);
+    } else if (e.key === "Enter" && results[safeActive]) {
+      e.preventDefault();
+      navigateTo(results[safeActive].href);
+    }
+  }
+
+  return (
+    <dialog
+      ref={dialogRef}
+      className="cmd-dialog"
+      aria-label="快捷检索委员与困境"
+      {...({ closedby: "any" } as Record<string, string>)}
+    >
+      <div className="flex items-center gap-3 border-b border-border px-4 py-3 focus-within:border-accent">
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.75"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          className="shrink-0 text-text-3"
+          aria-hidden="true"
+        >
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+        <input
+          ref={inputRef}
+          type="search"
+          value={query}
+          onChange={(e) => {
+            setQuery(e.target.value);
+            setActiveIdx(0);
+          }}
+          onKeyDown={handleInputKeyDown}
+          placeholder="搜索 438 位委员、身份视角或 14 座困境馆……"
+          className="cmd-input min-w-0 flex-1 bg-transparent text-sm text-text placeholder:text-text-3 focus:outline-none"
+        />
+        <button
+          type="button"
+          onClick={closeModal}
+          className="shrink-0 rounded-[3px] border border-border px-2 py-0.5 font-mono text-[11px] text-text-3 transition-colors hover:border-control hover:text-text"
+        >
+          Esc
+        </button>
+      </div>
+
+      <div className="max-h-[58vh] overflow-y-auto p-2">
+        {loadError ? (
+          <p className="px-3 py-8 text-center text-sm text-accent">{loadError}</p>
+        ) : !index ? (
+          <p className="px-3 py-8 text-center text-sm text-text-3">
+            正在载入馆藏索引……
+          </p>
+        ) : !results.length ? (
+          <p className="px-3 py-8 text-center text-sm text-text-3">
+            未找到与「{query}」匹配的委员或困境。
+          </p>
+        ) : (
+          <ul role="listbox" aria-label="检索结果" className="space-y-0.5">
+            {results.map((item, i) => {
+              const active = i === safeActive;
+              return (
+                <li key={`${item.kind}-${item.id}`} role="option" aria-selected={active}>
+                  <button
+                    type="button"
+                    onMouseEnter={() => setActiveIdx(i)}
+                    onClick={() => navigateTo(item.href)}
+                    className={`flex w-full items-center justify-between gap-3 rounded-[4px] px-3 py-2.5 text-left transition-colors ${
+                      active ? "bg-surface-2 text-text" : "text-text-2 hover:bg-surface-2/60"
+                    }`}
+                  >
+                    <div className="min-w-0">
+                      <p className="truncate text-sm font-medium text-text">
+                        {item.title}
+                      </p>
+                      <p className="truncate text-xs text-text-3">
+                        {item.subtitle}
+                      </p>
+                    </div>
+                    <span
+                      className={`font-mono-num shrink-0 rounded-[2px] border px-1.5 py-0.5 text-[11px] ${
+                        item.kind === "dilemma"
+                          ? "border-accent/40 text-accent"
+                          : "border-border text-text-3"
+                      }`}
+                    >
+                      {item.badge}
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </div>
+
+      <div className="flex items-center justify-between border-t border-border bg-surface-2/50 px-4 py-2 text-[11px] text-text-3">
+        <span>↑ ↓ 选择 · Enter 跳转</span>
+        <span className="font-mono-num">438 委员 · 14 困境</span>
+      </div>
+    </dialog>
+  );
+}

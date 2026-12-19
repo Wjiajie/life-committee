@@ -70,6 +70,7 @@ export function toMemberCard(a: Author): MemberCardItem {
     null;
   return {
     id: a.id,
+    catalog_no: a.catalog_no,
     name: a.name,
     name_en: a.name_en,
     kind: a.kind,

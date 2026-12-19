@@ -30,17 +30,17 @@ const SAMPLE_PROMPTS = [
 export default function SkillPage() {
   return (
     <div className="mx-auto max-w-4xl px-5 pb-16 pt-10">
-      <header className="border-b border-rule pb-8">
-        <p className="font-mono-num text-[11px] tracking-[0.18em] text-cinnabar">
+      <header className="border-b border-border pb-8">
+        <p className="font-mono-num text-[11px] tracking-[0.14em] text-accent">
           AGENT SKILL · 远程直连安装
         </p>
-        <h1 className="mt-2 font-serif text-3xl font-semibold text-ink sm:text-4xl">
+        <h1 className="mt-2 text-3xl font-semibold tracking-tight text-text sm:text-4xl">
           在你的 AI 客户端里召集董事会
         </h1>
-        <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-2">
+        <p className="prose-copy mt-4 text-base text-text-2">
           我们刻意不在这个静态网站里塞登录、数据库和聊天框——把「从容浏览与发现」留给网页，把「深度倾听、组席与破局推演」交给运行在你自己
           AI 客户端里的标准 Skill。
-          <strong className="font-medium text-ink">
+          <strong className="font-medium text-text">
             无需手动下载或克隆仓库源码
           </strong>
           ，直接把 GitHub 公开地址交给 Agent 即可自动拉取使用。
@@ -66,38 +66,38 @@ export default function SkillPage() {
       </header>
 
       {/* 安装与使用：零手动下载 */}
-      <section className="space-y-6 border-b border-rule py-10">
+      <section className="space-y-6 border-b border-border py-10">
         <div>
-          <p className="font-mono-num text-[11px] tracking-[0.18em] text-ink-3">
+          <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
             INSTALLATION · 无需下载源码
           </p>
-          <h2 className="mt-1 font-serif text-2xl font-semibold text-ink">
+          <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text">
             把地址交给 Agent，自动完成接入
           </h2>
         </div>
 
-        <div className="space-y-3">
-          <h3 className="text-sm font-medium text-ink">
+        <div className="space-y-2.5">
+          <h3 className="text-sm font-semibold text-text">
             方式一（最推荐）：直接发一句话给你的 AI 助手
           </h3>
-          <p className="text-xs leading-relaxed text-ink-2">
+          <p className="prose-copy text-xs text-text-2">
             兼容 Antigravity、Claude Code、Codex、Cursor 等支持 Skills 的客户端。Agent 读取直链后会自动拉取所需的 4 个轻量文件（约 800 KB），无需你手动操作 git。
           </p>
           <CopyBlock label="发给 AI 助手" content={AGENT_PROMPT} />
         </div>
 
-        <div className="space-y-3">
-          <h3 className="text-sm font-medium text-ink">
+        <div className="space-y-2.5">
+          <h3 className="text-sm font-semibold text-text">
             方式二：使用 skills CLI 一键安装
           </h3>
           <CopyBlock label="npx skills add" content={CLI_CMD} />
         </div>
 
-        <div className="space-y-3">
-          <h3 className="text-sm font-medium text-ink">
+        <div className="space-y-2.5">
+          <h3 className="text-sm font-semibold text-text">
             方式三：Skill 公开直链地址
           </h3>
-          <p className="text-xs leading-relaxed text-ink-2">
+          <p className="prose-copy text-xs text-text-2">
             如果你的 AI 工具支持直接读取网页 URL，也可以每次提问时直接附上这个地址：
           </p>
           <CopyBlock label="SKILL.md Raw URL" content={SKILL_RAW_URL} />
@@ -105,11 +105,11 @@ export default function SkillPage() {
       </section>
 
       {/* 四步工作流 */}
-      <section className="border-b border-rule py-10">
-        <p className="font-mono-num text-[11px] tracking-[0.18em] text-ink-3">
+      <section className="border-b border-border py-10">
+        <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
           HOW IT WORKS · 工作流
         </p>
-        <h2 className="mt-1 font-serif text-2xl font-semibold text-ink">
+        <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text">
           Skill 如何帮你解决问题
         </h2>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -135,12 +135,15 @@ export default function SkillPage() {
               body: "明确先读哪一篇原文、本周可以立刻落地的 1–3 个动作，以及需要警惕的反方前提；支持点名某位委员深度推演。",
             },
           ].map((s) => (
-            <div key={s.no} className="border border-rule bg-paper-2/50 p-5">
-              <span className="font-mono-num text-xs text-cinnabar">{s.no}</span>
-              <h3 className="mt-1.5 font-serif text-lg font-semibold text-ink">
+            <div
+              key={s.no}
+              className="rounded-[3px] border border-border bg-surface p-5"
+            >
+              <span className="font-mono-num text-xs text-accent">{s.no}</span>
+              <h3 className="mt-1.5 text-base font-semibold text-text">
                 {s.title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink-2">{s.body}</p>
+              <p className="prose-copy mt-2 text-sm text-text-2">{s.body}</p>
             </div>
           ))}
         </div>
@@ -148,10 +151,10 @@ export default function SkillPage() {
 
       {/* 示例提问 */}
       <section className="py-10">
-        <p className="font-mono-num text-[11px] tracking-[0.18em] text-ink-3">
+        <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
           PROMPTS · 试试这样问
         </p>
-        <h2 className="mt-1 font-serif text-2xl font-semibold text-ink">
+        <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text">
           三个真实困境示例
         </h2>
         <div className="mt-5 space-y-4">

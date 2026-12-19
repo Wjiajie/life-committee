@@ -59,7 +59,9 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
     ? parsedIds.filter((id) => Boolean(authorsById[id]))
     : [];
   const sharedIds = validShared.length ? validShared : null;
-  const skippedSharedCount = parsedIds ? parsedIds.length - validShared.length : 0;
+  const skippedSharedCount = parsedIds
+    ? parsedIds.length - validShared.length
+    : 0;
 
   useEffect(() => {
     if (!undoItem) return;
@@ -96,8 +98,8 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
 
   if (!mounted) {
     return (
-      <div className="mx-auto max-w-5xl px-5 py-20 text-center text-sm text-ink-3">
-        正在读取本机收藏…
+      <div className="mx-auto max-w-5xl px-5 py-20 text-center text-sm text-text-3">
+        正在读取本机收藏……
       </div>
     );
   }
@@ -110,22 +112,22 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
 
   return (
     <div className="mx-auto max-w-5xl px-5 pb-16 pt-10">
-      <header className="border-b border-rule pb-6">
-        <p className="font-mono-num text-[11px] tracking-[0.18em] text-ink-3">
+      <header className="border-b border-border pb-6">
+        <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
           LOCAL COLLECTION · 纯本地收藏
         </p>
         <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h1 className="font-serif text-3xl font-semibold text-ink sm:text-4xl">
+            <h1 className="text-3xl font-semibold tracking-tight text-text sm:text-4xl">
               我的收藏
             </h1>
-            <p className="mt-2 text-sm text-ink-2">
+            <p className="mt-2 text-sm text-text-2">
               已收藏{" "}
-              <span className="font-mono-num font-medium text-ink">
+              <span className="font-mono-num font-medium text-text">
                 {validSaved.length}
               </span>{" "}
               位委员 · 已读文章{" "}
-              <span className="font-mono-num font-medium text-moss">
+              <span className="font-mono-num font-medium text-read">
                 {saved.readArticles.length}
               </span>{" "}
               篇 · 数据仅存于当前浏览器本地。
@@ -145,27 +147,27 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
                 <button
                   type="button"
                   onClick={() => setConfirmClear(true)}
-                  className="btn-ghost text-xs text-ink-3 hover:text-cinnabar"
+                  className="btn-ghost text-xs text-text-3 hover:text-accent"
                 >
                   清空收藏
                 </button>
               ) : (
-                <span className="inline-flex items-center gap-2 rounded-[2px] border border-cinnabar px-2.5 py-1 text-xs">
-                  <span className="text-cinnabar">确认清空？</span>
+                <span className="inline-flex min-h-10 items-center gap-2 rounded-[3px] border border-accent px-3 text-xs">
+                  <span className="text-accent">确认清空？</span>
                   <button
                     type="button"
                     onClick={() => {
                       clearSavedMembers();
                       setConfirmClear(false);
                     }}
-                    className="font-medium text-cinnabar underline"
+                    className="font-medium text-accent underline"
                   >
                     确认
                   </button>
                   <button
                     type="button"
                     onClick={() => setConfirmClear(false)}
-                    className="text-ink-3"
+                    className="text-text-3"
                   >
                     取消
                   </button>
@@ -179,7 +181,7 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
       {!storageOk ? (
         <div
           role="status"
-          className="mt-6 border border-cinnabar/50 bg-[var(--cinnabar-soft)] px-4 py-3 text-xs text-ink"
+          className="mt-6 rounded-[3px] border border-accent/40 bg-[var(--accent-soft)] px-4 py-3 text-xs text-text"
         >
           当前浏览器环境限制了本地存储（例如隐私模式），刷新后收藏可能丢失。建议使用「复制分享链接」自行留存。
         </div>
@@ -189,9 +191,9 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
         <div
           role="status"
           aria-live="polite"
-          className="mt-5 border border-moss/40 bg-[var(--moss-soft)] px-4 py-2.5 text-xs text-moss"
+          className="mt-5 rounded-[3px] border border-read/40 bg-[var(--read-soft)] px-4 py-2.5 text-xs text-read"
         >
-          {copiedMsg}
+          ✓ {copiedMsg}
         </div>
       ) : null}
 
@@ -199,7 +201,7 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
         <div
           role="status"
           aria-live="polite"
-          className="mt-5 flex items-center justify-between border border-rule bg-paper-2 px-4 py-2.5 text-xs text-ink"
+          className="mt-5 flex items-center justify-between rounded-[3px] border border-border bg-surface-2 px-4 py-2.5 text-xs text-text"
         >
           <span>已将「{undoItem.name}」移出收藏。</span>
           <button
@@ -208,7 +210,7 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
               restoreMemberSaved(undoItem.entry, undoItem.index);
               setUndoItem(null);
             }}
-            className="font-medium text-cinnabar underline"
+            className="font-medium text-accent underline"
           >
             撤销
           </button>
@@ -217,14 +219,14 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
 
       {/* 分享链接预览条 */}
       {sharedIds ? (
-        <section className="mt-6 border border-cinnabar/60 bg-paper-2 p-5">
+        <section className="mt-6 rounded-[3px] border border-accent/50 bg-surface p-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <p className="font-serif text-base font-semibold text-ink">
+              <p className="text-base font-semibold text-text">
                 这是一份分享来的收藏名册（共 {sharedIds.length} 位）
               </p>
               {skippedSharedCount > 0 ? (
-                <p className="mt-0.5 text-xs text-ink-3">
+                <p className="mt-0.5 text-xs text-text-3">
                   另有 {skippedSharedCount} 位链接中的旧标识已不在名单内，已自动跳过。
                 </p>
               ) : null}
@@ -253,7 +255,7 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
               <button
                 type="button"
                 onClick={dismissShared}
-                className="px-2 py-1 text-ink-3 hover:text-ink"
+                className="px-2 py-1 text-text-3 hover:text-text"
               >
                 仅预览 / 关闭
               </button>
@@ -268,7 +270,7 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
                 <li key={id}>
                   <Link
                     href={`/members/${id}/`}
-                    className="inline-flex items-center gap-2 rounded-[2px] border border-rule bg-paper px-2.5 py-1 text-xs text-ink no-underline hover:border-control"
+                    className="inline-flex items-center gap-2 rounded-[3px] border border-border bg-bg px-2.5 py-1 text-xs text-text no-underline hover:border-control"
                   >
                     <Mark
                       mark={m.mark}
@@ -287,17 +289,17 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
 
       {/* 收藏主体 */}
       {!validSaved.length ? (
-        <div className="my-16 border border-rule bg-paper-2/40 px-6 py-16 text-center">
+        <div className="my-16 rounded-[3px] border border-border bg-surface px-6 py-16 text-center">
           <div
             aria-hidden="true"
-            className="mx-auto flex h-16 w-16 items-center justify-center rounded-full border border-dashed border-control font-serif text-xl text-ink-3"
+            className="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-dashed border-control text-lg font-medium text-text-3"
           >
             席
           </div>
-          <h2 className="mt-5 font-serif text-2xl text-ink">
+          <h2 className="mt-5 text-xl font-semibold text-text">
             你的收藏夹还空着
           </h2>
-          <p className="mt-2 text-sm text-ink-2">
+          <p className="mt-2 text-sm text-text-2">
             在委员会全景或任意人物志页面点击「收藏」，把最打动你的思想者留在这里。
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
@@ -317,7 +319,7 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
             return (
               <li
                 key={member.id}
-                className="flex flex-col border border-rule bg-paper p-5"
+                className="flex flex-col rounded-[3px] border border-border bg-surface p-5"
               >
                 <div className="flex items-start gap-3.5">
                   <Link
@@ -330,11 +332,11 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
                       name={member.name}
                       saved
                       variant="square"
-                      size={60}
+                      size={56}
                     />
                   </Link>
                   <div className="min-w-0 flex-1">
-                    <h2 className="font-serif text-lg font-semibold leading-snug text-ink">
+                    <h2 className="text-base font-semibold leading-snug text-text">
                       <Link
                         href={`/members/${member.id}/`}
                         className="no-underline hover:underline"
@@ -342,7 +344,7 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
                         {member.name}
                       </Link>
                     </h2>
-                    <p className="mt-0.5 line-clamp-1 text-xs text-ink-3">
+                    <p className="mt-0.5 line-clamp-1 text-xs text-text-3">
                       {member.role}
                     </p>
                     <div className="mt-2 flex flex-wrap gap-1">
@@ -350,7 +352,7 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
                         <Link
                           key={did}
                           href={`/dilemmas/${did}/`}
-                          className="rounded-[1px] bg-paper-2 px-1.5 py-0.5 text-[11px] text-ink-3 no-underline hover:text-ink"
+                          className="rounded-[2px] bg-surface-2 px-1.5 py-0.5 text-[11px] text-text-3 no-underline hover:text-text"
                         >
                           {dilemmaNames[did] || did}
                         </Link>
@@ -360,14 +362,14 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
                 </div>
 
                 {member.quote_hook ? (
-                  <p className="mt-3.5 border-l-2 border-rule pl-2.5 text-xs leading-relaxed text-ink-2">
+                  <p className="mt-3.5 rounded-[2px] bg-surface-2 p-2.5 text-xs leading-relaxed text-text-2">
                     {member.quote_hook}
                   </p>
                 ) : null}
 
                 {sig ? (
-                  <div className="mt-4 border-t border-rule/80 pt-3 text-xs">
-                    <p className="text-ink-3">
+                  <div className="mt-4 border-t border-border/80 pt-3 text-xs">
+                    <p className="text-text-3">
                       代表篇目{sigRead ? " · 已读 ✓" : ""}
                     </p>
                     {sig.url ? (
@@ -375,16 +377,16 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
                         href={sig.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="mt-1 block font-serif text-sm text-ink underline decoration-rule underline-offset-4 hover:text-cinnabar"
+                        className="mt-1 block text-sm font-medium text-text underline decoration-border underline-offset-4 hover:text-accent hover:decoration-accent"
                       >
                         《{sig.title}》 ↗
                       </a>
                     ) : (
-                      <span className="mt-1 block font-serif text-sm text-ink">
+                      <span className="mt-1 block text-sm font-medium text-text">
                         《{sig.title}》
                       </span>
                     )}
-                    <p className="mt-1 text-[11px] text-ink-3">
+                    <p className="mt-1 text-[11px] text-text-3">
                       {readingMinutes(sig.char_count)}
                     </p>
                   </div>
@@ -393,14 +395,14 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
                 <div className="mt-auto flex items-center justify-between pt-4 text-xs">
                   <Link
                     href={`/members/${member.id}/`}
-                    className="text-ink-2 no-underline hover:text-ink"
+                    className="text-text-2 no-underline hover:text-text"
                   >
                     查看全部 {member.article_count} 篇 →
                   </Link>
                   <button
                     type="button"
                     onClick={() => handleRemove(member.id)}
-                    className="text-ink-3 hover:text-cinnabar"
+                    className="text-text-3 hover:text-accent"
                   >
                     移出
                   </button>
@@ -412,15 +414,15 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
       )}
 
       {/* 本机私密备忘 */}
-      <section className="mt-12 border-t border-rule pt-8">
+      <section className="mt-12 border-t border-border pt-8">
         <label
           htmlFor="private-note"
-          className="block font-serif text-base font-semibold text-ink"
+          className="block text-base font-semibold text-text"
         >
           此刻的备忘（仅保存在本机浏览器，永不进入分享链接）
         </label>
-        <p className="mt-1 text-xs text-ink-3">
-          可以随手记下你当下卡住的问题、读后感，或准备向哪位委员请教的切入点。
+        <p className="mt-1 text-xs text-text-3">
+          随手记下当下卡住的问题、读后感，或准备向哪位委员请教的切入点。
         </p>
         <textarea
           id="private-note"
@@ -428,7 +430,7 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
           value={saved.note}
           onChange={(e) => updateSavedNote(e.target.value)}
           placeholder="写下你此刻想厘清的一件事……"
-          className="mt-3 w-full rounded-[2px] border border-rule bg-paper-2/60 p-3.5 text-sm leading-relaxed text-ink placeholder:text-ink-3 focus:border-control focus:outline-none"
+          className="mt-3 w-full rounded-[3px] border border-control bg-surface p-3.5 text-sm leading-relaxed text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
         />
       </section>
     </div>

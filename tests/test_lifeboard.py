@@ -141,3 +141,16 @@ def test_skill_lookup_cli():
     res3 = json.loads(p3.stdout)
     assert {m["id"] for m in res3["found"]} == {"venkatesh-rao", "paul-graham"}
     assert res3["missing"] == []
+
+
+def test_search_index_export():
+    idx_path = ROOT / "lifeboard" / "web" / "public" / "data" / "search-index.json"
+    assert idx_path.is_file()
+    data = json.loads(idx_path.read_text(encoding="utf-8"))
+    assert len(data["dilemmas"]) == 14
+    assert len(data["members"]) == 438
+    sample = data["members"][0]
+    assert sample["no"] == 1
+    assert "bio" not in sample
+    assert "articles" not in sample
+

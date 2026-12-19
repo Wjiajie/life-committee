@@ -2,12 +2,13 @@
 
 | 检查项 | 要求 | 结论 | 实测证据 |
 |---|---|---|---|
-| Python 单元测试 | `catalog` + `lifeboard` + `lookup.py` 全量通过 | 通过 | `uv run python -m pytest -q` → `41 passed in 0.34s` |
+| Python 单元测试 | `catalog` + `lifeboard` + `lookup.py` + `search-index.json` 全量通过 | 通过 | `uv run python -m pytest -q` → `42 passed in 0.39s` |
 | 架构依赖边界 | `catalog` 与 `lifeboard` 核心层独立且互不导入 | 通过 | `uv run lint-imports` → `Contracts: 4 kept, 0 broken` |
 | 策展与防泄露校验 | 438 位委员档案、591 篇标注 100% 覆盖；0 空话；0 正文抄袭；0 断链头像 | 通过 | `uv run python -m lifeboard check` → `ok: true, errors: [], warnings: []` |
-| 双端导出 | 同步输出静态站 JSON 与 Skill 索引（无 `boards.json`） | 通过 | `uv run python -m lifeboard export` → `authors: 438, articles: 591, with_avatar: 121, with_primary_site: 401, skill_members_kb: 795.4` |
+| 双端导出与检索索引 | 静态站 JSON + Skill 索引 + 轻量 `search-index.json` | 通过 | `authors: 438, articles: 591, with_avatar: 121, with_primary_site: 401, skill_members_kb: 795.4, search_index_kb: 107.0` |
 | 前端代码质量 | ESLint + TypeScript 0 错误 | 通过 | `npm run lint`（exit 0）+ `npx tsc --noEmit`（exit 0） |
 | Next.js 纯静态构建 | `output: "export"` 生成全部静态页面 | 通过 | `npm run build` → `461/461` 页生成成功（`lifeboard/web/out/`） |
-| 静态产物审计 | 含全部目标页面与 121 头像；无 `api/login/convene`；无外部字体/正文/模板词泄露 | 通过 | `OUT_AUDIT_PASS`：`member_pages=438, dilemma_pages=14, avatars=121, missing=[], forbidden_dirs=[], leaks=[]` |
-| Skill 端到端问诊 | `SKILL.md` + `lookup.py` 选出 3–5 位真实委员与真实原文链接并给出破局指引 | 通过 | 职场困境实测选出 5 位互补委员（`venkatesh-rao`, `alex-mccann`, `ethan-evans`, `peter-drucker`, `adam-mastroianni`），URL 100% 与 `lookup.py` 一致 |
-| 真实浏览器视觉验收 | 桌面 1440×900 与移动 390×844 无报错、无横向溢出、肖像融纸与印谱协调、本地收藏与分享链接生效 | 通过 | 本地 `127.0.0.1:4173` 全路径检查与截图复核通过（`ConsoleErrors: 0`；无静态资源 404；移动端 `scrollWidth 375 <= 390`） |
+| `out/` 静态产物审计 | 含全部页面、121 头像与 `search-index.json`；无后端残留、无旧纸纹或敏感泄露 | 通过 | `DUAL_THEME_AUDIT_PASS`：`total_mb=78.21, members_mb=50.51`（较初版 `84.38 MB` / `56.07 MB` 缩小），`leaks=[]` |
+| 双主题 WCAG 对比度 | 正文 ≥ 4.5:1，交互控件与滚动条 ≥ 3:1 | 通过 | 亮色（`#fafafa` + 策展红 `#a62626`）正文 5.34–18.10:1、强调 6.87:1；暗色（`#0d0d0f` + 香槟金 `#d4a574`）正文 5.10–16.24:1、强调 8.72:1 |
+| 双主题与新交互浏览器验收 | 桌面 1440×900 亮/暗、刷新持久化、暗色银盐肖像、`⌘K` 弹窗、名录悬停预览、滚动隐藏顶栏、移动端 390×844 无溢出 | 通过 | `http://127.0.0.1:4173/` 全路径实测 0 控制台报错、0 静态资源 404；修复移动端 `CopyBlock` 网格溢出、搜索框双焦点环及重复 `<meta name="color-scheme">` 后复验通过 |
+| 外部插件记录 | Modern Web Guidance 与 Mobbin MCP | 说明 | UI 细节遵循 Modern Web Guidance；Mobbin MCP 返回需付费计划（未调用替代品冒充） |

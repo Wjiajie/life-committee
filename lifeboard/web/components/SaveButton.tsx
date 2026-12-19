@@ -26,13 +26,18 @@ export function SaveButton({
         aria-pressed={isSaved}
         aria-label={isSaved ? `取消收藏 ${authorName}` : `收藏 ${authorName}`}
         title={isSaved ? "已收藏（点击移出）" : "收入我的收藏"}
-        className={`inline-flex h-8 items-center gap-1 rounded-[2px] border px-2 text-xs transition-colors ${
+        className={`inline-flex min-h-8 items-center gap-1.5 rounded-[3px] border px-2.5 text-xs transition-colors ${
           isSaved
-            ? "border-cinnabar bg-cinnabar text-paper"
-            : "border-rule bg-paper/90 text-ink-2 hover:border-control hover:text-ink"
+            ? "border-accent bg-accent font-medium text-accent-fg"
+            : "border-border bg-transparent text-text-2 hover:border-control hover:text-text"
         } ${className}`}
       >
-        <span className="font-serif text-[11px] leading-none">藏</span>
+        <span
+          aria-hidden="true"
+          className={`h-1.5 w-1.5 rounded-full ${
+            isSaved ? "bg-accent-fg" : "border border-current"
+          }`}
+        />
         <span>{isSaved ? "已藏" : "收藏"}</span>
       </button>
     );
@@ -43,15 +48,18 @@ export function SaveButton({
       type="button"
       onClick={() => toggleMemberSaved(authorId)}
       aria-pressed={isSaved}
-      className={`${isSaved ? "btn-ghost border-cinnabar text-cinnabar" : "btn-primary"} ${className}`}
+      className={`${
+        isSaved
+          ? "btn-ghost border-accent text-accent"
+          : "btn-primary"
+      } ${className}`}
     >
       <span
-        className={`inline-flex h-4 w-4 items-center justify-center rounded-[1px] font-serif text-[11px] leading-none ${
-          isSaved ? "bg-cinnabar text-paper" : "bg-paper/20 text-paper"
+        aria-hidden="true"
+        className={`h-2 w-2 rounded-full ${
+          isSaved ? "bg-accent" : "border border-current"
         }`}
-      >
-        藏
-      </span>
+      />
       <span>{isSaved ? "已收入收藏" : "收入我的收藏"}</span>
     </button>
   );

@@ -211,8 +211,42 @@ def _build_dataset() -> dict[str, Any]:
         )
 
     related_map = profiles.compute_related_authors(authors_out, dilemma_group_by_id, limit=6)
+    # 赋予稳定的 1-based 策展编号（按收录篇数降序、id 升序）
+    ordered_ids = [
+        a["id"]
+        for a in sorted(authors_out, key=lambda x: (-x["article_count"], x["id"]))
+    ]
+    catalog_no_by_id = {aid: idx for idx, aid in enumerate(ordered_ids, 1)}
     for row in authors_out:
+        row["catalog_no"] = catalog_no_by_id[row["id"]]
         row["related"] = related_map.get(row["id"]) or []
+
+    # 供 ⌘K 全局快捷检索按需加载的轻量索引
+    search_index = {
+        "dilemmas": [
+            {
+                "id": d["id"],
+                "name": d["name"],
+                "example": d["example"],
+                "group": g["name"],
+            }
+            for g in (dilemmas_doc.get("groups") or [])
+            for d in (g.get("dilemmas") or [])
+        ],
+        "members": [
+            {
+                "id": row["id"],
+                "no": row["catalog_no"],
+                "name": row["name"],
+                "name_en": row["name_en"] or "",
+                "role": row["role"],
+                "lens": row["lens"],
+                "dilemmas": list(row["primary_dilemmas"]),
+                "n": row["article_count"],
+            }
+            for row in sorted(authors_out, key=lambda x: x["catalog_no"])
+        ],
+    }
 
     # 构造 Skill 专用精简索引
     skill_members: list[dict[str, Any]] = []
@@ -256,6 +290,7 @@ def _build_dataset() -> dict[str, Any]:
         "dilemmas_doc": dilemmas_doc,
         "authors_out": authors_out,
         "articles_out": articles_out,
+        "search_index": search_index,
         "skill_members": skill_members,
         "site_authors": site_authors,
         "site_articles": site_articles,
@@ -272,6 +307,7 @@ def export_all() -> dict[str, Any]:
     _write_json(WEB_DATA_DIR / "dilemmas.json", data["dilemmas_doc"], indent=2)
     _write_json(WEB_DATA_DIR / "authors.json", {"version": 2, "authors": data["authors_out"]}, indent=2)
     _write_json(WEB_DATA_DIR / "articles.json", {"version": 2, "articles": data["articles_out"]}, indent=2)
+    _write_json(WEB_DATA_DIR / "search-index.json", data["search_index"], indent=None)
 
     # 清理不再使用的 boards.json
     old_boards = WEB_DATA_DIR / "boards.json"
@@ -295,6 +331,7 @@ def export_all() -> dict[str, Any]:
         "web_data_dir": str(WEB_DATA_DIR),
         "skill_ref_dir": str(SKILL_REF_DIR),
         "skill_members_kb": round((SKILL_REF_DIR / "members.json").stat().st_size / 1024, 1),
+        "search_index_kb": round((WEB_DATA_DIR / "search-index.json").stat().st_size / 1024, 1),
     }
 
 

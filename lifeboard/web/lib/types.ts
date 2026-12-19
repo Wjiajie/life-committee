@@ -49,6 +49,7 @@ export type AuthorArticle = {
 
 export type Author = {
   id: string;
+  catalog_no?: number;
   name: string;
   name_en: string | null;
   kind: string;
@@ -71,6 +72,7 @@ export type Author = {
 /** 供列表、首页随机翻阅与卡片使用的精简委员结构 */
 export type MemberCardItem = {
   id: string;
+  catalog_no?: number;
   name: string;
   name_en: string | null;
   kind: string;
@@ -92,6 +94,22 @@ export type MemberCardItem = {
     summary: string;
   } | null;
 };
+
+/** 供人物志页「思想近邻」使用的极简卡片结构（减小静态 HTML 体积） */
+export type MemberMiniCard = Pick<
+  MemberCardItem,
+  | "id"
+  | "catalog_no"
+  | "name"
+  | "name_en"
+  | "kind"
+  | "article_count"
+  | "avatar"
+  | "mark"
+  | "role"
+  | "quote_hook"
+  | "primary_dilemmas"
+>;
 
 export type ArticleRow = {
   id: string;
