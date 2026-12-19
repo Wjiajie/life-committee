@@ -6,23 +6,25 @@ import { Mark } from "@/components/Mark";
 import { MemberCard } from "@/components/MemberCard";
 import { SaveButton } from "@/components/SaveButton";
 import { useSavedStore } from "@/lib/saved-storage";
-import type { DilemmaGroup, MemberCardItem } from "@/lib/types";
+import type { DilemmaGroup, MemberCardItem, TagDef } from "@/lib/types";
 
 type Props = {
   authors: MemberCardItem[];
   groups: DilemmaGroup[];
+  tags: TagDef[];
   dilemmaNames: Record<string, string>;
 };
 
-type SortKey = "featured" | "articles" | "name" | "shuffle";
+type SortKey = "featured" | "latest" | "articles" | "name" | "shuffle";
 type ViewMode = "gallery" | "index";
 
 const PAGE_SIZE = 48;
 
-export function MembersClient({ authors, groups, dilemmaNames }: Props) {
+export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
   const saved = useSavedStore();
   const [query, setQuery] = useState("");
   const [dilemmaId, setDilemmaId] = useState<string>("all");
+  const [tagId, setTagId] = useState<string>("all");
   const [onlyPortrait, setOnlyPortrait] = useState(false);
   const [onlySaved, setOnlySaved] = useState(false);
   const [sortBy, setSortBy] = useState<SortKey>("featured");
@@ -36,10 +38,28 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
     [saved.members],
   );
 
+  const dilemmaTotal = useMemo(
+    () => groups.reduce((sum, g) => sum + g.dilemmas.length, 0),
+    [groups],
+  );
+
+  const tagsByCategory = useMemo(() => {
+    const map = new Map<string, TagDef[]>();
+    for (const t of tags) {
+      const list = map.get(t.category) ?? [];
+      list.push(t);
+      map.set(t.category, list);
+    }
+    return Array.from(map.entries());
+  }, [tags]);
+
   const filtered = useMemo(() => {
     const needle = query.trim().toLowerCase();
     const list = authors.filter((a) => {
       if (dilemmaId !== "all" && !a.primary_dilemmas.includes(dilemmaId)) {
+        return false;
+      }
+      if (tagId !== "all" && !a.tags.includes(tagId)) {
         return false;
       }
       if (onlyPortrait && !a.avatar) return false;
@@ -69,6 +89,16 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
           b.article_count - a.article_count ||
           a.name.localeCompare(b.name, "zh-Hans"),
       );
+    } else if (sortBy === "latest") {
+      sorted.sort((a, b) => {
+        const da = a.latest_published_at || "";
+        const db = b.latest_published_at || "";
+        if (da !== db) return db.localeCompare(da);
+        return (
+          b.article_count - a.article_count ||
+          a.name.localeCompare(b.name, "zh-Hans")
+        );
+      });
     } else if (sortBy === "articles") {
       sorted.sort(
         (a, b) =>
@@ -88,7 +118,17 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
       sorted.sort((a, b) => hash(a.id) - hash(b.id));
     }
     return sorted;
-  }, [authors, dilemmaId, onlyPortrait, onlySaved, query, savedSet, shuffleSeed, sortBy]);
+  }, [
+    authors,
+    dilemmaId,
+    onlyPortrait,
+    onlySaved,
+    query,
+    savedSet,
+    shuffleSeed,
+    sortBy,
+    tagId,
+  ]);
 
   const visible = filtered.slice(0, visibleCount);
   const previewMember =
@@ -97,11 +137,16 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
     null;
 
   const hasActiveFilters =
-    query.trim() !== "" || dilemmaId !== "all" || onlyPortrait || onlySaved;
+    query.trim() !== "" ||
+    dilemmaId !== "all" ||
+    tagId !== "all" ||
+    onlyPortrait ||
+    onlySaved;
 
   function resetFilters() {
     setQuery("");
     setDilemmaId("all");
+    setTagId("all");
     setOnlyPortrait(false);
     setOnlySaved(false);
     setVisibleCount(PAGE_SIZE);
@@ -110,7 +155,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
   return (
     <div className="mx-auto max-w-6xl px-5 pb-16 pt-10">
       <header className="border-b border-border pb-6">
-        <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
+        <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
           DIRECTORY · 全部委员名录
         </p>
         <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
@@ -123,7 +168,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
               <span className="font-mono-num font-medium text-text">
                 {filtered.length}
               </span>{" "}
-              位。支持画廊浏览与年鉴名录悬停预览。
+              位。支持画廊卡片与年鉴名录悬停预览。
             </p>
           </div>
 
@@ -162,7 +207,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
 
       {/* 筛选控制栏 */}
       <div className="mt-6 space-y-4 border-b border-border pb-6">
-        <div className="flex flex-col gap-3 md:flex-row md:items-center">
+        <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
           <div className="relative flex-1">
             <label htmlFor="member-search" className="sr-only">
               搜索委员姓名、编号、身份、视角或核心主张
@@ -170,7 +215,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
             <input
               id="member-search"
               type="search"
-              placeholder="搜索中英文名、编号、身份或视角（如：职场、决策、Paul Graham）"
+              placeholder="搜索中英文名、编号、身份或视角（如：AI、决策、Paul Graham）"
               value={query}
               onChange={(e) => {
                 setQuery(e.target.value);
@@ -193,12 +238,36 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
               }}
               className="min-h-10 rounded-[3px] border border-border bg-surface px-3 py-2 text-xs text-text"
             >
-              <option value="all">全部 14 项困境</option>
+              <option value="all">全部 {dilemmaTotal} 项困境</option>
               {groups.map((g) => (
                 <optgroup key={g.id} label={g.name}>
                   {g.dilemmas.map((d) => (
                     <option key={d.id} value={d.id}>
                       {d.name}
+                    </option>
+                  ))}
+                </optgroup>
+              ))}
+            </select>
+
+            <label htmlFor="tag-select" className="sr-only">
+              按受控标签筛选
+            </label>
+            <select
+              id="tag-select"
+              value={tagId}
+              onChange={(e) => {
+                setTagId(e.target.value);
+                setVisibleCount(PAGE_SIZE);
+              }}
+              className="min-h-10 rounded-[3px] border border-border bg-surface px-3 py-2 text-xs text-text"
+            >
+              <option value="all">全部 {tags.length} 个标签</option>
+              {tagsByCategory.map(([cat, list]) => (
+                <optgroup key={cat} label={cat}>
+                  {list.map((t) => (
+                    <option key={t.id} value={t.id}>
+                      {t.name} ({t.author_count})
                     </option>
                   ))}
                 </optgroup>
@@ -219,6 +288,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
               className="min-h-10 rounded-[3px] border border-border bg-surface px-3 py-2 text-xs text-text"
             >
               <option value="featured">精选优先</option>
+              <option value="latest">按最新收录文章</option>
               <option value="articles">按收录篇数</option>
               <option value="name">按姓名排序</option>
               <option value="shuffle">随机打乱</option>
@@ -246,7 +316,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
             aria-pressed={onlyPortrait}
             className={`min-h-8 rounded-[3px] border px-3 transition-colors ${
               onlyPortrait
-                ? "border-text bg-text text-bg font-medium"
+                ? "border-text bg-text font-medium text-bg"
                 : "border-border text-text-2 hover:border-control hover:text-text"
             }`}
           >
@@ -286,7 +356,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
             没有找到符合条件的委员
           </p>
           <p className="mt-2 text-sm text-text-2">
-            试试换一个关键词、英文名，或放宽困境与收藏筛选。
+            试试换一个关键词、英文名，或放宽困境、标签与收藏筛选。
           </p>
           <button
             type="button"
@@ -307,7 +377,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
           ))}
         </div>
       ) : (
-        <div className="mt-6 grid gap-8 lg:grid-cols-[minmax(0,1fr)_280px] lg:items-start">
+        <div className="mt-6 grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px] lg:items-start">
           <ul className="divide-y divide-border border-b border-border">
             {visible.map((member) => {
               const isSaved = savedSet.has(member.id);
@@ -322,7 +392,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
                   }`}
                 >
                   <div className="flex min-w-0 items-center gap-3.5">
-                    <span className="font-mono-num hidden w-14 shrink-0 text-[11px] text-text-3 sm:inline">
+                    <span className="font-mono-num hidden w-16 shrink-0 text-xs text-text-3 sm:inline">
                       {typeof member.catalog_no === "number"
                         ? `NO.${String(member.catalog_no).padStart(3, "0")}`
                         : "—"}
@@ -359,7 +429,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
                   </div>
 
                   <div className="flex shrink-0 items-center justify-between gap-3 sm:justify-end">
-                    <span className="font-mono-num text-[11px] text-text-3">
+                    <span className="font-mono-num text-xs text-text-3">
                       {member.article_count} 篇
                     </span>
                     <SaveButton
@@ -397,10 +467,22 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
                 {previewMember.name}
               </h2>
               <p className="mt-1 text-xs text-text-2">{previewMember.role}</p>
+              {previewMember.lens.length ? (
+                <div className="mt-3 flex flex-wrap gap-1">
+                  {previewMember.lens.slice(0, 3).map((l) => (
+                    <span
+                      key={l}
+                      className="rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-xs text-text-2"
+                    >
+                      {l}
+                    </span>
+                  ))}
+                </div>
+              ) : null}
               {previewMember.quote_hook ? (
-                <p className="mt-3 rounded-[2px] bg-surface-2 p-3 text-xs leading-relaxed text-text">
+                <blockquote className="mt-3 rounded-[2px] border-l-2 border-accent bg-surface-2 p-3 text-xs leading-relaxed text-text">
                   {previewMember.quote_hook}
-                </p>
+                </blockquote>
               ) : null}
               {previewMember.when_to_consult ? (
                 <p className="mt-3 text-xs leading-relaxed text-text-2">
@@ -411,7 +493,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
                 {previewMember.primary_dilemmas.map((did) => (
                   <span
                     key={did}
-                    className="rounded-[2px] bg-surface-2 px-1.5 py-0.5 text-[11px] text-text-3"
+                    className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-xs text-text-3"
                   >
                     {dilemmaNames[did] || did}
                   </span>
@@ -440,7 +522,7 @@ export function MembersClient({ authors, groups, dilemmaNames }: Props) {
           <button
             type="button"
             onClick={() => setVisibleCount(filtered.length)}
-            className="text-xs text-text-3 underline hover:text-text"
+            className="min-h-10 px-3 text-xs text-text-3 underline hover:text-text"
           >
             展开全部
           </button>

@@ -12,6 +12,14 @@ type SearchDilemma = {
   group: string;
 };
 
+type SearchTag = {
+  id: string;
+  name: string;
+  category: string;
+  dilemma_ids: string[];
+  n: number;
+};
+
 type SearchMember = {
   id: string;
   no: number;
@@ -20,17 +28,45 @@ type SearchMember = {
   role: string;
   lens: string[];
   dilemmas: string[];
+  tags?: string[];
   n: number;
+};
+
+type SearchArticle = {
+  id: string;
+  title: string;
+  url: string | null;
+  published_at: string | null;
+  date_status: string;
+  est_minutes: number | null;
+  author_ids: string[];
+  tags: string[];
+  mental_models: string[];
+  dilemmas: string[];
 };
 
 type SearchIndex = {
   dilemmas: SearchDilemma[];
+  tags?: SearchTag[];
   members: SearchMember[];
+  articles?: SearchArticle[];
 };
 
-type ResultItem =
-  | { kind: "dilemma"; id: string; href: string; title: string; subtitle: string; badge: string }
-  | { kind: "member"; id: string; href: string; title: string; subtitle: string; badge: string };
+type ResultItem = {
+  kind: "dilemma" | "tag" | "member" | "article";
+  id: string;
+  href: string;
+  title: string;
+  subtitle: string;
+  badge: string;
+};
+
+type Props = {
+  memberCount: number;
+  articleCount: number;
+  dilemmaCount: number;
+  tagCount: number;
+};
 
 let cachedIndex: SearchIndex | null = null;
 let pendingFetch: Promise<SearchIndex> | null = null;
@@ -61,7 +97,12 @@ export function openCommandSearch() {
   }
 }
 
-export function CommandSearch() {
+export function CommandSearch({
+  memberCount,
+  articleCount,
+  dilemmaCount,
+  tagCount,
+}: Props) {
   const router = useRouter();
   const dialogRef = useRef<HTMLDialogElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -145,13 +186,43 @@ export function CommandSearch() {
     return () => dlg.removeEventListener("click", onClick);
   }, []);
 
+  const memberNameMap = useMemo(() => {
+    const map = new Map<string, string>();
+    if (index?.members) {
+      for (const m of index.members) map.set(m.id, m.name);
+    }
+    return map;
+  }, [index]);
+
   const results = useMemo<ResultItem[]>(() => {
     if (!index) return [];
     const q = query.trim().toLowerCase();
     const out: ResultItem[] = [];
+    const tags = index.tags || [];
+    const articles = index.articles || [];
 
     if (!q) {
-      for (const m of index.members.slice(0, 6)) {
+      for (const d of index.dilemmas.slice(0, 4)) {
+        out.push({
+          kind: "dilemma",
+          id: d.id,
+          href: `/dilemmas/${d.id}/`,
+          title: d.name,
+          subtitle: d.example,
+          badge: "困境馆",
+        });
+      }
+      for (const t of tags.slice(0, 3)) {
+        out.push({
+          kind: "tag",
+          id: t.id,
+          href: `/articles/?tag=${encodeURIComponent(t.id)}`,
+          title: `#${t.name}`,
+          subtitle: `${t.category} · ${t.n} 篇文献`,
+          badge: "受控标签",
+        });
+      }
+      for (const m of index.members.slice(0, 5)) {
         out.push({
           kind: "member",
           id: m.id,
@@ -161,14 +232,17 @@ export function CommandSearch() {
           badge: `NO.${String(m.no).padStart(3, "0")}`,
         });
       }
-      for (const d of index.dilemmas.slice(0, 4)) {
+      for (const a of articles.slice(0, 3)) {
+        const authorLabel = a.author_ids
+          .map((aid) => memberNameMap.get(aid) || aid)
+          .join(" / ");
         out.push({
-          kind: "dilemma",
-          id: d.id,
-          href: `/dilemmas/${d.id}/`,
-          title: d.name,
-          subtitle: d.example,
-          badge: "困境馆",
+          kind: "article",
+          id: a.id,
+          href: `/articles/?q=${encodeURIComponent(a.title)}`,
+          title: a.title,
+          subtitle: `${authorLabel} · ${a.mental_models.slice(0, 2).join(" / ")}`,
+          badge: a.published_at || "未标日期",
         });
       }
       return out;
@@ -191,27 +265,69 @@ export function CommandSearch() {
       });
     }
 
+    const matchedTags = tags
+      .filter((t) => `${t.name} ${t.category} ${t.id}`.toLowerCase().includes(q))
+      .slice(0, 4);
+
+    for (const t of matchedTags) {
+      out.push({
+        kind: "tag",
+        id: t.id,
+        href: `/articles/?tag=${encodeURIComponent(t.id)}`,
+        title: `#${t.name}`,
+        subtitle: `${t.category} · 收录 ${t.n} 篇`,
+        badge: "标签",
+      });
+    }
+
     const matchedMembers = index.members
       .filter((m) =>
-        `${m.name} ${m.name_en} ${m.id} ${m.role} ${m.lens.join(" ")} ${m.no}`
+        `${m.name} ${m.name_en} ${m.id} ${m.role} ${m.lens.join(" ")} ${(m.tags || []).join(" ")} ${m.no}`
           .toLowerCase()
           .includes(q),
       )
-      .slice(0, 8);
+      .slice(0, 6);
 
     for (const m of matchedMembers) {
       out.push({
         kind: "member",
         id: m.id,
         href: `/members/${m.id}/`,
-        title: m.name_en && m.name_en !== m.name ? `${m.name} · ${m.name_en}` : m.name,
+        title:
+          m.name_en && m.name_en !== m.name ? `${m.name} · ${m.name_en}` : m.name,
         subtitle: m.role,
         badge: `NO.${String(m.no).padStart(3, "0")}`,
       });
     }
 
+    const matchedArticles = articles
+      .filter((a) => {
+        const authorsStr = a.author_ids
+          .map((aid) => memberNameMap.get(aid) || aid)
+          .join(" ");
+        return `${a.title} ${a.mental_models.join(" ")} ${a.tags.join(" ")} ${authorsStr}`
+          .toLowerCase()
+          .includes(q);
+      })
+      .slice(0, 6);
+
+    for (const a of matchedArticles) {
+      const authorLabel = a.author_ids
+        .map((aid) => memberNameMap.get(aid) || aid)
+        .join(" / ");
+      const modelsStr = a.mental_models.slice(0, 2).join(" / ");
+      out.push({
+        kind: "article",
+        id: a.id,
+        href: `/articles/?q=${encodeURIComponent(a.title)}`,
+        title: a.title,
+        subtitle: modelsStr ? `${authorLabel} · ${modelsStr}` : authorLabel,
+        badge: a.published_at || "未标日期",
+      });
+    }
+
     return out;
-  }, [index, query]);
+  }, [index, memberNameMap, query]);
 
   const safeActive = results.length ? Math.min(activeIdx, results.length - 1) : 0;
 
@@ -233,13 +349,21 @@ export function CommandSearch() {
     }
   }
 
+  const liveMemberCount = index?.members.length ?? memberCount;
+  const liveArticleCount = index?.articles?.length ?? articleCount;
+  const liveDilemmaCount = index?.dilemmas.length ?? dilemmaCount;
+  const liveTagCount = index?.tags?.length ?? tagCount;
+
   return (
     <dialog
       ref={dialogRef}
       className="cmd-dialog"
-      aria-label="快捷检索委员与困境"
+      aria-labelledby="cmd-search-label"
       {...({ closedby: "any" } as Record<string, string>)}
     >
+      <span id="cmd-search-label" className="sr-only">
+        快捷检索委员、文章、思维模型、受控标签与困境馆
+      </span>
       <div className="flex items-center gap-3 border-b border-border px-4 py-3 focus-within:border-accent">
         <svg
           width="16"
@@ -256,7 +380,11 @@ export function CommandSearch() {
           <circle cx="11" cy="11" r="8" />
           <path d="m21 21-4.3-4.3" />
         </svg>
+        <label htmlFor="cmd-search-input" className="sr-only">
+          搜索关键词
+        </label>
         <input
+          id="cmd-search-input"
           ref={inputRef}
           type="search"
           value={query}
@@ -265,13 +393,13 @@ export function CommandSearch() {
             setActiveIdx(0);
           }}
           onKeyDown={handleInputKeyDown}
-          placeholder="搜索 438 位委员、身份视角或 14 座困境馆……"
+          placeholder={`搜索 ${liveMemberCount} 位委员、${liveArticleCount} 篇文章、思维模型或 ${liveDilemmaCount} 项困境……`}
           className="cmd-input min-w-0 flex-1 bg-transparent text-sm text-text placeholder:text-text-3 focus:outline-none"
         />
         <button
           type="button"
           onClick={closeModal}
-          className="shrink-0 rounded-[3px] border border-border px-2 py-0.5 font-mono text-[11px] text-text-3 transition-colors hover:border-control hover:text-text"
+          className="shrink-0 rounded-[3px] border border-border px-2.5 py-1 font-mono text-xs text-text-3 transition-colors hover:border-control hover:text-text"
         >
           Esc
         </button>
@@ -286,7 +414,7 @@ export function CommandSearch() {
           </p>
         ) : !results.length ? (
           <p className="px-3 py-8 text-center text-sm text-text-3">
-            未找到与「{query}」匹配的委员或困境。
+            未找到与「{query}」匹配的委员、文章、标签或困境。
           </p>
         ) : (
           <ul role="listbox" aria-label="检索结果" className="space-y-0.5">
@@ -298,7 +426,7 @@ export function CommandSearch() {
                     type="button"
                     onMouseEnter={() => setActiveIdx(i)}
                     onClick={() => navigateTo(item.href)}
-                    className={`flex w-full items-center justify-between gap-3 rounded-[4px] px-3 py-2.5 text-left transition-colors ${
+                    className={`flex w-full items-center justify-between gap-3 rounded-[3px] px-3 py-2.5 text-left transition-colors ${
                       active ? "bg-surface-2 text-text" : "text-text-2 hover:bg-surface-2/60"
                     }`}
                   >
@@ -311,10 +439,12 @@ export function CommandSearch() {
                       </p>
                     </div>
                     <span
-                      className={`font-mono-num shrink-0 rounded-[2px] border px-1.5 py-0.5 text-[11px] ${
+                      className={`font-mono-num shrink-0 rounded-[2px] border px-2 py-0.5 text-xs ${
                         item.kind === "dilemma"
-                          ? "border-accent/40 text-accent"
-                          : "border-border text-text-3"
+                          ? "border-accent/40 bg-[var(--accent-soft)] text-accent-soft-text"
+                          : item.kind === "tag"
+                            ? "border-control/40 bg-surface-2 text-text-2"
+                            : "border-border text-text-3"
                       }`}
                     >
                       {item.badge}
@@ -327,9 +457,12 @@ export function CommandSearch() {
         )}
       </div>
 
-      <div className="flex items-center justify-between border-t border-border bg-surface-2/50 px-4 py-2 text-[11px] text-text-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border bg-surface-2/50 px-4 py-2 text-xs text-text-3">
         <span>↑ ↓ 选择 · Enter 跳转</span>
-        <span className="font-mono-num">438 委员 · 14 困境</span>
+        <span className="font-mono-num">
+          {liveMemberCount} 委员 · {liveArticleCount} 篇 · {liveDilemmaCount} 困境 ·{" "}
+          {liveTagCount} 标签
+        </span>
       </div>
     </dialog>
   );

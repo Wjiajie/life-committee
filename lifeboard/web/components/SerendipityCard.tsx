@@ -37,13 +37,13 @@ export function SerendipityCard({ pool, dilemmaNames }: Props) {
   return (
     <div className="rounded-[3px] border border-border bg-surface p-5 sm:p-6">
       <div className="flex items-center justify-between border-b border-border pb-3">
-        <span className="font-mono-num text-[11px] tracking-[0.12em] text-text-3">
-          {noLabel} · 随机翻阅
+        <span className="font-mono-num text-xs tracking-[0.1em] text-text-3">
+          思想偶遇 · {noLabel}
         </span>
         <button
           type="button"
           onClick={shuffle}
-          className="inline-flex min-h-7 items-center gap-1 rounded-[2px] px-1.5 text-xs font-medium text-accent transition-opacity hover:opacity-80"
+          className="inline-flex min-h-8 items-center gap-1.5 rounded-[3px] border border-border bg-bg px-2.5 text-xs font-medium text-text transition-colors hover:border-control hover:bg-surface-2"
         >
           <span>换一位</span>
           <span aria-hidden="true">↻</span>
@@ -67,7 +67,7 @@ export function SerendipityCard({ pool, dilemmaNames }: Props) {
             />
           </Link>
           <div className="min-w-0 flex-1">
-            <p className="font-mono-num text-[11px] text-text-3">
+            <p className="font-mono-num text-xs text-text-3">
               收录 {current.article_count} 篇
             </p>
             <h2 className="mt-1 text-xl font-semibold leading-snug tracking-tight text-text">
@@ -89,15 +89,29 @@ export function SerendipityCard({ pool, dilemmaNames }: Props) {
           </div>
         </div>
 
+        {/* 思维模型 / 透镜标签 */}
+        {current.lens.length ? (
+          <div className="mt-4 flex flex-wrap gap-1.5">
+            {current.lens.slice(0, 3).map((item) => (
+              <span
+                key={item}
+                className="rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-xs text-text-2"
+              >
+                {item}
+              </span>
+            ))}
+          </div>
+        ) : null}
+
         {current.quote_hook ? (
-          <p className="mt-4 rounded-[3px] bg-surface-2 p-3.5 text-sm leading-relaxed text-text">
+          <blockquote className="mt-4 rounded-[3px] border-l-2 border-accent bg-surface-2 p-3.5 text-sm leading-relaxed text-text">
             {current.quote_hook}
-          </p>
+          </blockquote>
         ) : null}
 
         {current.when_to_consult ? (
           <p className="mt-3 text-xs leading-relaxed text-text-2">
-            <span className="text-text-3">何时请教：</span>
+            <span className="font-medium text-text">何时请教：</span>
             {current.when_to_consult}
           </p>
         ) : null}
@@ -107,7 +121,7 @@ export function SerendipityCard({ pool, dilemmaNames }: Props) {
             <Link
               key={did}
               href={`/dilemmas/${did}/`}
-              className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-[11px] text-text-2 no-underline transition-colors hover:text-text"
+              className="rounded-[2px] bg-[var(--accent-soft)] px-2 py-0.5 text-xs text-accent-soft-text no-underline transition-opacity hover:opacity-85"
             >
               {dilemmaNames[did] || did}
             </Link>

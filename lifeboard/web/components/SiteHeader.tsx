@@ -9,13 +9,18 @@ import { useSavedStore } from "@/lib/saved-storage";
 
 const NAV_ITEMS = [
   { href: "/", label: "探索" },
+  { href: "/articles/", label: "文章时间线" },
   { href: "/members/", label: "委员会" },
   { href: "/dilemmas/", label: "困境馆" },
   { href: "/skill/", label: "Skill" },
   { href: "/about/", label: "关于" },
 ];
 
-export function SiteHeader() {
+type Props = {
+  authorCount: number;
+};
+
+export function SiteHeader({ authorCount }: Props) {
   const pathname = usePathname() || "/";
   const saved = useSavedStore();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -55,33 +60,35 @@ export function SiteHeader() {
       className="site-header"
     >
       <div className="mx-auto flex min-h-14 max-w-6xl items-center justify-between gap-3 px-5">
-        <Link
-          href="/"
-          className="group inline-flex items-center gap-2.5 no-underline"
-        >
-          <span
-            aria-hidden="true"
-            className="flex h-6 w-6 items-center justify-center rounded-[2px] bg-accent text-xs font-semibold leading-none text-accent-fg transition-transform duration-200 group-hover:scale-105"
+        <div className="flex min-w-0 items-center gap-2.5">
+          <Link
+            href="/"
+            className="group inline-flex shrink-0 items-center gap-2.5 no-underline"
           >
-            董
+            <span
+              aria-hidden="true"
+              className="flex h-7 w-7 items-center justify-center rounded-[3px] bg-accent text-xs font-semibold leading-none text-accent-fg transition-transform duration-150 group-hover:scale-105"
+            >
+              董
+            </span>
+            <span className="text-[0.98rem] font-semibold tracking-tight text-text">
+              人生董事会
+            </span>
+          </Link>
+          <span className="font-mono-num hidden rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-xs tracking-[0.08em] text-text-3 lg:inline">
+            INDEX {authorCount}
           </span>
-          <span className="text-[0.95rem] font-semibold tracking-tight text-text">
-            人生董事会
-          </span>
-          <span className="font-mono-num hidden text-[11px] tracking-[0.14em] text-text-3 lg:inline">
-            INDEX 438
-          </span>
-        </Link>
+        </div>
 
         {/* 桌面导航 */}
-        <nav aria-label="主导航" className="hidden items-center gap-6 md:flex">
+        <nav aria-label="主导航" className="hidden items-center gap-5 lg:flex">
           {NAV_ITEMS.map((item) => {
             const active = isActive(item.href);
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`relative py-1 text-sm no-underline transition-colors ${
+                className={`relative py-1.5 text-sm whitespace-nowrap no-underline transition-colors ${
                   active
                     ? "font-medium text-text"
                     : "text-text-2 hover:text-text"
@@ -100,12 +107,12 @@ export function SiteHeader() {
         </nav>
 
         {/* 右侧工具栏 */}
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <button
             type="button"
             onClick={openCommandSearch}
             className="inline-flex min-h-9 items-center gap-2 rounded-[3px] border border-border bg-bg px-2.5 text-xs text-text-2 transition-colors hover:border-control hover:text-text"
-            aria-label="快捷检索委员与困境（Ctrl+K）"
+            aria-label="全站检索委员、文章、标签与困境（Ctrl+K）"
           >
             <svg
               width="14"
@@ -121,8 +128,8 @@ export function SiteHeader() {
               <circle cx="11" cy="11" r="8" />
               <path d="m21 21-4.3-4.3" />
             </svg>
-            <span className="hidden sm:inline">搜索</span>
-            <kbd className="font-mono-num hidden rounded-[2px] border border-border bg-surface px-1 py-0.5 text-[10px] leading-none text-text-3 md:inline">
+            <span className="hidden sm:inline">全站检索</span>
+            <kbd className="font-mono-num hidden rounded-[2px] border border-border bg-surface-2 px-1.5 py-0.5 text-xs leading-none text-text-3 md:inline">
               ⌘K
             </kbd>
           </button>
@@ -133,7 +140,7 @@ export function SiteHeader() {
             href="/board/"
             className={`inline-flex min-h-9 items-center gap-1.5 rounded-[3px] border px-2.5 text-xs no-underline transition-colors ${
               isActive("/board/")
-                ? "border-accent text-accent"
+                ? "border-accent bg-[var(--accent-soft)] font-medium text-accent-soft-text"
                 : "border-border text-text-2 hover:border-control hover:text-text"
             }`}
           >
@@ -144,9 +151,7 @@ export function SiteHeader() {
               />
             ) : null}
             <span className="hidden sm:inline">收藏</span>
-            <span className="font-mono-num">
-              {savedCount > 0 ? savedCount : "0"}
-            </span>
+            <span className="font-mono-num">{savedCount}</span>
           </Link>
 
           <button
@@ -154,7 +159,7 @@ export function SiteHeader() {
             onClick={() => setMenuOpen((v) => !v)}
             aria-expanded={menuOpen}
             aria-label={menuOpen ? "关闭导航菜单" : "打开导航菜单"}
-            className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-[3px] border border-border text-text-2 md:hidden"
+            className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-[3px] border border-border text-text-2 lg:hidden"
           >
             <span className="text-sm leading-none">{menuOpen ? "✕" : "☰"}</span>
           </button>
@@ -164,7 +169,7 @@ export function SiteHeader() {
       {menuOpen ? (
         <nav
           aria-label="移动端导航"
-          className="border-t border-border bg-surface px-5 py-2 md:hidden"
+          className="border-t border-border bg-surface px-5 py-2 lg:hidden"
         >
           <ul className="flex flex-col text-sm">
             {NAV_ITEMS.map((item) => (

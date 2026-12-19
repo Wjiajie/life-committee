@@ -4,6 +4,21 @@
     {
       "article_id": "vol0045-c06",
       "summary": "用商业战略与资源分配框架解答工作幸福、亲密关系与守住底线三个人生命题，帮你找准衡量一生的尺子。",
+      "mental_models": [
+        "人生资源分配",
+        "边际成本陷阱",
+        "内在动机与保健因素"
+      ],
+      "decision_scenarios": [
+        "面对高薪晋升诱惑与家庭陪伴冲突时做取舍",
+        "警惕看似无害的一次性底线妥协"
+      ],
+      "tags": [
+        "long-term-compass",
+        "opportunity-cost",
+        "second-order-effects",
+        "relationships-and-empathy"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -26,6 +41,19 @@
     {
       "article_id": "vol0107-c00",
       "summary": "剖析人类为何越无知越笃定的心理机制，帮你在自我感觉良好时识别认知盲区，学会校准真实能力边界。",
+      "mental_models": [
+        "邓宁-克鲁格效应",
+        "元认知校准",
+        "已知未知与未知未知"
+      ],
+      "decision_scenarios": [
+        "未经检验就对陌生领域拍板下结论时做自检",
+        "自我感觉极佳却缺乏外部反馈时校准能力"
+      ],
+      "tags": [
+        "mental-calibration",
+        "deep-learning"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -43,12 +71,31 @@
     {
       "article_id": "vol0080-c07",
       "summary": "借制冰机、国际象棋等十三个历史参照并置推演大语言模型走向，帮你摆脱非黑即白的焦虑，看清可能图景。",
+      "mental_models": [
+        "历史类比矩阵",
+        "技术替代与需求弹性",
+        "去二元化推演"
+      ],
+      "decision_scenarios": [
+        "评估大模型会取代还是重塑自身行业岗位时",
+        "被AI替代恐慌裹挟时建立理性演进预期"
+      ],
+      "tags": [
+        "ai-capability-shift",
+        "probabilistic-thinking",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
-          "id": "world",
+          "id": "ai-shift",
           "weight": "primary",
-          "reason": "面对大模型浪潮不知技术将把社会推向何方时，提供多组历史先例帮你建立坐标"
+          "reason": "面对大模型冲击不知个人与行业将走向何方时，用十三组历史参照建立演进坐标"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "通过制冰机、国际象棋等技术扩散史，看清颠覆性工具如何改变社会与市场"
         },
         {
           "id": "anxious",
@@ -60,6 +107,21 @@
     {
       "article_id": "vol0024-c04",
       "summary": "揭示财务与考核指标如何反向塑造组织视野，提出用双环学习与新对话语言打破部门推诿和短期主义僵局。",
+      "mental_models": [
+        "双环学习",
+        "指标反噬效应",
+        "无条件责任"
+      ],
+      "decision_scenarios": [
+        "组织陷入只盯考核分数而互相甩锅时重塑对话",
+        "制定团队绩效指标时评估其隐性行为诱导"
+      ],
+      "tags": [
+        "systems-thinking",
+        "leadership-and-trust",
+        "communication-craft",
+        "incentives-and-games"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -77,6 +139,19 @@
     {
       "article_id": "vol0060-c07",
       "summary": "重温经典的代理母亲实验，揭示亲密接触与安全依恋比单纯生理喂养更决定情感联结，拆解爱与照料的本质。",
+      "mental_models": [
+        "接触安慰理论",
+        "安全依恋模型",
+        "情感需求优先级"
+      ],
+      "decision_scenarios": [
+        "只注重物质供给却感到亲密关系日益疏离时",
+        "思考育儿陪伴或伴侣情感回应的底层需求时"
+      ],
+      "tags": [
+        "relationships-and-empathy",
+        "first-principles"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -94,6 +169,19 @@
     {
       "article_id": "vol0047-c06",
       "summary": "直面总觉得自己是受害者的心理陷阱，拆解这种叙事如何剥夺行动意愿，教你把精力拉回可控的改变上。",
+      "mental_models": [
+        "受害者叙事陷阱",
+        "控制二分法",
+        "高能动性归因"
+      ],
+      "decision_scenarios": [
+        "遭遇不公后长期停在自怜与指责而停滞不前时",
+        "分辨真实受损与借身份逃避行动责任的界线"
+      ],
+      "tags": [
+        "agency-and-initiative",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -111,6 +199,21 @@
     {
       "article_id": "vol0031-c06",
       "summary": "回顾她从格格不入到联合创立 YC 的历程，展示如何把识人直觉与坦率关怀变成核心优势，走出非标准人生。",
+      "mental_models": [
+        "非对称生态位",
+        "隐性识人直觉",
+        "非标准路径构建"
+      ],
+      "decision_scenarios": [
+        "觉得自己不擅长主流硬技能却想进入新生态时",
+        "在创业或团队里寻找非传统核心贡献位置时"
+      ],
+      "tags": [
+        "career-positioning",
+        "tacit-knowledge",
+        "agency-and-initiative",
+        "leadership-and-trust"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -128,6 +231,20 @@
     {
       "article_id": "vol0060-c04",
       "summary": "帮你卸下买了书就必须从头读完的校园式负担，用好奇心和问题导向重建自由愉悦的高效阅读习惯。",
+      "mental_models": [
+        "问题导向阅读",
+        "沉没成本止损",
+        "好奇心驱动检索"
+      ],
+      "decision_scenarios": [
+        "面对读不下去的大部头书感到愧疚拖延时",
+        "清理积压书单、改用主题跳跃式阅读时"
+      ],
+      "tags": [
+        "deep-learning",
+        "information-diet",
+        "opportunity-cost"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -145,6 +262,20 @@
     {
       "article_id": "vol0022-c07",
       "summary": "拆解 Linear 放弃专职产品经理、淡化数据测试而靠项目制与工匠文化运作的实践，呈现另一种团队造物逻辑。",
+      "mental_models": [
+        "项目制自治",
+        "工匠文化驱动",
+        "去指标化产品判断"
+      ],
+      "decision_scenarios": [
+        "小团队考虑是否套用大厂专职PM流程时",
+        "在A/B测试与产品整体品味之间做取舍时"
+      ],
+      "tags": [
+        "product-strategy",
+        "craft-and-taste",
+        "leadership-and-trust"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -162,6 +293,20 @@
     {
       "article_id": "vol0065-c06",
       "summary": "汇集三场管理与商业演讲，以实战案例拆解从落后到领跑的竞争策略、组织管人之道及超越财富的人生追求。",
+      "mental_models": [
+        "稳健周期律",
+        "制度与人心平衡",
+        "商业信誉复利"
+      ],
+      "decision_scenarios": [
+        "企业扩张期评估激进加杠杆还是守住现金流时",
+        "在商业竞争与长期社会回馈之间设定个人尺度"
+      ],
+      "tags": [
+        "long-term-compass",
+        "leadership-and-trust",
+        "wealth-and-freedom"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -182,25 +327,22 @@
       ]
     },
     {
-      "article_id": "vol0116-c05",
-      "summary": "透过诺奖公布清晨的真情对话，感受基础科研里的平凡幽默，看见重大突破如何依托不同领域团队的长期互哺。",
-      "help": "exemplar",
-      "dilemmas": [
-        {
-          "id": "plateau",
-          "weight": "primary",
-          "reason": "当你在专业瓶颈前觉得单打独斗走不下去时，看跨界碰撞如何打开全新解题思路"
-        },
-        {
-          "id": "people",
-          "weight": "secondary",
-          "reason": "提醒你重要成果往往源自一群人彼此补位，别把探索变成封闭的孤军奋战"
-        }
-      ]
-    },
-    {
       "article_id": "vol0065-c05",
       "summary": "调和机械决定论与主观自由意志的撕裂，把能动性拆解为可在心理冲突、工具与群体间重组的动态模式。",
+      "mental_models": [
+        "分布式能动性",
+        "意念冲突竞争",
+        "人机工具耦合"
+      ],
+      "decision_scenarios": [
+        "纠结自由意志与宿命决定论而陷入无力感时",
+        "审视工具与社交网络如何重塑自身行动力时"
+      ],
+      "tags": [
+        "agency-and-initiative",
+        "systems-thinking",
+        "protecting-human-agency"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -218,6 +360,19 @@
     {
       "article_id": "vol0041-c05",
       "summary": "从推倒大厦的多米诺骨牌谈起，详解正负反馈循环如何放大微小变动，帮你在复杂系统里借势或阻断连锁反应。",
+      "mental_models": [
+        "级联放大效应",
+        "正负反馈回路",
+        "非线性临界点"
+      ],
+      "decision_scenarios": [
+        "判断微小习惯或局部风险是否会滚雪球失控时",
+        "在复杂系统里寻找低成本高杠杆的干预节点"
+      ],
+      "tags": [
+        "systems-thinking",
+        "second-order-effects"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -233,25 +388,22 @@
       ]
     },
     {
-      "article_id": "vol0016-c04",
-      "summary": "复盘小红书作为慢公司的成长轨迹，阐释虚拟城市与生活在线化如何让社区品类顺着用户需求自然生长。",
-      "help": "exemplar",
-      "dilemmas": [
-        {
-          "id": "venture",
-          "weight": "primary",
-          "reason": "当你纠结社区产品该靠补贴买量还是慢工育生态时，提供顺势生长的一手案例"
-        },
-        {
-          "id": "leading",
-          "weight": "secondary",
-          "reason": "展示创始人用清晰产品隐喻统一团队认知、让业务围绕真实需求扩展的方法"
-        }
-      ]
-    },
-    {
       "article_id": "vol0059-c03",
       "summary": "借八十岁大师的晚年自省，拆穿年长自然有智慧的迷思，阐明局部最优反伤整体的系统法则与治学之乐。",
+      "mental_models": [
+        "整体涌现与局部悖论",
+        "DIKW智慧层级",
+        "反资深权威偏见"
+      ],
+      "decision_scenarios": [
+        "拼命优化单点效率却发现整体绩效下降时",
+        "区分重复十年的资历与真正有效的迭代成长"
+      ],
+      "tags": [
+        "systems-thinking",
+        "mental-calibration",
+        "deep-learning"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -267,30 +419,22 @@
       ]
     },
     {
-      "article_id": "vol0014-c07",
-      "summary": "记录两位顶级投资人关于疫后机遇、识别十分人才、黑石低破产率风控纪律与年轻人成长方向的深度对谈。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "venture",
-          "weight": "primary",
-          "reason": "看一线投资人如何挑创业者与核心骨干，帮你在招人、融资与扩张时校准标准"
-        },
-        {
-          "id": "deciding",
-          "weight": "secondary",
-          "reason": "学习在高度不确定的外部危机里如何稳住现金流与底线，在别人退缩时看准机会"
-        },
-        {
-          "id": "money",
-          "weight": "secondary",
-          "reason": "理解长期机构如何靠严谨风控避开毁灭性亏损，而非单凭运气押中某次暴涨"
-        }
-      ]
-    },
-    {
       "article_id": "vol0060-c03",
       "summary": "揭示一位高强度创始人如何反传统地守护注意力而非填满日程表，并分享高效会议、跨界学习与塑造文化的原则。",
+      "mental_models": [
+        "注意力稀缺守恒",
+        "信任电池模型",
+        "高频减负日历"
+      ],
+      "decision_scenarios": [
+        "日程表被会议塞满、创始人失去深度思考时间时",
+        "在团队扩张期用高信任文化替代繁琐审批时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "leadership-and-trust",
+        "opportunity-cost"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -308,6 +452,19 @@
     {
       "article_id": "vol0043-c04",
       "summary": "借美剧《办公室》提炼热尔韦原则，辛辣剖析组织里的高管、中层与基层角色，揭开反直觉的晋升与留存逻辑。",
+      "mental_models": [
+        "热尔韦三层角色",
+        "无能者晋升悖论",
+        "组织理性背离"
+      ],
+      "decision_scenarios": [
+        "困惑于为什么踏实骨干难升迁而平庸者上位时",
+        "评估自己在当前公司处于哪一层博弈位置时"
+      ],
+      "tags": [
+        "organizational-politics",
+        "incentives-and-games"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -325,6 +482,20 @@
     {
       "article_id": "vol0043-c05",
       "summary": "在组织阶层图谱之后，拆解姿态语、权力语、幼稚语与游戏语四种职场沟通暗号，教你听懂潜台词并学会谈判。",
+      "mental_models": [
+        "职场四语模型",
+        "显隐权力话语",
+        "谈判筹码识别"
+      ],
+      "decision_scenarios": [
+        "参加跨部门评审或汇报总听不懂真实意图时",
+        "与高层或合作方谈判需要切换话语频道时"
+      ],
+      "tags": [
+        "organizational-politics",
+        "communication-craft",
+        "incentives-and-games"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -342,6 +513,20 @@
     {
       "article_id": "vol0050-c04",
       "summary": "引入发展停滞视角深挖三类职场角色的心理定式，预判不同性格在组织低谷期里的行为走向与命运分叉。",
+      "mental_models": [
+        "职业心理停滞",
+        "角色人格锁定",
+        "组织低谷周期"
+      ],
+      "decision_scenarios": [
+        "判断上司或核心同事是否已陷入路径固着时",
+        "检视自己在长期职业瓶颈中是否出现逃避定式"
+      ],
+      "tags": [
+        "organizational-politics",
+        "career-positioning",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -359,6 +544,19 @@
     {
       "article_id": "vol0050-c07",
       "summary": "以高纬度城市的昼夜变化为线索，记录作者顺应四季与生物钟动态调整睡眠、户外活动和工作节律的生活实验。",
+      "mental_models": [
+        "季节性节律适配",
+        "生理能量周期",
+        "动态生活实验"
+      ],
+      "decision_scenarios": [
+        "秋冬精力明显下滑却强迫自己维持夏季作息时",
+        "设计全年可持续的个人工作与恢复节奏表时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "action-over-analysis"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -376,6 +574,20 @@
     {
       "article_id": "vol0051-c06",
       "summary": "聚焦渴望融入主流却频频碰壁的无知者，剖析社交地位、群体排斥与自尊幻灭如何塑造职场中层的痛苦。",
+      "mental_models": [
+        "地位排斥机制",
+        "集体平庸幻觉",
+        "中层认同撕裂"
+      ],
+      "decision_scenarios": [
+        "拼命迎合职场主流圈子却始终感到格格不入时",
+        "因群体冷淡或社交排斥而陷入自我怀疑时"
+      ],
+      "tags": [
+        "organizational-politics",
+        "relationships-and-empathy",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -393,6 +605,20 @@
     {
       "article_id": "vol0051-c07",
       "summary": "冷峻解剖组织里的责任分配与功过转嫁机制，揭示高位者如何通过巧妙叙事实现功劳归己、锅归他人。",
+      "mental_models": [
+        "非对称归因机制",
+        "权责脱钩套利",
+        "叙事免责盾牌"
+      ],
+      "decision_scenarios": [
+        "承接高风险模糊项目前评估权责是否对等时",
+        "复盘为何团队功劳总被上游或高层独揽时"
+      ],
+      "tags": [
+        "organizational-politics",
+        "incentives-and-games",
+        "leadership-and-trust"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -410,6 +636,20 @@
     {
       "article_id": "vol0052-c07",
       "summary": "为热尔韦原则系列收官，揭开看似冷漠的高位操盘者背后的脆弱与挣扎，指出世上并无全知全能的局外神明。",
+      "mental_models": [
+        "去神明化权力观",
+        "高层有限理性",
+        "系统无控本质"
+      ],
+      "decision_scenarios": [
+        "把组织决策失误归因于高层精准算计的阴谋时",
+        "理解高位者同样受限于视野盲区与生存压力时"
+      ],
+      "tags": [
+        "organizational-politics",
+        "systems-thinking",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -427,12 +667,32 @@
     {
       "article_id": "vol0057-c07",
       "summary": "重访计算颠覆语言的早期预言，剖析机器智能如何率先占领边缘沟通市场，并重塑创作者与工具的新型协作。",
+      "mental_models": [
+        "边缘市场颠覆路径",
+        "机器语言平权",
+        "人机风格共演"
+      ],
+      "decision_scenarios": [
+        "思考写作与表达工作会被AI如何分流替代时",
+        "重新定位创作者在智能生成时代不可替代的价值"
+      ],
+      "tags": [
+        "ai-capability-shift",
+        "human-ai-workflow",
+        "communication-craft",
+        "craft-and-taste"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
-          "id": "world",
+          "id": "ai-shift",
           "weight": "primary",
-          "reason": "当你担心人工智能会全面淘汰语言工作者时，带你从边缘市场规律看清变化方向"
+          "reason": "面对机器智能加速接管日常文本生产，帮你看清语言工作者的边缘分流与人机新定位"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "从技术率先占领边缘沟通市场的规律切入，预判产业与媒介形态的演进路径"
         },
         {
           "id": "blocked",
@@ -444,6 +704,20 @@
     {
       "article_id": "vol0063-c04",
       "summary": "从一顿网红轻食切入发明精致的平庸一词，犀利剖析现代消费与职场生活里用高级外壳掩饰空洞的集体心理。",
+      "mental_models": [
+        "精致平庸综合征",
+        "符号消费溢价",
+        "体验工业标准化"
+      ],
+      "decision_scenarios": [
+        "纠结要不要为高溢价生活方式符号买单时",
+        "警惕自己把包装精致误当作作品或能力过硬"
+      ],
+      "tags": [
+        "wealth-and-freedom",
+        "craft-and-taste",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -461,6 +735,20 @@
     {
       "article_id": "vol0068-c06",
       "summary": "在人生指南热潮中退后一步，教你如何借用现成规则作脚手架，并依据自身处境迭代出真正贴身的元规则。",
+      "mental_models": [
+        "规则脚手架",
+        "个人元规则迭代",
+        "教条与实用区分"
+      ],
+      "decision_scenarios": [
+        "读了大量人生建议仍相互矛盾、不知听谁时",
+        "根据自身阶段变化重构并淘汰过时的自律守则"
+      ],
+      "tags": [
+        "first-principles",
+        "long-term-compass",
+        "action-over-analysis"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -478,6 +766,20 @@
     {
       "article_id": "vol0072-c03",
       "summary": "横跨五百年梳理公司这一物种的诞生、统治与演化轨迹，帮你跳出打工或创业的眼前琐事看清时代大周期。",
+      "mental_models": [
+        "公司物种演化史",
+        "交易成本边界",
+        "组织形态长周期"
+      ],
+      "decision_scenarios": [
+        "思考未来自由职业、小团队与大企业的消长时",
+        "评估传统科层制公司还能统治职场多久时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "solo-business",
+        "career-positioning"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -495,6 +797,19 @@
     {
       "article_id": "vol0077-c03",
       "summary": "探讨为何智商与起点相近的人财富结局却天差地别，指出你心里装着哪种金钱隐喻，往往比理财算术更决定结果。",
+      "mental_models": [
+        "金钱心智隐喻",
+        "财富行为脚本",
+        "稀缺与流动视角"
+      ],
+      "decision_scenarios": [
+        "学了很多理财知识却依然存不下钱或乱消费时",
+        "发现自己对赚钱或花钱存在莫名愧疚与恐惧时"
+      ],
+      "tags": [
+        "wealth-and-freedom",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -512,6 +827,20 @@
     {
       "article_id": "vol0077-c05",
       "summary": "提出古老金钱河流的意象，揭示企业看似眼前的现金流往往沉淀着最深的历史惯性，重塑你看待商业变迁的眼光。",
+      "mental_models": [
+        "资金河道惯性",
+        "商业现金流拓扑",
+        "跨时代路径依赖"
+      ],
+      "decision_scenarios": [
+        "评估看似颠覆的新商业模式能否跑通变现时",
+        "分析传统行业护城河为何比想象中更顽固时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "product-strategy",
+        "second-order-effects"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -529,6 +858,20 @@
     {
       "article_id": "vol0084-c05",
       "summary": "引介詹姆斯·斯科特的可读性概念，拆解大组织与个人为何总爱强行标准化复杂现实，又为何屡屡因此受挫。",
+      "mental_models": [
+        "国家可读性偏见",
+        "隐性现场知识",
+        "过度简化反噬"
+      ],
+      "decision_scenarios": [
+        "制定过于死板的团队流程或个人打卡清单时",
+        "解释为何严丝合缝的计划在现实中频频失灵时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "tacit-knowledge",
+        "leadership-and-trust"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -546,6 +889,19 @@
     {
       "article_id": "vol0101-c01",
       "summary": "纠正供应链只是古老水管的成见，将其重定义为与互联网同样年轻复杂的生态系统，拆解全球卡顿的深层逻辑。",
+      "mental_models": [
+        "生态网络拓扑",
+        "脆性串联与冗余",
+        "局部冲击级联"
+      ],
+      "decision_scenarios": [
+        "理解全球供应链为何会因局部小故障连锁瘫痪",
+        "评估自身业务或职业链条的单点依赖风险时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "second-order-effects"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -563,6 +919,20 @@
     {
       "article_id": "vol0104-c02",
       "summary": "借汉娜·阿伦特的劳作—制作—行动三层架构，帮你分辨日常忙碌究竟是在原地打转，还是在真正创造历史。",
+      "mental_models": [
+        "阿伦特三层活动论",
+        "循环维持与留痕创造",
+        "公共行动意义感"
+      ],
+      "decision_scenarios": [
+        "每天忙于维持生计与琐事却深感虚无耗竭时",
+        "判断手头项目属于消耗性劳作还是可留存作品"
+      ],
+      "tags": [
+        "long-term-compass",
+        "career-positioning",
+        "craft-and-taste"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -580,23 +950,57 @@
     {
       "article_id": "vol0108-c05",
       "summary": "提出文本即玩具的心智模型，反对把大模型读写简化为冰冷工具，重新找回与文字、机器共玩共创的游戏感。",
+      "mental_models": [
+        "文本即玩具",
+        "游戏式人机共创",
+        "非功利探索"
+      ],
+      "decision_scenarios": [
+        "用大模型辅助写作却觉得产出千篇一律干瘪时",
+        "重新设计自己与AI对话、激发创意的日常方式"
+      ],
+      "tags": [
+        "human-ai-workflow",
+        "protecting-human-agency",
+        "communication-craft",
+        "craft-and-taste"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
-          "id": "blocked",
+          "id": "ai-shift",
           "weight": "primary",
+          "reason": "跳出把大模型当冰冷代写机器的功利思维，以「文本即玩具」重构鲜活的人机共创关系"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
           "reason": "当你借助新工具写作却越写越干瘪时，教你用造玩具和玩玩具的心态破局"
         },
         {
           "id": "plateau",
           "weight": "secondary",
-          "reason": "打破纯粹功利主义的使用习惯，借游戏式的反复试错探索出更鲜活的人机共创可能"
+          "reason": "打破纯粹功利主义的使用习惯，借游戏式的反复试错探索出更鲜活的共创可能"
         }
       ]
     },
     {
       "article_id": "vol0109-c02",
       "summary": "颠覆非农即猎的卡通式历史观，重估游牧文明在历史进程中的主角地位，并预言现代游牧者将再次改写世界格局。",
+      "mental_models": [
+        "图底反转历史观",
+        "游牧与定居张力",
+        "高流动性生态位"
+      ],
+      "decision_scenarios": [
+        "审视远程办公与数字游民对传统城市秩序的冲击",
+        "在固定组织之外寻找高机动性的生存策略时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "career-positioning",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -614,6 +1018,20 @@
     {
       "article_id": "vol0110-c02",
       "summary": "借仅崩溃编程发明仅争吵思维概念，犀利剖析网络公共空间为何滑向一言不合就拼尊严的永久对立态。",
+      "mental_models": [
+        "仅争吵思维",
+        "算法极化激励",
+        "尊严防御零和博弈"
+      ],
+      "decision_scenarios": [
+        "被社交媒体评论区的戾气与站队卷入情绪内耗时",
+        "判断一场网络或工作争论是否还有沟通价值时"
+      ],
+      "tags": [
+        "information-diet",
+        "incentives-and-games",
+        "communication-craft"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -631,6 +1049,20 @@
     {
       "article_id": "vol0098-c02",
       "summary": "逆着鸡汤成功学提出反常识主张：当高压逼近倦怠极限时，主动、聪明地降低标准往往比死磕到底更明智、更高效。",
+      "mental_models": [
+        "策略性降标",
+        "完美主义边际损耗",
+        "精力防线止损"
+      ],
+      "decision_scenarios": [
+        "任务堆积且身心接近崩溃边缘、仍强求满分时",
+        "区分必须死磕的核心项与只需及格的次要项时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "opportunity-cost",
+        "inversion"
+      ],
       "help": "solace",
       "dilemmas": [
         {
@@ -648,6 +1080,20 @@
     {
       "article_id": "vol0089-c04",
       "summary": "警示系统化阅读反而容易制造视野盲区，提倡像太平洋波浪导航员那样让大脑越野，在无序探索中保持直觉敏锐。",
+      "mental_models": [
+        "大脑越野导航",
+        "结构化盲区",
+        "随机漫步探索"
+      ],
+      "decision_scenarios": [
+        "按既定书单和课程表学习却感到思维越来越僵化",
+        "需要打破专业惯性、寻找跨界新灵感切口时"
+      ],
+      "tags": [
+        "deep-learning",
+        "tacit-knowledge",
+        "action-over-analysis"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -665,12 +1111,32 @@
     {
       "article_id": "vol0091-c04",
       "summary": "跳出大模型是生产引擎的常见比喻，将其重界定为深入人类数据星海的相机与望远镜，重写你对人工智能本质的认知。",
+      "mental_models": [
+        "AI相机隐喻",
+        "发现与制造二分",
+        "认知观测杠杆"
+      ],
+      "decision_scenarios": [
+        "决定把大模型当作自动化工人还是探索辅助仪时",
+        "被AI替代恐慌误导、重新思考人机分工定位时"
+      ],
+      "tags": [
+        "ai-capability-shift",
+        "ai-verifiability",
+        "protecting-human-agency",
+        "first-principles"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
-          "id": "world",
+          "id": "ai-shift",
           "weight": "primary",
-          "reason": "当你看不清大模型到底是新动力源还是新镜片时，提供一个极具穿透力的技术认知框架"
+          "reason": "把大模型从生产引擎重界定为数据观测相机，帮你在AI浪潮中找准人机分工位置"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "当你看不清AI到底是新动力源还是新镜片时，提供一个极具穿透力的技术认知框架"
         },
         {
           "id": "muddled",
@@ -682,6 +1148,20 @@
     {
       "article_id": "vol0023-c07",
       "summary": "用背上的猴子比喻拆解协作中的责任转移陷阱，帮管理者分清三种时间来源，把本属于下属的下一步还回去。",
+      "mental_models": [
+        "背上猴子隐喻",
+        "三类时间分配",
+        "授权与下一步界定"
+      ],
+      "decision_scenarios": [
+        "下属总把难题抛回给自己处理导致每天加班时",
+        "团队成员习惯事事请示拍板、缺乏主动担当时"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "attention-and-energy",
+        "organizational-politics"
+      ],
       "help": "method",
       "dilemmas": [
         {

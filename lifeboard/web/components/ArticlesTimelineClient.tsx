@@ -1,0 +1,573 @@
+"use client";
+
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
+import { useMemo, useState } from "react";
+import { ReadToggle } from "@/components/ReadToggle";
+import { formatArticleDate, helpLabel, readingMinutes } from "@/lib/format";
+import { useSavedStore } from "@/lib/saved-storage";
+import type { ArticleTimelineItem, DilemmaGroup, TagDef } from "@/lib/types";
+
+type Props = {
+  articles: ArticleTimelineItem[];
+  groups: DilemmaGroup[];
+  tags: TagDef[];
+  authorNames: Record<string, string>;
+  dilemmaNames: Record<string, string>;
+};
+
+const HELP_FILTERS = [
+  { id: "all", label: "全部" },
+  { id: "method", label: "方法论" },
+  { id: "perspective", label: "换个视角" },
+  { id: "solace", label: "安慰共鸣" },
+  { id: "exemplar", label: "他山榜样" },
+];
+
+const PAGE_SIZE = 40;
+
+export function ArticlesTimelineClient(props: Props) {
+  const searchParams = useSearchParams();
+  const paramsKey = searchParams.toString();
+  const initialQuery = searchParams.get("q") ?? "";
+  const initialTag = searchParams.get("tag") || "all";
+  const initialDilemma = searchParams.get("dilemma") || "all";
+  const initialHelp = searchParams.get("help") || "all";
+
+  return (
+    <ArticlesTimelineInner
+      key={paramsKey}
+      {...props}
+      initialQuery={initialQuery}
+      initialTag={initialTag}
+      initialDilemma={initialDilemma}
+      initialHelp={initialHelp}
+    />
+  );
+}
+
+type InnerProps = Props & {
+  initialQuery: string;
+  initialTag: string;
+  initialDilemma: string;
+  initialHelp: string;
+};
+
+function ArticlesTimelineInner({
+  articles,
+  groups,
+  tags,
+  authorNames,
+  dilemmaNames,
+  initialQuery,
+  initialTag,
+  initialDilemma,
+  initialHelp,
+}: InnerProps) {
+  const saved = useSavedStore();
+
+  const [query, setQuery] = useState(initialQuery);
+  const [dilemmaId, setDilemmaId] = useState(initialDilemma);
+  const [helpType, setHelpType] = useState(initialHelp);
+  const [tagId, setTagId] = useState(initialTag);
+  const [readFilter, setReadFilter] = useState<"all" | "unread" | "read">("all");
+  const [showAllTags, setShowAllTags] = useState(initialTag !== "all");
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+
+  const tagMap = useMemo(
+    () => Object.fromEntries(tags.map((t) => [t.id, t])),
+    [tags],
+  );
+
+  const readSet = useMemo(
+    () => new Set(saved.readArticles),
+    [saved.readArticles],
+  );
+
+  const dilemmaCount = useMemo(
+    () => groups.reduce((acc, g) => acc + g.dilemmas.length, 0),
+    [groups],
+  );
+
+  // articles 已在构建期按 published_at 严格倒序排列（undated 在末尾），此处仅做筛选绝不打乱顺序
+  const filtered = useMemo(() => {
+    const needle = query.trim().toLowerCase();
+    return articles.filter((art) => {
+      if (dilemmaId !== "all" && !art.dilemma_ids.includes(dilemmaId)) {
+        return false;
+      }
+      if (helpType !== "all" && art.help !== helpType) {
+        return false;
+      }
+      if (tagId !== "all" && !art.tags.includes(tagId)) {
+        return false;
+      }
+      if (readFilter === "read" && !readSet.has(art.id)) {
+        return false;
+      }
+      if (readFilter === "unread" && readSet.has(art.id)) {
+        return false;
+      }
+      if (!needle) return true;
+
+      const authorsText = art.author_ids
+        .map((aid) => authorNames[aid] || aid)
+        .join(" ");
+      const tagsText = art.tags.map((tid) => tagMap[tid]?.name || tid).join(" ");
+      const hay = [
+        art.title,
+        art.summary,
+        authorsText,
+        art.mental_models.join(" "),
+        art.decision_scenarios.join(" "),
+        tagsText,
+      ]
+        .join(" ")
+        .toLowerCase();
+      return hay.includes(needle);
+    });
+  }, [
+    articles,
+    authorNames,
+    dilemmaId,
+    helpType,
+    query,
+    readFilter,
+    readSet,
+    tagId,
+    tagMap,
+  ]);
+
+  const visible = filtered.slice(0, visibleCount);
+  const firstUndatedIdx = visible.findIndex(
+    (a) => !a.published_at || a.date_status === "undated",
+  );
+  const totalReadInArchive = useMemo(
+    () => articles.filter((a) => readSet.has(a.id)).length,
+    [articles, readSet],
+  );
+
+  const displayedTags = showAllTags ? tags : tags.slice(0, 10);
+  const hasActiveFilters =
+    query.trim() !== "" ||
+    dilemmaId !== "all" ||
+    helpType !== "all" ||
+    tagId !== "all" ||
+    readFilter !== "all";
+
+  function resetFilters() {
+    setQuery("");
+    setDilemmaId("all");
+    setHelpType("all");
+    setTagId("all");
+    setReadFilter("all");
+    setVisibleCount(PAGE_SIZE);
+  }
+
+  return (
+    <div className="mx-auto max-w-6xl px-5 pb-16 pt-10">
+      <header className="border-b border-border pb-6">
+        <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
+          ARTICLES TIMELINE · REVERSE CHRONOLOGICAL
+        </p>
+        <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h1 className="text-3xl font-semibold tracking-tight text-text sm:text-4xl">
+              文章时间线
+            </h1>
+            <p className="prose-copy mt-2 text-sm text-text-2">
+              全库共 {articles.length} 篇高半衰期长文，严格按发布/更新日期从最新到最旧排列；源站未标注日期的经典篇目诚实置底。
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <span className="font-mono-num rounded-[3px] border border-read/30 bg-[var(--read-soft)] px-2.5 py-1 text-read-soft-text">
+              已读 {totalReadInArchive} / {articles.length} 篇
+            </span>
+            <span className="font-mono-num rounded-[3px] border border-border bg-surface px-2.5 py-1 text-text-2">
+              当前匹配 {filtered.length} 篇
+            </span>
+          </div>
+        </div>
+
+        {/* 多维筛选控制网格 */}
+        <div className="mt-6 space-y-3">
+          <div className="grid grid-cols-1 gap-3 lg:grid-cols-12">
+            {/* 关键词 / 思维模型 / 适用场景搜索 */}
+            <div className="relative lg:col-span-5">
+              <label htmlFor="articles-search" className="sr-only">
+                搜索文章标题、思维模型、作者或决策场景
+              </label>
+              <input
+                id="articles-search"
+                type="search"
+                value={query}
+                onChange={(e) => {
+                  setQuery(e.target.value);
+                  setVisibleCount(PAGE_SIZE);
+                }}
+                placeholder="搜索标题、思维模型（如：第一性原理）、作者或场景…"
+                className="min-h-10 w-full rounded-[3px] border border-control bg-surface px-3.5 py-2 text-sm text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
+              />
+            </div>
+
+            {/* 困境下拉 */}
+            <div className="lg:col-span-3">
+              <label htmlFor="articles-dilemma" className="sr-only">
+                按困境筛选
+              </label>
+              <select
+                id="articles-dilemma"
+                value={dilemmaId}
+                onChange={(e) => {
+                  setDilemmaId(e.target.value);
+                  setVisibleCount(PAGE_SIZE);
+                }}
+                className="min-h-10 w-full rounded-[3px] border border-border bg-surface px-3 py-2 text-xs text-text focus:border-accent focus:outline-none"
+              >
+                <option value="all">全部 {dilemmaCount} 项困境</option>
+                {groups.map((g) => (
+                  <optgroup key={g.id} label={g.name}>
+                    {g.dilemmas.map((d) => (
+                      <option key={d.id} value={d.id}>
+                        {d.name}
+                      </option>
+                    ))}
+                  </optgroup>
+                ))}
+              </select>
+            </div>
+
+            {/* 帮助类型分段按钮 */}
+            <div
+              role="group"
+              aria-label="按帮助类型筛选"
+              className="flex flex-wrap items-center gap-1 rounded-[3px] border border-border bg-surface-2 p-1 lg:col-span-4"
+            >
+              {HELP_FILTERS.map((hf) => {
+                const active = helpType === hf.id;
+                return (
+                  <button
+                    key={hf.id}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => {
+                      setHelpType(hf.id);
+                      setVisibleCount(PAGE_SIZE);
+                    }}
+                    className={`min-h-8 flex-1 rounded-[2px] px-2 text-xs whitespace-nowrap transition-colors ${
+                      active
+                        ? "bg-surface font-medium text-text shadow-none"
+                        : "text-text-2 hover:text-text"
+                    }`}
+                  >
+                    {hf.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* 受控标签胶囊栏 */}
+          <div className="flex flex-wrap items-center gap-2 pt-1">
+            <span className="font-mono-num text-xs text-text-3">
+              受控标签（{tags.length}）：
+            </span>
+            <button
+              type="button"
+              aria-pressed={tagId === "all"}
+              onClick={() => {
+                setTagId("all");
+                setVisibleCount(PAGE_SIZE);
+              }}
+              className={`min-h-7 rounded-[2px] border px-2.5 text-xs transition-colors ${
+                tagId === "all"
+                  ? "border-accent/40 bg-[var(--accent-soft)] font-medium text-accent-soft-text"
+                  : "border-border bg-surface text-text-2 hover:border-control hover:text-text"
+              }`}
+            >
+              全部标签
+            </button>
+            {displayedTags.map((t) => {
+              const active = tagId === t.id;
+              return (
+                <button
+                  key={t.id}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => {
+                    setTagId(active ? "all" : t.id);
+                    setVisibleCount(PAGE_SIZE);
+                  }}
+                  title={t.description}
+                  className={`min-h-7 rounded-[2px] border px-2.5 text-xs transition-colors ${
+                    active
+                      ? "border-accent/40 bg-[var(--accent-soft)] font-medium text-accent-soft-text"
+                      : "border-border bg-surface-2 text-text-2 hover:border-control hover:text-text"
+                  }`}
+                >
+                  {t.name}
+                </button>
+              );
+            })}
+            {tags.length > 10 ? (
+              <button
+                type="button"
+                onClick={() => setShowAllTags((v) => !v)}
+                className="min-h-7 px-2 text-xs text-accent underline underline-offset-4 hover:opacity-80"
+              >
+                {showAllTags ? "收起部分标签" : `展开全部 ${tags.length} 个标签`}
+              </button>
+            ) : null}
+          </div>
+
+          {/* 阅读状态过滤 + 重置 */}
+          <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-xs">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-text-3">阅读状态：</span>
+              {(
+                [
+                  { id: "all", label: "全部" },
+                  { id: "unread", label: "未读" },
+                  { id: "read", label: "已读" },
+                ] as const
+              ).map((opt) => (
+                <button
+                  key={opt.id}
+                  type="button"
+                  aria-pressed={readFilter === opt.id}
+                  onClick={() => {
+                    setReadFilter(opt.id);
+                    setVisibleCount(PAGE_SIZE);
+                  }}
+                  className={`min-h-7 rounded-[2px] border px-2.5 transition-colors ${
+                    readFilter === opt.id
+                      ? "border-text bg-text font-medium text-bg"
+                      : "border-border bg-surface text-text-2 hover:border-control"
+                  }`}
+                >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
+
+            {hasActiveFilters ? (
+              <button
+                type="button"
+                onClick={resetFilters}
+                className="text-xs text-text-3 underline underline-offset-4 hover:text-accent"
+              >
+                重置全部筛选
+              </button>
+            ) : null}
+          </div>
+        </div>
+      </header>
+
+      {/* 时间线列表 */}
+      {!filtered.length ? (
+        <div className="py-20 text-center">
+          <p className="text-xl font-semibold text-text">
+            没有找到符合条件的文章
+          </p>
+          <p className="mt-2 text-sm text-text-2">
+            试试切换受控标签、清空关键词，或放宽困境与帮助类型筛选。
+          </p>
+          <button
+            type="button"
+            onClick={resetFilters}
+            className="btn-ghost mt-6"
+          >
+            查看全部 {articles.length} 篇文章
+          </button>
+        </div>
+      ) : (
+        <div className="mt-8 space-y-4">
+          {visible.map((art, idx) => {
+            const dateInfo = formatArticleDate(art.published_at, art.date_status);
+            const hLabel = helpLabel(art.help);
+            const showUndatedBanner = idx === firstUndatedIdx;
+
+            return (
+              <div key={art.id}>
+                {showUndatedBanner ? (
+                  <div className="mb-4 mt-6 flex flex-wrap items-center gap-3 border-t border-border pt-6">
+                    <span className="font-mono-num rounded-[2px] border border-dashed border-control px-2.5 py-1 text-xs text-text-2">
+                      源站未标日期
+                    </span>
+                    <span className="text-xs text-text-3">
+                      以下经典高半衰期文献在源站未标注明确发表日期，按核查记录诚实置底收录。
+                    </span>
+                  </div>
+                ) : null}
+
+                <article className="cv-row grid grid-cols-1 gap-4 rounded-[3px] border border-border bg-surface p-5 transition-colors hover:border-control md:grid-cols-12 md:p-6">
+                  {/* 左侧日期与作者元信息列 */}
+                  <div className="flex flex-col gap-2 md:col-span-3">
+                    <div className="flex flex-wrap items-center gap-2">
+                      {dateInfo.isUndated ? (
+                        <span
+                          title={art.date_note || "源站未标注明确日期"}
+                          className="font-mono-num inline-flex w-fit rounded-[2px] border border-dashed border-control px-2 py-0.5 text-xs text-text-3"
+                        >
+                          {dateInfo.text}
+                        </span>
+                      ) : (
+                        <time
+                          dateTime={dateInfo.text}
+                          className="font-mono-num text-sm font-medium text-text"
+                        >
+                          {dateInfo.text}
+                        </time>
+                      )}
+                      {art.is_signature ? (
+                        <span className="rounded-[2px] bg-[var(--accent-soft)] px-2 py-0.5 text-xs font-medium text-accent-soft-text">
+                          代表篇
+                        </span>
+                      ) : null}
+                    </div>
+
+                    <span className="font-mono-num text-xs text-text-3">
+                      {readingMinutes(art.est_minutes, art.char_count)}
+                    </span>
+
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 pt-0.5 text-xs">
+                      {art.author_ids.map((aid) => (
+                        <Link
+                          key={aid}
+                          href={`/members/${aid}/`}
+                          className="font-medium text-text-2 no-underline hover:text-accent hover:underline"
+                        >
+                          {authorNames[aid] || aid} →
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* 右侧文章标题、摘要、思维模型与决策场景 */}
+                  <div className="flex min-w-0 flex-col gap-3 md:col-span-9">
+                    <div className="flex flex-wrap items-start justify-between gap-3">
+                      <h2 className="min-w-0 flex-1 text-lg font-semibold leading-snug text-text">
+                        {art.url ? (
+                          <a
+                            href={art.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="group underline decoration-border underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+                          >
+                            <span>{art.title}</span>
+                            <span
+                              aria-hidden="true"
+                              className="ml-1.5 inline-block text-xs text-text-3 group-hover:text-accent"
+                            >
+                              ↗
+                            </span>
+                            <span className="sr-only">（外部链接）</span>
+                          </a>
+                        ) : (
+                          <span>{art.title}</span>
+                        )}
+                      </h2>
+                      <div className="flex shrink-0 items-center gap-2">
+                        {hLabel ? (
+                          <span className="rounded-[2px] bg-surface-2 px-2 py-1 text-xs text-text-2">
+                            {hLabel}
+                          </span>
+                        ) : null}
+                        <ReadToggle articleId={art.id} title={art.title} />
+                      </div>
+                    </div>
+
+                    {art.summary ? (
+                      <p className="prose-copy text-sm text-text-2">
+                        {art.summary}
+                      </p>
+                    ) : null}
+
+                    {/* 思维模型胶囊 */}
+                    {art.mental_models.length ? (
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="font-mono-num text-xs text-text-3">
+                          思维模型：
+                        </span>
+                        {art.mental_models.map((m) => (
+                          <button
+                            key={m}
+                            type="button"
+                            onClick={() => {
+                              setQuery(m);
+                              setVisibleCount(PAGE_SIZE);
+                            }}
+                            className="rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-xs text-text transition-colors hover:border-control"
+                          >
+                            {m}
+                          </button>
+                        ))}
+                      </div>
+                    ) : null}
+
+                    {/* 决策适用场景 */}
+                    {art.decision_scenarios.length ? (
+                      <div className="rounded-[3px] border-l-2 border-control bg-surface-2 px-3.5 py-2.5 text-xs leading-relaxed text-text-2">
+                        <span className="font-medium text-text">适用场景：</span>
+                        {art.decision_scenarios.join("；")}
+                      </div>
+                    ) : null}
+
+                    {/* 受控标签与所属困境 */}
+                    <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+                      {art.tags.map((tid) => (
+                        <button
+                          key={tid}
+                          type="button"
+                          onClick={() => {
+                            setTagId(tagId === tid ? "all" : tid);
+                            setVisibleCount(PAGE_SIZE);
+                          }}
+                          className={`font-mono-num rounded-[2px] border px-2 py-0.5 text-xs transition-colors ${
+                            tagId === tid
+                              ? "border-accent/40 bg-[var(--accent-soft)] text-accent-soft-text"
+                              : "border-border text-text-3 hover:border-control hover:text-text"
+                          }`}
+                        >
+                          #{tagMap[tid]?.name || tid}
+                        </button>
+                      ))}
+                      {art.dilemma_ids.map((did) => (
+                        <Link
+                          key={did}
+                          href={`/dilemmas/${did}/`}
+                          className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-xs text-text-2 no-underline hover:text-accent"
+                        >
+                          {dilemmaNames[did] || did}
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                </article>
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {visible.length < filtered.length ? (
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
+          <button
+            type="button"
+            onClick={() => setVisibleCount((n) => n + PAGE_SIZE)}
+            className="btn-ghost"
+          >
+            加载更多（已显示 {visible.length} / {filtered.length}）
+          </button>
+          <button
+            type="button"
+            onClick={() => setVisibleCount(filtered.length)}
+            className="min-h-10 px-3 text-xs text-text-3 underline underline-offset-4 hover:text-text"
+          >
+            展开全部
+          </button>
+        </div>
+      ) : null}
+    </div>
+  );
+}

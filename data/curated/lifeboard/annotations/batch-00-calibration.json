@@ -1,454 +1,689 @@
 {
   "batch": "00-calibration",
-  "purpose": "模型自动标注草稿（2026-11-28）；待用户复核后与独立标注比一致率",
+  "purpose": "已与重构后困境、受控标签及精修标注全量对齐的校准样本（已移除淘汰条目与 evidence 字段）",
   "dilemmas_ref": "data/curated/lifeboard/dilemmas.json",
-  "help_values": ["method", "perspective", "solace", "exemplar"],
+  "tags_ref": "data/curated/lifeboard/tags.json",
+  "help_values": [
+    "method",
+    "perspective",
+    "solace",
+    "exemplar"
+  ],
   "articles": [
     {
       "article_id": "vol0058-c06",
-      "title": "仔细观察就是一切",
-      "author_ids": ["craig-mod"],
-      "topic": "如何更好地工作",
-      "year": "2021",
-      "char_count": 7768,
-      "fragment": "fragments/vol0058-c06.md",
-      "dilemmas": [
-        {"id": "plateau", "weight": "primary", "reason": "教你用「嗯」式观察，从日常细节里重新学会看见"},
-        {"id": "overwhelmed", "weight": "secondary", "reason": "慢下来观察，对抗信息爆炸里的麻木"}
+      "summary": "将观察力视为可借冥想、写作与阅读主动锻炼的技能，帮助人在快节奏麻木中重新捕捉日常细节与线索。",
+      "mental_models": [
+        "主动观察肌肉",
+        "放慢采样频率",
+        "日常微线索捕捉"
+      ],
+      "decision_scenarios": [
+        "每天机械打卡赶进度、对身边变化彻底麻木时",
+        "写作或做用户调研找不到独特切入视角时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "tacit-knowledge",
+        "craft-and-taste"
       ],
       "help": "method",
-      "none_reason": null,
-      "evidence": "仔细观察，任何事物都可能是解决问题的关键",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "教你用「嗯」式观察，从日常细节里重新学会看见"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "慢下来观察，对抗信息爆炸里的麻木"
+        }
+      ]
     },
     {
       "article_id": "vol0042-c07",
-      "title": "学会彼此负责，而非相互指责",
-      "author_ids": ["marilyn-paul"],
-      "topic": "更好地工作",
-      "year": null,
-      "char_count": 8120,
-      "fragment": "fragments/vol0042-c07.md",
-      "dilemmas": [
-        {"id": "office", "weight": "primary", "reason": "把组织里的甩锅换成彼此负责，看清协作出了什么问题"},
-        {"id": "leading", "weight": "secondary", "reason": "帮你在团队里建立约定，而不是找替罪羊"}
+      "summary": "对比组织面对失误时本能寻找替罪羊的指责文化与基于契约的负责机制，指出唯有转向共同追查根因才能真正修复团队协作。",
+      "mental_models": [
+        "契约型彼此负责",
+        "去替罪羊根因追查",
+        "心理安全协作机制"
+      ],
+      "decision_scenarios": [
+        "团队一出故障就互相甩锅找替罪羊时",
+        "作为负责人想重建坦诚复盘的文化时",
+        "在合作出差错时把指责情绪转成共查根因时"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "organizational-politics",
+        "communication-craft"
       ],
       "help": "perspective",
-      "none_reason": null,
-      "evidence": "遇事只会指责的人，就不会有提升的空间",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "把组织里出事就甩锅的惯性换成彼此负责，帮你看清协作究竟卡在哪里"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "帮你在团队里建立清晰约定与安全复盘机制，而不是忙着找替罪羊"
+        }
+      ]
     },
     {
       "article_id": "vol0028-c07",
-      "title": "提高工作效率的终极秘诀是说“不\"",
-      "author_ids": ["james-clear"],
-      "topic": "更好的工作",
-      "year": null,
-      "char_count": 2895,
-      "fragment": "fragments/vol0028-c07.md",
-      "dilemmas": [
-        {"id": "overwhelmed", "weight": "primary", "reason": "说「不」是保留时间，比提高效率更能减负"},
-        {"id": "burnout", "weight": "secondary", "reason": "少接不必要的事，避免把自己拖垮"}
+      "summary": "从编程里「没有代码才最快」的格言出发，论证拒绝无效会议与鸡肋任务如何保护个人时间主权，给出判断是否该答应的实用准则。",
+      "mental_models": [
+        "无代码最快原则",
+        "时间主权防御",
+        "默认拒绝清单"
+      ],
+      "decision_scenarios": [
+        "日历被无效会议和人情杂活填满时设定明确的拒绝标准",
+        "收到看似不错的新邀请前先用当前最重目标做机会成本测试"
+      ],
+      "tags": [
+        "opportunity-cost",
+        "attention-and-energy",
+        "reversible-decisions"
       ],
       "help": "method",
-      "none_reason": null,
-      "evidence": "不做某事永远比做某事快",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "说「不」是保留时间，比提高效率更能减负"
+        },
+        {
+          "id": "burnout",
+          "weight": "secondary",
+          "reason": "少接不必要的事，避免把自己拖垮"
+        }
+      ]
     },
     {
       "article_id": "vol0001-c07",
-      "title": "如何选择真正适合你的职业？",
-      "author_ids": ["tim-urban"],
-      "topic": "如何找到人生方向",
-      "year": "2018",
-      "char_count": 26158,
-      "fragment": "fragments/vol0001-c07.md",
-      "dilemmas": [
-        {"id": "lost", "weight": "primary", "reason": "给你一套抛开「社会叔叔废话」的职业思考框架"},
-        {"id": "deciding", "weight": "secondary", "reason": "帮你按「你是谁」来选路，而不是按别人期待"}
+      "summary": "把社会常规期待比作过年唠叨的叔叔，拆解世俗职业观念为何常常过时，提供一套按个人真实禀赋而非外界掌声来选路的思维工具。",
+      "mental_models": [
+        "过滤社会叔叔噪音",
+        "个人真实禀赋对齐",
+        "职业路径第一性推演"
+      ],
+      "decision_scenarios": [
+        "被亲友世俗标准催促选错稳妥赛道时",
+        "面对多份工作邀约不知如何按本心挑选时",
+        "剥离外界掌声重新盘点自己想要什么生活时"
+      ],
+      "tags": [
+        "career-positioning",
+        "long-term-compass",
+        "first-principles"
       ],
       "help": "perspective",
-      "none_reason": null,
-      "evidence": "这篇文章不会给你职业建议……提供一个帮你做出职业选择的思考框架",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "给你一套抛开「社会叔叔废话」的职业思考框架"
+        },
+        {
+          "id": "deciding",
+          "weight": "secondary",
+          "reason": "帮你按「你是谁」来选路，而不是按别人期待"
+        }
+      ]
     },
     {
       "article_id": "vol0045-c07",
-      "title": "你本可以做得更好的事项清单",
-      "author_ids": ["milan-cvitkovic"],
-      "topic": "他/她们的人生建议",
-      "year": "2020",
-      "char_count": 9501,
-      "fragment": "fragments/vol0045-c07.md",
-      "dilemmas": [
-        {"id": "lost", "weight": "primary", "reason": "一份可立刻试的行动清单，打开你以为做不到的事"},
-        {"id": "plateau", "weight": "secondary", "reason": "用雇人、以物易物等方式扩大你能做的事"}
+      "summary": "罗列许多低成本甚至免费的越界尝试，比如随机在地图挑地方出发或以物易物，打破「这事我做不到」的默认限制。",
+      "mental_models": [
+        "默认边界破除",
+        "高能动性微实验",
+        "低成本外包思维"
+      ],
+      "decision_scenarios": [
+        "被「我不行、太麻烦」的预设限制而不敢尝试时",
+        "周末想给沉闷日常注入新鲜感却不知从哪动手时"
+      ],
+      "tags": [
+        "agency-and-initiative",
+        "action-over-analysis"
       ],
       "help": "method",
-      "none_reason": null,
-      "evidence": "列出了一些你认为自己做不到，或者根本没意识到自己能做的事情",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "lost",
+          "weight": "primary",
+          "reason": "一份可立刻试的行动清单，打开你以为做不到的事"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "用雇人、以物易物等方式扩大你能做的事"
+        }
+      ]
     },
     {
       "article_id": "vol0041-c07",
-      "title": "单方面未经充分讨论的断绝关系是一种施暴",
-      "author_ids": ["agnes-callard"],
-      "topic": "了解内心的声音",
-      "year": "2021",
-      "char_count": 3742,
-      "fragment": "fragments/vol0041-c07.md",
-      "dilemmas": [
-        {"id": "people", "weight": "primary", "reason": "单方面断交为何伤人：关系也需要退出的伦理"},
-        {"id": "anxious", "weight": "secondary", "reason": "解释为何多年后仍会想念那段被切断的联系"}
+      "summary": "以亲身经历探讨亲密关系的退出伦理，指出单方面不经讨论就彻底切断联系，本质上是对共同记忆与精神联结的施暴。",
+      "mental_models": [
+        "关系退出伦理",
+        "共同记忆不可单方涂抹",
+        "充分解释告别义务"
+      ],
+      "decision_scenarios": [
+        "想拉黑多年挚友或伴侣前衡量不辞而别给双方留下的长期创伤",
+        "处理难以继续的亲密关系时选择坦诚告别而非突然蒸发"
+      ],
+      "tags": [
+        "relationships-and-empathy",
+        "communication-craft",
+        "second-order-effects"
       ],
       "help": "perspective",
-      "none_reason": null,
-      "evidence": "单方面的决断……意味着没有一个「正确」的方式来处理这件事",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "单方面断交为何伤人：关系也需要退出的伦理"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "解释为何多年后仍会想念那段被切断的联系"
+        }
+      ]
     },
     {
       "article_id": "vol0005-c06",
-      "title": "大脑清空：如何停止“不堪重负”？",
-      "author_ids": ["dan-silvestre"],
-      "topic": "效率/个人管理",
-      "year": null,
-      "char_count": 4169,
-      "fragment": "fragments/vol0005-c06.md",
-      "dilemmas": [
-        {"id": "overwhelmed", "weight": "primary", "reason": "用几分钟书写清空脑子，而不是硬扛待办"},
-        {"id": "anxious", "weight": "secondary", "reason": "把漂浮的担忧写下来，减轻不知从何而来的压力"}
+      "summary": "针对脑中杂念过多导致的失眠与焦虑，介绍只需几分钟书写的大脑清空练习，先为思绪减负再谈高效推进。",
+      "mental_models": [
+        "三分钟大脑清空法",
+        "外部纸面卸载",
+        "先减负再推进"
+      ],
+      "decision_scenarios": [
+        "睡前脑中杂念翻涌导致失眠和心慌时",
+        "待办多到不知从何下手陷入瘫痪时",
+        "用几分钟快写把漂浮担忧具体化拆解时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "action-over-analysis",
+        "opportunity-cost"
       ],
       "help": "method",
-      "none_reason": null,
-      "evidence": "大脑清空法……能帮助你清理思绪",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "overwhelmed",
+          "weight": "primary",
+          "reason": "用几分钟书写清空大脑内存，而不是靠意志力硬扛满脑子待办"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "把漂浮不定的隐性担忧落到纸面，减轻不知从何而来的精神重压"
+        }
+      ]
     },
     {
       "article_id": "vol0053-c03",
-      "title": "摩根·豪泽尔：花钱的艺术与科学",
-      "author_ids": ["morgan-housel"],
-      "topic": "钱，我所欲也",
-      "year": "2023",
-      "char_count": 8697,
-      "fragment": "fragments/vol0053-c03.md",
-      "dilemmas": [
-        {"id": "money", "weight": "primary", "reason": "花钱方式是镜子：你真正要的往往是尊重而非豪车"}
+      "summary": "用 13 个真实金钱故事打破单一节俭或奢靡教条，指出花钱方式折射人的成长印记与内心匮乏，帮你辨别买东西究竟图什么。",
+      "mental_models": [
+        "消费心理镜像",
+        "尊重与炫耀错位",
+        "个人财务自洽度"
+      ],
+      "decision_scenarios": [
+        "大额消费纠结是为了自己开心还是买给别人看时",
+        "伴侣或家人因为花钱习惯截然不同产生争执时"
+      ],
+      "tags": [
+        "wealth-and-freedom",
+        "mental-calibration",
+        "relationships-and-empathy"
       ],
       "help": "perspective",
-      "none_reason": null,
-      "evidence": "你花钱的方式可以反映出你的生活态度",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "money",
+          "weight": "primary",
+          "reason": "花钱方式是镜子：你真正要的往往是尊重而非豪车"
+        }
+      ]
     },
     {
       "article_id": "vol0041-c09",
-      "title": "OpenAI创始人Sam Altman：超级成功公司的 16 条特质",
-      "author_ids": ["sam-altman"],
-      "topic": "如何经营一家公司",
-      "year": "2016",
-      "char_count": 3581,
-      "fragment": "fragments/vol0041-c09.md",
-      "dilemmas": [
-        {"id": "venture", "weight": "primary", "reason": "早期成功公司共有的质量、人才与愿景习惯"},
-        {"id": "leading", "weight": "secondary", "reason": "招聘不妥协、文化与沟通怎么立规矩"}
+      "summary": "提炼顶尖科技公司在草创期展现的十六条共性，涵盖产品细节痴迷、招聘不妥协、内部沟通坦诚与长远愿景定力。",
+      "mental_models": [
+        "招聘标准零妥协",
+        "产品细节痴迷",
+        "坦诚沟通文化"
+      ],
+      "decision_scenarios": [
+        "初创团队急着补人手时决定宁缺毋滥还是凑合招个差不多的人",
+        "评估一家公司或自己带的团队是否具备跑出复利的长期底座"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "product-strategy",
+        "craft-and-taste"
       ],
       "help": "exemplar",
-      "none_reason": null,
-      "evidence": "对质量与体验的极致追求……对人才的追求近乎痴迷",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "早期成功公司共有的质量、人才与愿景习惯"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "招聘不妥协、文化与沟通怎么立规矩"
+        }
+      ]
     },
     {
       "article_id": "vol0024-c04",
-      "title": "学习型组织的语言",
-      "author_ids": ["fred-kofman"],
-      "topic": "组织管理",
-      "year": null,
-      "char_count": 4169,
-      "fragment": "fragments/vol0024-c04.md",
-      "dilemmas": [
-        {"id": "leading", "weight": "primary", "reason": "会计与指标塑造组织看见什么，别只盯记分牌"},
-        {"id": "office", "weight": "secondary", "reason": "换一套语言，才能换协作与问责方式"}
+      "summary": "揭示财务与考核指标如何反向塑造组织视野，提出用双环学习与新对话语言打破部门推诿和短期主义僵局。",
+      "mental_models": [
+        "双环学习",
+        "指标反噬效应",
+        "无条件责任"
+      ],
+      "decision_scenarios": [
+        "组织陷入只盯考核分数而互相甩锅时重塑对话",
+        "制定团队绩效指标时评估其隐性行为诱导"
+      ],
+      "tags": [
+        "systems-thinking",
+        "leadership-and-trust",
+        "communication-craft",
+        "incentives-and-games"
       ],
       "help": "perspective",
-      "none_reason": null,
-      "evidence": "我们只能看到我们能够讨论的东西",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "leading",
+          "weight": "primary",
+          "reason": "会计与指标塑造组织看见什么，别只盯记分牌"
+        },
+        {
+          "id": "office",
+          "weight": "secondary",
+          "reason": "换一套语言，才能换协作与问责方式"
+        }
+      ]
     },
     {
       "article_id": "vol0018-c04",
-      "title": "Stripe 创始人：如何经营一家创业公司",
-      "author_ids": ["patrick-collison"],
-      "topic": "创业",
-      "year": "2008",
-      "char_count": 13055,
-      "fragment": "fragments/vol0018-c04.md",
-      "dilemmas": [
-        {"id": "venture", "weight": "primary", "reason": "从延迟发布到找用户的实操：Stripe 早期怎么长出来"},
-        {"id": "leading", "weight": "secondary", "reason": "组织与反馈回路在 0→1 阶段怎么建"}
+      "summary": "回顾 Stripe 从写出第一行代码到耗时近两年公开发布的 0 到 1 历程，详解早期产品打磨、用户反馈与组织搭建经验。",
+      "mental_models": [
+        "延迟公开发布打磨体验",
+        "高频用户反馈循环",
+        "0 到 1 组织节奏"
+      ],
+      "decision_scenarios": [
+        "新产品该早早公开上线还是内测打磨时",
+        "搭建早期产品与用户共创的迭代机制时",
+        "在 0 到 1 阶段招人与确立工程文化时"
+      ],
+      "tags": [
+        "product-strategy",
+        "craft-and-taste",
+        "leadership-and-trust"
       ],
       "help": "exemplar",
-      "none_reason": null,
-      "evidence": "从写下第一行代码到公开发布用了一年零十一个月",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "复盘 Stripe 从延迟公开发布到找首批用户的实操，看清产品 0 到 1 怎么长出来"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "展示创业初期如何在极小团队内建立高标准组织文化与真实用户反馈回路"
+        }
+      ]
     },
     {
       "article_id": "vol0022-c07",
-      "title": "Linear 是如何构建产品 How Linear builds product",
-      "author_ids": ["karri-saarinen"],
-      "topic": "公司即产品",
-      "year": "2023",
-      "char_count": 7141,
-      "fragment": "fragments/vol0022-c07.md",
-      "dilemmas": [
-        {"id": "venture", "weight": "primary", "reason": "无 PM、少指标、项目制：另一种做产品的组织法"},
-        {"id": "leading", "weight": "secondary", "reason": "带薪试用与抛光季，展示团队怎么运转"}
+      "summary": "拆解 Linear 放弃专职产品经理、淡化数据测试而靠项目制与工匠文化运作的实践，呈现另一种团队造物逻辑。",
+      "mental_models": [
+        "项目制自治",
+        "工匠文化驱动",
+        "去指标化产品判断"
+      ],
+      "decision_scenarios": [
+        "小团队考虑是否套用大厂专职PM流程时",
+        "在A/B测试与产品整体品味之间做取舍时"
+      ],
+      "tags": [
+        "product-strategy",
+        "craft-and-taste",
+        "leadership-and-trust"
       ],
       "help": "exemplar",
-      "none_reason": null,
-      "evidence": "没有产品经理……没有 A/B 测试",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "venture",
+          "weight": "primary",
+          "reason": "无 PM、少指标、项目制：另一种做产品的组织法"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "带薪试用与抛光季，展示团队怎么运转"
+        }
+      ]
     },
     {
       "article_id": "vol0039-c05",
-      "title": "马斯克给Tesla的全员邮件：中途离开，是对低效会议最大的尊重",
-      "author_ids": ["elon-musk"],
-      "topic": "如何做出好产品",
-      "year": "2018",
-      "char_count": 2864,
-      "fragment": "fragments/vol0039-c05.md",
-      "dilemmas": [
-        {"id": "office", "weight": "primary", "reason": "会议没有贡献就该离开：对低效协作的直接规则"},
-        {"id": "overwhelmed", "weight": "secondary", "reason": "用退出会议夺回时间，而不是硬撑"}
+      "summary": "在写给特斯拉全员的效率邮件中直指无意义会议的浪费，主张一旦无法在会议中贡献价值就果断离开，夺回专注时间。",
+      "mental_models": [
+        "无价值即果断退场",
+        "直接沟通原则",
+        "高密度产出优先"
+      ],
+      "decision_scenarios": [
+        "每天被拉进十几个无关紧要的会议时",
+        "设计团队协作规范以砍掉汇报作秀时",
+        "权衡礼貌硬撑还是夺回深度工作时间时"
+      ],
+      "tags": [
+        "opportunity-cost",
+        "attention-and-energy",
+        "leadership-and-trust"
       ],
       "help": "method",
-      "none_reason": null,
-      "evidence": "一旦意识到自己在会议中没有为他人带来价值，就应该果断离开",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "office",
+          "weight": "primary",
+          "reason": "定下会议无法贡献价值就果断离开的直接规则，整治低效的形式主义协作"
+        },
+        {
+          "id": "overwhelmed",
+          "weight": "secondary",
+          "reason": "用主动退出低效会议夺回整块专注时间，而不是为了合群继续硬撑内耗"
+        }
+      ]
     },
     {
       "article_id": "vol0053-c07",
-      "title": "理性的十二种美德",
-      "author_ids": ["eliezer-yudkowsky"],
-      "topic": "如何更好地思考",
-      "year": "2013",
-      "char_count": 5546,
-      "fragment": "fragments/vol0053-c07.md",
-      "dilemmas": [
-        {"id": "muddled", "weight": "primary", "reason": "好奇心、放弃、轻盈等十二项，校正被情绪带偏的思考"}
+      "summary": "凝练提出好奇心、放弃、轻盈、公正等十二条思维准则，教你如何坦然接受反例并随时修正脑中错误认知。",
+      "mental_models": [
+        "轻盈与及时放弃",
+        "迎向反例的经验主义",
+        "好奇心与公正原则"
+      ],
+      "decision_scenarios": [
+        "发现观点出错却碍于面子死扛不改口时",
+        "在情绪化争论中想恢复冷静客观的思考时",
+        "定期自我审计认知盲区与固执偏好时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "deep-learning",
+        "probabilistic-thinking"
       ],
       "help": "method",
-      "none_reason": null,
-      "evidence": "能被真理摧毁的东西，就应该被真理摧毁",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "以好奇心、及时放弃与轻盈等十二项美德，随时修正被情绪和面子带偏的认知"
+        }
+      ]
     },
     {
       "article_id": "vol0008-c04",
-      "title": "香农：创造性思维",
-      "author_ids": ["claude-shannon"],
-      "topic": "思维方式",
-      "year": "1952",
-      "char_count": 4472,
-      "fragment": "fragments/vol0008-c04.md",
-      "dilemmas": [
-        {"id": "muddled", "weight": "primary", "reason": "简化、类比、逆向等六法，打开卡住的问题"},
-        {"id": "blocked", "weight": "secondary", "reason": "培训、智力之外，动机如何驱动创造"}
+      "summary": "香农在贝尔实验室的经典演讲，阐释经验、智力与动机如何催生创造力，并给出简化、类比、泛化、逆向等六种解题方法。",
+      "mental_models": [
+        "六大创造解题术",
+        "极端简化与逆向",
+        "结构类比泛化"
+      ],
+      "decision_scenarios": [
+        "面对复杂卡死的工程或科研难题时依次尝试简化条件、类比与逆向求解",
+        "评估自己或团队为什么出不了新意时排查是否缺乏强烈的内在好奇驱动"
+      ],
+      "tags": [
+        "first-principles",
+        "deep-learning",
+        "action-over-analysis"
       ],
       "help": "method",
-      "none_reason": null,
-      "evidence": "三个要素……培训和经验……智力……动机",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "简化、类比、逆向等六法，打开卡住的问题"
+        },
+        {
+          "id": "blocked",
+          "weight": "secondary",
+          "reason": "培训、智力之外，动机如何驱动创造"
+        }
+      ]
     },
     {
       "article_id": "vol0038-c06",
-      "title": "行动产生信息：微笑会让你感觉更好，即使它是假的",
-      "author_ids": ["cedric-chin"],
-      "topic": "如何做出好决策",
-      "year": "2020",
-      "char_count": 6616,
-      "fragment": "fragments/vol0038-c06.md",
-      "dilemmas": [
-        {"id": "deciding", "weight": "primary", "reason": "框架算不出的地方：先行动，信息才会来"},
-        {"id": "anxious", "weight": "secondary", "reason": "规划有时是对未知的拖延，微笑也可启动状态"}
+      "summary": "质疑脱离现实的决策推演框架，说明很多关键信息只有在亲身踏入迷雾、采取行动后才会浮现。",
+      "mental_models": [
+        "行动产生信息",
+        "双向门试错探索",
+        "行为反塑情绪"
+      ],
+      "decision_scenarios": [
+        "信息不足却反复空想推演、迟迟不敢迈出一步时",
+        "在高度不确定赛道选择继续调研还是小步上线"
+      ],
+      "tags": [
+        "action-over-analysis",
+        "reversible-decisions",
+        "probabilistic-thinking"
       ],
       "help": "perspective",
-      "none_reason": null,
-      "evidence": "行动产生信息",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "deciding",
+          "weight": "primary",
+          "reason": "框架算不出的地方：先行动，信息才会来"
+        },
+        {
+          "id": "anxious",
+          "weight": "secondary",
+          "reason": "规划有时是对未知的拖延，微笑也可启动状态"
+        }
+      ]
     },
     {
       "article_id": "vol0040-c04",
-      "title": "人是环境的反应器",
-      "author_ids": ["henrik-karlsson"],
-      "topic": "如何高效学习",
-      "year": "2022",
-      "char_count": 6896,
-      "fragment": "fragments/vol0040-c04.md",
-      "dilemmas": [
-        {"id": "plateau", "weight": "primary", "reason": "学习靠设计环境与身边的人，而不只靠意志力"},
-        {"id": "lost", "weight": "secondary", "reason": "把你放进喜欢的事物里，成长路径会自己显形"}
+      "summary": "探讨环境如何潜移默化塑造人的模仿本能与创造力，主张通过主动切换所处的文化土壤来带动个人成长，而非单靠硬撑。",
+      "mental_models": [
+        "环境浸泡效应",
+        "社会模仿机制",
+        "土壤迁移策略"
+      ],
+      "decision_scenarios": [
+        "靠硬撑自律总失败时主动更换所处圈子与物理环境",
+        "为长期培养某项兴趣提前挑选高密度同好土壤"
+      ],
+      "tags": [
+        "systems-thinking",
+        "deep-learning",
+        "agency-and-initiative"
       ],
       "help": "perspective",
-      "none_reason": null,
-      "evidence": "改变环境，就是改变自己",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "plateau",
+          "weight": "primary",
+          "reason": "学习靠设计环境与身边的人，而不只靠意志力"
+        },
+        {
+          "id": "lost",
+          "weight": "secondary",
+          "reason": "把你放进喜欢的事物里，成长路径会自己显形"
+        }
+      ]
     },
     {
       "article_id": "vol0041-c06",
-      "title": "打造独特的对话“肌肉”：对话的实践艺术",
-      "author_ids": ["linda-ellinor", "glenna-gerard"],
-      "topic": "如何写作与表达",
-      "year": null,
-      "char_count": 8915,
-      "fragment": "fragments/vol0041-c06.md",
-      "dilemmas": [
-        {"id": "people", "weight": "primary", "reason": "对话与争吵的差别在技巧：暂停判断、共建理解"},
-        {"id": "leading", "weight": "secondary", "reason": "组织从牛顿式到量子式，靠对话撑起协作"}
+      "summary": "区分对话与争辩的本质差异，结合组织管理范式转型提出暂停判断、深度倾听等实操方法，帮助个人与团队打破沟通僵局。",
+      "mental_models": [
+        "对话与争辩二分",
+        "悬置判断练习",
+        "集体心智共建"
+      ],
+      "decision_scenarios": [
+        "团队开会变成各说各话互相辩论赢输时",
+        "与亲友或同事因立场冲突陷入沟通死结时"
+      ],
+      "tags": [
+        "communication-craft",
+        "leadership-and-trust",
+        "relationships-and-empathy"
       ],
       "help": "method",
-      "none_reason": null,
-      "evidence": "对话与一般的讨论或辩论有着明显的不同",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
-    },
-    {
-      "article_id": "vol0028-c04",
-      "title": "诺贝尔奖得主中村彦二：所有人都深受东亚教育其苦",
-      "author_ids": ["shuji-nakamura"],
-      "topic": "提出好问题",
-      "year": null,
-      "char_count": 8037,
-      "fragment": "fragments/vol0028-c04.md",
       "dilemmas": [
-        {"id": "plateau", "weight": "primary", "reason": "点明东亚应试如何扼杀提问与创造"},
-        {"id": "world", "weight": "secondary", "reason": "把个人焦虑放进教育体系与资源匮乏的背景里看"}
-      ],
-      "help": "perspective",
-      "none_reason": null,
-      "evidence": "清晰合理的提出问题就足够有价值了",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
-    },
-    {
-      "article_id": "vol0035-c03",
-      "title": "关于性、爱、吸引力和痴迷的科学",
-      "author_ids": ["helen-fisher", "gail-saltz", "ted-fischer"],
-      "topic": "亲密关系",
-      "year": null,
-      "char_count": 3970,
-      "fragment": "fragments/vol0035-c03.md",
-      "dilemmas": [
-        {"id": "people", "weight": "primary", "reason": "用神经科学解释「上头」，以及激情退后看见什么"},
-        {"id": "deciding", "weight": "secondary", "reason": "劝你等化学风暴平息再做婚姻等重大决定"}
-      ],
-      "help": "perspective",
-      "none_reason": null,
-      "evidence": "当那些涌动的神经递质逐渐归于平静时，我们还能剩下什么呢？",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "对话与争吵的差别在技巧：暂停判断、共建理解"
+        },
+        {
+          "id": "leading",
+          "weight": "secondary",
+          "reason": "组织从牛顿式到量子式，靠对话撑起协作"
+        }
+      ]
     },
     {
       "article_id": "vol0037-c07",
-      "title": "好的对话有很多的“门把手”",
-      "author_ids": ["adam-mastroianni"],
-      "topic": "更好的沟通",
-      "year": "2022",
-      "char_count": 3188,
-      "fragment": "fragments/vol0037-c07.md",
-      "dilemmas": [
-        {"id": "people", "weight": "primary", "reason": "对话里的给予与索取：抓住「门把手」让交流继续"}
+      "summary": "借即兴喜剧经验剖析人际对话里的给予与索取，教你主动提供和接住话题「门把手」，让冷场的交谈重新自然流动起来。",
+      "mental_models": [
+        "对话门把手机制",
+        "即兴喜剧给予法则",
+        "低防备追问技巧"
+      ],
+      "decision_scenarios": [
+        "聚会或一对一交流频频冷场时练习抛出可接话细节",
+        "作为倾听者想把浅层寒暄推进到走心对话时"
+      ],
+      "tags": [
+        "communication-craft",
+        "relationships-and-empathy",
+        "agency-and-initiative"
       ],
       "help": "method",
-      "none_reason": null,
-      "evidence": "好的对话有很多的「门把手」",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
-    },
-    {
-      "article_id": "vol0041-c04",
-      "title": "生命是什么？",
-      "author_ids": ["paul-nurse"],
-      "topic": "世界是如何运转的",
-      "year": null,
-      "char_count": 2326,
-      "fragment": "fragments/vol0041-c04.md",
       "dilemmas": [
-        {"id": "world", "weight": "primary", "reason": "用细胞、遗传与信息理解生命本质，校准世界观"}
-      ],
-      "help": "perspective",
-      "none_reason": null,
-      "evidence": "通过探讨生物学的五大核心思想，来回答……生命是什么",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+        {
+          "id": "people",
+          "weight": "primary",
+          "reason": "对话里的给予与索取：抓住「门把手」让交流继续"
+        }
+      ]
     },
     {
       "article_id": "vol0022-c05",
-      "title": "瑞·达利欧：经济这台机器是怎样运转的",
-      "author_ids": ["ray-dalio"],
-      "topic": "人类和社会",
-      "year": "2014",
-      "char_count": 8504,
-      "fragment": "fragments/vol0022-c05.md",
-      "dilemmas": [
-        {"id": "world", "weight": "primary", "reason": "生产率与债务周期：把经济当成可理解的机器"},
-        {"id": "money", "weight": "secondary", "reason": "理解信贷与去杠杆，减轻对宏观波动的盲目"}
+      "summary": "把宏观经济拆解为无数交易、信贷杠杆与生产率共同驱动的运转机器，讲清短期与长期债务周期为何必然起落及应对逻辑。",
+      "mental_models": [
+        "交易与信贷杠杆机器",
+        "长短期债务周期",
+        "生产率决定长期增长"
+      ],
+      "decision_scenarios": [
+        "看不懂宏观经济起落与通胀紧缩机制时",
+        "判断当下处于信贷扩张还是去杠杆周期时",
+        "减轻对宏观经济波动的恐慌稳健配置财务时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "wealth-and-freedom",
+        "probabilistic-thinking"
       ],
       "help": "perspective",
-      "none_reason": null,
-      "evidence": "经济就像一部简单的机器那样运行",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "把宏观经济拆成生产率与长短债务周期，让你看懂经济机器如何起落"
+        },
+        {
+          "id": "money",
+          "weight": "secondary",
+          "reason": "理解信贷扩张与去杠杆的必然规律，减轻对宏观波动的盲目恐慌"
+        }
+      ]
     },
     {
       "article_id": "vol0001-c03",
-      "title": "永远假设自己在某种程度上是错误的",
-      "author_ids": ["elon-musk"],
-      "topic": null,
-      "year": "2022",
-      "char_count": 6843,
-      "fragment": "fragments/vol0001-c03.md",
-      "dilemmas": [
-        {"id": "muddled", "weight": "primary", "reason": "第一性原理 + 永远假设自己有错，减少认知傲慢"},
-        {"id": "plateau", "weight": "secondary", "reason": "持续迭代纠错，而不是固守已有结论"}
+      "summary": "在对话中阐释第一性原理与持续纠错心态：把假设自己有错当成常态，才能在重大工程与决策里不断逼近正确方向。",
+      "mental_models": [
+        "第一性原理",
+        "假设自己有错",
+        "持续反馈纠错"
+      ],
+      "decision_scenarios": [
+        "做重大工程方案怕陷入路径依赖时",
+        "团队争论不休需要回到物理约束验证时",
+        "复盘决策失误并设计低成本试错时"
+      ],
+      "tags": [
+        "first-principles",
+        "mental-calibration",
+        "action-over-analysis"
       ],
       "help": "perspective",
-      "none_reason": null,
-      "evidence": "你应该永远假设，你在某种程度上是错误的",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "muddled",
+          "weight": "primary",
+          "reason": "借第一性原理与永远假设自己有错的视角，减少盲目经验主义与认知傲慢"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "用持续迭代纠错的心态打破固守既有结论的惯性，不断逼近更优解"
+        }
+      ]
     },
     {
       "article_id": "vol0066-c04",
-      "title": "压缩推动进步",
-      "author_ids": ["jurgen-schmidhuber"],
-      "topic": "世界是如何运转的",
-      "year": null,
-      "char_count": 44152,
-      "fragment": "fragments/vol0066-c04.md",
-      "dilemmas": [
-        {"id": "world", "weight": "primary", "reason": "用「可压缩性/有趣性」解释好奇与智能为何推进"},
-        {"id": "plateau", "weight": "secondary", "reason": "进步来自发现更短解释，而不是堆更多信息"}
+      "summary": "以信息压缩视角重构好奇心、美感与科学发现的本质，阐明智能系统为何总被“刚能学会却尚未完全吃透”的规律吸引。",
+      "mental_models": [
+        "可压缩性即美感",
+        "好奇心学习进度梯度",
+        "最简解释驱动力"
+      ],
+      "decision_scenarios": [
+        "学习新领域感到无聊或太难而失去动力时寻找刚超出当前理解的挑战区",
+        "面对繁杂混乱的数据或观点时刻意练习用更短的规律去统一解释它们"
+      ],
+      "tags": [
+        "deep-learning",
+        "first-principles",
+        "ai-capability-shift"
       ],
       "help": "perspective",
-      "none_reason": null,
-      "evidence": "好奇心，就是去追求创造或发现那些……规律性尚未被我们所了解",
-      "annotator": "model:composer 2026-11-28",
-      "review": {"status": "draft", "by": null, "note": "auto; pending user"}
+      "dilemmas": [
+        {
+          "id": "world",
+          "weight": "primary",
+          "reason": "用「可压缩性/有趣性」解释好奇与智能为何推进"
+        },
+        {
+          "id": "plateau",
+          "weight": "secondary",
+          "reason": "进步来自发现更短解释，而不是堆更多信息"
+        }
+      ]
     }
   ]
 }

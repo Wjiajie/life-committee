@@ -4,35 +4,65 @@ import { notFound } from "next/navigation";
 import { Mark } from "@/components/Mark";
 import { SaveButton } from "@/components/SaveButton";
 import { loadDilemmaMap, loadDilemmaMembers, loadDilemmas } from "@/lib/data";
-import { helpLabel, readingMinutes } from "@/lib/format";
+import { formatArticleDate, helpLabel, readingMinutes } from "@/lib/format";
 
 type Props = { params: Promise<{ id: string }> };
 
 export async function generateStaticParams() {
-  const { groups } = await loadDilemmas();
-  return groups.flatMap((g) => g.dilemmas.map((d) => ({ id: d.id })));
+  const { groups, aliases } = await loadDilemmas();
+  const base = groups.flatMap((g) => g.dilemmas.map((d) => ({ id: d.id })));
+  const aliasParams = aliases
+    ? Object.keys(aliases).map((oldId) => ({ id: oldId }))
+    : [];
+  return [...base, ...aliasParams];
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
-  const map = await loadDilemmaMap();
-  const d = map[id];
+  const [{ aliases }, map] = await Promise.all([loadDilemmas(), loadDilemmaMap()]);
+  const resolvedId = aliases?.[id] ?? id;
+  const d = map[resolvedId];
   if (!d) return { title: "未找到困境" };
   return {
     title: `${d.name} · 困境馆`,
-    description: `${d.name}：${d.example}。查看回应这一困境的委员会成员与代表原文。`,
+    description: `${d.name}：${d.example}。查看回应这一困境的委员会成员、核心思维模型与代表原文。`,
+    ...(aliases?.[id]
+      ? { alternates: { canonical: `/dilemmas/${resolvedId}/` } }
+      : {}),
   };
 }
 
 export default async function DilemmaDetailPage({ params }: Props) {
   const { id } = await params;
-  const [dilemmaMap, { groups }, { primary, secondary }] = await Promise.all([
-    loadDilemmaMap(),
+  const [{ groups, aliases }, dilemmaMap] = await Promise.all([
     loadDilemmas(),
-    loadDilemmaMembers(id),
+    loadDilemmaMap(),
   ]);
+
+  const aliasTarget = aliases?.[id];
+  if (aliasTarget && dilemmaMap[aliasTarget]) {
+    const targetUrl = `/dilemmas/${aliasTarget}/`;
+    return (
+      <div className="mx-auto max-w-2xl px-5 py-20 text-center">
+        <meta httpEquiv="refresh" content={`0; url=${targetUrl}`} />
+        <p className="font-mono-num text-xs text-text-3">REDIRECT</p>
+        <h1 className="mt-2 text-2xl font-semibold text-text">
+          该困境已归并至「{dilemmaMap[aliasTarget].name}」
+        </h1>
+        <p className="mt-3 text-sm text-text-2">
+          正在为你跳转至最新专题馆页面…
+        </p>
+        <Link href={targetUrl} className="btn-primary mt-6">
+          立即前往 →
+        </Link>
+      </div>
+    );
+  }
+
   const current = dilemmaMap[id];
   if (!current) notFound();
+
+  const { primary, secondary, topMentalModels } = await loadDilemmaMembers(id);
 
   const otherDilemmas = groups
     .flatMap((g) => g.dilemmas)
@@ -51,23 +81,53 @@ export default async function DilemmaDetailPage({ params }: Props) {
       </nav>
 
       <header className="mt-6 border-b border-border pb-8">
-        <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
-          {current.groupName} · 主命中 {primary.length} 位 · 延伸 {secondary.length} 位
-        </p>
-        <h1 className="mt-2 text-3xl font-semibold tracking-tight text-text sm:text-4xl">
-          {current.name}
-        </h1>
-        <p className="prose-copy mt-3 text-base text-text-2">
-          比如：{current.example}
-        </p>
-        <div className="mt-5 flex flex-wrap gap-3 text-xs">
-          <Link
-            href="/skill/"
-            className="font-medium text-accent underline underline-offset-4"
-          >
-            想针对具体情况深度问诊？接入配套 AI Skill →
-          </Link>
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <div className="min-w-0 flex-1">
+            <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
+              {current.groupName} · 主命中 {primary.length} 位 · 延伸{" "}
+              {secondary.length} 位
+            </p>
+            <h1 className="mt-2 text-3xl font-semibold tracking-tight text-text sm:text-4xl">
+              {current.name}
+            </h1>
+            <p className="prose-copy mt-3 text-base text-text-2">
+              比如：{current.example}
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <Link
+              href={`/articles/?dilemma=${encodeURIComponent(id)}`}
+              className="btn-primary"
+            >
+              在时间线浏览此困境文章 →
+            </Link>
+            <Link href="/skill/" className="btn-ghost">
+              用 AI Skill 诊断 →
+            </Link>
+          </div>
         </div>
+
+        {/* 高频思维模型聚合胶囊条 */}
+        {topMentalModels.length ? (
+          <div className="mt-6 flex flex-wrap items-center gap-2 border-t border-border pt-4">
+            <span className="font-mono-num text-xs tracking-[0.06em] text-text-3">
+              CORE MENTAL MODELS · 高频思维模型：
+            </span>
+            {topMentalModels.map((item, idx) => (
+              <Link
+                key={item.model}
+                href={`/articles/?q=${encodeURIComponent(item.model)}`}
+                className={`rounded-[2px] px-2.5 py-1 text-xs no-underline transition-colors ${
+                  idx === 0
+                    ? "bg-[var(--accent-soft)] font-medium text-accent-soft-text hover:opacity-85"
+                    : "border border-border bg-surface-2 text-text-2 hover:border-control hover:text-text"
+                }`}
+              >
+                {item.model}
+              </Link>
+            ))}
+          </div>
+        ) : null}
       </header>
 
       {/* 主命中委员 */}
@@ -76,19 +136,20 @@ export default async function DilemmaDetailPage({ params }: Props) {
           优先推荐阅读（{primary.length} 位）
         </h2>
         <p className="mt-1 text-sm text-text-2">
-          以下委员的代表长文直接切入「{current.name}」的核心问题。
+          以下委员的代表长文直接切入「{current.name}」的核心问题与校准视角。
         </p>
 
-        <ul className="mt-6 divide-y divide-border border-y border-border">
+        <ul className="mt-6 space-y-4">
           {primary.map((item) => {
             const hLabel = helpLabel(item.help);
+            const dateInfo = formatArticleDate(item.publishedAt, item.dateStatus);
             return (
               <li
                 key={item.author.id}
-                className="py-5 transition-colors hover:bg-surface-2/35"
+                className="rounded-[3px] border border-border bg-surface p-5 transition-colors hover:border-control"
               >
-                <div className="flex flex-col gap-4 px-1 sm:flex-row sm:items-start sm:justify-between">
-                  <div className="flex items-start gap-4">
+                <div className="flex flex-wrap items-start justify-between gap-4">
+                  <div className="flex items-start gap-3.5">
                     <Link
                       href={`/members/${item.author.id}/`}
                       className="shrink-0 no-underline"
@@ -98,14 +159,14 @@ export default async function DilemmaDetailPage({ params }: Props) {
                         avatar={item.author.avatar}
                         name={item.author.name}
                         variant="square"
-                        size={60}
+                        size={56}
                       />
                     </Link>
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-baseline gap-2">
                         <Link
                           href={`/members/${item.author.id}/`}
-                          className="text-base font-semibold text-text no-underline hover:underline"
+                          className="text-lg font-semibold text-text no-underline hover:underline"
                         >
                           {item.author.name}
                         </Link>
@@ -116,7 +177,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
                           </span>
                         ) : null}
                         {hLabel ? (
-                          <span className="rounded-[2px] bg-surface-2 px-1.5 py-0.5 text-[11px] text-text-2">
+                          <span className="rounded-[2px] bg-[var(--accent-soft)] px-2 py-0.5 text-xs text-accent-soft-text">
                             {hLabel}
                           </span>
                         ) : null}
@@ -124,34 +185,10 @@ export default async function DilemmaDetailPage({ params }: Props) {
                       <p className="mt-0.5 text-xs text-text-3">
                         {item.author.role}
                       </p>
-                      <p className="prose-copy mt-2 text-sm text-text-2">
-                        {item.reason}
-                      </p>
-                      {item.articleTitle ? (
-                        <p className="mt-2 text-xs text-text">
-                          <span className="text-text-3">从这篇读起：</span>
-                          {item.articleUrl ? (
-                            <a
-                              href={item.articleUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="underline decoration-border underline-offset-4 hover:text-accent hover:decoration-accent"
-                            >
-                              《{item.articleTitle}》 ↗
-                            </a>
-                          ) : (
-                            <span>《{item.articleTitle}》</span>
-                          )}
-                          <span className="text-text-3">
-                            {" "}
-                            · {readingMinutes(item.charCount)}
-                          </span>
-                        </p>
-                      ) : null}
                     </div>
                   </div>
 
-                  <div className="flex shrink-0 items-center gap-2 sm:flex-col sm:items-end">
+                  <div className="flex shrink-0 items-center gap-2">
                     <SaveButton
                       authorId={item.author.id}
                       authorName={item.author.name}
@@ -159,12 +196,64 @@ export default async function DilemmaDetailPage({ params }: Props) {
                     />
                     <Link
                       href={`/members/${item.author.id}/`}
-                      className="text-xs text-text-3 no-underline hover:text-text"
+                      className="px-2 text-xs text-text-3 no-underline hover:text-text"
                     >
                       人物志 →
                     </Link>
                   </div>
                 </div>
+
+                <p className="prose-copy mt-3 text-sm text-text-2">
+                  <strong className="font-medium text-text">切题原因：</strong>
+                  {item.reason}
+                </p>
+
+                {item.articleTitle ? (
+                  <div className="mt-4 rounded-[3px] border border-border bg-bg p-4">
+                    <div className="flex flex-wrap items-baseline justify-between gap-2">
+                      <div className="text-sm font-medium text-text">
+                        <span className="text-text-3">从这篇读起：</span>
+                        {item.articleUrl ? (
+                          <a
+                            href={item.articleUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline decoration-border underline-offset-4 hover:text-accent hover:decoration-accent"
+                          >
+                            《{item.articleTitle}》 ↗
+                          </a>
+                        ) : (
+                          <span>《{item.articleTitle}》</span>
+                        )}
+                      </div>
+                      <span className="font-mono-num text-xs text-text-3">
+                        {dateInfo.text} ·{" "}
+                        {readingMinutes(item.estMinutes, item.charCount)}
+                      </span>
+                    </div>
+
+                    {item.mentalModels.length ? (
+                      <div className="mt-2.5 flex flex-wrap gap-1.5">
+                        {item.mentalModels.map((m) => (
+                          <Link
+                            key={m}
+                            href={`/articles/?q=${encodeURIComponent(m)}`}
+                            className="rounded-[2px] border border-border bg-surface px-2 py-0.5 text-xs text-text-2 no-underline hover:border-control hover:text-text"
+                          >
+                            {m}
+                          </Link>
+                        ))}
+                      </div>
+                    ) : null}
+
+                    {item.decisionScenarios.length ? (
+                      <p className="mt-2.5 text-xs leading-relaxed text-text-2">
+                        <span className="font-medium text-text">适用场景：</span>
+                        {item.decisionScenarios[0]}
+                      </p>
+                    ) : null}
+                  </div>
+                ) : null}
               </li>
             );
           })}
@@ -173,7 +262,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
 
       {/* 延伸视角 */}
       {secondary.length ? (
-        <section className="py-10">
+        <section className="border-t border-border py-10">
           <h2 className="text-xl font-semibold text-text">
             延伸视角与补充阅读（{secondary.length} 位）
           </h2>
@@ -211,7 +300,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
 
       {/* 其他困境导航 */}
       <section className="border-t border-border pt-10">
-        <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
+        <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
           MORE DILEMMAS · 继续漫游
         </p>
         <div className="mt-4 flex flex-wrap gap-2">

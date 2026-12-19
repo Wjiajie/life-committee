@@ -4,6 +4,20 @@
     {
       "article_id": "vol0070-c06",
       "summary": "拆解卢曼卡片盒笔记法的底层逻辑与实操步骤，演示如何把零散阅读沉淀成可互联的知识网络，成倍放大研究与写作产出。",
+      "mental_models": [
+        "原子卡片互连网络",
+        "涌现式写作结构",
+        "去文件夹线性化"
+      ],
+      "decision_scenarios": [
+        "读书笔记越积越多却写不出长文时重建索引机制",
+        "开启长期研究课题前搭好可生长的个人知识库"
+      ],
+      "tags": [
+        "deep-learning",
+        "communication-craft",
+        "systems-thinking"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -26,6 +40,20 @@
     {
       "article_id": "vol0037-c07",
       "summary": "借即兴喜剧经验剖析人际对话里的给予与索取，教你主动提供和接住话题「门把手」，让冷场的交谈重新自然流动起来。",
+      "mental_models": [
+        "对话门把手机制",
+        "即兴喜剧给予法则",
+        "低防备追问技巧"
+      ],
+      "decision_scenarios": [
+        "聚会或一对一交流频频冷场时练习抛出可接话细节",
+        "作为倾听者想把浅层寒暄推进到走心对话时"
+      ],
+      "tags": [
+        "communication-craft",
+        "relationships-and-empathy",
+        "agency-and-initiative"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -38,6 +66,20 @@
     {
       "article_id": "vol0083-c06",
       "summary": "把人陷入低谷、对一切提不起劲的迷茫比作站进恶臭沼泽，坦诚分享博主在无路可走时如何辨识现状并试着一点点涉水突围。",
+      "mental_models": [
+        "沼泽处境辨识",
+        "微步试水突围",
+        "低谷非永久定性"
+      ],
+      "decision_scenarios": [
+        "对工作和生活全面提不起劲时先承认现状再找最小出口",
+        "自我说教完全失效时用不苛责自己的小实验恢复动量"
+      ],
+      "tags": [
+        "mental-calibration",
+        "action-over-analysis",
+        "attention-and-energy"
+      ],
       "help": "solace",
       "dilemmas": [
         {
@@ -55,6 +97,20 @@
     {
       "article_id": "vol0107-c03",
       "summary": "用「开咖啡馆进货咖啡豆」的犀利反问戳破浪漫幻想，指出真正热爱一件事的证据在于愿意接手它枯燥具体的日常运转细节。",
+      "mental_models": [
+        "具体琐事热爱测试",
+        "浪漫滤镜剥离",
+        "日常运转承受力"
+      ],
+      "decision_scenarios": [
+        "想辞职开店或转行追梦前盘点该行当最枯燥的日常",
+        "辨别自己爱的是光鲜头衔还是亲手操持的琐碎过程"
+      ],
+      "tags": [
+        "mental-calibration",
+        "opportunity-cost",
+        "career-positioning"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -77,6 +133,20 @@
     {
       "article_id": "vol0063-c05",
       "summary": "从咖啡馆装修到汽车设计，梳理现代商业与审美走向千篇一律的底层动因，说明为何保持鲜明个性反而成了一门绝佳生意。",
+      "mental_models": [
+        "平均数暴政效应",
+        "风险厌恶趋同",
+        "反平庸个性溢价"
+      ],
+      "decision_scenarios": [
+        "做品牌或创作时抵制随大流追热点的同质化诱惑",
+        "团队评审总因怕被批评而把锋芒方案磨平的时候"
+      ],
+      "tags": [
+        "craft-and-taste",
+        "product-strategy",
+        "incentives-and-games"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -94,6 +164,20 @@
     {
       "article_id": "vol0028-c05",
       "summary": "以意识投入和精力消耗为坐标绘制「有意识曲线」，分清习惯、日常流程与仪式各自的角色，教你按需切换、过上有掌控感的生活。",
+      "mental_models": [
+        "有意识曲线分层",
+        "习惯日常仪式三分",
+        "意志力按需配置"
+      ],
+      "decision_scenarios": [
+        "生活既感混乱又乏味时区分哪些事该自动化、哪些该仪式化",
+        "准备养成新习惯时评估当下是否留足了初期认知精力"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "systems-thinking",
+        "long-term-compass"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -116,23 +200,57 @@
     {
       "article_id": "vol0002-c03",
       "summary": "比尔·盖茨回顾电脑与互联网演进，前瞻人工智能在医疗、教育和办公领域五到十年的变革潜力，并呼吁立好规则管控风险。",
+      "mental_models": [
+        "平台级技术范式转移",
+        "人机杠杆重构",
+        "技术治理前置"
+      ],
+      "decision_scenarios": [
+        "评估大模型将在未来五年先改写自己行业的哪些核心环节",
+        "在技术加速期规划个人或团队该如何把 AI 纳入日常工作流"
+      ],
+      "tags": [
+        "ai-capability-shift",
+        "human-ai-workflow",
+        "career-positioning",
+        "systems-thinking"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
-          "id": "world",
+          "id": "ai-shift",
           "weight": "primary",
-          "reason": "站在技术史尺度理解这轮人工智能浪潮的量级，看清未来几年的社会重心"
+          "reason": "站在技术史尺度看懂人工智能拐点的量级，规划个人工作重心与人机协作转型"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "前瞻 AI 在医疗、教育与生产力领域的普及路径，看清未来几年的社会重心"
         },
         {
           "id": "deciding",
           "weight": "secondary",
-          "reason": "帮你理清新技术能放大人力的具体方向，思考个人该如何调整工作重心"
+          "reason": "帮你理清新技术能放大人力的具体方向，及早调整技能投入优先级"
         }
       ]
     },
     {
       "article_id": "vol0058-c03",
       "summary": "跳出营收、净资产与粉丝数等商业套路，提出以三到六年自我迭代的「变化率」等内在视角，重新审视什么是真正的个人成长。",
+      "mental_models": [
+        "自我迭代变化率",
+        "去外部KPI评估",
+        "三年跨度回望尺"
+      ],
+      "decision_scenarios": [
+        "因收入或头衔没涨而怀疑自我停滞时重设成长度量衡",
+        "做年度复盘时检验自己看待关键问题的视角是否真有进化"
+      ],
+      "tags": [
+        "long-term-compass",
+        "mental-calibration",
+        "deep-learning"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -150,6 +268,20 @@
     {
       "article_id": "vol0045-c05",
       "summary": "用自我认知、自我调节、内驱力、同理心与社交技巧五个核心支柱重新定义情商，揭示卓越领导者真正依靠的能力底座。",
+      "mental_models": [
+        "情商五维支柱模型",
+        "情绪自我调节回路",
+        "同理心领导力"
+      ],
+      "decision_scenarios": [
+        "专业骨干刚升主管带不动团队时排查自我觉察与倾听短板",
+        "高压冲突中决定先稳住自己情绪反应再推进沟通"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "communication-craft",
+        "relationships-and-empathy"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -172,6 +304,20 @@
     {
       "article_id": "vol0019-c06",
       "summary": "剖析当代孤独、抑郁攀升与社会戾气加重的深层病因，指出公共道德共识消退和「只凭心情对错」的情绪主义正在撕裂人际信任。",
+      "mental_models": [
+        "情绪主义道德观",
+        "公共契约侵蚀",
+        "善意肌肉训练"
+      ],
+      "decision_scenarios": [
+        "觉得舆论与人际越来越易怒苛刻时保持温和而坚定的边界",
+        "在关系矛盾中反思自己是否用心情对错代替了原则沟通"
+      ],
+      "tags": [
+        "relationships-and-empathy",
+        "systems-thinking",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -189,6 +335,20 @@
     {
       "article_id": "vol0064-c07",
       "summary": "以塞尚等大器晚成者的坎坷岁月为例，打破「出名要趁早」的单一成功时间表，鼓舞人接纳慢熟节奏、持续打磨自己的手艺。",
+      "mental_models": [
+        "慢熟型成长曲线",
+        "反早慧时间表",
+        "十年试错沉淀"
+      ],
+      "decision_scenarios": [
+        "对照同龄人成就陷入年龄恐慌时拉长评估人生的周期",
+        "技艺尚不成熟但有长期热情时坚持低谷期默默打磨"
+      ],
+      "tags": [
+        "long-term-compass",
+        "craft-and-taste",
+        "mental-calibration"
+      ],
       "help": "solace",
       "dilemmas": [
         {
@@ -206,6 +366,20 @@
     {
       "article_id": "vol0052-c05",
       "summary": "从一次持续十二天的国道大堵车讲起，把城市拆解成物理基建与多层社会协议，剖析各层演化速度不同所造成的摩擦与生机。",
+      "mental_models": [
+        "城市多层协议栈",
+        "快慢层演化错位",
+        "基建与规则摩擦"
+      ],
+      "decision_scenarios": [
+        "推行新流程或制度总遇阻力时检查底层习惯与工具是否脱节",
+        "观察新兴技术如何与滞后的物理设施、社会规范发生磨合"
+      ],
+      "tags": [
+        "systems-thinking",
+        "organizational-politics",
+        "incentives-and-games"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -223,6 +397,20 @@
     {
       "article_id": "vol0111-c01",
       "summary": "重现1922年爱因斯坦与柏格森的巴黎时间大辩论，对比物理学的钟表刻度与哲学里的生命绵延，思索科学为何不能抹去人的感受。",
+      "mental_models": [
+        "物理时间与绵延之别",
+        "测量不等同存在",
+        "生命体验主权"
+      ],
+      "decision_scenarios": [
+        "被排满日程的效率指标压垮时重新找回内在生命节奏",
+        "警惕用单一量化数据直接裁定主观感受与生活质量"
+      ],
+      "tags": [
+        "mental-calibration",
+        "first-principles",
+        "attention-and-energy"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -240,6 +428,20 @@
     {
       "article_id": "vol0086-c04",
       "summary": "索罗斯回溯师从波普尔的思想历程，系统阐述「易错性」与「反身性」理论，解释市场认知偏见如何直接改写现实基本面。",
+      "mental_models": [
+        "反身性双向反馈",
+        "人类认知易错性",
+        "肥皂泡兴衰周期"
+      ],
+      "decision_scenarios": [
+        "面对狂热叙事或资产泡沫时判断预期与基本面如何互相强化",
+        "做重大押注前预设自己可能看错并提前留出纠错退出机制"
+      ],
+      "tags": [
+        "systems-thinking",
+        "mental-calibration",
+        "probabilistic-thinking"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -262,6 +464,20 @@
     {
       "article_id": "vol0056-c05",
       "summary": "划清「动机」与「自律」的界限：动机负责短暂点燃冲劲，自律则是熬过新鲜感消退、把想做的事真正坚持下去的核心引擎。",
+      "mental_models": [
+        "动机点火与自律巡航",
+        "去情绪化执行",
+        "常态节奏维持"
+      ],
+      "decision_scenarios": [
+        "三分钟热度消退不想继续时靠预设小动作而非等情绪回暖",
+        "规划需要半年以上见效的目标时设计低阻力每日底线"
+      ],
+      "tags": [
+        "action-over-analysis",
+        "attention-and-energy",
+        "agency-and-initiative"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -279,6 +495,20 @@
     {
       "article_id": "vol0028-c07",
       "summary": "从编程里「没有代码才最快」的格言出发，论证拒绝无效会议与鸡肋任务如何保护个人时间主权，给出判断是否该答应的实用准则。",
+      "mental_models": [
+        "无代码最快原则",
+        "时间主权防御",
+        "默认拒绝清单"
+      ],
+      "decision_scenarios": [
+        "日历被无效会议和人情杂活填满时设定明确的拒绝标准",
+        "收到看似不错的新邀请前先用当前最重目标做机会成本测试"
+      ],
+      "tags": [
+        "opportunity-cost",
+        "attention-and-energy",
+        "reversible-decisions"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -294,25 +524,22 @@
       ]
     },
     {
-      "article_id": "vol0037-c06",
-      "summary": "结合行为心理学拆解人体为何渴求高糖高脂食物，给出一套改造厨房环境与饮食习惯的实用策略，让健康吃饭不再靠苦行僧式克制。",
-      "help": "method",
-      "dilemmas": [
-        {
-          "id": "blocked",
-          "weight": "primary",
-          "reason": "当你屡次下决心健康饮食却管不住嘴时，教你绕开意志力直接改掉环境诱因"
-        },
-        {
-          "id": "burnout",
-          "weight": "secondary",
-          "reason": "通过稳定温和的饮食习惯修复日常精力，减少高糖波动带来的疲惫内耗"
-        }
-      ]
-    },
-    {
       "article_id": "vol0039-c04",
       "summary": "剖析在信息喧嚣中注意力涣散的心理机制，整理出筛选单一要事、清理干扰环境与训练持续专注力的可执行指南。",
+      "mental_models": [
+        "单任务聚焦法则",
+        "物理干扰隔离",
+        "注意力恢复节律"
+      ],
+      "decision_scenarios": [
+        "每天切换十件事却毫无推进时强制只锁定一个核心交付物",
+        "在家或工位频频走神时重新布置桌面并物理切断消息提醒"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "opportunity-cost",
+        "action-over-analysis"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -330,6 +557,20 @@
     {
       "article_id": "vol0054-c04",
       "summary": "把「时间就是金钱」追问到底，帮人算清自己单位时间的隐形价值，说明时间投向赚钱、友谊或自由将换来截然不同的人生复利。",
+      "mental_models": [
+        "隐性小时标价法",
+        "时间投向复利差",
+        "金钱换时间杠杆"
+      ],
+      "decision_scenarios": [
+        "纠结要不要花钱外包琐事或买省时工具时计算真实时薪账",
+        "审视自己周末和业余小时究竟流向了消费消遣还是长期资产"
+      ],
+      "tags": [
+        "opportunity-cost",
+        "wealth-and-freedom",
+        "long-term-compass"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -352,6 +593,20 @@
     {
       "article_id": "vol0059-c07",
       "summary": "直击「拖延时的煎熬往往比动手干活更痛苦」的真相，解析大脑逃避启动的科学成因，并提供降低起步摩擦的实操框架。",
+      "mental_models": [
+        "两分钟启动降阻",
+        "时间不一致偏好",
+        "承诺机制外置"
+      ],
+      "decision_scenarios": [
+        "面对大任务一再刷手机逃避时把首步拆小到两分钟内可完成",
+        "反复独自立志却爽约时借助公开打卡或约伴设定外部约束"
+      ],
+      "tags": [
+        "action-over-analysis",
+        "attention-and-energy",
+        "mental-calibration"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -369,6 +624,20 @@
     {
       "article_id": "vol0074-c04",
       "summary": "资深剧集统筹总结二十年一线带队教训，用十一条工作法则阐明创意项目如何兼顾艺术直觉、团队管理与商业交付。",
+      "mental_models": [
+        "创意与交付双轨制",
+        "去自我中心统筹",
+        "协作边界明确化"
+      ],
+      "decision_scenarios": [
+        "带领创意或研发团队时平衡个人审美坚持与按期上线压力",
+        "在跨部门项目里因版权、署名或话语权产生摩擦时校准协作规则"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "craft-and-taste",
+        "organizational-politics"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -391,6 +660,20 @@
     {
       "article_id": "vol0116-c01",
       "summary": "2025年诺贝尔经济学奖得主深度访谈，解析人类如何走出千年停滞，指出实用知识、制造能力与开放制度缺一不可。",
+      "mental_models": [
+        "命题知识与指令知识",
+        "工匠手艺与科学咬合",
+        "开放制度护航创新"
+      ],
+      "decision_scenarios": [
+        "评估一项前沿科研成果能否转化成真生意时考察配套制造工艺",
+        "思考个人在技术变革中如何把抽象知识练成落地的实操手艺"
+      ],
+      "tags": [
+        "systems-thinking",
+        "tacit-knowledge",
+        "ai-capability-shift"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -406,25 +689,22 @@
       ]
     },
     {
-      "article_id": "vol0116-c06",
-      "summary": "记录乔尔·莫基尔凌晨五点接到诺奖官宣电话时的真挚对话，在坦诚与惊喜之间，流露对创造性破坏与长期学术共同体的敬意。",
-      "help": "exemplar",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "近距离感受推动人类认知边界的经济史学者，在重大荣誉面前的谦逊与温度"
-        },
-        {
-          "id": "plateau",
-          "weight": "secondary",
-          "reason": "展现专注研究几十年不问功利的学者底色，鼓舞身处冷板凳时期的人守住定力"
-        }
-      ]
-    },
-    {
       "article_id": "vol0044-c03",
       "summary": "追踪一位事业成功的高管被老虎机逐步吞噬的人生悲剧，层层揭开现代赌博机制如何利用大脑漏洞设计出让人停不下来的成瘾陷阱。",
+      "mental_models": [
+        "间歇随机强化陷阱",
+        "多巴胺预期劫持",
+        "失控止损底线"
+      ],
+      "decision_scenarios": [
+        "识别股票短线搏杀、盲盒或游戏抽卡里让人欲罢不能的成瘾机制",
+        "发现自己或亲友越输越想翻本时立即强制切断资金与界面接触"
+      ],
+      "tags": [
+        "incentives-and-games",
+        "wealth-and-freedom",
+        "inversion"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -447,6 +727,20 @@
     {
       "article_id": "vol0078-c04",
       "summary": "借叙事心理学探讨人为什么需要为生命赋予「故事线」，解析我们如何整理零散过往、通过自我叙述构建稳定的人格与人生意义。",
+      "mental_models": [
+        "叙事身份建构",
+        "事实与讲述剥离",
+        "救赎式故事重编"
+      ],
+      "decision_scenarios": [
+        "总是用失败者剧本解读过往挫折时尝试换一个成长视角重述",
+        "面临职业或生活转折感到断裂时把散落经历串成连贯主线"
+      ],
+      "tags": [
+        "long-term-compass",
+        "mental-calibration",
+        "communication-craft"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -464,6 +758,20 @@
     {
       "article_id": "vol0100-c03",
       "summary": "综合多国田野与实验室证据，论证不同语言的词汇和语法细节如何真实改变人对时间流向、空间方位与责任归属的思考方式。",
+      "mental_models": [
+        "语言塑形认知框架",
+        "隐喻迁移效应",
+        "跨语言视角切换"
+      ],
+      "decision_scenarios": [
+        "跨文化团队沟通屡屡误解时排查时间、方位或因果归因习惯差异",
+        "想跳出固有思维死胡同时试着用另一种表达或外语重写问题"
+      ],
+      "tags": [
+        "mental-calibration",
+        "communication-craft",
+        "first-principles"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -484,25 +792,22 @@
       ]
     },
     {
-      "article_id": "vol0076-c06",
-      "summary": "从一位事业体面却在三十岁轻生的年轻人故事出发，揭示完美主义制造的疏离与孤独，鼓励人卸下端正伪装、以真实换取温暖联结。",
-      "help": "solace",
-      "dilemmas": [
-        {
-          "id": "people",
-          "weight": "primary",
-          "reason": "点破「事事完美」反而让别人难以靠近的真相，鼓励你用适度自嘲和真实交朋友"
-        },
-        {
-          "id": "anxious",
-          "weight": "secondary",
-          "reason": "宽慰总在别人面前死撑体面、生怕露怯的人，允许自己松弛下来并不丢人"
-        }
-      ]
-    },
-    {
       "article_id": "vol0106-c01",
       "summary": "对话文化心理学者米歇尔·格尔凡德，解析社会规范为何有的严谨紧绷、有的宽松随性，并探讨文化松紧度对管理、创新与谈判的影响。",
+      "mental_models": [
+        "松文化与紧文化谱系",
+        "威胁驱动规范收紧",
+        "组织文化弹性调节"
+      ],
+      "decision_scenarios": [
+        "空降新团队或跨国合作时评估该地规范松紧度再决定管理节奏",
+        "企业从危机期进入创新期时判断是否该适度松绑过严的考核制度"
+      ],
+      "tags": [
+        "systems-thinking",
+        "organizational-politics",
+        "leadership-and-trust"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -525,6 +830,20 @@
     {
       "article_id": "vol0100-c04",
       "summary": "借科幻小说意象提出反常识观察：人类常以为自己在掌控观念，其实往往只是被流行想法和模仿效应征用的宿主与传声筒。",
+      "mental_models": [
+        "模因宿主反转视角",
+        "流行观念寄生警惕",
+        "独立审视念头来源"
+      ],
+      "decision_scenarios": [
+        "情绪上头准备站队转发热门观点前先问这是我的判断还是流行词",
+        "警惕自己只顾重复某套时髦方法论却忽略现实中并不适用"
+      ],
+      "tags": [
+        "information-diet",
+        "mental-calibration",
+        "protecting-human-agency"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -542,6 +861,20 @@
     {
       "article_id": "vol0049-c03",
       "summary": "《穷查理宝典》编者彼得·考夫曼现场演讲，阐释为何真正理解问题就意味着知道如何行动，并用跨学科思维扫除决策盲点。",
+      "mental_models": [
+        "多学科思维格栅",
+        "万物相通底层原理",
+        "行动与理解合一"
+      ],
+      "decision_scenarios": [
+        "做重大商业或投资判断时刻意借用生物、物理与心理学视角交叉验证",
+        "感觉对某问题只懂皮毛时追问它在不同学科里的共通规律"
+      ],
+      "tags": [
+        "first-principles",
+        "systems-thinking",
+        "mental-calibration"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -564,6 +897,20 @@
     {
       "article_id": "vol0001-c04",
       "summary": "汉明1986年贝尔实验室经典演讲，直面科研与人生中的平庸陷阱，追问如何选出真正重要且能解决的大问题并做出一流工作。",
+      "mental_models": [
+        "重要且有解筛选法",
+        "伟大问题自检清单",
+        "容忍模糊啃硬骨头"
+      ],
+      "decision_scenarios": [
+        "每天很忙却感觉在重复平庸任务时用汉明提问法筛选核心课题",
+        "决定未来几年把主精力投向哪项研究、产品或职业方向时"
+      ],
+      "tags": [
+        "long-term-compass",
+        "agency-and-initiative",
+        "deep-learning"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -586,6 +933,20 @@
     {
       "article_id": "vol0049-c04",
       "summary": "汉明晚年面向研究生的系统方法课，论证「学会如何学习、选对工作方式」远比埋头苦干重要，指导人打磨伴随一生的工作风格。",
+      "mental_models": [
+        "个人工作风格塑形",
+        "基础原理抗折旧",
+        "卓越习惯系统化"
+      ],
+      "decision_scenarios": [
+        "担心具体工具很快过时而焦虑时把学习重心压回底层原理",
+        "感觉努力方式低效时系统复盘并重新设计自己的日常研究流"
+      ],
+      "tags": [
+        "deep-learning",
+        "craft-and-taste",
+        "long-term-compass"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -603,6 +964,20 @@
     {
       "article_id": "vol0033-c04",
       "summary": "诺奖奠基论文导读与全文，通过市场价格机制与企业内部管理的成本对比，阐明企业为何存在以及组织规模的天然边界在哪里。",
+      "mental_models": [
+        "交易成本边界理论",
+        "市场与权威分工",
+        "组织边际协调成本"
+      ],
+      "decision_scenarios": [
+        "创业扩张期判断某项业务该招全职团队自研还是外包采购",
+        "发现公司越大沟通越慢时评估是否已经越过组织有效边界"
+      ],
+      "tags": [
+        "systems-thinking",
+        "incentives-and-games",
+        "product-strategy"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -623,25 +998,22 @@
       ]
     },
     {
-      "article_id": "vol0028-c04",
-      "summary": "诺贝尔物理学奖得主中村修二尖锐批判东亚应试体制，追溯其源于早期工业化服从训练的历史根源，呼吁保护好奇心与创造力。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "plateau",
-          "weight": "primary",
-          "reason": "点明东亚应试如何扼杀提问与创造"
-        },
-        {
-          "id": "world",
-          "weight": "secondary",
-          "reason": "把个人焦虑放进教育体系与资源匮乏的背景里看"
-        }
-      ]
-    },
-    {
       "article_id": "vol0072-c05",
       "summary": "从饮食、阅读、锻炼、冥想和日程规划五个板块出发，提供可落地的科学晨间流程方案，帮人用开局小胜彻底告别上午拖延。",
+      "mental_models": [
+        "开局小胜惯性",
+        "五维晨间精力基建",
+        "触发与阻断开关"
+      ],
+      "decision_scenarios": [
+        "一早刷手机拖垮全天状态时设计简单可执行的晨间前两小时流程",
+        "重新调整饮食、运动与规划顺序以提升上午深度工作时长"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "action-over-analysis",
+        "systems-thinking"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -659,6 +1031,20 @@
     {
       "article_id": "vol0075-c06",
       "summary": "针对规划周期越来越短的现实困境，借鉴反脆弱思路调和专注与灵活的矛盾，教人设计既能深耕又能保留选择权的个人计划。",
+      "mental_models": [
+        "保留选择权规划",
+        "杠铃式稳定与探索",
+        "高频率短周期纠偏"
+      ],
+      "decision_scenarios": [
+        "行业变化太快五年规划频频作废时改用带可逆出口的季度实验",
+        "想转行或副业但不敢辞职时用杠铃策略同时保底线与小成本试水"
+      ],
+      "tags": [
+        "asymmetric-bets",
+        "reversible-decisions",
+        "action-over-analysis"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -681,6 +1067,20 @@
     {
       "article_id": "vol0081-c06",
       "summary": "结合战斗机飞行员约翰·博伊德的传奇生涯，详解观察、调整、决策、行动的 OODA 循环，教人在高速变化中把不确定性化为战机。",
+      "mental_models": [
+        "OODA四步快循环",
+        "Orient心智模型更新",
+        "节奏差竞争优势"
+      ],
+      "decision_scenarios": [
+        "市场或项目环境骤变时决定先小步行动获取一手反馈再调整方案",
+        "复盘决策迟缓根源究竟是信息不够还是不肯更新旧心智模型"
+      ],
+      "tags": [
+        "action-over-analysis",
+        "mental-calibration",
+        "reversible-decisions"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -703,6 +1103,20 @@
     {
       "article_id": "vol0107-c02",
       "summary": "以爱迪生和当代案例溯源设计思维的本质，说明伟大创新来自贴近使用者的直接观察、跨界协作与绕开纸上谈兵的快速原型试错。",
+      "mental_models": [
+        "以人为本共情观察",
+        "低保真快速原型",
+        "发散与收敛迭代"
+      ],
+      "decision_scenarios": [
+        "做新产品或解决团队流程痛点时先去现场观察真实使用者反应",
+        "团队争论方案可行性僵持不下时立刻做个低成本原型拿去测试"
+      ],
+      "tags": [
+        "product-strategy",
+        "action-over-analysis",
+        "tacit-knowledge"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -720,6 +1134,20 @@
     {
       "article_id": "vol0005-c05",
       "summary": "美团百人草创期的珍贵访谈实录，王兴复盘多次创业得失，强调先做有益有趣再图利、保持模式简单并主动发现真问题的底层心法。",
+      "mental_models": [
+        "先益后利价值排序",
+        "极简核心模式",
+        "自我推动找题力"
+      ],
+      "decision_scenarios": [
+        "挑选创业方向时先验证是否解决真痛点再考虑复杂盈利花样",
+        "脱离学校或大厂标准考核后主动为自己设定高标准探索课题"
+      ],
+      "tags": [
+        "product-strategy",
+        "agency-and-initiative",
+        "first-principles"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {

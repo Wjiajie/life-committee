@@ -8,30 +8,35 @@ type Props = {
   featured: MemberCardItem[];
   oneEssayGems: MemberCardItem[];
   dilemmaNames: Record<string, string>;
+  oneEssayCount: number;
+  totalAuthors: number;
 };
 
 export function HomeGalleryTabs({
   featured,
   oneEssayGems,
   dilemmaNames,
+  oneEssayCount,
+  totalAuthors,
 }: Props) {
   const [tab, setTab] = useState<"featured" | "gems">("featured");
   const items = tab === "featured" ? featured : oneEssayGems;
+  const pct = totalAuthors > 0 ? Math.round((oneEssayCount / totalAuthors) * 100) : 0;
 
   return (
     <div>
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-border pb-4">
         <div>
-          <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
-            02 / SELECTED THINKERS
+          <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
+            03 / SELECTED THINKERS
           </p>
           <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text sm:text-3xl">
             {tab === "featured" ? "精选人物卷宗" : "一文封神的宝藏委员"}
           </h2>
           <p className="mt-1 text-sm text-text-2">
             {tab === "featured"
-              ? "横跨职场、决策、创业与心智的代表思想者，点击直达原文。"
-              : "委员会中约八成成员仅凭一篇长文入选，篇篇值得反复重读。"}
+              ? "横跨职场、复杂决策、AI 时代转型与心智训练的代表思想者，点击直达人物卷宗。"
+              : `全库 ${totalAuthors} 位委员中有 ${oneEssayCount} 位（约 ${pct}%）仅凭一篇高半衰期代表作入选，篇篇值得反复重读。`}
           </p>
         </div>
 

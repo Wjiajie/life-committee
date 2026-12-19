@@ -234,8 +234,13 @@ export function encodeShareHash(ids: string[]): string {
 }
 
 export function decodeShareHash(hash: string): string[] | null {
-  const trimmed = hash.replace(/^#/, "").trim();
+  let trimmed = hash.replace(/^#/, "").trim();
   if (!trimmed) return null;
+  try {
+    trimmed = decodeURIComponent(trimmed);
+  } catch {
+    // 保留原始字符串继续解析
+  }
   if (trimmed.startsWith("v2.")) {
     const ids = trimmed
       .slice(3)

@@ -4,28 +4,34 @@ import { Mark } from "@/components/Mark";
 import { loadAuthors, loadDilemmas } from "@/lib/data";
 import { padIndex } from "@/lib/format";
 
-export const metadata: Metadata = {
-  title: "困境专题馆",
-  description: "按十四种常见人生与工作困境浏览对应的委员会成员与首读长文。",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const { groups } = await loadDilemmas();
+  const count = groups.reduce((sum, g) => sum + g.dilemmas.length, 0);
+  return {
+    title: "困境专题馆",
+    description: `按 ${count} 项常见人生、职业、思维与 AI 时代核心困境浏览对应的委员会成员与首读长文。`,
+  };
+}
 
 export default async function DilemmasPage() {
   const [{ groups }, authors] = await Promise.all([
     loadDilemmas(),
     loadAuthors(),
   ]);
+  const dilemmaTotal = groups.reduce((sum, g) => sum + g.dilemmas.length, 0);
 
   return (
     <div className="mx-auto max-w-6xl px-5 pb-16 pt-10">
       <header className="border-b border-border pb-6">
-        <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
-          EXHIBITION HALLS · 十四座困境专题馆
+        <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
+          EXHIBITION HALLS · {dilemmaTotal} 座困境专题馆
         </p>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight text-text sm:text-4xl">
           从你此刻的困惑出发
         </h1>
         <p className="prose-copy mt-2 text-sm text-text-2">
-          不必先记住四百多位作者的名字。选一件最近卡住你的事，直接进入对应的专题馆，看看认真想过它的人都写下了什么。
+          不必先记住 {authors.length}{" "}
+          位思想者的名字。选一件最近卡住你的事，直接进入对应的专题馆，看看认真想过它的人留下了哪些思维模型与首读长文。
         </p>
       </header>
 

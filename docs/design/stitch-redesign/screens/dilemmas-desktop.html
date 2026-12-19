@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>困境专题馆 · Exhibition Halls — 人生董事会</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    .font-mono-num { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-bg dark:bg-dark-bg text-light-text dark:text-dark-text font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Identical Sticky Top Navigation Shell -->
+    <header class="sticky top-0 z-40 min-h-[56px] bg-light-surface dark:bg-dark-surface border-b border-light-border dark:border-dark-border">
+      <div class="max-w-6xl mx-auto px-gutter-lg h-[56px] flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-3">
+          <a href="home-desktop.html" class="flex items-center gap-2.5">
+            <svg class="w-7 h-7 shrink-0" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="26" height="26" rx="3" class="fill-light-accent dark:fill-dark-accent"/>
+              <text x="14" y="19" text-anchor="middle" font-size="14" font-weight="600" class="fill-light-on-accent dark:fill-dark-on-accent" font-family="Noto Sans SC, sans-serif">董</text>
+            </svg>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text tracking-tight">人生董事会</span>
+          </a>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-3 dark:text-dark-text-3 border border-light-border dark:border-dark-border">INDEX 42</span>
+        </div>
+
+        <nav aria-label="主导航" class="hidden lg:flex items-center gap-6">
+          <a href="home-desktop.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text-2 dark:text-dark-text-2 hover:text-light-text py-4 transition-colors">探索</a>
+          <a href="articles-desktop.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text-2 dark:text-dark-text-2 hover:text-light-text py-4 transition-colors">文章时间线</a>
+          <a href="members-desktop.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text-2 dark:text-dark-text-2 hover:text-light-text py-4 transition-colors">委员会</a>
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text dark:text-dark-text border-b-2 border-light-accent dark:border-dark-accent py-4">困境馆</a>
+          <a href="home-desktop.html#skill" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text-2 dark:text-dark-text-2 hover:text-light-text py-4 transition-colors">Skill</a>
+          <a href="home-desktop.html#about" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text-2 dark:text-dark-text-2 hover:text-light-text py-4 transition-colors">关于</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <button type="button" class="inline-flex items-center gap-2 h-9 px-3 rounded-arch border border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg text-light-text-2 dark:text-dark-text-2">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
+            <span data-design-text-token="label-md" class="hidden sm:inline font-label text-label-md">全站检索</span>
+            <kbd data-design-text-token="mono-sm" class="font-mono text-mono-sm px-1.5 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-3 border border-light-border">⌘K</kbd>
+          </button>
+
+          <button type="button" id="dil-theme-toggle" aria-label="切换昼夜模式" class="inline-flex items-center justify-center w-9 h-9 rounded-arch border border-light-border dark:border-dark-border bg-light-surface dark:bg-dark-surface text-light-text-2 dark:text-dark-text-2">
+            <svg class="w-4 h-4 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path></svg>
+            <svg class="w-4 h-4 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </button>
+
+          <a href="#board" class="inline-flex items-center gap-1.5 h-9 px-3 rounded-arch bg-light-accent-soft dark:bg-dark-accent-soft text-light-on-accent-soft dark:text-dark-on-accent-soft border border-light-accent/25">
+            <span data-design-text-token="label-md" class="font-label text-label-md">收藏</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num">3</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Editorial Header -->
+      <section class="border-b border-light-border dark:border-dark-border bg-light-surface dark:bg-dark-surface">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-sm flex flex-col gap-2">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-text-3 dark:text-dark-text-3">EXHIBITION HALLS · 困境专题馆</span>
+          <div class="flex flex-wrap items-baseline justify-between gap-4">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-text dark:text-dark-text">按真实困境，进入对应展厅</h1>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md font-mono-num text-light-text-3 dark:text-dark-text-3">4 个主题展区 · 12 个具体困境</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-text-2 dark:text-dark-text-2 max-w-prose">
+            不要从“读哪位大师”开始，而是从“你此刻正卡在哪里”出发。每个展厅聚合了最切题的思考者、起手文章与核心思维工具。
+          </p>
+        </div>
+      </section>
+
+      <!-- Group 01 -->
+      <section class="border-b border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-sm flex flex-col gap-gutter-md">
+          <div class="flex items-baseline justify-between border-b border-light-border dark:border-dark-border pb-3">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-text dark:text-dark-text">01 关于定位与人生方向</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3">3 个展厅</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <a href="dilemma-detail-desktop.html" class="group h-full bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-control rounded-arch p-5 flex flex-col justify-between gap-4 transition-colors">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text group-hover:text-light-accent">职业重塑与护城河</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3">11 位</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">比如：处于职业瓶颈或行业下行期，不知道如何建立不可替代性。</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 font-label text-label-md">专精知识</span>
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 font-label text-label-md">复利曲线</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                <div class="flex items-center -space-x-2">
+                  <svg class="w-6 h-6 rounded-full border border-light-border bg-light-surface-2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="fill-none stroke-light-text-2" stroke-width="1.2"/><text x="12" y="15" text-anchor="middle" font-size="8" class="fill-light-text">PG</text></svg>
+                  <svg class="w-6 h-6 rounded-full border border-light-border bg-light-surface-2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="fill-none stroke-light-text-2" stroke-width="1.2"/><text x="12" y="15" text-anchor="middle" font-size="8" class="fill-light-text">纳</text></svg>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">进入 →</span>
+              </div>
+            </a>
+
+            <a href="dilemma-detail-desktop.html" class="group h-full bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-control rounded-arch p-5 flex flex-col justify-between gap-4 transition-colors">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text group-hover:text-light-accent">寻找热爱与天赋交集</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3">8 位</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">比如：工作体面但内心空洞，不知道自己真正适合长期投入什么。</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 font-label text-label-md">好奇心追踪</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                <div class="flex items-center -space-x-2">
+                  <svg class="w-6 h-6 rounded-full border border-light-border bg-light-surface-2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="fill-none stroke-light-text-2" stroke-width="1.2"/><text x="12" y="15" text-anchor="middle" font-size="8" class="fill-light-text">PG</text></svg>
+                  <svg class="w-6 h-6 rounded-full border border-light-border bg-light-surface-2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="fill-none stroke-light-text-2" stroke-width="1.2"/><text x="12" y="15" text-anchor="middle" font-size="8" class="fill-light-text">张</text></svg>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">进入 →</span>
+              </div>
+            </a>
+
+            <a href="dilemma-detail-desktop.html" class="group h-full bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-control rounded-arch p-5 flex flex-col justify-between gap-4 transition-colors">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text group-hover:text-light-accent">摆脱同辈比较与社会时钟</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3">7 位</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">比如：被“35岁危机”或同龄人成就绑架，陷入被动跟跑。</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 font-label text-label-md">内部计分卡</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                <div class="flex items-center -space-x-2">
+                  <svg class="w-6 h-6 rounded-full border border-light-border bg-light-surface-2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="fill-none stroke-light-text-2" stroke-width="1.2"/><text x="12" y="15" text-anchor="middle" font-size="8" class="fill-light-text">巴</text></svg>
+                  <svg class="w-6 h-6 rounded-full border border-light-border bg-light-surface-2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="fill-none stroke-light-text-2" stroke-width="1.2"/><text x="12" y="15" text-anchor="middle" font-size="8" class="fill-light-text">王</text></svg>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">进入 →</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Group 02 & 03 -->
+      <section class="border-b border-light-border dark:border-dark-border bg-light-surface dark:bg-dark-surface">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-sm flex flex-col gap-gutter-md">
+          <div class="flex items-baseline justify-between border-b border-light-border dark:border-dark-border pb-3">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-text dark:text-dark-text">02 关于工作与组织博弈 · 03 思考与认知升级</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3">4 个展厅</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <a href="dilemma-detail-desktop.html" class="group h-full bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border hover:border-light-control rounded-arch p-5 flex flex-col justify-between gap-4 transition-colors">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text group-hover:text-light-accent">复杂决策与不确定性</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3">14 位</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">比如：面对不可逆选择或信息残缺时迟迟无法拍板，害怕选错。</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface dark:bg-dark-surface text-light-text-2 font-label text-label-md">可逆性矩阵</span>
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface dark:bg-dark-surface text-light-text-2 font-label text-label-md">事前验尸</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                <div class="flex items-center -space-x-2">
+                  <svg class="w-6 h-6 rounded-full border border-light-border bg-light-surface" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="fill-none stroke-light-text-2" stroke-width="1.2"/><text x="12" y="15" text-anchor="middle" font-size="8" class="fill-light-text">芒</text></svg>
+                  <svg class="w-6 h-6 rounded-full border border-light-border bg-light-surface" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="fill-none stroke-light-text-2" stroke-width="1.2"/><text x="12" y="15" text-anchor="middle" font-size="8" class="fill-light-text">AD</text></svg>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">进入 →</span>
+              </div>
+            </a>
+
+            <a href="dilemma-detail-desktop.html" class="group h-full bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border hover:border-light-control rounded-arch p-5 flex flex-col justify-between gap-4 transition-colors">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text group-hover:text-light-accent">信息过载与精神内耗</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3">8 位</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">比如：每天刷大量碎片资讯却越看越焦虑，无法完成深度思考。</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface dark:bg-dark-surface text-light-text-2 font-label text-label-md">林迪效应</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                <div class="flex items-center -space-x-2">
+                  <svg class="w-6 h-6 rounded-full border border-light-border bg-light-surface" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="fill-none stroke-light-text-2" stroke-width="1.2"/><text x="12" y="15" text-anchor="middle" font-size="8" class="fill-light-text">陈</text></svg>
+                  <svg class="w-6 h-6 rounded-full border border-light-border bg-light-surface" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="fill-none stroke-light-text-2" stroke-width="1.2"/><text x="12" y="15" text-anchor="middle" font-size="8" class="fill-light-text">王</text></svg>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">进入 →</span>
+              </div>
+            </a>
+
+            <a href="dilemma-detail-desktop.html" class="group h-full bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border hover:border-light-control rounded-arch p-5 flex flex-col justify-between gap-4 transition-colors">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text group-hover:text-light-accent">组织协同与向上管理</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3">6 位</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">比如：团队扩张后流程僵化，实干者反而被边缘化。</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface dark:bg-dark-surface text-light-text-2 font-label text-label-md">Founder Mode</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                <div class="flex items-center -space-x-2">
+                  <svg class="w-6 h-6 rounded-full border border-light-border bg-light-surface" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="fill-none stroke-light-text-2" stroke-width="1.2"/><text x="12" y="15" text-anchor="middle" font-size="8" class="fill-light-text">PG</text></svg>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">进入 →</span>
+              </div>
+            </a>
+
+            <a href="dilemma-detail-desktop.html" class="group h-full bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border hover:border-light-control rounded-arch p-5 flex flex-col justify-between gap-4 transition-colors">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text group-hover:text-light-accent">AI 时代能力校准</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3">9 位</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">比如：执行层技能被模型迅速拉平，需要重建问题定义能力。</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface dark:bg-dark-surface text-light-text-2 font-label text-label-md">问题定义权</span>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                <div class="flex items-center -space-x-2">
+                  <svg class="w-6 h-6 rounded-full border border-light-border bg-light-surface" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="fill-none stroke-light-text-2" stroke-width="1.2"/><text x="12" y="15" text-anchor="middle" font-size="8" class="fill-light-text">AK</text></svg>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">进入 →</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-6 flex flex-wrap items-center justify-between gap-4">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3">人生董事会 · 困境专题馆</p>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3">DAY GALLERY / NIGHT SALON</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const themeBtn = document.getElementById('dil-theme-toggle');
+      if (themeBtn) themeBtn.addEventListener('click', () => document.documentElement.classList.toggle('dark'));
+    })();
+  </script>
+</body>
+</html>

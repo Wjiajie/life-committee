@@ -5,8 +5,19 @@ import { Mark } from "@/components/Mark";
 import { MemberCard } from "@/components/MemberCard";
 import { ReadToggle } from "@/components/ReadToggle";
 import { SaveButton } from "@/components/SaveButton";
-import { getAuthor, loadAuthors, loadDilemmaMap } from "@/lib/data";
-import { helpLabel, kindLabel, padIndex, readingMinutes } from "@/lib/format";
+import {
+  getAuthor,
+  loadAuthors,
+  loadDilemmaMap,
+  loadTagMap,
+} from "@/lib/data";
+import {
+  formatArticleDate,
+  helpLabel,
+  kindLabel,
+  padIndex,
+  readingMinutes,
+} from "@/lib/format";
 import type { MemberMiniCard } from "@/lib/types";
 
 type Props = { params: Promise<{ id: string }> };
@@ -28,10 +39,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function MemberPage({ params }: Props) {
   const { id } = await params;
-  const [author, allAuthors, dilemmaMap] = await Promise.all([
+  const [author, allAuthors, dilemmaMap, tagMap] = await Promise.all([
     getAuthor(id),
     loadAuthors(),
     loadDilemmaMap(),
+    loadTagMap(),
   ]);
   if (!author) notFound();
 
@@ -74,8 +86,12 @@ export default async function MemberPage({ params }: Props) {
       ? `NO.${String(author.catalog_no).padStart(3, "0")}`
       : null;
 
+  const firstUndatedIdx = author.articles.findIndex(
+    (art) => !art.published_at || art.date_status === "undated",
+  );
+
   return (
-    <article className="mx-auto max-w-4xl px-5 pb-16 pt-10">
+    <article className="mx-auto max-w-5xl px-5 pb-16 pt-10">
       <nav aria-label="面包屑" className="text-xs text-text-3">
         <Link href="/members/" className="no-underline hover:text-text">
           委员会
@@ -98,7 +114,7 @@ export default async function MemberPage({ params }: Props) {
         </div>
 
         <div className="md:col-span-8">
-          <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
+          <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
             {noLabel ? `${noLabel} · ` : ""}
             {kindLabel(author.kind)} · 收录 {author.article_count} 篇
           </p>
@@ -115,9 +131,9 @@ export default async function MemberPage({ params }: Props) {
           ) : null}
 
           {author.quote_hook ? (
-            <p className="prose-copy mt-5 rounded-[3px] bg-surface-2 px-4 py-3 text-[0.95rem] font-medium text-text">
+            <blockquote className="prose-copy mt-5 rounded-[3px] border-l-2 border-accent bg-surface-2 px-4 py-3 text-[0.95rem] font-medium text-text">
               {author.quote_hook}
-            </p>
+            </blockquote>
           ) : null}
 
           <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -139,10 +155,10 @@ export default async function MemberPage({ params }: Props) {
       </header>
 
       {/* 简介 + 思想透镜 + 何时请教 */}
-      <section className="grid gap-8 border-b border-border py-10 md:grid-cols-12">
+      <section className="grid gap-8 border-b border-border py-10 md:grid-cols-12 md:items-start">
         <div className="space-y-6 md:col-span-7">
           <div>
-            <h2 className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
+            <h2 className="font-mono-num text-xs tracking-[0.14em] text-text-3">
               PROFILE · 人物简介
             </h2>
             <p className="prose-copy mt-3 text-[0.95rem] text-text">
@@ -152,14 +168,14 @@ export default async function MemberPage({ params }: Props) {
 
           {author.lens.length ? (
             <div>
-              <h2 className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
+              <h2 className="font-mono-num text-xs tracking-[0.14em] text-text-3">
                 LENS · 思想透镜
               </h2>
               <div className="mt-3 flex flex-wrap gap-2">
                 {author.lens.map((tag) => (
                   <span
                     key={tag}
-                    className="rounded-[2px] bg-surface-2 px-2.5 py-1 text-xs text-text-2"
+                    className="rounded-[2px] border border-border bg-surface px-2.5 py-1 text-xs text-text-2"
                   >
                     {tag}
                   </span>
@@ -169,8 +185,8 @@ export default async function MemberPage({ params }: Props) {
           ) : null}
         </div>
 
-        <aside className="rounded-[3px] border border-border bg-surface p-5 md:col-span-5">
-          <h2 className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
+        <aside className="rounded-[3px] border border-border bg-surface p-5 md:sticky md:top-20 md:col-span-5">
+          <h2 className="font-mono-num text-xs tracking-[0.14em] text-text-3">
             WHEN TO CONSULT · 何时请教 TA
           </h2>
           <p className="prose-copy mt-3 text-sm text-text">
@@ -195,92 +211,163 @@ export default async function MemberPage({ params }: Props) {
         </aside>
       </section>
 
-      {/* 收录文章与导读 */}
+      {/* 收录文章与导读（严格按 published_at 倒序，代表篇角标原位高亮） */}
       <section className="border-b border-border py-10">
-        <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
-          READING LIST · 原文外链索引
-        </p>
-        <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text">
-          代表文章与导读（{author.articles.length}）
-        </h2>
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <div>
+            <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
+              READING LIST · 原文外链索引
+            </p>
+            <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text">
+              收录篇目与思维拆解（{author.articles.length}）
+            </h2>
+          </div>
+          <span className="font-mono-num text-xs text-text-3">
+            严格按发布/更新日期由新到旧排列
+          </span>
+        </div>
 
-        <ol className="mt-6 divide-y divide-border border-t border-border">
+        <ol className="mt-6 space-y-4">
           {author.articles.map((art, idx) => {
             const hLabel = helpLabel(art.help);
-            return (
-              <li key={art.id} className="py-5">
-                <div className="flex items-start gap-4">
-                  <span className="font-mono-num mt-1 w-6 shrink-0 text-xs text-text-3">
-                    {padIndex(idx + 1)}
-                  </span>
-                  <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-baseline justify-between gap-3">
-                      {art.url ? (
-                        <a
-                          href={art.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="group text-[1.05rem] font-semibold leading-snug text-text underline decoration-border underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
-                        >
-                          <span>{art.title}</span>
-                          <span
-                            aria-hidden="true"
-                            className="ml-1.5 inline-block text-xs text-text-3 group-hover:text-accent"
-                          >
-                            ↗
-                          </span>
-                          <span className="sr-only">（外部链接）</span>
-                        </a>
-                      ) : (
-                        <span className="text-[1.05rem] font-semibold text-text">
-                          {art.title}
-                        </span>
-                      )}
-                      <ReadToggle articleId={art.id} title={art.title} />
-                    </div>
+            const dateInfo = formatArticleDate(art.published_at, art.date_status);
+            const isSignature = art.id === author.signature_article_id;
+            const showUndatedNote = idx === firstUndatedIdx && firstUndatedIdx > 0;
 
-                    <div className="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-text-3">
-                      <span className="font-mono-num">
-                        {art.year || "年份不详"}
+            return (
+              <li key={art.id}>
+                {showUndatedNote ? (
+                  <div className="mb-4 mt-2 flex flex-wrap items-center gap-2 border-t border-border pt-4 text-xs text-text-3">
+                    <span className="font-mono-num rounded-[2px] border border-dashed border-control px-2 py-0.5 text-text-2">
+                      源站未标日期
+                    </span>
+                    <span>以下篇目源站未标注明确日期，诚实置底收录。</span>
+                  </div>
+                ) : null}
+
+                <div
+                  className={`rounded-[3px] border bg-surface p-5 ${
+                    isSignature ? "border-accent/45" : "border-border"
+                  }`}
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex flex-wrap items-center gap-2 text-xs">
+                      <span className="font-mono-num text-text-3">
+                        {padIndex(idx + 1)}
                       </span>
-                      <span>·</span>
-                      <span>{readingMinutes(art.char_count)}</span>
+                      {dateInfo.isUndated ? (
+                        <span
+                          title={art.date_note || "源站未标注明确发表日期"}
+                          className="font-mono-num rounded-[2px] border border-dashed border-control px-2 py-0.5 text-text-3"
+                        >
+                          {dateInfo.text}
+                        </span>
+                      ) : (
+                        <time
+                          dateTime={dateInfo.text}
+                          className="font-mono-num font-medium text-text"
+                        >
+                          {dateInfo.text}
+                        </time>
+                      )}
+                      <span className="text-text-3">·</span>
+                      <span className="font-mono-num text-text-3">
+                        {readingMinutes(art.est_minutes, art.char_count)}
+                      </span>
+                      {isSignature ? (
+                        <span className="rounded-[2px] bg-[var(--accent-soft)] px-2 py-0.5 font-medium text-accent-soft-text">
+                          代表篇
+                        </span>
+                      ) : null}
                       {hLabel ? (
-                        <>
-                          <span>·</span>
-                          <span className="rounded-[2px] bg-surface-2 px-1.5 py-0.5 text-text-2">
-                            {hLabel}
-                          </span>
-                        </>
+                        <span className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-text-2">
+                          {hLabel}
+                        </span>
                       ) : null}
                       {!art.url ? (
-                        <>
-                          <span>·</span>
-                          <span>原文出处未收录</span>
-                        </>
+                        <span className="text-text-3">· 原文出处未收录</span>
                       ) : null}
                     </div>
-
-                    {art.summary ? (
-                      <p className="prose-copy mt-2.5 text-sm text-text-2">
-                        {art.summary}
-                      </p>
-                    ) : null}
-
-                    {art.dilemmas.length ? (
-                      <div className="mt-3 flex flex-wrap gap-1.5">
-                        {art.dilemmas.map((d) => (
-                          <Link
-                            key={`${art.id}-${d.id}`}
-                            href={`/dilemmas/${d.id}/`}
-                            className="rounded-[2px] border border-border px-2 py-0.5 text-[11px] text-text-3 no-underline hover:border-control hover:text-text"
-                          >
-                            {dilemmaMap[d.id]?.name || d.id}
-                          </Link>
-                        ))}
-                      </div>
-                    ) : null}
+                    <ReadToggle articleId={art.id} title={art.title} />
                   </div>
+
+                  <h3 className="mt-3 text-[1.08rem] font-semibold leading-snug text-text">
+                    {art.url ? (
+                      <a
+                        href={art.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group underline decoration-border underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+                      >
+                        <span>{art.title}</span>
+                        <span
+                          aria-hidden="true"
+                          className="ml-1.5 inline-block text-xs text-text-3 group-hover:text-accent"
+                        >
+                          ↗
+                        </span>
+                        <span className="sr-only">（外部链接）</span>
+                      </a>
+                    ) : (
+                      <span>{art.title}</span>
+                    )}
+                  </h3>
+
+                  {art.summary ? (
+                    <p className="prose-copy mt-2.5 text-sm text-text-2">
+                      {art.summary}
+                    </p>
+                  ) : null}
+
+                  {/* 思维模型胶囊 */}
+                  {art.mental_models?.length ? (
+                    <div className="mt-3 flex flex-wrap items-center gap-1.5">
+                      <span className="font-mono-num text-xs text-text-3">
+                        思维模型：
+                      </span>
+                      {art.mental_models.map((m) => (
+                        <Link
+                          key={m}
+                          href={`/articles/?q=${encodeURIComponent(m)}`}
+                          className="rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-xs text-text no-underline transition-colors hover:border-control"
+                        >
+                          {m}
+                        </Link>
+                      ))}
+                    </div>
+                  ) : null}
+
+                  {/* 决策适用场景 */}
+                  {art.decision_scenarios?.length ? (
+                    <div className="mt-3 rounded-[3px] border-l-2 border-control bg-surface-2 px-3.5 py-2.5 text-xs leading-relaxed text-text-2">
+                      <span className="font-medium text-text">适用场景：</span>
+                      {art.decision_scenarios.join("；")}
+                    </div>
+                  ) : null}
+
+                  {/* 受控标签与困境链接 */}
+                  {art.tags?.length || art.dilemmas.length ? (
+                    <div className="mt-3 flex flex-wrap items-center gap-1.5">
+                      {art.tags?.map((tid) => (
+                        <Link
+                          key={`${art.id}-tag-${tid}`}
+                          href={`/articles/?tag=${encodeURIComponent(tid)}`}
+                          className="font-mono-num rounded-[2px] border border-border px-2 py-0.5 text-xs text-text-3 no-underline hover:border-control hover:text-text"
+                        >
+                          #{tagMap[tid]?.name || tid}
+                        </Link>
+                      ))}
+                      {art.dilemmas.map((d) => (
+                        <Link
+                          key={`${art.id}-${d.id}`}
+                          href={`/dilemmas/${d.id}/`}
+                          className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-xs text-text-2 no-underline hover:text-accent"
+                        >
+                          {dilemmaMap[d.id]?.name || d.id}
+                        </Link>
+                      ))}
+                    </div>
+                  ) : null}
                 </div>
               </li>
             );
@@ -291,7 +378,7 @@ export default async function MemberPage({ params }: Props) {
       {/* 思想近邻 */}
       {relatedCards.length ? (
         <section className="pt-12">
-          <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
+          <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
             RELATED THINKERS · 继续漫游
           </p>
           <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text">

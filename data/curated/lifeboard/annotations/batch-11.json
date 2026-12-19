@@ -2,25 +2,22 @@
   "batch": "batch-11",
   "articles": [
     {
-      "article_id": "vol0053-c06",
-      "summary": "用绵羊牧场和骰子组合类比热力学第二定律，直观讲清为何微观可逆而宏观时间只能单向流逝，理解无序与能量流动的必然。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "把抽象的熵增原理还原成概率直觉，看懂自然演化为何总有方向"
-        },
-        {
-          "id": "muddled",
-          "weight": "secondary",
-          "reason": "借生活化的模型打破对科学概念的畏难，重新理解秩序维持的代价"
-        }
-      ]
-    },
-    {
       "article_id": "vol0113-c03",
       "summary": "犀利剖析大公司白领每天忙于开会、转发邮件与制造无人阅读的文档，戳破现代职场体面忙碌背后的集体表演与意义危机。",
+      "mental_models": [
+        "表演性劳动识别",
+        "激励错位分析",
+        "精力止损法则"
+      ],
+      "decision_scenarios": [
+        "日常沦为开会与写汇报时判断是否该跳槽",
+        "识别团队内耗与形式主义流程的真实代价"
+      ],
+      "tags": [
+        "organizational-politics",
+        "incentives-and-games",
+        "attention-and-energy"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -36,25 +33,22 @@
       ]
     },
     {
-      "article_id": "vol0066-c03",
-      "summary": "借死后与造物主对话的微型科幻寓言，把世上所有灵魂连成同一生命的不同历程，唤起设身处地的深层同理心。",
-      "help": "solace",
-      "dilemmas": [
-        {
-          "id": "people",
-          "weight": "primary",
-          "reason": "当你对身边人感到愤怒或难以共情时，用视角互换软化对立情绪"
-        },
-        {
-          "id": "world",
-          "weight": "secondary",
-          "reason": "以轻盈的哲学想象安放个体生命的渺小感，重塑人与世界的关系"
-        }
-      ]
-    },
-    {
       "article_id": "vol0073-c07",
       "summary": "系统拆解互联网平台如何借零边际成本连接消费者，取代传统掌控分销通道的巨头，建立以用户需求为核心的新垄断格局。",
+      "mental_models": [
+        "需求端聚合效应",
+        "零边际分销成本",
+        "价值链守门人转移"
+      ],
+      "decision_scenarios": [
+        "评估创业产品该争夺供给侧还是服务终端用户",
+        "判断平台型竞争对手的真实护城河深度"
+      ],
+      "tags": [
+        "product-strategy",
+        "systems-thinking",
+        "asymmetric-bets"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -70,42 +64,22 @@
       ]
     },
     {
-      "article_id": "vol0093-c05",
-      "summary": "从极限地缘推演切入，剖析芯片与全球供应链对现代生活的决定性支撑，反思工业产能、关税政策与经济安全之间的深层张力。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "跳出情绪化的新闻表象，从制造业产能与全球供应链依赖看懂国际博弈"
-        },
-        {
-          "id": "venture",
-          "weight": "secondary",
-          "reason": "提醒科技创业者与从业者正视地缘政治与物理产能对技术商业化的硬约束"
-        }
-      ]
-    },
-    {
-      "article_id": "vol0093-c07",
-      "summary": "摘录凯恩斯书信与战时外交密档，还原金本位瓦解与美元主导体系诞生前夜的利益交锋，呈现金融制度背后的政治现实。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "借助第一手历史档案理解美元体系的由来，看清全球经济规则背后的博弈逻辑"
-        },
-        {
-          "id": "money",
-          "weight": "secondary",
-          "reason": "通过金本位兴衰与汇率制衡的历史细节，深化对货币信用与宏观风险的认识"
-        }
-      ]
-    },
-    {
       "article_id": "vol0028-c03",
       "summary": "记录哲学与人类学两位学者关于“对话、实证与自我方法”的深度对谈，阐述平等交流如何照见盲区并让抽象思想扎根生活经验。",
+      "mental_models": [
+        "附近经验锚定",
+        "平等对话去盲区",
+        "概念与现实互证"
+      ],
+      "decision_scenarios": [
+        "陷入抽象空谈时如何把问题拉回真实生活经验",
+        "选择能彼此照亮思维盲区的深度讨论伙伴"
+      ],
+      "tags": [
+        "mental-calibration",
+        "communication-craft",
+        "deep-learning"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -128,6 +102,20 @@
     {
       "article_id": "vol0067-c07",
       "summary": "基于对奥运游泳队的贴身田野调查，指出卓越并非靠神秘天赋或盲目加量，而是由技术动作与日常习惯的质变性细节堆叠而成。",
+      "mental_models": [
+        "细节质变积累",
+        "技术动作优先于堆量",
+        "日常标准复利"
+      ],
+      "decision_scenarios": [
+        "苦练却陷入停滞时决定调整动作而非盲目加时长",
+        "拆解顶尖高手背后的可复制日常训练环节"
+      ],
+      "tags": [
+        "craft-and-taste",
+        "deep-learning",
+        "tacit-knowledge"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -145,6 +133,20 @@
     {
       "article_id": "vol0053-c04",
       "summary": "作者结合自身长期抗争经历，区分健康的悲伤与吞噬活力的抑郁，提出认清情绪敌人并与其共处以继续生活的务实策略。",
+      "mental_models": [
+        "悲伤与抑郁剥离",
+        "情绪外化识别",
+        "最低限度生活维持"
+      ],
+      "decision_scenarios": [
+        "精力见底陷入低谷时判断如何稳住基本日常",
+        "识别自我否定念头是情绪症状而非客观事实"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "mental-calibration",
+        "agency-and-initiative"
+      ],
       "help": "solace",
       "dilemmas": [
         {
@@ -162,6 +164,20 @@
     {
       "article_id": "vol0054-c03",
       "summary": "直面“问题全部解决就会幸福”的幻想，呼吁停止严苛的自我苛责，练习像安慰最好的朋友那样给自己支持，逐步走出泥沼。",
+      "mental_models": [
+        "自我慈悲止损",
+        "反完美主义行动",
+        "同伴视角自我对话"
+      ],
+      "decision_scenarios": [
+        "内心反复严苛自责时尝试用对待朋友的方式安抚自己",
+        "在问题未全解决前决定带着瑕疵继续推进生活"
+      ],
+      "tags": [
+        "relationships-and-empathy",
+        "attention-and-energy",
+        "mental-calibration"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -179,6 +195,20 @@
     {
       "article_id": "vol0066-c06",
       "summary": "深入论证类比并非一种偶发的修辞或辅助推理，而是人类大脑识别模式、理解陌生概念与跨文化翻译得以成立的根本认知机制。",
+      "mental_models": [
+        "结构映射类比",
+        "范畴流动识别",
+        "跨领域经验迁移"
+      ],
+      "decision_scenarios": [
+        "面对完全陌生的领域时借助已知模型快速建立直觉",
+        "辨析表面相似但底层结构截然不同的伪类比"
+      ],
+      "tags": [
+        "first-principles",
+        "deep-learning",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -196,6 +226,20 @@
     {
       "article_id": "vol0014-c05",
       "summary": "复盘互联网内容靠免费广告模式运转的弊端，论证直接向读者收费如何重塑激励结构，让深度与优质信息真正具备商业生命力。",
+      "mental_models": [
+        "激励相容设计",
+        "注意力经济反噬",
+        "直接付费价值对齐"
+      ],
+      "decision_scenarios": [
+        "为内容或知识产品选择广告变现还是订阅付费",
+        "评估免费流量指标是否正在腐蚀核心内容品质"
+      ],
+      "tags": [
+        "product-strategy",
+        "incentives-and-games",
+        "solo-business"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -213,6 +257,20 @@
     {
       "article_id": "vol0130-c19",
       "summary": "借“建筑师”与“园丁”两种创作者隐喻，分享如何在保留大方向的同时允许细节在推进中自然长出，摆脱过度规划带来的束缚。",
+      "mental_models": [
+        "园丁式演化创作",
+        "大方向与局部生长",
+        "创作风格自知"
+      ],
+      "decision_scenarios": [
+        "大纲卡死写不下去时改用边写边长的探索方式",
+        "根据个人心性选择严密规划还是有机推进项目"
+      ],
+      "tags": [
+        "craft-and-taste",
+        "action-over-analysis",
+        "agency-and-initiative"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -230,6 +288,20 @@
     {
       "article_id": "vol0040-c04",
       "summary": "探讨环境如何潜移默化塑造人的模仿本能与创造力，主张通过主动切换所处的文化土壤来带动个人成长，而非单靠硬撑。",
+      "mental_models": [
+        "环境浸泡效应",
+        "社会模仿机制",
+        "土壤迁移策略"
+      ],
+      "decision_scenarios": [
+        "靠硬撑自律总失败时主动更换所处圈子与物理环境",
+        "为长期培养某项兴趣提前挑选高密度同好土壤"
+      ],
+      "tags": [
+        "systems-thinking",
+        "deep-learning",
+        "agency-and-initiative"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -247,6 +319,20 @@
     {
       "article_id": "vol0040-c05",
       "summary": "把心智训练比作算法喂料，说明低质信息只会产出平庸作品，教你如何主动锁定大师杰作与一手佳作来重塑个人审美直觉。",
+      "mental_models": [
+        "心智喂料校准",
+        "一手大师范例浸泡",
+        "审美直觉训练"
+      ],
+      "decision_scenarios": [
+        "感到产出平庸干瘪时果断清理日常低质信息输入",
+        "启动新创作领域前筛选最顶尖的少量经典作品研读"
+      ],
+      "tags": [
+        "information-diet",
+        "craft-and-taste",
+        "deep-learning"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -264,6 +350,20 @@
     {
       "article_id": "vol0040-c06",
       "summary": "把互联网写作比作一条精准的搜索语句，演示如何写下让自己惊叹的思考并公开发布，以此把志同道合的朋友吸引到面前。",
+      "mental_models": [
+        "公开表达即信号灯",
+        "真实兴趣过滤机制",
+        "高共鸣社交杠杆"
+      ],
+      "decision_scenarios": [
+        "在身边缺少同频朋友时通过公开发表真问题吸引同好",
+        "犹豫文章太小众不敢发时明确越具体越能筛出真伙伴"
+      ],
+      "tags": [
+        "communication-craft",
+        "agency-and-initiative",
+        "relationships-and-empathy"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -281,6 +381,20 @@
     {
       "article_id": "vol0040-c07",
       "summary": "剖析创作者被过往成功绑架的风险，提醒写作者警惕为迎合既定受众而自我重复，去寻找能欣赏你持续演化与探索的同行者。",
+      "mental_models": [
+        "路径依赖警惕",
+        "演化中的自我契约",
+        "受众绑架剥离"
+      ],
+      "decision_scenarios": [
+        "作品转型遭旧粉丝冷遇时判断是否迎合过去套路",
+        "评估身边重要关系究竟在支持变化还是把你钉在原地"
+      ],
+      "tags": [
+        "long-term-compass",
+        "relationships-and-empathy",
+        "career-positioning"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -298,6 +412,20 @@
     {
       "article_id": "vol0108-c02",
       "summary": "揭示脑中看似完整的念头往往经不起推敲，分享如何通过不带防备的书写将思想固定下来，主动暴露逻辑漏洞并加以打磨。",
+      "mental_models": [
+        "外化暴露逻辑裂缝",
+        "书写倒逼清晰",
+        "先写后修机制"
+      ],
+      "decision_scenarios": [
+        "脑中觉得想通了却讲不清楚时立刻动笔写下初稿",
+        "面对重要判断前通过书面推演主动暴露推理漏洞"
+      ],
+      "tags": [
+        "communication-craft",
+        "mental-calibration",
+        "action-over-analysis"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -315,12 +443,32 @@
     {
       "article_id": "vol0123-c04",
       "summary": "以钢铁时代作比，反思当前AI应用仍像在模仿旧媒介，前瞻当永不疲倦的智能体真正嵌入团队流程后，组织结构将迎来的深层重塑。",
+      "mental_models": [
+        "新材料重构结构",
+        "永续智能体协同",
+        "旧媒介模仿陷阱"
+      ],
+      "decision_scenarios": [
+        "设计 AI 时代团队流程时打破按旧分工套插件的惯性",
+        "思考个人或组织该如何将智能体深度嵌入核心协作"
+      ],
+      "tags": [
+        "ai-capability-shift",
+        "human-ai-workflow",
+        "leadership-and-trust",
+        "systems-thinking"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
-          "id": "world",
+          "id": "ai-shift",
           "weight": "primary",
-          "reason": "帮你跳出AI只是提效小插件的浅层想象，从历史材料革命的尺度看懂时代拐点"
+          "reason": "帮你跳出 AI 只是提效小插件的浅层想象，看懂永续智能体如何改写组织分工"
+        },
+        {
+          "id": "world",
+          "weight": "secondary",
+          "reason": "从历史材料革命的尺度看懂 AI 时代拐点，预判软件与工作流的重构方向"
         },
         {
           "id": "leading",
@@ -332,6 +480,20 @@
     {
       "article_id": "vol0070-c04",
       "summary": "从巴西柔术的借力与关节控制悟出生活策略，教你克制硬拼蛮干的冲动，训练自己识别问题杠杆点并用最小投入撬动最大变化。",
+      "mental_models": [
+        "最小阻力杠杆点",
+        "借力而非硬抗",
+        "情绪冷静脱敏"
+      ],
+      "decision_scenarios": [
+        "硬碰硬屡屡受挫时停手寻找局势里最省力的支点",
+        "面对棘手冲突或高难任务时重新分配有限投入"
+      ],
+      "tags": [
+        "systems-thinking",
+        "opportunity-cost",
+        "action-over-analysis"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -349,6 +511,20 @@
     {
       "article_id": "vol0083-c09",
       "summary": "剖析自尊的本质并非取悦他人后的安全感，而是愿意承担选择的风险与代价、用微小的日常自律摆脱廉价情绪戏剧化的勇气。",
+      "mental_models": [
+        "代价承担即自尊",
+        "去戏剧化自律",
+        "内在准则独立"
+      ],
+      "decision_scenarios": [
+        "靠他人夸奖维持自信而内耗时重建内在评价标准",
+        "陷入情绪内耗想博取同情时通过微小承诺拉回掌控感"
+      ],
+      "tags": [
+        "agency-and-initiative",
+        "long-term-compass",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -366,6 +542,20 @@
     {
       "article_id": "vol0127-c03",
       "summary": "借自己笔记本里看似莫名其妙的旧日片段，阐述个人书写并非为了客观存史，而是为了在多年以后还能重新触摸彼时此刻的自我心境。",
+      "mental_models": [
+        "主观心境锚点",
+        "碎片记忆重连",
+        "非功利私人书写"
+      ],
+      "decision_scenarios": [
+        "嫌日记琐碎无用想放弃记录时保留对当下感受的锚点",
+        "在人生转折感到迷茫时通过重读旧笔记找回真实自我"
+      ],
+      "tags": [
+        "communication-craft",
+        "long-term-compass",
+        "tacit-knowledge"
+      ],
       "help": "solace",
       "dilemmas": [
         {
@@ -383,6 +573,20 @@
     {
       "article_id": "vol0073-c06",
       "summary": "以增强独立生存与行动能力为起点，推导人必须先通过演绎拆解旧概念，再结合新观察进行归纳重构，才能跟上真实环境的变化。",
+      "mental_models": [
+        "雪地摩托拆解重组",
+        "演绎摧毁与归纳重构",
+        "独立适应力循环"
+      ],
+      "decision_scenarios": [
+        "旧经验在新环境频频失灵时系统拆解并重构认知框架",
+        "在信息混乱的高压局面中快速建立独立判断依据"
+      ],
+      "tags": [
+        "first-principles",
+        "mental-calibration",
+        "systems-thinking"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -400,6 +604,20 @@
     {
       "article_id": "vol0082-c05",
       "summary": "顺着《大脑中的大象》提出的信号理论，揭开奢侈品、环保标签乃至日常消费背后隐藏的地位展示动机与自我欺骗心理。",
+      "mental_models": [
+        "昂贵信号博弈",
+        "消费品地位外包",
+        "隐蔽动机自省"
+      ],
+      "decision_scenarios": [
+        "准备为高溢价品牌或标签买单前剥离自己的虚荣动机",
+        "策划消费品或内容定位时设计承载用户社交表达的功能"
+      ],
+      "tags": [
+        "incentives-and-games",
+        "wealth-and-freedom",
+        "product-strategy"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -422,12 +640,31 @@
     {
       "article_id": "vol0004-c03",
       "summary": "从长远技术史视角拆解未来二十年的演化重力，指出人工智能多元化、终身学习与“此刻开始仍不算晚”的创新机会窗口。",
+      "mental_models": [
+        "技术演化重力",
+        "二十年长周期视角",
+        "入局永不算晚原则"
+      ],
+      "decision_scenarios": [
+        "被当下 AI 热点新闻吓到焦虑时校准个人十年行动视野",
+        "觉得行业已成定局想放弃时识别尚未爆发的新机会窗口"
+      ],
+      "tags": [
+        "ai-capability-shift",
+        "long-term-compass",
+        "systems-thinking"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
           "id": "world",
           "weight": "primary",
           "reason": "帮你校准观察科技变迁的时间刻度，不被眼前的短期喧嚣吓住而看清大趋势"
+        },
+        {
+          "id": "ai-shift",
+          "weight": "secondary",
+          "reason": "预判人工智能多元化演进与人机共融节奏，提前规划长周期适应能力"
         },
         {
           "id": "anxious",
@@ -439,6 +676,20 @@
     {
       "article_id": "vol0011-c03",
       "summary": "打破创作者必须追求百万流量的执念，算清只需拥有一千名愿意为每件作品付费的深度支持者，就能支撑独立体面的创作生计。",
+      "mental_models": [
+        "千名铁粉收支模型",
+        "小众深度变现",
+        "去中间商直连"
+      ],
+      "decision_scenarios": [
+        "做内容或独立产品时选择追求十万泛流量还是千名真付费用户",
+        "测算自由职业与独立创作所需的最小可行收入模型"
+      ],
+      "tags": [
+        "solo-business",
+        "asymmetric-bets",
+        "wealth-and-freedom"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -456,6 +707,20 @@
     {
       "article_id": "vol0017-c04",
       "summary": "指出互联网本质上是一台无休止的拷贝机，系统总结及时性、真实性、个性化与可发现性等八种无法被免费复制的稀缺商业价值。",
+      "mental_models": [
+        "免费拷贝机现实",
+        "八大稀缺生成价值",
+        "信任与体验溢价"
+      ],
+      "decision_scenarios": [
+        "当产品极易被免费复制时重新设计可收费的增值体验",
+        "规划知识付费或工具产品如何围绕及时性与可信度定价"
+      ],
+      "tags": [
+        "product-strategy",
+        "solo-business",
+        "craft-and-taste"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -473,6 +738,20 @@
     {
       "article_id": "vol0130-c14",
       "summary": "以生物分类学因基因测序而整体重构为例，说明任何认知体系在归并派与细分派拉锯之后，终将被新工具彻底洗牌并重写边界。",
+      "mental_models": [
+        "归并派与细分派",
+        "新工具重写分类法",
+        "暂时性知识边界"
+      ],
+      "decision_scenarios": [
+        "团队为概念归属争论不休时跳出旧标签寻找底层新变量",
+        "面对新技术冲击现有学科或岗位划分时主动调整知识图谱"
+      ],
+      "tags": [
+        "systems-thinking",
+        "mental-calibration",
+        "first-principles"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -490,6 +769,20 @@
     {
       "article_id": "vol0043-c03",
       "summary": "以一支普通铅笔的第一人称口吻，追溯木材、石墨与金属背后跨越全球的复杂产业链，形象阐释分工、分散知识与自发秩序的力量。",
+      "mental_models": [
+        "分散知识自发秩序",
+        "跨国分工协作链",
+        "去中心化价格协调"
+      ],
+      "decision_scenarios": [
+        "管理复杂项目时克制事无巨细集中管控的冲动",
+        "理解现代商业社会如何在无总设计师下高效运转"
+      ],
+      "tags": [
+        "systems-thinking",
+        "incentives-and-games",
+        "leadership-and-trust"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -507,6 +800,20 @@
     {
       "article_id": "vol0062-c05",
       "summary": "尖锐揭露多数人只爱慕成功带来的光鲜幻象却拒绝承担过程代价，提出用“愿意忍受哪种煎熬”来检验自己真正的人生目标。",
+      "mental_models": [
+        "痛苦承受力测试",
+        "结果幻象剥离",
+        "代价筛选目标法"
+      ],
+      "decision_scenarios": [
+        "同时向往多个光鲜职业时用日常煎熬程度筛选真目标",
+        "因无法忍受起步枯燥而想退缩时诚实重估自己的投入意愿"
+      ],
+      "tags": [
+        "opportunity-cost",
+        "long-term-compass",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -524,6 +831,20 @@
     {
       "article_id": "vol0019-c03",
       "summary": "划分增强性与突破性两类知识，揭露社交媒体算法如何把人锁在认知舒适区，并给出筛选高信噪比信息格式与跨界经典的具体办法。",
+      "mental_models": [
+        "增强型与突破型知识",
+        "信息半衰期筛选",
+        "反算法阅读清单"
+      ],
+      "decision_scenarios": [
+        "每天刷很多资讯却感觉毫无长进时重构日常信息食谱",
+        "从海量短视频与热搜里腾出整块时间精读跨界经典"
+      ],
+      "tags": [
+        "information-diet",
+        "deep-learning",
+        "attention-and-energy"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -541,6 +862,20 @@
     {
       "article_id": "vol0020-c06",
       "summary": "提炼八个提高理解深度的实操习惯，包含多路径求解、先独立建构框架再查资料，以及把思维混乱视作深入探究的黄金入口。",
+      "mental_models": [
+        "多路径求解验证",
+        "先建框架后查证",
+        "把混乱当入口"
+      ],
+      "decision_scenarios": [
+        "学新概念总停留在表面名词时通过自建模型逼出真懂",
+        "遇到一团乱麻的复杂难题时保持耐心逐层拆解核心假设"
+      ],
+      "tags": [
+        "deep-learning",
+        "first-principles",
+        "mental-calibration"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -556,20 +891,22 @@
       ]
     },
     {
-      "article_id": "vol0041-c04",
-      "summary": "从细胞、基因、进化、化学机器与信息管理五大核心思想出发，简明阐述生命系统如何在物理规律中建立自我目的与演进机制。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "用细胞、遗传与信息理解生命本质，校准世界观"
-        }
-      ]
-    },
-    {
       "article_id": "vol0031-c04",
       "summary": "费曼写给昔日博士生的真诚回信，反驳“应用研究低人一等”的偏见，指出能动手推进的真问题都值得投入。",
+      "mental_models": [
+        "问题价值平等观",
+        "真推进胜过空名头",
+        "内在诚实尺度"
+      ],
+      "decision_scenarios": [
+        "因从事看似平凡的应用工作而自卑时重建自我价值感",
+        "在追求宏大虚名与解决手边真实问题之间做出务实取舍"
+      ],
+      "tags": [
+        "long-term-compass",
+        "agency-and-initiative",
+        "craft-and-taste"
+      ],
       "help": "solace",
       "dilemmas": [
         {
@@ -587,6 +924,20 @@
     {
       "article_id": "vol0100-c01",
       "summary": "借1981年经典长访谈，串联起费曼从观察花朵之美、父亲的启发到原子弹反思的成长记忆，展现科学探索本身带来的纯粹欣喜。",
+      "mental_models": [
+        "审美与解析共生",
+        "非功利好奇心驱动",
+        "看见万物细节之美"
+      ],
+      "decision_scenarios": [
+        "被奖赏考核磨光探索热情时重新校准学习的内在乐趣",
+        "面对复杂自然或技术现象时用拆解追问加深感受力"
+      ],
+      "tags": [
+        "deep-learning",
+        "craft-and-taste",
+        "attention-and-energy"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -604,6 +955,20 @@
     {
       "article_id": "vol0038-c08",
       "summary": "巧用经济学存量与流量概念重构媒体策略与个人阅读观，说明如何用高频动态保持活跃，同时把精力沉淀到长效持久的经典作品上。",
+      "mental_models": [
+        "存量与流量二分",
+        "经典资本复利",
+        "高频轻量引流法则"
+      ],
+      "decision_scenarios": [
+        "内容创作者规划日常短更新与长周期代表作的时间配比",
+        "在个人学习中削减追逐热点消耗、增加长半衰期经典比重"
+      ],
+      "tags": [
+        "information-diet",
+        "long-term-compass",
+        "solo-business"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -621,6 +986,20 @@
     {
       "article_id": "vol0054-c05",
       "summary": "阐释为什么教是最好的学，建议将读书笔记、代码演示等学习副产品持续公开，借助社区反馈和倒逼机制迅速迈入前20%的进阶行列。",
+      "mental_models": [
+        "以教代学倒逼机制",
+        "学习副产品公开",
+        "外部反馈加速循环"
+      ],
+      "decision_scenarios": [
+        "觉得还没学透不敢输出时通过公开笔记换取社区指正",
+        "用每日整理小问题解答来突破长期停留在舒适区的学习瓶颈"
+      ],
+      "tags": [
+        "deep-learning",
+        "communication-craft",
+        "action-over-analysis"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -638,6 +1017,20 @@
     {
       "article_id": "vol0083-c08",
       "summary": "借斯科特·亚当斯的策略说明普通人不必卷成单科第一，靠多组前25%技能的跨界叠加即可避开惨烈竞争，建立稀缺回报。",
+      "mental_models": [
+        "前25%技能跨界叠加",
+        "避开单科红海内卷",
+        "稀缺组合溢价"
+      ],
+      "decision_scenarios": [
+        "发现自己在单一热门赛道拼不过顶尖天才时规划第二技能",
+        "为未来三年的职业护城河挑选互补且有市场需求的能力组合"
+      ],
+      "tags": [
+        "career-positioning",
+        "asymmetric-bets",
+        "wealth-and-freedom"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -655,6 +1048,20 @@
     {
       "article_id": "vol0048-c06",
       "summary": "系统对比红海厮杀与蓝海开创两种战略逻辑，结合经典商业案例剖析企业如何同时打破“高价值必高成本”的惯例，重塑市场边界。",
+      "mental_models": [
+        "价值创新四步动作",
+        "红海与蓝海边界重构",
+        "打破价值成本权衡"
+      ],
+      "decision_scenarios": [
+        "竞品同质化价格战惨烈时重新梳理产品该剔除与创造的要素",
+        "创业资源紧缺时决定放弃哪些行业默认标配以换取差异化"
+      ],
+      "tags": [
+        "product-strategy",
+        "opportunity-cost",
+        "first-principles"
+      ],
       "help": "method",
       "dilemmas": [
         {

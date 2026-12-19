@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card — 人生董事会 · Life Committee</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="p-8 max-w-5xl mx-auto bg-light-bg text-light-text font-body">
+
+  <header class="mb-12 border-b border-light-border pb-6">
+    <h1 class="font-headline text-headline-lg text-light-text mb-2">Card</h1>
+    <p class="font-body text-body-md text-light-text-2">
+      Crisp 1px-hairline exhibition cards with 3px architectural corners and zero drop shadows.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-text mb-2">outlined</h2>
+    <p class="font-body text-body-sm text-light-text-2 mb-6">
+      Default museum exhibition surface for thinker dossiers, serendipity cards, and timeline entries.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="outlined"
+        class="bg-light-surface border border-light-border rounded-arch p-5 flex flex-col gap-3"
+      >
+        <header class="flex items-baseline justify-between gap-2">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-text">Paul Graham</h3>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3">NO.001</span>
+        </header>
+        <div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-text-2">
+            Y Combinator 联合创始人，擅长用第一性原理拆解创业、独立工作与独立思考的本质。
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-text mb-2">action</h2>
+    <p class="font-body text-body-sm text-light-text-2 mb-6">
+      Cards carrying explicit footer actions such as Serendipity refresh or Save to Board.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="bg-light-surface border border-light-border rounded-arch p-5 flex flex-col justify-between gap-4"
+      >
+        <header class="flex items-start justify-between gap-3">
+          <div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-text">查理·芒格 Charlie Munger</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3">伯克希尔·哈撒韦副主席 · 多元思维模型</p>
+          </div>
+        </header>
+        <div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-text-2">
+            “反过来想，总是反过来想。避免愚蠢比追求聪明更容易建立长期优势。”
+          </p>
+        </div>
+        <footer class="pt-3 border-t border-light-border flex items-center justify-between gap-2">
+          <button type="button" class="px-3 py-1.5 rounded-arch border border-light-control text-light-text font-label text-label-md hover:bg-light-surface-2">
+            <span data-design-text-token="label-md">换一位</span>
+          </button>
+          <button type="button" class="px-3 py-1.5 rounded-arch bg-light-accent text-light-on-accent font-label text-label-md">
+            <span data-design-text-token="label-md">收藏</span>
+          </button>
+        </footer>
+      </article>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-text mb-2">interactive</h2>
+    <p class="font-body text-body-sm text-light-text-2 mb-6">
+      Whole-card navigation targets for Dilemma Exhibition Halls.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-interactive -->
+      <a
+        href="#dilemma"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="group bg-light-surface border border-light-border hover:border-light-control rounded-arch p-5 flex flex-col gap-3 transition-colors duration-state-change ease-state-change"
+      >
+        <header class="flex items-center justify-between gap-2">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-text group-hover:text-light-accent transition-colors">复杂决策与不确定性</h3>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3">14 位</span>
+        </header>
+        <div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-text-2">
+            比如：面对信息过载或不可逆选择时迟迟无法拍板。
+          </p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+</body>
+</html>

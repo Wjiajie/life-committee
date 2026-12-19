@@ -42,7 +42,7 @@ export function MemberCard({
           />
         </Link>
         {badge ? (
-          <span className="pointer-events-none absolute left-2.5 top-2.5 z-10 rounded-[2px] border border-border bg-surface/92 px-1.5 py-0.5 text-[11px] leading-none text-text-2">
+          <span className="pointer-events-none absolute left-2.5 top-2.5 z-10 rounded-[2px] border border-border bg-surface/92 px-2 py-0.5 text-xs leading-none text-text-2">
             {badge}
           </span>
         ) : null}
@@ -65,7 +65,7 @@ export function MemberCard({
               </p>
             ) : null}
           </div>
-          <span className="font-mono-num shrink-0 text-[11px] text-text-3">
+          <span className="font-mono-num shrink-0 text-xs text-text-3">
             {typeof member.catalog_no === "number"
               ? `NO.${String(member.catalog_no).padStart(3, "0")}`
               : `${member.article_count} 篇`}
@@ -87,7 +87,7 @@ export function MemberCard({
             {member.primary_dilemmas.slice(0, 2).map((did) => (
               <span
                 key={did}
-                className="rounded-[2px] bg-surface-2 px-1.5 py-0.5 text-[11px] text-text-3"
+                className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-xs text-text-3"
               >
                 {dilemmaNames?.[did] || did}
               </span>

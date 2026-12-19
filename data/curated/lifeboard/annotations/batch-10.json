@@ -4,6 +4,21 @@
     {
       "article_id": "vol0043-c07",
       "summary": "借通用汽车弗里蒙特工厂从混乱对抗转向合作共赢的案例，论证组织问题往往源于系统结构而非个体缺陷。",
+      "mental_models": [
+        "系统结构优先于个体",
+        "激励与协作重设",
+        "反单一苛责个人"
+      ],
+      "decision_scenarios": [
+        "团队频繁扯皮换人依然无效时",
+        "职场充斥对抗想改造流程而非抱怨同事时",
+        "反复在同一个坑摔倒需要重设规则时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "leadership-and-trust",
+        "incentives-and-games"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -26,6 +41,21 @@
     {
       "article_id": "vol0084-c07",
       "summary": "指出网络公共注意力空间已彻底崩坏，提出修复本地剧院或旧图书馆等小型私人与社群空间的自救路径。",
+      "mental_models": [
+        "小型专注注意力小屋",
+        "公共话语空间崩坏",
+        "语境保存机制"
+      ],
+      "decision_scenarios": [
+        "被社交媒体断章取义和围攻搞得烦躁时",
+        "决定退出大流量喧嚣回到小圈子深耕时",
+        "搭建不受算法干扰的私人写作与讨论空间时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "information-diet",
+        "protecting-human-agency"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -48,6 +78,21 @@
     {
       "article_id": "vol0021-c06",
       "summary": "批判非虚构书籍隐含的被动传递假设，揭示读完记不住的原因在于缺乏艰难的元认知建模与主动巩固机制。",
+      "mental_models": [
+        "被动传递学习幻觉",
+        "元认知主动建模",
+        "间隔巩固机制"
+      ],
+      "decision_scenarios": [
+        "读完很多专业书合上书就忘得一干二净时",
+        "分不清自己是真懂还是仅被流畅文风说服时",
+        "设计带有主动回忆与检验机制的学习工具时"
+      ],
+      "tags": [
+        "deep-learning",
+        "mental-calibration",
+        "systems-thinking"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -65,6 +110,21 @@
     {
       "article_id": "vol0036-c06",
       "summary": "对比外科麻醉与消毒技术截然不同的普及速度，揭示真正复杂的创新依赖面对面人际交流与社会传播网络。",
+      "mental_models": [
+        "缓慢想法传播规律",
+        "面对面信任网络",
+        "示范陪伴替代发文"
+      ],
+      "decision_scenarios": [
+        "好理念或好制度在组织里推广屡屡受阻时",
+        "逻辑完美的方案落地卡在人际习惯改变时",
+        "推动团队采用新工作方式不知从何切入时"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "communication-craft",
+        "systems-thinking"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -87,6 +147,21 @@
     {
       "article_id": "vol0038-c05",
       "summary": "以网球名将也需要教练为例，讲述从业八年的外科医生如何请资深同行观摩手术，用外部视角打破职业平台期。",
+      "mental_models": [
+        "外部教练盲区纠偏",
+        "巅峰之后再突破",
+        "旁观反馈机制"
+      ],
+      "decision_scenarios": [
+        "资深从业者感觉手艺触及个人瓶颈期时",
+        "犹豫是否暴露短板请高水平同行点评时",
+        "设计定期的外部代码或作品评审机制时"
+      ],
+      "tags": [
+        "tacit-knowledge",
+        "deep-learning",
+        "mental-calibration"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -104,6 +179,21 @@
     {
       "article_id": "vol0076-c03",
       "summary": "针对输入越久越焦虑的困局，强调精选高质量信息源，并把所学立即转化为面向清晰目标的行动与新成果。",
+      "mental_models": [
+        "行动检验知识尺度",
+        "精选高质量信息饮食",
+        "输出驱动型吸收"
+      ],
+      "decision_scenarios": [
+        "记了一堆笔记却依然毫无安全感与进步时",
+        "总停在准备阶段迟迟不敢迈出实战第一步时",
+        "清理低质量订阅源把时间留给真实产出时"
+      ],
+      "tags": [
+        "action-over-analysis",
+        "information-diet",
+        "agency-and-initiative"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -126,6 +216,21 @@
     {
       "article_id": "vol0079-c06",
       "summary": "从视觉收集平台 Are.na 的定位出发，探讨优秀软件如何把研究与收集变成重塑思维和生活方式的从容消遣。",
+      "mental_models": [
+        "工具塑造思考气质",
+        "非功利收集策展",
+        "平静注意力软件观"
+      ],
+      "decision_scenarios": [
+        "把知识管理做成机械加班感到极度疲惫时",
+        "在待办与未读提醒里渴望回归平静探索时",
+        "挑选能滋养好奇心而非制造焦虑的软件时"
+      ],
+      "tags": [
+        "deep-learning",
+        "attention-and-energy",
+        "craft-and-taste"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -143,6 +248,21 @@
     {
       "article_id": "vol0001-c05",
       "summary": "以正话反说的毕业演讲方式，列举嫉妒、怨恨、反复无常与沉溺痛苦等最能毁掉幸福的习惯，反向指明清醒生活底线。",
+      "mental_models": [
+        "逆向避坑思维",
+        "远离嫉妒怨恨与自怜",
+        "守住不痛苦底线"
+      ],
+      "decision_scenarios": [
+        "站在毕业或人生新起点想少走愚蠢弯路时",
+        "陷入自怜或拿别人过错反复折磨自己时",
+        "做重大选择前先排查哪些行为必定导致失败时"
+      ],
+      "tags": [
+        "inversion",
+        "mental-calibration",
+        "long-term-compass"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -160,6 +280,21 @@
     {
       "article_id": "vol0005-c03",
       "summary": "汇集跨学科学习、逆向思维、远离恶劣激励与避免自怜等十五条处事原则，勾勒一套可终身迭代的做人与思考框架。",
+      "mental_models": [
+        "多元思维格栅",
+        "警惕恶劣激励偏颇",
+        "逆向思考处事原则"
+      ],
+      "decision_scenarios": [
+        "面对复杂局势不知依循什么底层准则时",
+        "需要梳理一套经得起时间检验的工作底座时",
+        "因自我服务偏见陷入盲目自信需要校准时"
+      ],
+      "tags": [
+        "inversion",
+        "incentives-and-games",
+        "mental-calibration"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -182,6 +317,21 @@
     {
       "article_id": "vol0007-c03",
       "summary": "系统归纳人类在决策中反复落入的非理性心理倾向与认知偏误，说明如何在看清误判模式后提高日常判断准度。",
+      "mental_models": [
+        "二十五种误判倾向",
+        "心理偏差组合拳效应",
+        "决策前心理自检表"
+      ],
+      "decision_scenarios": [
+        "事后懊恼看走眼却说不清踩了什么坑时",
+        "做重大投资或用人决定前防从众与情绪误导时",
+        "排查自身或团队习惯性的盲目乐观倾向时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "inversion",
+        "probabilistic-thinking"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -199,6 +349,21 @@
     {
       "article_id": "vol0018-c05",
       "summary": "总结多年投资与处事心得，主张降低不切实际的高预期、拒绝盲目分散，只耐心等待并重仓少数真正简单的好机会。",
+      "mental_models": [
+        "等待简单确定机会",
+        "主动放弃复杂难题",
+        "降低预期稳健复利"
+      ],
+      "decision_scenarios": [
+        "投资总想追逐各种热点结果疲于奔命时",
+        "面对复杂选项犹豫不决想做减法聚焦时",
+        "因贪求高回报率而焦虑冒进需要降温时"
+      ],
+      "tags": [
+        "opportunity-cost",
+        "asymmetric-bets",
+        "wealth-and-freedom"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -221,6 +386,21 @@
     {
       "article_id": "vol0050-c03",
       "summary": "批判单一学科视野的局限，倡导掌握数学、心理、会计与微观经济等核心思维模型，搭建解决现实复杂问题的知识格栅。",
+      "mental_models": [
+        "跨学科思维模型格栅",
+        "拿锤子看啥都是钉子",
+        "基础学科底层规律"
+      ],
+      "decision_scenarios": [
+        "拿单一专业套路解现实复杂问题频碰壁时",
+        "本领域学到瓶颈想向基础学科借用视角时",
+        "搭建个人跨学科核心概念书单与框架时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "first-principles",
+        "deep-learning"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -238,6 +418,21 @@
     {
       "article_id": "vol0061-c04",
       "summary": "借勒内·吉拉尔的模仿欲望理论剖析校园与职场中的剧烈竞争，指出人们往往不是因为差异、而是因为太过相似才彼此敌对。",
+      "mental_models": [
+        "吉拉尔模仿欲望理论",
+        "相似性引发零和冲突",
+        "退出同质化内卷"
+      ],
+      "decision_scenarios": [
+        "身处高度同质化却互相紧盯升迁的职场时",
+        "总是忍不住顺着同辈标准焦虑攀比时",
+        "不解为何越接近的圈子越容易内部敌对时"
+      ],
+      "tags": [
+        "incentives-and-games",
+        "organizational-politics",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -260,6 +455,21 @@
     {
       "article_id": "vol0074-c03",
       "summary": "把技术拆分为工具、明确指令与隐性过程知识三层形态，说明产业集群与个人不可替代的壁垒皆源于难以文本化的过程经验。",
+      "mental_models": [
+        "隐性过程知识壁垒",
+        "技术三层拆解模型",
+        "产业集群难以迁移性"
+      ],
+      "decision_scenarios": [
+        "思考产业制造优势为何很难靠图纸搬走时",
+        "担心自己在AI时代只是一颗可替换螺丝钉时",
+        "在工作中刻意积累无法写进文档的过程体感时"
+      ],
+      "tags": [
+        "tacit-knowledge",
+        "career-positioning",
+        "ai-verifiability"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -271,12 +481,32 @@
           "id": "plateau",
           "weight": "secondary",
           "reason": "担心自己在公司只是一颗可替换螺丝钉时，提醒你刻意积累流程里带得走的过程经验"
+        },
+        {
+          "id": "ai-shift",
+          "weight": "secondary",
+          "reason": "在AI擅长复制显性指令的时代，提醒你深耕无法被文本化的隐性过程知识"
         }
       ]
     },
     {
       "article_id": "vol0017-c06",
       "summary": "呈现 Spotify 创始人的真实作息与管理习惯，包括晨间陪家人运动留白、会议三明确原则，以及靠长期规划实现团队授权。",
+      "mental_models": [
+        "会议三明确对齐原则",
+        "长期规划支撑授权",
+        "严格保卫生活留白"
+      ],
+      "decision_scenarios": [
+        "管理者陷入低效会议与事必躬亲的泥潭时",
+        "工作日程塞满毫无留白感觉节奏失控时",
+        "设计既保证高管产出又陪伴家人的周日程时"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "attention-and-energy",
+        "opportunity-cost"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -299,6 +529,21 @@
     {
       "article_id": "vol0030-c06",
       "summary": "前瞻性论证高绩效组织离不开支撑集体思考的协作软件与知识基础设施，阐明工具应服务于组织持续改进自身能力。",
+      "mental_models": [
+        "增强人类集体智力",
+        "组织元能力基建",
+        "工具服务于持续演化"
+      ],
+      "decision_scenarios": [
+        "团队扩张后信息孤岛林立改进缓慢时",
+        "设计早期团队知识库与协作软件工作流时",
+        "在AI工具普及期重塑人机协同的组织底座时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "human-ai-workflow",
+        "leadership-and-trust"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -310,12 +555,32 @@
           "id": "venture",
           "weight": "secondary",
           "reason": "设计团队早期工作流与知识库时，提示把提升组织自我演进能力作为底层标准"
+        },
+        {
+          "id": "ai-shift",
+          "weight": "secondary",
+          "reason": "借增强人类智力的先驱框架，思考如何把AI与软件真正建成为团队提效的底座"
         }
       ]
     },
     {
       "article_id": "vol0048-c04",
       "summary": "分析挑选理想城市与社区时无法回避的资源权衡，引导人通过识别自身不可替代的日常偏好来寻找幸福感更高的居所。",
+      "mental_models": [
+        "居住环境资源权衡",
+        "不可替代日常偏好",
+        "生活重心逆向筛选"
+      ],
+      "decision_scenarios": [
+        "纠结留在超大城市拼搏还是换座宜居城时",
+        "面对住房、通勤与社交圈的多重拉扯时",
+        "通过理想居所清单反向厘清人生优先级时"
+      ],
+      "tags": [
+        "reversible-decisions",
+        "opportunity-cost",
+        "long-term-compass"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -333,6 +598,21 @@
     {
       "article_id": "vol0104-c03",
       "summary": "用直击直觉的问题和鲜活实例诠释何为高能动性，鼓励人打破被动接受限制的思维惯性，在既定条件外主动造出选项。",
+      "mental_models": [
+        "高能动性破局标尺",
+        "主动造出隐藏选项",
+        "反被动等待许可脚本"
+      ],
+      "decision_scenarios": [
+        "碰到难关习惯等审批或归咎客观条件时",
+        "觉得生活选项早已被环境锁死动弹不得时",
+        "需要在无先例可循时主动推动结果发生时"
+      ],
+      "tags": [
+        "agency-and-initiative",
+        "action-over-analysis",
+        "career-positioning"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -350,6 +630,21 @@
     {
       "article_id": "vol0018-c03",
       "summary": "提出衡量经典的十四条定义，阐述经典如何在不同人生阶段持续释放新意，帮人在泛滥信息与流行噪音中锚定自身坐标。",
+      "mental_models": [
+        "经典十四条定义",
+        "重读持续释放新意",
+        "穿越噪音的精神坐标"
+      ],
+      "decision_scenarios": [
+        "每天被热搜和碎片阅读冲昏头脑时",
+        "读了很多新书却仍找不到内在价值尺度时",
+        "需要为不同人生阶段寻找长久陪伴书目时"
+      ],
+      "tags": [
+        "information-diet",
+        "deep-learning",
+        "long-term-compass"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -365,30 +660,23 @@
       ]
     },
     {
-      "article_id": "vol0027-c03",
-      "summary": "采访多位亚马逊亲历高管，还原2004年四面受敌之际，贝索斯如何力排众议在六周内上线 Prime 会员并重塑电商格局。",
-      "help": "exemplar",
-      "dilemmas": [
-        {
-          "id": "venture",
-          "weight": "primary",
-          "reason": "核心业务面临强敌围堵又推不动激进方案时，呈现一家公司如何六周极限破局重塑护城河"
-        },
-        {
-          "id": "deciding",
-          "weight": "secondary",
-          "reason": "面临短期账面吃亏但长期极度利好用户的押注时，提供逆势拍板的真实商业复盘"
-        },
-        {
-          "id": "leading",
-          "weight": "secondary",
-          "reason": "在极紧时间窗内要求团队交付几乎不可能完成的任务时，展示高压协同的真实切面"
-        }
-      ]
-    },
-    {
       "article_id": "vol0022-c06",
       "summary": "以辛辣反讽戳穿自以为是个好人却毫无行动的自我安慰，直言世界与亲密关系最终看重的是你实际创造了什么价值。",
+      "mental_models": [
+        "价值产出胜于空想",
+        "关系建立在真实供给",
+        "硬本事试金石"
+      ],
+      "decision_scenarios": [
+        "常觉得自己人品不差却处处怀才不遇时",
+        "陷在空想拖延里等待外界伯乐赏识时",
+        "疑惑一腔善意为何换不来他人长久重视时"
+      ],
+      "tags": [
+        "agency-and-initiative",
+        "action-over-analysis",
+        "career-positioning"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -411,6 +699,21 @@
     {
       "article_id": "vol0070-c07",
       "summary": "剖析影视作品里一段配乐就变高手的蒙太奇如何制造努力错觉，解释现实中漫长枯燥的回报周期为何总让人中途受挫。",
+      "mental_models": [
+        "反蒙太奇速成观",
+        "枯燥积累长回报周期",
+        "成长阵痛预期校准"
+      ],
+      "decision_scenarios": [
+        "苦练一阵没见飞跃就开始怀疑自己天赋时",
+        "被社交媒体速成案例带偏对努力的预期时",
+        "在漫长枯燥期里咬牙熬过真实能力积累时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "deep-learning",
+        "long-term-compass"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -428,6 +731,21 @@
     {
       "article_id": "vol0011-c07",
       "summary": "在亚马逊年收入破十亿美元之际阐述长期扩张策略，并提出决定组织上限的招聘三问：是否佩服、能否提效、有何特长。",
+      "mental_models": [
+        "招聘三问标尺",
+        "长期规模化扩张纪律",
+        "守住人才密度"
+      ],
+      "decision_scenarios": [
+        "团队快速扩编害怕招聘水准滑坡时",
+        "设计面试终审标准判断是否佩服候选人时",
+        "公司从零迈向规模化前向内外部锚定节奏时"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "long-term-compass",
+        "product-strategy"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -445,6 +763,21 @@
     {
       "article_id": "vol0011-c08",
       "summary": "完整呈现顾客至上、主人翁精神、敢于谏言并服从等十六条亚马逊日常准则，展示企业如何把抽象文化写成可执行规范。",
+      "mental_models": [
+        "顾客至上与主人翁",
+        "敢于谏言并服从",
+        "文化条文化可执行"
+      ],
+      "decision_scenarios": [
+        "公司价值观沦为口号无法指导日常决策时",
+        "团队开会你好我好或做完决定又反悔时",
+        "制定跨部门评审、汇报与授权的行为准则时"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "organizational-politics",
+        "communication-craft"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -462,6 +795,21 @@
     {
       "article_id": "vol0013-c05",
       "summary": "回顾弃投行创业到投入航天与媒体的历程，阐述遇重大抉择时想象八十岁回望能否无憾的遗憾最小化思考框架。",
+      "mental_models": [
+        "遗憾最小化框架",
+        "八十岁人生回望视角",
+        "承受长期不被理解"
+      ],
+      "decision_scenarios": [
+        "站在安稳高薪与未知创业的分岔口犹豫时",
+        "投身长周期高风险项目害怕失败丢脸时",
+        "区分一时冲动冒险与真正无悔的长期选择时"
+      ],
+      "tags": [
+        "long-term-compass",
+        "asymmetric-bets",
+        "reversible-decisions"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -479,6 +827,21 @@
     {
       "article_id": "vol0021-c07",
       "summary": "指出高管的价值在于做出少数高质量决策，演示如何靠充足睡眠、上午十点核心会和区分单双向门来守住判断质量。",
+      "mental_models": [
+        "单向门与双向门决策",
+        "少数高质量拍板杠杆",
+        "精力黄金时段护城河"
+      ],
+      "decision_scenarios": [
+        "事无巨细都反复纠结拖慢全队节奏时",
+        "每天连轴开会却做错最关键战略拍板时",
+        "重新规划高管作息守住睡眠与上午思考块时"
+      ],
+      "tags": [
+        "reversible-decisions",
+        "leadership-and-trust",
+        "opportunity-cost"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -501,6 +864,21 @@
     {
       "article_id": "vol0079-c08",
       "summary": "借爱尔兰西部地貌与十九年神职经历的回望，探讨美、灵性与深厚友谊如何唤醒并抚慰被世俗奔忙消耗的内在生命。",
+      "mental_models": [
+        "美与灵性的精神修复",
+        "深厚灵魂友谊滋养",
+        "转折期向内安顿"
+      ],
+      "decision_scenarios": [
+        "长期被指标与压力磨得内心枯竭麻木时",
+        "经历身份转折不知道心灵该归往何处时",
+        "厌倦浅层社交渴望遇见真实懂你的人时"
+      ],
+      "tags": [
+        "relationships-and-empathy",
+        "attention-and-energy",
+        "long-term-compass"
+      ],
       "help": "solace",
       "dilemmas": [
         {
@@ -521,42 +899,23 @@
       ]
     },
     {
-      "article_id": "vol0094-c05",
-      "summary": "剖析数字时代囤积电子书和收藏长文却从不翻看的心理成瘾，探讨怎样放下虚荣清单、用作家式深读找回阅读本能。",
-      "help": "method",
-      "dilemmas": [
-        {
-          "id": "overwhelmed",
-          "weight": "primary",
-          "reason": "网盘和收藏夹塞满未读资料反而更焦虑时，帮你识别并戒掉数字仓鼠式的虚假学习瘾"
-        },
-        {
-          "id": "plateau",
-          "weight": "secondary",
-          "reason": "买书如山倒却始终读不完一本时，引导你用更主动专注的作家式视角重启阅读"
-        }
-      ]
-    },
-    {
-      "article_id": "vol0016-c03",
-      "summary": "复盘小米十年跨越两千亿营收的历程，详述以用户为先、高效性价比补贴硬件的商业模式及先攻印度再拓全球的出海经验。",
-      "help": "exemplar",
-      "dilemmas": [
-        {
-          "id": "venture",
-          "weight": "primary",
-          "reason": "外部看不懂或质疑你的商业模式能否跑通时，看小米如何靠高效率与海外市场证明自己"
-        },
-        {
-          "id": "leading",
-          "weight": "secondary",
-          "reason": "企业经历高速增长与死亡螺旋考验时，提供创始人带队稳住用户口碑与节奏的一线案例"
-        }
-      ]
-    },
-    {
       "article_id": "vol0030-c04",
       "summary": "系统阐释智力谦逊的内涵与实证价值，指出关注证据质量并尊重不同观点，不仅让人判断更准，也让关系更融洽。",
+      "mental_models": [
+        "智力谦逊认知边界",
+        "证据质量优先于立场",
+        "温和异议沟通法"
+      ],
+      "decision_scenarios": [
+        "在并无十成把握的问题上总忍不住固执时",
+        "和身边人观点不同就剑拔弩张伤感情时",
+        "培养对自身判断留余地的理性思考习惯时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "communication-craft",
+        "relationships-and-empathy"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -574,6 +933,21 @@
     {
       "article_id": "vol0010-c03",
       "summary": "严格划清运营效益与战略的界限，阐明真正持久的竞争优势在于组合一套独特运营活动，并果断取舍什么坚决不做。",
+      "mental_models": [
+        "运营效益与战略之别",
+        "战略即决定什么不做",
+        "独特运营活动组合"
+      ],
+      "decision_scenarios": [
+        "全行业同质化卷价格利润越做越薄时",
+        "资源有限却什么热门机会都想沾一点时",
+        "梳理公司真正学不去的活动体系壁垒时"
+      ],
+      "tags": [
+        "product-strategy",
+        "opportunity-cost",
+        "systems-thinking"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -591,6 +965,21 @@
     {
       "article_id": "vol0062-c03",
       "summary": "以哈佛终身教授的坦诚视角分享六条治学与工作原则，涵盖跟对好导师、只做自己真正感兴趣的课题以及持续向同行学习。",
+      "mental_models": [
+        "跟对好导师借势",
+        "只做真兴趣课题",
+        "向同行持续学习"
+      ],
+      "decision_scenarios": [
+        "长期知识工作或学术研究感到动力枯竭时",
+        "面对五花八门选题不知该如何筛选方向时",
+        "规划职业早期拜师与选对工作环境的策略时"
+      ],
+      "tags": [
+        "deep-learning",
+        "career-positioning",
+        "opportunity-cost"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -608,6 +997,21 @@
     {
       "article_id": "vol0038-c03",
       "summary": "指出重大人生取舍往往是每日小决策的累积，分享六个作为大脑默认自动导航的思维模型，强调产品要先打动极少数人。",
+      "mental_models": [
+        "思维模型自动导航",
+        "先打动极少数死忠",
+        "每日小决策复利"
+      ],
+      "decision_scenarios": [
+        "天天为琐碎选择耗神却依旧看不清方向时",
+        "做新产品怕大众不接受而到处妥协平庸时",
+        "提炼几条可自动对齐日常选择的个人准则时"
+      ],
+      "tags": [
+        "product-strategy",
+        "first-principles",
+        "mental-calibration"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -625,23 +1029,53 @@
     {
       "article_id": "vol0022-c05",
       "summary": "把宏观经济拆解为无数交易、信贷杠杆与生产率共同驱动的运转机器，讲清短期与长期债务周期为何必然起落及应对逻辑。",
+      "mental_models": [
+        "交易与信贷杠杆机器",
+        "长短期债务周期",
+        "生产率决定长期增长"
+      ],
+      "decision_scenarios": [
+        "看不懂宏观经济起落与通胀紧缩机制时",
+        "判断当下处于信贷扩张还是去杠杆周期时",
+        "减轻对宏观经济波动的恐慌稳健配置财务时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "wealth-and-freedom",
+        "probabilistic-thinking"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
           "id": "world",
           "weight": "primary",
-          "reason": "生产率与债务周期：把经济当成可理解的机器"
+          "reason": "把宏观经济拆成生产率与长短债务周期，让你看懂经济机器如何起落"
         },
         {
           "id": "money",
           "weight": "secondary",
-          "reason": "理解信贷与去杠杆，减轻对宏观波动的盲目"
+          "reason": "理解信贷扩张与去杠杆的必然规律，减轻对宏观波动的盲目恐慌"
         }
       ]
     },
     {
       "article_id": "vol0030-c03",
       "summary": "考察过去五百年十个强大帝国从崛起、极盛到衰落的共同大循环，为处于时代剧烈变动期的普通人提供宏观历史坐标。",
+      "mental_models": [
+        "五百年帝国兴衰大循环",
+        "内部秩序与外部冲突",
+        "黑天鹅长周期定位"
+      ],
+      "decision_scenarios": [
+        "感觉世界秩序与经济环境正剧烈动荡时",
+        "被接连不断的新闻冲击搞得心慌焦虑时",
+        "在长历史坐标里定位当下时代与资产防线时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "long-term-compass",
+        "probabilistic-thinking"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -659,6 +1093,21 @@
     {
       "article_id": "vol0029-c05",
       "summary": "直击高管凭什么让人真心追随的难题，提出勇于适度示弱、敏锐感知潜台词与具备强势同理心等真实领导力核心特质。",
+      "mental_models": [
+        "适度示弱显真实",
+        "强势同理心",
+        "敏锐感知潜台词"
+      ],
+      "decision_scenarios": [
+        "坐上管理岗却发现下属只做表面应付时",
+        "在强调平权的团队里不知如何建立威信时",
+        "打破完美领导人设用真实同理心凝聚人心时"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "communication-craft",
+        "organizational-politics"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -669,13 +1118,28 @@
         {
           "id": "office",
           "weight": "secondary",
-          "reason": "在强调平权与赋权的职场团队里不知怎么立威时，教你用坦露人性短板与同理心拉近距离"
+          "reason": "在强调平权的职场团队里不知怎么立威时，教你用坦露人性短板与同理心拉近距离"
         }
       ]
     },
     {
       "article_id": "vol0030-c07",
       "summary": "以年轻时在飞机上受商业高管点拨的亲历故事，论证死盯终点目标让人陷入持久失败感，而搭建可反复执行的系统才是赢家之道。",
+      "mental_models": [
+        "系统优先于终点目标",
+        "消除达标前持久失败",
+        "每日可执行成长回路"
+      ],
+      "decision_scenarios": [
+        "死盯大目标迟迟够不着天天被挫败感折磨时",
+        "想戒掉三分钟热度建立每天稳步推进的节奏时",
+        "把宏大愿望拆成不靠意志力也能跑的系统时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "action-over-analysis",
+        "attention-and-energy"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -693,6 +1157,21 @@
     {
       "article_id": "vol0130-c17",
       "summary": "反思早期把多动分心一味归为病理缺陷的局限，以农夫世界里的猎人重新诠释注意力特质，帮助分心者看懂自身与环境的错配。",
+      "mental_models": [
+        "农夫与猎人认知模型",
+        "环境错配非病理缺陷",
+        "发散注意力优势转化"
+      ],
+      "decision_scenarios": [
+        "总因为坐不住和易分心怀疑自己有问题时",
+        "在按部就班的职场或学业里长期格格不入时",
+        "停止自我贬低并寻找适配高刺激节奏的岗位时"
+      ],
+      "tags": [
+        "career-positioning",
+        "mental-calibration",
+        "attention-and-energy"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -710,6 +1189,21 @@
     {
       "article_id": "vol0052-c04",
       "summary": "以西班牙老人耗时近六十年独自修建教堂的震撼故事为证，拷问口头上热衷立志的人，点明真正决定成败的是行动而非意愿。",
+      "mental_models": [
+        "行动投入唯一试金石",
+        "六十年独建教堂例证",
+        "意愿与真实作为之别"
+      ],
+      "decision_scenarios": [
+        "嘴上立志宏大却总以没条件为借口不动手时",
+        "分不清自己对某件事是三分钟热度还是热爱时",
+        "需要一面镜子照出空想与认真干事的距离时"
+      ],
+      "tags": [
+        "action-over-analysis",
+        "agency-and-initiative",
+        "long-term-compass"
+      ],
       "help": "perspective",
       "dilemmas": [
         {

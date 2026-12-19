@@ -2,15 +2,19 @@ import { readFile } from "fs/promises";
 import path from "path";
 import type {
   ArticleRow,
+  ArticleTimelineItem,
   Author,
+  DateStatus,
   Dilemma,
-  DilemmaGroup,
+  DilemmasData,
   MemberCardItem,
+  TagDef,
 } from "./types";
 
 const dataDir = path.join(process.cwd(), "public", "data");
 
-let dilemmasPromise: Promise<{ groups: DilemmaGroup[] }> | null = null;
+let dilemmasPromise: Promise<DilemmasData> | null = null;
+let tagsPromise: Promise<TagDef[]> | null = null;
 let authorsPromise: Promise<Author[]> | null = null;
 let articlesPromise: Promise<ArticleRow[]> | null = null;
 
@@ -19,11 +23,18 @@ async function readJson<T>(name: string): Promise<T> {
   return JSON.parse(raw) as T;
 }
 
-export function loadDilemmas(): Promise<{ groups: DilemmaGroup[] }> {
+export function loadDilemmas(): Promise<DilemmasData> {
   if (!dilemmasPromise) {
-    dilemmasPromise = readJson<{ groups: DilemmaGroup[] }>("dilemmas.json");
+    dilemmasPromise = readJson<DilemmasData>("dilemmas.json");
   }
   return dilemmasPromise;
+}
+
+export function loadTags(): Promise<TagDef[]> {
+  if (!tagsPromise) {
+    tagsPromise = readJson<{ tags: TagDef[] }>("tags.json").then((d) => d.tags);
+  }
+  return tagsPromise;
 }
 
 export function loadAuthors(): Promise<Author[]> {
@@ -63,11 +74,26 @@ export async function loadDilemmaMap(): Promise<
   return out;
 }
 
+export async function loadTagMap(): Promise<Record<string, TagDef>> {
+  const tags = await loadTags();
+  return Object.fromEntries(tags.map((t) => [t.id, t]));
+}
+
 export function toMemberCard(a: Author): MemberCardItem {
   const sig =
     a.articles.find((x) => x.id === a.signature_article_id) ??
     a.articles[0] ??
     null;
+
+  const tagSet = new Set<string>();
+  let latestPublishedAt: string | null = null;
+  for (const art of a.articles) {
+    for (const tid of art.tags || []) tagSet.add(tid);
+    if (!latestPublishedAt && art.published_at && art.date_status !== "undated") {
+      latestPublishedAt = art.published_at;
+    }
+  }
+
   return {
     id: a.id,
     catalog_no: a.catalog_no,
@@ -82,6 +108,8 @@ export function toMemberCard(a: Author): MemberCardItem {
     when_to_consult: a.when_to_consult,
     quote_hook: a.quote_hook,
     primary_dilemmas: a.primary_dilemmas,
+    tags: Array.from(tagSet),
+    latest_published_at: latestPublishedAt,
     featured: a.featured,
     has_primary_site: Boolean(a.primary_site),
     signature_article: sig
@@ -89,74 +117,135 @@ export function toMemberCard(a: Author): MemberCardItem {
           id: sig.id,
           title: sig.title,
           url: sig.url,
+          published_at: sig.published_at,
+          date_status: sig.date_status,
           char_count: sig.char_count,
+          est_minutes: sig.est_minutes,
+          mental_models: sig.mental_models || [],
           summary: sig.summary,
         }
       : null,
   };
 }
 
+export async function loadArticleTimelineItems(): Promise<ArticleTimelineItem[]> {
+  const [articles, authors] = await Promise.all([loadArticles(), loadAuthors()]);
+  const signatureIds = new Set(
+    authors.map((a) => a.signature_article_id).filter(Boolean) as string[],
+  );
+
+  return articles.map((art) => {
+    const models = art.mental_models?.length
+      ? art.mental_models
+      : art.annotation?.mental_models || [];
+    const scenarios = art.decision_scenarios?.length
+      ? art.decision_scenarios
+      : art.annotation?.decision_scenarios || [];
+    const tags = art.tags?.length ? art.tags : art.annotation?.tags || [];
+    const dilemmaIds = (art.annotation?.dilemmas || []).map((d) => d.id);
+
+    return {
+      id: art.id,
+      title: art.title,
+      author_ids: art.author_ids,
+      published_at: art.published_at,
+      date_status: art.date_status,
+      date_note: art.date_note,
+      est_minutes: art.est_minutes,
+      char_count: art.char_count,
+      url: art.url,
+      summary: art.summary,
+      help: art.help,
+      mental_models: models,
+      decision_scenarios: scenarios,
+      tags,
+      dilemma_ids: dilemmaIds,
+      is_signature: signatureIds.has(art.id),
+    };
+  });
+}
+
+export type DilemmaMemberEntry = {
+  author: MemberCardItem;
+  reason: string;
+  articleTitle: string;
+  articleUrl: string | null;
+  publishedAt: string | null;
+  dateStatus: DateStatus;
+  estMinutes: number | null;
+  charCount: number | null;
+  help: string | null;
+  mentalModels: string[];
+  decisionScenarios: string[];
+  tags: string[];
+};
+
 export async function loadDilemmaMembers(dilemmaId: string): Promise<{
-  primary: Array<{ author: MemberCardItem; reason: string; articleTitle: string; articleUrl: string | null; charCount: number | null; help: string | null }>;
-  secondary: Array<{ author: MemberCardItem; reason: string; articleTitle: string; articleUrl: string | null; charCount: number | null; help: string | null }>;
+  primary: DilemmaMemberEntry[];
+  secondary: DilemmaMemberEntry[];
+  topMentalModels: Array<{ model: string; count: number }>;
 }> {
   const authors = await loadAuthors();
-  const primary: Array<{ author: MemberCardItem; reason: string; articleTitle: string; articleUrl: string | null; charCount: number | null; help: string | null }> = [];
-  const secondary: Array<{ author: MemberCardItem; reason: string; articleTitle: string; articleUrl: string | null; charCount: number | null; help: string | null }> = [];
+  const primary: DilemmaMemberEntry[] = [];
+  const secondary: DilemmaMemberEntry[] = [];
+  const modelCounts = new Map<string, number>();
 
   for (const a of authors) {
-    let bestPrimary: { reason: string; title: string; url: string | null; cc: number | null; help: string | null } | null = null;
-    let bestSecondary: { reason: string; title: string; url: string | null; cc: number | null; help: string | null } | null = null;
+    let bestPrimary: Omit<DilemmaMemberEntry, "author"> | null = null;
+    let bestSecondary: Omit<DilemmaMemberEntry, "author"> | null = null;
 
     for (const art of a.articles) {
-      for (const d of art.dilemmas) {
-        if (d.id !== dilemmaId) continue;
-        if (d.weight === "primary" && !bestPrimary) {
-          bestPrimary = {
-            reason: d.reason || art.summary,
-            title: art.title,
-            url: art.url,
-            cc: art.char_count,
-            help: art.help,
-          };
-        } else if (d.weight !== "primary" && !bestSecondary) {
-          bestSecondary = {
-            reason: d.reason || art.summary,
-            title: art.title,
-            url: art.url,
-            cc: art.char_count,
-            help: art.help,
-          };
-        }
+      const matched = art.dilemmas.find((d) => d.id === dilemmaId);
+      if (!matched) continue;
+
+      for (const m of art.mental_models || []) {
+        modelCounts.set(m, (modelCounts.get(m) ?? 0) + 1);
+      }
+
+      const payload: Omit<DilemmaMemberEntry, "author"> = {
+        reason: matched.reason || art.summary,
+        articleTitle: art.title,
+        articleUrl: art.url,
+        publishedAt: art.published_at,
+        dateStatus: art.date_status,
+        estMinutes: art.est_minutes,
+        charCount: art.char_count,
+        help: art.help,
+        mentalModels: art.mental_models || [],
+        decisionScenarios: art.decision_scenarios || [],
+        tags: art.tags || [],
+      };
+
+      if (matched.weight === "primary" && !bestPrimary) {
+        bestPrimary = payload;
+      } else if (matched.weight !== "primary" && !bestSecondary) {
+        bestSecondary = payload;
       }
     }
 
     if (bestPrimary) {
-      primary.push({
-        author: toMemberCard(a),
-        reason: bestPrimary.reason,
-        articleTitle: bestPrimary.title,
-        articleUrl: bestPrimary.url,
-        charCount: bestPrimary.cc,
-        help: bestPrimary.help,
-      });
+      primary.push({ author: toMemberCard(a), ...bestPrimary });
     } else if (bestSecondary || a.primary_dilemmas.includes(dilemmaId)) {
       const fallbackArt = a.articles[0];
       secondary.push({
         author: toMemberCard(a),
         reason: bestSecondary?.reason || a.when_to_consult,
-        articleTitle: bestSecondary?.title || fallbackArt?.title || "",
-        articleUrl: bestSecondary?.url ?? fallbackArt?.url ?? null,
-        charCount: bestSecondary?.cc ?? fallbackArt?.char_count ?? null,
+        articleTitle: bestSecondary?.articleTitle || fallbackArt?.title || "",
+        articleUrl: bestSecondary?.articleUrl ?? fallbackArt?.url ?? null,
+        publishedAt: bestSecondary?.publishedAt ?? fallbackArt?.published_at ?? null,
+        dateStatus: bestSecondary?.dateStatus ?? fallbackArt?.date_status ?? "undated",
+        estMinutes: bestSecondary?.estMinutes ?? fallbackArt?.est_minutes ?? null,
+        charCount: bestSecondary?.charCount ?? fallbackArt?.char_count ?? null,
         help: bestSecondary?.help ?? fallbackArt?.help ?? null,
+        mentalModels: bestSecondary?.mentalModels ?? fallbackArt?.mental_models ?? [],
+        decisionScenarios:
+          bestSecondary?.decisionScenarios ?? fallbackArt?.decision_scenarios ?? [],
+        tags: bestSecondary?.tags ?? fallbackArt?.tags ?? [],
       });
     }
   }
 
-  const sortFn = (
-    x: { author: MemberCardItem },
-    y: { author: MemberCardItem },
-  ) =>
+  const sortFn = (x: DilemmaMemberEntry, y: DilemmaMemberEntry) =>
     Number(y.author.featured) - Number(x.author.featured) ||
     Number(Boolean(y.author.avatar)) - Number(Boolean(x.author.avatar)) ||
     y.author.article_count - x.author.article_count ||
@@ -164,5 +253,11 @@ export async function loadDilemmaMembers(dilemmaId: string): Promise<{
 
   primary.sort(sortFn);
   secondary.sort(sortFn);
-  return { primary, secondary };
+
+  const topMentalModels = Array.from(modelCounts.entries())
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh-Hans"))
+    .slice(0, 10)
+    .map(([model, count]) => ({ model, count }));
+
+  return { primary, secondary, topMentalModels };
 }

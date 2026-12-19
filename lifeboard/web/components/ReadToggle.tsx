@@ -17,10 +17,10 @@ export function ReadToggle({ articleId, title }: Props) {
       onClick={() => toggleArticleRead(articleId)}
       aria-pressed={isRead}
       aria-label={isRead ? `取消《${title}》已读标记` : `标记《${title}》为已读`}
-      className={`inline-flex min-h-7 shrink-0 items-center gap-1 rounded-[3px] border px-2 text-xs transition-colors ${
+      className={`inline-flex min-h-8 shrink-0 items-center gap-1 rounded-[3px] border px-2.5 text-xs transition-colors ${
         isRead
-          ? "border-read/50 bg-[var(--read-soft)] font-medium text-read"
-          : "border-border text-text-3 hover:border-control hover:text-text"
+          ? "border-read/45 bg-[var(--read-soft)] font-medium text-read-soft-text"
+          : "border-border bg-surface text-text-2 hover:border-control hover:text-text"
       }`}
     >
       <span>{isRead ? "已读 ✓" : "标为已读"}</span>

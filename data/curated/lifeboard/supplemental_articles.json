@@ -1,0 +1,681 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-19T16:09:32+00:00",
+  "articles": [
+    {
+      "id": "sup-ethan-mollick-1",
+      "title": "The Organizational AI Gap",
+      "author_ids": [
+        "ethan-mollick"
+      ],
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "published_at": "2026-11-30",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 14,
+      "topic": "AI时代的组织与工作",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-ethan-mollick-2",
+      "title": "Agency and Agents",
+      "author_ids": [
+        "ethan-mollick"
+      ],
+      "url": "https://www.oneusefulthing.org/p/agency-and-agents",
+      "published_at": "2026-08-31",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 10,
+      "topic": "AI时代的人机协作",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-ethan-mollick-3",
+      "title": "Choosing to Stay Human",
+      "author_ids": [
+        "ethan-mollick"
+      ],
+      "url": "https://www.oneusefulthing.org/p/choosing-to-stay-human",
+      "published_at": "2026-05-26",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 8,
+      "topic": "AI时代个人定位",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-andrej-karpathy-1",
+      "title": "The space of minds",
+      "author_ids": [
+        "andrej-karpathy"
+      ],
+      "url": "https://karpathy.bearblog.dev/the-space-of-minds/",
+      "published_at": "2025-11-29",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 3,
+      "topic": "AI与认知边界",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-andrej-karpathy-2",
+      "title": "Verifiability",
+      "author_ids": [
+        "andrej-karpathy"
+      ],
+      "url": "https://karpathy.bearblog.dev/verifiability/",
+      "published_at": "2025-11-17",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 3,
+      "topic": "AI时代的验证与护城河",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-andrej-karpathy-3",
+      "title": "Power to the people: How LLMs flip the script on technology diffusion",
+      "author_ids": [
+        "andrej-karpathy"
+      ],
+      "url": "https://karpathy.bearblog.dev/power-to-the-people/",
+      "published_at": "2025-04-07",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 4,
+      "topic": "AI时代技术扩散",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-simon-willison-1",
+      "title": "Here’s how I use LLMs to help me write code",
+      "author_ids": [
+        "simon-willison"
+      ],
+      "url": "https://simonwillison.net/2025/Mar/11/using-llms-for-code/",
+      "published_at": "2025-03-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (url_path)",
+      "est_minutes": 21,
+      "topic": "AI时代人机工作流",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-simon-willison-2",
+      "title": "Lenny’s Podcast: Coding is solved—now what do we do?",
+      "author_ids": [
+        "simon-willison"
+      ],
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "published_at": "2026-11-29",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (url_path)",
+      "est_minutes": 3,
+      "topic": "AI时代软件工程定位",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-simon-willison-3",
+      "title": "Three LLM inflection points in twelve months",
+      "author_ids": [
+        "simon-willison"
+      ],
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+      "published_at": "2026-11-24",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (url_path)",
+      "est_minutes": 6,
+      "topic": "AI能力拐点与工作流",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-dwarkesh-patel-1",
+      "title": "What I learned about power from LBJ and Robert Moses",
+      "author_ids": [
+        "dwarkesh-patel"
+      ],
+      "url": "https://www.dwarkesh.com/p/lessons-in-power",
+      "published_at": "2026-10-29",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 18,
+      "topic": "权力与组织运作",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-dwarkesh-patel-2",
+      "title": "What Robert Caro learned about power after studying it for 50 years",
+      "author_ids": [
+        "dwarkesh-patel"
+      ],
+      "url": "https://www.dwarkesh.com/p/robert-caro",
+      "published_at": "2026-10-30",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 32,
+      "topic": "深度研究与历史思维",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-dwarkesh-patel-3",
+      "title": "Noam Brown – Agent swarms, alignment, & recursive self-improvement",
+      "author_ids": [
+        "dwarkesh-patel"
+      ],
+      "url": "https://www.dwarkesh.com/p/noam-brown",
+      "published_at": "2026-09-17",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 58,
+      "topic": "AI推理与前沿探索",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-maggie-appleton-1",
+      "title": "A Treatise on AI Chatbots Undermining the Enlightenment",
+      "author_ids": [
+        "maggie-appleton"
+      ],
+      "url": "https://maggieappleton.com/ai-enlightenment",
+      "published_at": "2025-08-05",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 16,
+      "topic": "AI时代独立思考",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-maggie-appleton-2",
+      "title": "Planning with Agents: Divided Worlds, Boundary Objects, and Thicker Interfaces",
+      "author_ids": [
+        "maggie-appleton"
+      ],
+      "url": "https://maggieappleton.com/planning-agents",
+      "published_at": "2026-09-14",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 19,
+      "topic": "人机协作界面与判断力",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-maggie-appleton-3",
+      "title": "Vibe Code is Legacy Code",
+      "author_ids": [
+        "maggie-appleton"
+      ],
+      "url": "https://maggieappleton.com/2025-08-vibe-legacy-code",
+      "published_at": "2025-08-02",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 3,
+      "topic": "AI工程与长期维护",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-derek-sivers-1",
+      "title": "No “yes.” Either “HELL YEAH!” or “no.”",
+      "author_ids": [
+        "derek-sivers"
+      ],
+      "url": "https://sive.rs/hellyeah",
+      "published_at": "2009-08-26",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (time_tag)",
+      "est_minutes": 3,
+      "topic": "人生决策取舍",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-derek-sivers-2",
+      "title": "Obvious to you. Amazing to others.",
+      "author_ids": [
+        "derek-sivers"
+      ],
+      "url": "https://sive.rs/obvious",
+      "published_at": "2010-11-21",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (time_tag)",
+      "est_minutes": 3,
+      "topic": "创作与价值定位",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-derek-sivers-3",
+      "title": "Uncorrelated perspectives",
+      "author_ids": [
+        "derek-sivers"
+      ],
+      "url": "https://sive.rs/portfolio",
+      "published_at": "2026-11-19",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (time_tag)",
+      "est_minutes": 3,
+      "topic": "独立思考与多元视角",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-paul-graham-1",
+      "title": "How to Do Great Work",
+      "author_ids": [
+        "paul-graham"
+      ],
+      "url": "https://paulgraham.com/greatwork.html",
+      "published_at": "2023-07",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": "取自作者静态页署名日期",
+      "est_minutes": 49,
+      "topic": "如何做出卓越工作",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-paul-graham-2",
+      "title": "What You'll Wish You'd Known",
+      "author_ids": [
+        "paul-graham"
+      ],
+      "url": "https://paulgraham.com/hs.html",
+      "published_at": "2005-01",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": "取自作者静态页署名日期",
+      "est_minutes": 21,
+      "topic": "人生方向与早期选择",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-henrik-karlsson-1",
+      "title": "Four useful questions",
+      "author_ids": [
+        "henrik-karlsson"
+      ],
+      "url": "https://www.henrikkarlsson.xyz/p/four-useful-questions",
+      "published_at": "2026-11-03",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 6,
+      "topic": "思维工具与自省问题",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-henrik-karlsson-2",
+      "title": "A project of one’s own",
+      "author_ids": [
+        "henrik-karlsson"
+      ],
+      "url": "https://www.henrikkarlsson.xyz/p/a-project-of-ones-own",
+      "published_at": "2026-10-22",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 3,
+      "topic": "找到自己的长期项目",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-henrik-karlsson-3",
+      "title": "First we shape our feedback loops; then they shape us",
+      "author_ids": [
+        "henrik-karlsson"
+      ],
+      "url": "https://www.henrikkarlsson.xyz/p/feedback-loops",
+      "published_at": "2026-08-26",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 6,
+      "topic": "环境反馈与自我塑形",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-adam-mastroianni-1",
+      "title": "Actually good advice",
+      "author_ids": [
+        "adam-mastroianni"
+      ],
+      "url": "https://www.experimental-history.com/p/actually-good-advice",
+      "published_at": "2026-08-25",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 3,
+      "topic": "识别真正有用的建议",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-adam-mastroianni-2",
+      "title": "Incentives are for losers",
+      "author_ids": [
+        "adam-mastroianni"
+      ],
+      "url": "https://www.experimental-history.com/p/incentives-are-for-losers",
+      "published_at": "2026-08-05",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 15,
+      "topic": "激励机制与组织真相",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-dan-luu-1",
+      "title": "There's no point at which turning your brain off will work",
+      "author_ids": [
+        "dan-luu"
+      ],
+      "url": "https://danluu.com/brain-off/",
+      "published_at": null,
+      "date_precision": "unknown",
+      "date_status": "undated",
+      "date_note": "源站静态文章页未标注明确发表日期",
+      "est_minutes": 13,
+      "topic": "AI时代不停止思考",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-dan-luu-2",
+      "title": "The benchmarkpocalypse",
+      "author_ids": [
+        "dan-luu"
+      ],
+      "url": "https://danluu.com/benchpocalypse/",
+      "published_at": null,
+      "date_precision": "unknown",
+      "date_status": "undated",
+      "date_note": "源站静态文章页未标注明确发表日期",
+      "est_minutes": 16,
+      "topic": "评估基准与认知甄别",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-chip-huyen-1",
+      "title": "Agents",
+      "author_ids": [
+        "chip-huyen"
+      ],
+      "url": "https://huyenchip.com/2025/01/07/agents.html",
+      "published_at": "2025-01-07",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 34,
+      "topic": "AI智能体系统认知",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-chip-huyen-2",
+      "title": "Generative AI Strategy",
+      "author_ids": [
+        "chip-huyen"
+      ],
+      "url": "https://huyenchip.com/2023/06/07/generative-ai-strategy.html",
+      "published_at": "2023-06-07",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 3,
+      "topic": "生成式AI战略定位",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-cedric-chin-1",
+      "title": "Tacit Knowledge, Company Brains, and AI",
+      "author_ids": [
+        "cedric-chin"
+      ],
+      "url": "https://commoncog.com/tacit-knowledge-company-brains-ai/",
+      "published_at": "2026-11-23",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 4,
+      "topic": "隐性知识与AI时代能力",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-cedric-chin-2",
+      "title": "How to Handle Disruptive Change",
+      "author_ids": [
+        "cedric-chin"
+      ],
+      "url": "https://commoncog.com/how-to-handle-disruptive-change/",
+      "published_at": "2026-09-16",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 3,
+      "topic": "应对颠覆性变化",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-cate-hall-1",
+      "title": "Rightness is a prison",
+      "author_ids": [
+        "cate-hall"
+      ],
+      "url": "https://usefulfictions.substack.com/p/rightness-is-a-prison",
+      "published_at": "2025-08-20",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 8,
+      "topic": "破除求全执念与行动",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-cate-hall-2",
+      "title": "Burnout is breaking a sacred pact",
+      "author_ids": [
+        "cate-hall"
+      ],
+      "url": "https://usefulfictions.substack.com/p/burnout-is-breaking-a-sacred-pact",
+      "published_at": "2026-01-07",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 9,
+      "topic": "工作倦怠与自我契约",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-andy-matuschak-1",
+      "title": "How Might We Learn?",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "url": "https://andymatuschak.org/hmwl",
+      "published_at": null,
+      "date_precision": "unknown",
+      "date_status": "undated",
+      "date_note": "源站静态文章页未标注明确发表日期",
+      "est_minutes": 23,
+      "topic": "AI时代的深度习得",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-andy-matuschak-2",
+      "title": "Apps and programming: two accidental tyrannies",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "url": "https://andymatuschak.org/tat",
+      "published_at": null,
+      "date_precision": "unknown",
+      "date_status": "undated",
+      "date_note": "源站静态文章页未标注明确发表日期",
+      "est_minutes": 31,
+      "topic": "工具边界与创造自由",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-lawrence-yeo-1",
+      "title": "AI Is an Extension of Your Creative Self",
+      "author_ids": [
+        "lawrence-yeo"
+      ],
+      "url": "https://moretothat.com/ai-is-an-extension-of-your-creative-self/",
+      "published_at": "2026-09-30",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 8,
+      "topic": "AI与创造性自我延伸",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-lawrence-yeo-2",
+      "title": "The Three Principles of Self-Understanding",
+      "author_ids": [
+        "lawrence-yeo"
+      ],
+      "url": "https://moretothat.com/the-three-principles-of-self-understanding/",
+      "published_at": "2025-12-10",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 4,
+      "topic": "自我理解与内在定位",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-kevin-simler-1",
+      "title": "Here Be Sermons",
+      "author_ids": [
+        "kevin-simler"
+      ],
+      "url": "https://meltingasphalt.com/here-be-sermons/",
+      "published_at": "2017-09-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站文章核验，发表日期取自作者同域名官方 RSS/Atom 订阅源",
+      "est_minutes": 19,
+      "topic": "道德直觉与社交信号",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-naval-ravikant-1",
+      "title": "Live in the Future",
+      "author_ids": [
+        "naval-ravikant"
+      ],
+      "url": "https://nav.al/future",
+      "published_at": "2026-07-03",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 3,
+      "topic": "活在未来与时代预判",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-naval-ravikant-2",
+      "title": "Waste Tokens, Save Time",
+      "author_ids": [
+        "naval-ravikant"
+      ],
+      "url": "https://nav.al/tokens",
+      "published_at": "2026-05-27",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 10,
+      "topic": "AI时代算力与时间杠杆",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-nabeel-qureshi-1",
+      "title": "Principles",
+      "author_ids": [
+        "nabeel-qureshi"
+      ],
+      "url": "https://nabeelqu.substack.com/p/principles",
+      "published_at": "2025-01-12",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 7,
+      "topic": "个人原则与决策框架",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-ben-kuhn-1",
+      "title": "Impact, agency, and taste",
+      "author_ids": [
+        "ben-kuhn"
+      ],
+      "url": "https://www.benkuhn.net/impact/",
+      "published_at": "2025-04-19",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站文章核验，发表日期取自作者同域名官方 RSS/Atom 订阅源",
+      "est_minutes": 10,
+      "topic": "影响力、能动性与品味",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-ben-kuhn-2",
+      "title": "Trust as a bottleneck to growing teams quickly",
+      "author_ids": [
+        "ben-kuhn"
+      ],
+      "url": "https://www.benkuhn.net/trust/",
+      "published_at": "2024-07-13",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站文章核验，发表日期取自作者同域名官方 RSS/Atom 订阅源",
+      "est_minutes": 6,
+      "topic": "组织信任与团队成长",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-shawn-wang-1",
+      "title": "What you can do in a decade",
+      "author_ids": [
+        "shawn-wang"
+      ],
+      "url": "https://swyx.io/decade",
+      "published_at": "2026-04-22",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 6,
+      "topic": "十年尺度下的个人跃迁",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-craig-mod-1",
+      "title": "As We May Read",
+      "author_ids": [
+        "craig-mod"
+      ],
+      "url": "https://craigmod.com/essays/as_we_may_read/",
+      "published_at": null,
+      "date_precision": "unknown",
+      "date_status": "undated",
+      "date_note": "源站静态文章页未标注明确发表日期",
+      "est_minutes": 5,
+      "topic": "数字阅读与专注秩序",
+      "source_checked_at": "2026-12-19T16:09:32+00:00"
+    }
+  ]
+}

@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>人生董事会 · Life Committee — 昼 · 策展画廊</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    .font-mono-num { font-variant-numeric: tabular-nums; }
+    .cv-row { content-visibility: auto; contain-intrinsic-size: auto 120px; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-bg dark:bg-dark-bg text-light-text dark:text-dark-text font-body antialiased selection:bg-light-accent-soft selection:text-light-on-accent-soft">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Top Navigation Shell -->
+    <header class="sticky top-0 z-40 min-h-[56px] bg-light-surface dark:bg-dark-surface border-b border-light-border dark:border-dark-border">
+      <div class="max-w-6xl mx-auto px-gutter-lg h-[56px] flex items-center justify-between gap-gutter-md">
+        <!-- Brand Mark & Index -->
+        <div class="flex items-center gap-3">
+          <a href="#" class="flex items-center gap-2.5 group focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-accent">
+            <svg class="w-7 h-7 shrink-0" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="26" height="26" rx="3" class="fill-light-accent dark:fill-dark-accent"/>
+              <text x="14" y="19" text-anchor="middle" font-size="14" font-weight="600" class="fill-light-on-accent dark:fill-dark-on-accent" font-family="Noto Sans SC, sans-serif">董</text>
+            </svg>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text tracking-tight">人生董事会</span>
+          </a>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-3 dark:text-dark-text-3 border border-light-border dark:border-dark-border">INDEX 42</span>
+        </div>
+
+        <!-- Primary Links -->
+        <nav aria-label="主导航" class="hidden lg:flex items-center gap-6">
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text dark:text-dark-text border-b-2 border-light-accent dark:border-dark-accent py-4">探索</a>
+          <a href="articles-desktop.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text-2 dark:text-dark-text-2 hover:text-light-text dark:hover:text-dark-text py-4 transition-colors">文章时间线</a>
+          <a href="#committee" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text-2 dark:text-dark-text-2 hover:text-light-text dark:hover:text-dark-text py-4 transition-colors">委员会</a>
+          <a href="#dilemmas" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text-2 dark:text-dark-text-2 hover:text-light-text dark:hover:text-dark-text py-4 transition-colors">困境馆</a>
+          <a href="#skill" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text-2 dark:text-dark-text-2 hover:text-light-text dark:hover:text-dark-text py-4 transition-colors">Skill</a>
+          <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text-2 dark:text-dark-text-2 hover:text-light-text dark:hover:text-dark-text py-4 transition-colors">关于</a>
+        </nav>
+
+        <!-- Global Controls -->
+        <div class="flex items-center gap-2.5">
+          <button type="button" id="cmd-trigger" class="inline-flex items-center gap-2 h-9 px-3 rounded-arch border border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg text-light-text-2 dark:text-dark-text-2 hover:border-light-control dark:hover:border-dark-control transition-colors">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <span data-design-text-token="label-md" class="hidden sm:inline font-label text-label-md">全站检索</span>
+            <kbd data-design-text-token="mono-sm" class="font-mono text-mono-sm px-1.5 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-3 dark:text-dark-text-3 border border-light-border dark:border-dark-border">⌘K</kbd>
+          </button>
+
+          <button type="button" id="theme-toggle" aria-label="切换昼夜沙龙模式" class="inline-flex items-center justify-center w-9 h-9 rounded-arch border border-light-border dark:border-dark-border bg-light-surface dark:bg-dark-surface text-light-text-2 dark:text-dark-text-2 hover:border-light-control dark:hover:border-dark-control transition-colors">
+            <svg id="icon-sun" class="w-4 h-4 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+            </svg>
+            <svg id="icon-moon" class="w-4 h-4 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <a href="#board" class="inline-flex items-center gap-1.5 h-9 px-3 rounded-arch bg-light-accent-soft dark:bg-dark-accent-soft text-light-on-accent-soft dark:text-dark-on-accent-soft border border-light-accent/25 dark:border-dark-accent/25 hover:opacity-90 transition-opacity">
+            <span data-design-text-token="label-md" class="font-label text-label-md">收藏</span>
+            <span id="board-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num">3</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1">
+
+      <!-- Asymmetric 12-Col Hero -->
+      <section class="border-b border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-md lg:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left: 7 Cols Cognitive Calibration Framing -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-3">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-text-3 dark:text-dark-text-3">COGNITIVE CALIBRATION · HIGH HALF-LIFE ARCHIVE</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-light-text dark:text-dark-text text-balance">
+              在喧嚣与变局中，校准你的思考坐标系
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-text-2 dark:text-dark-text-2 max-w-prose text-pretty">
+              纯静态人文策展与认知校准档案库。收录经得起时间检验的高半衰期经典随笔与 AI 时代认知重构文献，帮助遇困者拆解复杂决策、重建独立判断力与行动坐标。
+            </p>
+
+            <!-- Quick-Jump Dilemma Pill Row -->
+            <div class="flex flex-col gap-2.5 pt-1">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">直达当前困境：</span>
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="#dilemmas" class="inline-flex items-center px-3 py-1.5 rounded-arch bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-control dark:hover:border-dark-control text-light-text dark:text-dark-text font-label text-label-md transition-colors">
+                  <span data-design-text-token="label-md">职业重塑</span>
+                </a>
+                <a href="#dilemmas" class="inline-flex items-center px-3 py-1.5 rounded-arch bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-control dark:hover:border-dark-control text-light-text dark:text-dark-text font-label text-label-md transition-colors">
+                  <span data-design-text-token="label-md">复杂决策</span>
+                </a>
+                <a href="#dilemmas" class="inline-flex items-center px-3 py-1.5 rounded-arch bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-control dark:hover:border-dark-control text-light-text dark:text-dark-text font-label text-label-md transition-colors">
+                  <span data-design-text-token="label-md">AI 时代能力</span>
+                </a>
+                <a href="#dilemmas" class="inline-flex items-center px-3 py-1.5 rounded-arch bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-control dark:hover:border-dark-control text-light-text dark:text-dark-text font-label text-label-md transition-colors">
+                  <span data-design-text-token="label-md">信息过载</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Primary & Ghost CTAs -->
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="articles-desktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 min-h-[40px] px-5 py-2 rounded-arch bg-light-accent dark:bg-dark-accent text-light-on-accent dark:text-dark-on-accent font-label text-label-lg hover:opacity-90 active:scale-[0.985] transition-colors">
+                <span data-design-text-token="label-lg">进入文章时间线</span>
+              </a>
+              <a href="#dilemmas" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 min-h-[40px] px-5 py-2 rounded-arch bg-transparent border border-light-control dark:border-dark-control text-light-text dark:text-dark-text font-label text-label-lg hover:bg-light-surface-2 dark:hover:bg-dark-surface-2 active:scale-[0.985] transition-colors">
+                <span data-design-text-token="label-lg">按困境找定位</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: 5 Cols Serendipity Thinker Card -->
+          <div class="lg:col-span-5">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border rounded-arch p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2 pb-3 border-b border-light-border dark:border-dark-border">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-text-3 dark:text-dark-text-3">思想偶遇 · SERENDIPITY</span>
+                <span id="ser-no" data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">NO.004</span>
+              </div>
+
+              <!-- Grayscale Ink Portrait Frame + Thinker Identity -->
+              <div class="flex items-start gap-4">
+                <div class="w-16 h-16 shrink-0 rounded-arch bg-light-surface-2 dark:bg-dark-surface-2 border border-light-border dark:border-dark-border flex items-center justify-center p-1.5">
+                  <svg id="ser-svg" class="w-full h-full" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                    <circle cx="32" cy="32" r="28" class="stroke-light-text dark:stroke-dark-text" stroke-width="1.5"/>
+                    <circle cx="32" cy="24" r="9" class="stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.5"/>
+                    <path d="M16 50c3.5-8.5 9.5-12 16-12s12.5 3.5 16 12" class="stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.5" stroke-linecap="round"/>
+                    <rect x="44" y="42" width="12" height="12" rx="2" class="fill-light-accent dark:fill-dark-accent"/>
+                    <text x="50" y="51" text-anchor="middle" font-size="8" font-weight="600" class="fill-light-on-accent dark:fill-dark-on-accent" font-family="Noto Sans SC, sans-serif">印</text>
+                  </svg>
+                </div>
+                <div class="flex flex-col gap-1 min-w-0">
+                  <h2 id="ser-name" data-design-text-token="title-lg" class="font-title text-title-lg text-light-text dark:text-dark-text">查理·芒格 Charlie Munger</h2>
+                  <p id="ser-role" data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">伯克希尔·哈撒韦副主席 · 多元思维模型</p>
+                </div>
+              </div>
+
+              <!-- Core Mental Model Tags -->
+              <div id="ser-models" class="flex flex-wrap gap-1.5">
+                <span data-design-text-token="label-md" class="px-2.5 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-md">多元思维模型</span>
+                <span data-design-text-token="label-md" class="px-2.5 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-md">逆向思考</span>
+                <span data-design-text-token="label-md" class="px-2.5 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-md">能力圈边界</span>
+              </div>
+
+              <!-- Quote Hook -->
+              <blockquote class="p-3.5 rounded-arch bg-light-surface-2 dark:bg-dark-surface-2 border-l-2 border-light-accent dark:border-dark-accent">
+                <p id="ser-quote" data-design-text-token="body-md" class="font-body text-body-md text-light-text dark:text-dark-text text-pretty">
+                  “反过来想，总是反过来想。避免显而易见的愚蠢，比试图显得聪明更能建立长期优势。”
+                </p>
+              </blockquote>
+
+              <!-- Actions -->
+              <footer class="pt-3 border-t border-light-border dark:border-dark-border flex items-center justify-between gap-3">
+                <button type="button" id="ser-next" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-1.5 min-h-[36px] px-3.5 py-1.5 rounded-arch border border-light-control dark:border-dark-control bg-light-surface dark:bg-dark-surface text-light-text dark:text-dark-text font-label text-label-md hover:bg-light-surface-2 dark:hover:bg-dark-surface-2 transition-colors">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                    <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+                    <polyline points="21 3 21 9 15 9"></polyline>
+                  </svg>
+                  <span data-design-text-token="label-md">换一位</span>
+                </button>
+                <button type="button" id="ser-save" class="inline-flex items-center justify-center gap-1.5 min-h-[36px] px-4 py-1.5 rounded-arch bg-light-accent dark:bg-dark-accent text-light-on-accent dark:text-dark-on-accent font-label text-label-md hover:opacity-90 transition-opacity">
+                  <span data-design-text-token="label-md">收藏入席</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 01: Latest High-Half-Life & AI-Era Timeline Preview -->
+      <section class="border-b border-light-border dark:border-dark-border bg-light-surface dark:bg-dark-surface">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-md">
+          <div class="flex flex-wrap items-baseline justify-between gap-4 mb-gutter-xl">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-text-3 dark:text-dark-text-3">SECTION 01 · CHRONOLOGICAL INDEX</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-text dark:text-dark-text">最新收录 · 严格日期倒序</h2>
+            </div>
+            <a href="articles-desktop.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-accent dark:text-dark-accent hover:underline underline-offset-4">
+              <span data-design-text-token="label-lg">查看完整文章时间线 →</span>
+            </a>
+          </div>
+
+          <div class="divide-y divide-light-border dark:divide-dark-border border-t border-b border-light-border dark:border-dark-border">
+            <!-- Row 1 -->
+            <article class="cv-row py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-start">
+              <div class="md:col-span-3 flex flex-wrap md:flex-col gap-1.5">
+                <div class="flex items-center gap-2">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md font-mono-num text-light-text dark:text-dark-text">2025-11-12</span>
+                  <span data-design-text-token="label-md" class="px-1.5 py-0.5 rounded-tag bg-light-accent-soft dark:bg-dark-accent-soft text-light-on-accent-soft dark:text-dark-on-accent-soft font-label text-label-md">代表篇</span>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">约 16 分钟 · Andrej Karpathy</span>
+              </div>
+              <div class="md:col-span-9 flex flex-col gap-2">
+                <div class="flex items-start justify-between gap-4">
+                  <a href="articles-desktop.html" data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text hover:text-light-accent dark:hover:text-dark-accent underline-offset-4 hover:underline">
+                    Software 3.0 与个人判断力的重构：当执行成本趋近于零 ↗
+                  </a>
+                  <span data-design-text-token="label-md" class="shrink-0 px-2.5 py-0.5 rounded-arch bg-light-read-soft dark:bg-dark-read-soft text-light-on-read-soft dark:text-dark-on-read-soft font-label text-label-md">已读 ✓</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-md">问题定义权</span>
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-md">AI 协作边界</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">
+                  适用场景：当你焦虑于“写代码/做执行技能正在贬值”，需要重新锚定人类不可替代的品味与问题定义能力时。
+                </p>
+              </div>
+            </article>
+
+            <!-- Row 2 -->
+            <article class="cv-row py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-start">
+              <div class="md:col-span-3 flex flex-wrap md:flex-col gap-1.5">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md font-mono-num text-light-text dark:text-dark-text">2025-09-04</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">约 12 分钟 · Paul Graham</span>
+              </div>
+              <div class="md:col-span-9 flex flex-col gap-2">
+                <div class="flex items-start justify-between gap-4">
+                  <a href="articles-desktop.html" data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text hover:text-light-accent dark:hover:text-dark-accent underline-offset-4 hover:underline">
+                    Founder Mode 与组织熵减：为什么平庸的委派会摧毁判断力 ↗
+                  </a>
+                </div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-md">跳过层级直觉</span>
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-md">第一手事实</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">
+                  适用场景：当你接手更大团队或项目后，发现“按教科书管理”反而导致关键信息失真与方向漂移时。
+                </p>
+              </div>
+            </article>
+
+            <!-- Row 3 -->
+            <article class="cv-row py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-start">
+              <div class="md:col-span-3 flex flex-wrap md:flex-col gap-1.5">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md font-mono-num text-light-text dark:text-dark-text">2025-06-18</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">约 14 分钟 · Annie Duke</span>
+              </div>
+              <div class="md:col-span-9 flex flex-col gap-2">
+                <div class="flex items-start justify-between gap-4">
+                  <a href="articles-desktop.html" data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text hover:text-light-accent dark:hover:text-dark-accent underline-offset-4 hover:underline">
+                    告别“以结果论英雄”：在概率世界里建立可复盘的决策清单 ↗
+                  </a>
+                </div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-md">Resulting 谬误</span>
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-md">事前验尸</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">
+                  适用场景：当你因为一次坏结果否定整个正确决策过程，或在重大换轨前需要系统性排查盲区时。
+                </p>
+              </div>
+            </article>
+
+            <!-- Row 4 -->
+            <article class="cv-row py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-start">
+              <div class="md:col-span-3 flex flex-wrap md:flex-col gap-1.5">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md font-mono-num text-light-text dark:text-dark-text">2025-03-22</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">约 11 分钟 · 王小波</span>
+              </div>
+              <div class="md:col-span-9 flex flex-col gap-2">
+                <div class="flex items-start justify-between gap-4">
+                  <a href="articles-desktop.html" data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text hover:text-light-accent dark:hover:text-dark-accent underline-offset-4 hover:underline">
+                    思维的乐趣与常识的尊严：抵御群体叙事的清醒练习 ↗
+                  </a>
+                </div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-md">独立常识</span>
+                  <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-md">反宏大叙事</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">
+                  适用场景：当你被周围焦虑情绪裹挟，需要回到朴素逻辑与个人理性尊严时。
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 02: Dilemma Exhibition Halls -->
+      <section id="dilemmas" class="border-b border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-md">
+          <div class="flex flex-col gap-1 mb-gutter-xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-text-3 dark:text-dark-text-3">SECTION 02 · DILEMMA EXHIBITION HALLS</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-text dark:text-dark-text">困境专题馆</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <!-- Dilemma 1 -->
+            <a href="articles-desktop.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-control dark:hover:border-dark-control rounded-arch p-5 flex flex-col justify-between gap-4 transition-colors">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text group-hover:text-light-accent dark:group-hover:text-dark-accent transition-colors">复杂决策与不确定性</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">14 位</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">
+                  比如：面对不可逆选择或信息残缺时迟迟无法拍板，害怕选错。
+                </p>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">核心模型：可逆性矩阵 · 事前验尸</span>
+              </div>
+              <div class="flex items-center -space-x-2 pt-2 border-t border-light-border dark:border-dark-border">
+                <svg class="w-7 h-7 rounded-full border border-light-border dark:border-dark-border bg-light-surface-2 dark:bg-dark-surface-2" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" class="fill-none stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.2"/><text x="14" y="17" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">芒</text></svg>
+                <svg class="w-7 h-7 rounded-full border border-light-border dark:border-dark-border bg-light-surface-2 dark:bg-dark-surface-2" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" class="fill-none stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.2"/><text x="14" y="17" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">贝</text></svg>
+                <svg class="w-7 h-7 rounded-full border border-light-border dark:border-dark-border bg-light-surface-2 dark:bg-dark-surface-2" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" class="fill-none stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.2"/><text x="14" y="17" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">塔</text></svg>
+              </div>
+            </a>
+
+            <!-- Dilemma 2 -->
+            <a href="articles-desktop.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-control dark:hover:border-dark-control rounded-arch p-5 flex flex-col justify-between gap-4 transition-colors">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text group-hover:text-light-accent dark:group-hover:text-dark-accent transition-colors">职业重塑与护城河</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">11 位</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">
+                  比如：处于职业瓶颈或行业下行期，不知道如何建立不可替代性。
+                </p>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">核心模型：专精知识 · 复利曲线</span>
+              </div>
+              <div class="flex items-center -space-x-2 pt-2 border-t border-light-border dark:border-dark-border">
+                <svg class="w-7 h-7 rounded-full border border-light-border dark:border-dark-border bg-light-surface-2 dark:bg-dark-surface-2" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" class="fill-none stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.2"/><text x="14" y="17" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">纳</text></svg>
+                <svg class="w-7 h-7 rounded-full border border-light-border dark:border-dark-border bg-light-surface-2 dark:bg-dark-surface-2" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" class="fill-none stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.2"/><text x="14" y="17" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">G</text></svg>
+                <svg class="w-7 h-7 rounded-full border border-light-border dark:border-dark-border bg-light-surface-2 dark:bg-dark-surface-2" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" class="fill-none stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.2"/><text x="14" y="17" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">张</text></svg>
+              </div>
+            </a>
+
+            <!-- Dilemma 3 -->
+            <a href="articles-desktop.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-control dark:hover:border-dark-control rounded-arch p-5 flex flex-col justify-between gap-4 transition-colors">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text group-hover:text-light-accent dark:group-hover:text-dark-accent transition-colors">AI 时代能力校准</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">9 位</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">
+                  比如：大模型替代基础执行后，担心自身技能贬值、找不到新坐标。
+                </p>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">核心模型：问题定义 · 品味护城河</span>
+              </div>
+              <div class="flex items-center -space-x-2 pt-2 border-t border-light-border dark:border-dark-border">
+                <svg class="w-7 h-7 rounded-full border border-light-border dark:border-dark-border bg-light-surface-2 dark:bg-dark-surface-2" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" class="fill-none stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.2"/><text x="14" y="17" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">K</text></svg>
+                <svg class="w-7 h-7 rounded-full border border-light-border dark:border-dark-border bg-light-surface-2 dark:bg-dark-surface-2" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" class="fill-none stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.2"/><text x="14" y="17" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">M</text></svg>
+              </div>
+            </a>
+
+            <!-- Dilemma 4 -->
+            <a href="articles-desktop.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border hover:border-light-control dark:hover:border-dark-control rounded-arch p-5 flex flex-col justify-between gap-4 transition-colors">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text group-hover:text-light-accent dark:group-hover:text-dark-accent transition-colors">信息过载与精神内耗</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">8 位</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">
+                  比如：每天刷大量碎片资讯却越看越焦虑，无法沉下心完成深度思考。
+                </p>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">核心模型：林迪效应 · 信息节食</span>
+              </div>
+              <div class="flex items-center -space-x-2 pt-2 border-t border-light-border dark:border-dark-border">
+                <svg class="w-7 h-7 rounded-full border border-light-border dark:border-dark-border bg-light-surface-2 dark:bg-dark-surface-2" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" class="fill-none stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.2"/><text x="14" y="17" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">王</text></svg>
+                <svg class="w-7 h-7 rounded-full border border-light-border dark:border-dark-border bg-light-surface-2 dark:bg-dark-surface-2" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10" class="fill-none stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.2"/><text x="14" y="17" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">蒙</text></svg>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 03: Featured Committee Dossiers + Remote AI Skill CLI -->
+      <section id="committee" class="bg-light-surface dark:bg-dark-surface">
+        <div class="max-w-6xl mx-auto px-gutter-lg py-section-md flex flex-col gap-section-md">
+
+          <!-- Tabbed Showcase -->
+          <div>
+            <div class="flex flex-wrap items-end justify-between gap-4 mb-gutter-xl pb-4 border-b border-light-border dark:border-dark-border">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-text-3 dark:text-dark-text-3">SECTION 03 · COMMITTEE DOSSIERS</span>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-text dark:text-dark-text">精选委员卷宗</h2>
+              </div>
+
+              <!-- Tabs -->
+              <div role="tablist" aria-label="委员分类" class="inline-flex rounded-arch border border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg p-1 gap-1">
+                <button type="button" role="tab" aria-selected="true" data-tab="featured" class="tab-btn px-3.5 py-1.5 rounded-tag bg-light-surface dark:bg-dark-surface text-light-text dark:text-dark-text border border-light-border dark:border-dark-border font-label text-label-md">精选代表</button>
+                <button type="button" role="tab" aria-selected="false" data-tab="indie" class="tab-btn px-3.5 py-1.5 rounded-tag text-light-text-2 dark:text-dark-text-2 hover:text-light-text dark:hover:text-dark-text font-label text-label-md">独立佳作</button>
+              </div>
+            </div>
+
+            <!-- Tab Panel: Featured -->
+            <div id="panel-featured" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+              <article class="h-full bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border rounded-arch p-5 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">NO.001</span>
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" class="stroke-light-text dark:stroke-dark-text" stroke-width="1.5"/><text x="12" y="15" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">PG</text></svg>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text">Paul Graham</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">YC 联合创始人 · 独立思考与创业</p>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">“做人们真正想要的东西，并保持小而敏锐的独立判断。”</p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">18 篇收录</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">已入席 ✓</span>
+                </div>
+              </article>
+
+              <article class="h-full bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border rounded-arch p-5 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">NO.004</span>
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" class="stroke-light-text dark:stroke-dark-text" stroke-width="1.5"/><text x="12" y="15" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">芒</text></svg>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text">查理·芒格 Charlie Munger</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">多元思维模型 · 长期主义决策</p>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">“手里只有锤子的人，看什么都像钉子。”</p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">12 篇收录</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-text-2 dark:text-dark-text-2">查看卷宗 →</span>
+                </div>
+              </article>
+
+              <article class="h-full bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border rounded-arch p-5 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">NO.011</span>
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" class="stroke-light-text dark:stroke-dark-text" stroke-width="1.5"/><text x="12" y="15" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">张</text></svg>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text">张潇雨</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">独立创作者 · 商业与个人选择</p>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">“把人生当作一系列不对称赔率的长期配置。”</p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">9 篇收录</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">已入席 ✓</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Tab Panel: Indie -->
+            <div id="panel-indie" hidden class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+              <article class="h-full bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border rounded-arch p-5 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">NO.027</span>
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" class="stroke-light-text dark:stroke-dark-text" stroke-width="1.5"/><text x="12" y="15" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">陈</text></svg>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text">陈嘉映</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">哲学学者 · 语言的边界与常识</p>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">“哲学不是提供答案，而是澄清我们究竟在问什么问题。”</p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">7 篇收录</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-text-2 dark:text-dark-text-2">查看卷宗 →</span>
+                </div>
+              </article>
+
+              <article class="h-full bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border rounded-arch p-5 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">NO.031</span>
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" class="stroke-light-text dark:stroke-dark-text" stroke-width="1.5"/><text x="12" y="15" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">AD</text></svg>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text">Annie Duke</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">决策科学家 · 概率博弈与复盘</p>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">“把好决策与好运气拆开，才能真正积累经验。”</p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">6 篇收录</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-text-2 dark:text-dark-text-2">查看卷宗 →</span>
+                </div>
+              </article>
+
+              <article class="h-full bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border rounded-arch p-5 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">NO.038</span>
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" class="stroke-light-text dark:stroke-dark-text" stroke-width="1.5"/><text x="12" y="15" text-anchor="middle" font-size="9" class="fill-light-text dark:fill-dark-text">AK</text></svg>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text">Andrej Karpathy</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">AI 研究者 · Software 3.0 范式</p>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">“自然语言正在成为新的编程语言，核心竞争力是问题抽象。”</p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-light-border dark:border-dark-border">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">5 篇收录</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">已入席 ✓</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Remote AI Skill CLI Integration Panel -->
+          <div id="skill" class="bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border rounded-arch p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-5 flex flex-col gap-3">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-text-3 dark:text-dark-text-3">REMOTE AI SKILL · CLI INTEGRATION</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-text dark:text-dark-text">把“人生董事会”接入你的 AI Agent</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">
+                通过零后端静态索引 Skill，让本地 AI 助手在分析复杂决策时自动检索对应委员与思维模型。
+              </p>
+              <div class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-arch bg-light-surface dark:bg-dark-surface border border-light-control dark:border-dark-control">
+                <code data-design-text-token="mono-md" class="font-mono text-mono-md text-light-text dark:text-dark-text">npx skills add life-committee/calibrator</code>
+                <button type="button" id="copy-cli" class="px-2.5 py-1 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 hover:text-light-text dark:hover:text-dark-text font-label text-label-md">复制</button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <div class="p-4 rounded-arch bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border flex flex-col gap-1.5">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-accent dark:text-dark-accent">STEP 01</span>
+                <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-text dark:text-dark-text">安装静态 Skill</h4>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">一行命令拉取思维模型索引与困境映射表。</p>
+              </div>
+              <div class="p-4 rounded-arch bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border flex flex-col gap-1.5">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-accent dark:text-dark-accent">STEP 02</span>
+                <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-text dark:text-dark-text">匹配困境与委员</h4>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">输入当前纠结，自动召回 2–3 位跨学科委员视角。</p>
+              </div>
+              <div class="p-4 rounded-arch bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border flex flex-col gap-1.5">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-accent dark:text-dark-accent">STEP 03</span>
+                <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-text dark:text-dark-text">输出校准清单</h4>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-2 dark:text-dark-text-2">附带高半衰期原文出处与可验证行动问题。</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="about" class="border-t border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-6 flex flex-wrap items-center justify-between gap-4">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">
+          人生董事会 · Life Committee — 纯静态零后端中文人文策展与认知校准档案
+        </p>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">DAY GALLERY / NIGHT SALON</span>
+      </div>
+    </footer>
+
+    <!-- Command Search Dialog -->
+    <dialog id="cmd-dialog" class="rounded-dialog bg-light-surface dark:bg-dark-surface border border-light-control dark:border-dark-control p-0 w-[min(92vw,40rem)] text-light-text dark:text-dark-text backdrop:bg-light-text/35">
+      <div class="p-4 border-b border-light-border dark:border-dark-border flex items-center gap-3">
+        <svg class="w-4 h-4 text-light-text-3 dark:text-dark-text-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
+        <input id="cmd-input" type="search" placeholder="检索委员、困境专题、思维模型或文章..." class="w-full bg-transparent border-0 focus:ring-0 text-body-md text-light-text dark:text-dark-text placeholder:text-light-text-3 dark:placeholder:text-dark-text-3 p-0">
+        <button type="button" id="cmd-close" class="px-2 py-1 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">ESC</button>
+      </div>
+      <div class="p-4 flex flex-col gap-2 max-h-72 overflow-y-auto">
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">快速跳转</span>
+        <a href="articles-desktop.html" class="px-3 py-2 rounded-arch hover:bg-light-surface-2 dark:hover:bg-dark-surface-2 flex items-center justify-between">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">文章时间线 · 全站逆序收录</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">/articles/</span>
+        </a>
+        <a href="#dilemmas" class="px-3 py-2 rounded-arch hover:bg-light-surface-2 dark:hover:bg-dark-surface-2 flex items-center justify-between">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">复杂决策与不确定性 · 困境馆</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">14 位</span>
+        </a>
+      </div>
+    </dialog>
+
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const themeBtn = document.getElementById('theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          root.classList.toggle('dark');
+        });
+      }
+
+      const cmdDialog = document.getElementById('cmd-dialog');
+      const cmdTrigger = document.getElementById('cmd-trigger');
+      const cmdClose = document.getElementById('cmd-close');
+      if (cmdTrigger && cmdDialog) {
+        cmdTrigger.addEventListener('click', () => cmdDialog.showModal());
+      }
+      if (cmdClose && cmdDialog) {
+        cmdClose.addEventListener('click', () => cmdDialog.close());
+      }
+      document.addEventListener('keydown', (e) => {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          if (cmdDialog && !cmdDialog.open) cmdDialog.showModal();
+        }
+      });
+
+      const thinkers = [
+        {
+          no: 'NO.004',
+          name: '查理·芒格 Charlie Munger',
+          role: '伯克希尔·哈撒韦副主席 · 多元思维模型',
+          models: ['多元思维模型', '逆向思考', '能力圈边界'],
+          quote: '“反过来想，总是反过来想。避免显而易见的愚蠢，比试图显得聪明更能建立长期优势。”'
+        },
+        {
+          no: 'NO.001',
+          name: 'Paul Graham',
+          role: 'Y Combinator 联合创始人 · 独立思考与创业',
+          models: ['第一性原理', '小步快跑', 'Founder Mode'],
+          quote: '“把时间花在解决真正重要的问题上，而不是模仿主流叙事里的忙碌。”'
+        },
+        {
+          no: 'NO.038',
+          name: 'Andrej Karpathy',
+          role: 'AI 研究者 · Software 3.0 范式',
+          models: ['问题定义权', 'AI 协作边界', '第一手直觉'],
+          quote: '“当执行成本趋近于零，真正稀缺的是判断什么值得被构建的品味。”'
+        }
+      ];
+
+      let idx = 0;
+      const nextBtn = document.getElementById('ser-next');
+      const saveBtn = document.getElementById('ser-save');
+      const boardCount = document.getElementById('board-count');
+      let count = 3;
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          idx = (idx + 1) % thinkers.length;
+          const t = thinkers[idx];
+          document.getElementById('ser-no').textContent = t.no;
+          document.getElementById('ser-name').textContent = t.name;
+          document.getElementById('ser-role').textContent = t.role;
+          document.getElementById('ser-quote').textContent = t.quote;
+          const container = document.getElementById('ser-models');
+          container.innerHTML = t.models.map(m =>
+            '<span data-design-text-token="label-md" class="px-2.5 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-md">' + m + '</span>'
+          ).join('');
+        });
+      }
+
+      if (saveBtn) {
+        saveBtn.addEventListener('click', () => {
+          const saved = saveBtn.dataset.saved === 'true';
+          saveBtn.dataset.saved = saved ? 'false' : 'true';
+          count = saved ? count - 1 : count + 1;
+          boardCount.textContent = String(count);
+          saveBtn.querySelector('span').textContent = saved ? '收藏入席' : '已收藏 ✓';
+        });
+      }
+
+      const tabBtns = document.querySelectorAll('.tab-btn');
+      const panelFeatured = document.getElementById('panel-featured');
+      const panelIndie = document.getElementById('panel-indie');
+      tabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.tab;
+          tabBtns.forEach(b => {
+            const active = b.dataset.tab === target;
+            b.setAttribute('aria-selected', String(active));
+            b.className = active
+              ? 'tab-btn px-3.5 py-1.5 rounded-tag bg-light-surface dark:bg-dark-surface text-light-text dark:text-dark-text border border-light-border dark:border-dark-border font-label text-label-md'
+              : 'tab-btn px-3.5 py-1.5 rounded-tag text-light-text-2 dark:text-dark-text-2 hover:text-light-text dark:hover:text-dark-text font-label text-label-md';
+          });
+          if (target === 'featured') {
+            panelFeatured.removeAttribute('hidden');
+            panelIndie.setAttribute('hidden', '');
+          } else {
+            panelIndie.removeAttribute('hidden');
+            panelFeatured.setAttribute('hidden', '');
+          }
+        });
+      });
+
+      const copyBtn = document.getElementById('copy-cli');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          copyBtn.textContent = '已复制 ✓';
+          setTimeout(() => { copyBtn.textContent = '复制'; }, 1500);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

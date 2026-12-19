@@ -1,15 +1,24 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { loadArticles, loadAuthors, loadDilemmas, loadTags } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "关于与版权",
-  description: "关于「人生董事会」的愿景、双端架构、数据策展方法与版权底线。",
+  description: "关于「人生董事会」的定位、双端架构、数据策展方法与版权底线。",
 };
 
-export default function AboutPage() {
+export default async function AboutPage() {
+  const [authors, articles, { groups }, tags] = await Promise.all([
+    loadAuthors(),
+    loadArticles(),
+    loadDilemmas(),
+    loadTags(),
+  ]);
+  const dilemmaCount = groups.reduce((sum, g) => sum + g.dilemmas.length, 0);
+
   return (
     <article className="mx-auto max-w-2xl px-5 pb-16 pt-10">
-      <p className="font-mono-num text-[11px] tracking-[0.14em] text-text-3">
+      <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
         ABOUT · 关于本站
       </p>
       <h1 className="mt-2 text-3xl font-semibold tracking-tight text-text sm:text-4xl">
@@ -18,28 +27,31 @@ export default function AboutPage() {
 
       <div className="prose-copy mt-8 space-y-6 text-[0.98rem] text-text">
         <p>
-          「人生董事会」源于一个简单的愿望：把散落在互联网角落、真正认真探讨过「如何思考、工作、决策与生活」的四百余位作者与近六百篇长文，整理成一座安静、现代、可漫游的思想索引。昼为策展画廊，夜为思想沙龙。
+          「人生董事会」围绕「帮助遇到决策困难的人重新找到定位、锻炼独立思维能力」而策展：将经全量定位审计与源站核验后留存的{" "}
+          {authors.length} 位思想者与 {articles.length} 篇高半衰期长文，按{" "}
+          {dilemmaCount} 项人生与 AI 时代核心困境及 {tags.length}{" "}
+          个受控思维标签整理成一座安静、现代、可漫游的思想索引。昼为策展画廊，夜为思想沙龙。
         </p>
 
         <h2 className="pt-2 text-xl font-semibold text-text">
           为什么是「纯静态网站 + Agent Skill」？
         </h2>
         <p className="text-text-2">
-          本站刻意不引入账号系统、云端数据库、广告或站内聊天框。静态网站专注于策展、视觉节奏与自由探索，终点永远是让你点击外链、去读作者的原文；当你需要结合自身具体处境寻找建议时，可以通过配套的{" "}
+          本站刻意不引入账号系统、云端数据库、广告或站内聊天框。静态网站专注于策展、日期严格倒序时间线与自由探索，终点永远是让你点击外链、去读作者的原文；当你需要结合自身具体处境寻找建议时，可以通过配套的{" "}
           <Link
             href="/skill/"
             className="text-text underline underline-offset-4 hover:text-accent"
           >
             life-committee Skill
           </Link>
-          ，在你自己的 AI 客户端里直接从公开仓库拉取这份真实档案并展开深度问诊。
+          ，在你自己的 AI 客户端里直接从公开仓库拉取这份真实档案并展开深度推演。
         </p>
 
         <h2 className="pt-2 text-xl font-semibold text-text">
           数据来源与版权底线
         </h2>
         <p className="text-text-2">
-          本站不发布、不托管任何文章正文，仅展示公开的作者姓名、我们原创撰写的简介与一句话导读，以及指向公开原文出处与作者主站点的外部链接。所有外链文章的版权归原作者及原发布方所有。
+          本站不发布、不托管任何文章正文，仅展示公开的作者姓名、我们原创撰写的简介、思维模型提炼与决策适用场景，以及指向公开原文出处与作者主站点的外部链接。所有外链文章的版权归原作者及原发布方所有。
         </p>
 
         <h2 className="pt-2 text-xl font-semibold text-text">

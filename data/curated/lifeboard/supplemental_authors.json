@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-19T16:09:32+00:00",
+  "authors": [
+    {
+      "id": "ethan-mollick",
+      "name": "Ethan Mollick",
+      "name_en": "Ethan Mollick",
+      "kind": "person",
+      "primary_site": {
+        "url": "https://www.oneusefulthing.org",
+        "label": "oneusefulthing.org"
+      },
+      "aliases": [
+        "Ethan Mollick",
+        "One Useful Thing"
+      ]
+    },
+    {
+      "id": "andrej-karpathy",
+      "name": "Andrej Karpathy",
+      "name_en": "Andrej Karpathy",
+      "kind": "person",
+      "primary_site": {
+        "url": "https://karpathy.bearblog.dev",
+        "label": "karpathy.bearblog.dev"
+      },
+      "aliases": [
+        "Andrej Karpathy"
+      ]
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "name_en": "Simon Willison",
+      "kind": "person",
+      "primary_site": {
+        "url": "https://simonwillison.net",
+        "label": "simonwillison.net"
+      },
+      "aliases": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "dwarkesh-patel",
+      "name": "Dwarkesh Patel",
+      "name_en": "Dwarkesh Patel",
+      "kind": "person",
+      "primary_site": {
+        "url": "https://www.dwarkesh.com",
+        "label": "dwarkesh.com"
+      },
+      "aliases": [
+        "Dwarkesh Patel"
+      ]
+    },
+    {
+      "id": "maggie-appleton",
+      "name": "Maggie Appleton",
+      "name_en": "Maggie Appleton",
+      "kind": "person",
+      "primary_site": {
+        "url": "https://maggieappleton.com",
+        "label": "maggieappleton.com"
+      },
+      "aliases": [
+        "Maggie Appleton"
+      ]
+    },
+    {
+      "id": "derek-sivers",
+      "name": "Derek Sivers",
+      "name_en": "Derek Sivers",
+      "kind": "person",
+      "primary_site": {
+        "url": "https://sive.rs",
+        "label": "sive.rs"
+      },
+      "aliases": [
+        "Derek Sivers"
+      ]
+    }
+  ]
+}

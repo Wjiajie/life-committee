@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /*
- * 昼 · 策展画廊（精修 C） / 夜 · 思想沙龙（精修 E）
+ * 昼 · 策展画廊 / 夜 · 思想沙龙
  * 默认跟随系统偏好；<meta name="color-scheme"> 被 JS 更新后，
  * :has() 同步切换 :root 的 color-scheme 与 --resolved-scheme。
  */
@@ -15,7 +15,9 @@
   --text-3-l: #63635e;
   --accent-l: #a62626;
   --accent-fg-l: #ffffff;
+  --accent-soft-text-l: #7a1b1b;
   --read-l: #2f5e41;
+  --read-soft-text-l: #1f422c;
   --border-l: #e4e3de;
   --control-l: #767670;
   --portrait-mat-l: #f1f1ee;
@@ -32,7 +34,9 @@
   --text-3-d: #8e8c84;
   --accent-d: #d4a574;
   --accent-fg-d: #0d0d0f;
+  --accent-soft-text-d: #e8c49e;
   --read-d: #8fb996;
+  --read-soft-text-d: #a6cca9;
   --border-d: #26262b;
   --control-d: #67655e;
   --portrait-mat-d: #1f1e23;
@@ -49,7 +53,9 @@
   --text-3: var(--text-3-l);
   --accent: var(--accent-l);
   --accent-fg: var(--accent-fg-l);
+  --accent-soft-text: var(--accent-soft-text-l);
   --read: var(--read-l);
+  --read-soft-text: var(--read-soft-text-l);
   --border: var(--border-l);
   --control: var(--control-l);
   --portrait-mat: var(--portrait-mat-l);
@@ -70,7 +76,9 @@
     --text-3: var(--text-3-d);
     --accent: var(--accent-d);
     --accent-fg: var(--accent-fg-d);
+    --accent-soft-text: var(--accent-soft-text-d);
     --read: var(--read-d);
+    --read-soft-text: var(--read-soft-text-d);
     --border: var(--border-d);
     --control: var(--control-d);
     --portrait-mat: var(--portrait-mat-d);
@@ -99,7 +107,9 @@
     --text-3: light-dark(var(--text-3-l), var(--text-3-d));
     --accent: light-dark(var(--accent-l), var(--accent-d));
     --accent-fg: light-dark(var(--accent-fg-l), var(--accent-fg-d));
+    --accent-soft-text: light-dark(var(--accent-soft-text-l), var(--accent-soft-text-d));
     --read: light-dark(var(--read-l), var(--read-d));
+    --read-soft-text: light-dark(var(--read-soft-text-l), var(--read-soft-text-d));
     --border: light-dark(var(--border-l), var(--border-d));
     --control: light-dark(var(--control-l), var(--control-d));
     --portrait-mat: light-dark(var(--portrait-mat-l), var(--portrait-mat-d));
@@ -108,9 +118,9 @@
     --backdrop: light-dark(var(--backdrop-l), var(--backdrop-d));
   }
 
-  /* 派生半透明色（使用 in oklab，绝不使用 in oklch） */
-  --accent-soft: color-mix(in oklab, var(--accent) 10%, transparent);
-  --read-soft: color-mix(in oklab, var(--read) 12%, transparent);
+  /* 派生半透明色（使用 in oklab） */
+  --accent-soft: color-mix(in oklab, var(--accent) 11%, transparent);
+  --read-soft: color-mix(in oklab, var(--read) 13%, transparent);
   --selection-bg: color-mix(in oklab, var(--accent) 18%, transparent);
 
   /* 字体与动效 */
@@ -122,8 +132,8 @@
   --radius-arch: 3px;
   --radius-dialog: 8px;
   --ease: cubic-bezier(0.2, 0, 0, 1);
-  --dur-micro: 160ms;
-  --dur-state: 260ms;
+  --dur-micro: 120ms;
+  --dur-state: 200ms;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -142,7 +152,9 @@
   --color-text-3: var(--text-3);
   --color-accent: var(--accent);
   --color-accent-fg: var(--accent-fg);
+  --color-accent-soft-text: var(--accent-soft-text);
   --color-read: var(--read);
+  --color-read-soft-text: var(--read-soft-text);
   --color-border: var(--border);
   --color-control: var(--control);
   --font-sans: var(--font-ui);
@@ -153,7 +165,6 @@ html {
   container-type: scroll-state;
   scroll-behavior: smooth;
   accent-color: var(--accent);
-  /* 保持 scrollbar-width: auto，不对 scrollbar-color 做 transition */
   scrollbar-color: var(--scroll-thumb) var(--scroll-track);
 }
 
@@ -164,6 +175,7 @@ body {
   font-size: 1rem;
   line-height: 1.7;
   text-align: start;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -193,8 +205,8 @@ textarea {
 
 /* 排版：流式大标题 + 定向换行优化 + 舒适行宽 */
 .hero-title {
-  font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.6rem);
-  line-height: 1.12;
+  font-size: clamp(2rem, 1.35rem + 2.5vw, 3.25rem);
+  line-height: 1.14;
   letter-spacing: -0.03em;
   text-wrap: balance;
 }
@@ -210,7 +222,7 @@ h1, h2, h3, h4 {
   overflow-wrap: break-word;
 }
 
-/* 按钮（不写死 height，改用 min-block-size） */
+/* 按钮（min-block-size >= 40px，移动端粗指针友好） */
 .btn-primary {
   display: inline-flex;
   align-items: center;
@@ -272,6 +284,13 @@ h1, h2, h3, h4 {
 .btn-ghost:disabled {
   opacity: 0.4;
   cursor: not-allowed;
+}
+
+@media (pointer: coarse) {
+  .btn-primary,
+  .btn-ghost {
+    min-block-size: 2.75rem;
+  }
 }
 
 /* 滚动去噪顶栏 */
@@ -355,12 +374,12 @@ h1, h2, h3, h4 {
 
 .cv-row {
   content-visibility: auto;
-  contain-intrinsic-size: auto 64px;
+  contain-intrinsic-size: auto 120px;
 }
 
 /* 原生 ⌘K 搜索弹窗（居中 + 顶部留白） */
 dialog.cmd-dialog {
-  width: min(92vw, 40rem);
+  width: min(92vw, 42rem);
   max-height: 82vh;
   margin: 10vh auto auto;
   padding: 0;
@@ -398,7 +417,7 @@ dialog.cmd-dialog::backdrop {
 }
 
 .animate-plate {
-  animation: plate-fade 220ms var(--ease);
+  animation: plate-fade 200ms var(--ease);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -419,6 +438,23 @@ dialog.cmd-dialog::backdrop {
   }
   .portrait-vignette {
     display: none;
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111110 !important;
+  }
+  .cv-card,
+  .cv-row {
+    content-visibility: visible !important;
+    break-inside: avoid;
   }
 }
 

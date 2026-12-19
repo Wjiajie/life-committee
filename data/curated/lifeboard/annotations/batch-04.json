@@ -4,6 +4,20 @@
     {
       "article_id": "vol0027-c04",
       "summary": "作者在五十岁陷入婚姻危机与抑郁时，借追索休谟与佛教哲学的历史渊源，在智识探索中走出低谷。",
+      "mental_models": [
+        "智识锚点疗愈",
+        "思想史考据法",
+        "自我中心消解"
+      ],
+      "decision_scenarios": [
+        "遭遇中年婚姻家庭变故或职业低谷陷入崩溃时",
+        "用持续的严肃求知与研究把情绪空转变为行动"
+      ],
+      "tags": [
+        "deep-learning",
+        "attention-and-energy",
+        "long-term-compass"
+      ],
       "help": "solace",
       "dilemmas": [
         {
@@ -26,6 +40,20 @@
     {
       "article_id": "vol0075-c05",
       "summary": "借连环追问拆解人对结果的执念与恐惧，鼓励从童年想象般的自由视角重新盘点真正看重的生活。",
+      "mental_models": [
+        "剥离外压反问法",
+        "结果执念松绑",
+        "内在游戏心态"
+      ],
+      "decision_scenarios": [
+        "对现状不满却说不清自己究竟想过什么生活时",
+        "做人生决定总被他人期待与怕失败缚住手脚时"
+      ],
+      "tags": [
+        "first-principles",
+        "long-term-compass",
+        "agency-and-initiative"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -48,6 +76,20 @@
     {
       "article_id": "vol0038-c07",
       "summary": "梳理品味如何从艺术领域走进产品、社交与招聘判断，并把它当作一种可以刻意积累的隐性知识。",
+      "mental_models": [
+        "品味即隐性知识",
+        "跨场景鉴赏标尺",
+        "刻意偏好校准"
+      ],
+      "decision_scenarios": [
+        "招人、选品或打磨产品体验缺少清晰量化标准时",
+        "想摆脱随波逐流培养属于自己的审美与判断力时"
+      ],
+      "tags": [
+        "craft-and-taste",
+        "tacit-knowledge",
+        "deep-learning"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -70,6 +112,20 @@
     {
       "article_id": "vol0011-c04",
       "summary": "指出多数现实技能缺乏固定规则，只靠模板和刻意练习很难掌握，真正关键是贴近高手习得隐性知识。",
+      "mental_models": [
+        "显性与隐性知识二分",
+        "良构与非良构领域",
+        "近距离模仿学习"
+      ],
+      "decision_scenarios": [
+        "背熟了沟通或管理模板到实战场合依然卡壳时",
+        "判断一项技能该刷题训练还是贴身跟高手学徒时"
+      ],
+      "tags": [
+        "tacit-knowledge",
+        "deep-learning",
+        "career-positioning"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -87,6 +143,20 @@
     {
       "article_id": "vol0038-c06",
       "summary": "质疑脱离现实的决策推演框架，说明很多关键信息只有在亲身踏入迷雾、采取行动后才会浮现。",
+      "mental_models": [
+        "行动产生信息",
+        "双向门试错探索",
+        "行为反塑情绪"
+      ],
+      "decision_scenarios": [
+        "信息不足却反复空想推演、迟迟不敢迈出一步时",
+        "在高度不确定赛道选择继续调研还是小步上线"
+      ],
+      "tags": [
+        "action-over-analysis",
+        "reversible-decisions",
+        "probabilistic-thinking"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -104,6 +174,20 @@
     {
       "article_id": "vol0058-c06",
       "summary": "将观察力视为可借冥想、写作与阅读主动锻炼的技能，帮助人在快节奏麻木中重新捕捉日常细节与线索。",
+      "mental_models": [
+        "主动观察肌肉",
+        "放慢采样频率",
+        "日常微线索捕捉"
+      ],
+      "decision_scenarios": [
+        "每天机械打卡赶进度、对身边变化彻底麻木时",
+        "写作或做用户调研找不到独特切入视角时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "tacit-knowledge",
+        "craft-and-taste"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -121,6 +205,20 @@
     {
       "article_id": "vol0059-c06",
       "summary": "围绕目标模糊与量化考核的张力展开，揭示单一指标被过度追逐后如何扭曲组织和个人的原本方向。",
+      "mental_models": [
+        "古德哈特定律",
+        "指标替代目标偏差",
+        "不可量化价值保护"
+      ],
+      "decision_scenarios": [
+        "团队拼命刷KPI数字却感觉离服务用户越来越远时",
+        "设计个人学习或业务考核指标防止自身动作变形"
+      ],
+      "tags": [
+        "incentives-and-games",
+        "systems-thinking",
+        "ai-verifiability"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -143,6 +241,20 @@
     {
       "article_id": "vol0059-c05",
       "summary": "梳理历史上复杂社会走向崩溃的常见模式，破除线性进步幻觉，提示组织与文明衰退的早期征兆。",
+      "mental_models": [
+        "制度硬化衰退",
+        "线性进步幻觉",
+        "系统弹性丧失"
+      ],
+      "decision_scenarios": [
+        "评估大公司或行业看似繁荣背后是否潜藏停滞危机",
+        "破除只往最好处想的乐观预设、制定风险底线"
+      ],
+      "tags": [
+        "systems-thinking",
+        "inversion",
+        "second-order-effects"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -160,6 +272,20 @@
     {
       "article_id": "vol0022-c03",
       "summary": "借物理与数学史中的两类探索者作喻，说明宏观整合者与微观攻坚者各有价值，不必用单一标准自我否定。",
+      "mental_models": [
+        "飞鸟型与青蛙型心智",
+        "认知风格生态互补",
+        "天赋定位匹配"
+      ],
+      "decision_scenarios": [
+        "纠结自己适合做全局架构整合还是单点深挖时",
+        "因自身思维风格与榜样不同而怀疑自己能力时"
+      ],
+      "tags": [
+        "career-positioning",
+        "mental-calibration",
+        "deep-learning"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -182,6 +308,20 @@
     {
       "article_id": "vol0126-c01",
       "summary": "追问为何人们只被灾难与奇观吸引，倡导把注意力转回每日亲历却习以为常的生活现场与自身经验。",
+      "mental_models": [
+        "日常之下人类学",
+        "非奇观注意力转向",
+        "自身经验田野化"
+      ],
+      "decision_scenarios": [
+        "写作或创作总觉得自己生活太平淡没有大题材时",
+        "摆脱热点灾难刷屏、重新建立对日常的感知力时"
+      ],
+      "tags": [
+        "information-diet",
+        "craft-and-taste",
+        "attention-and-energy"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -197,25 +337,22 @@
       ]
     },
     {
-      "article_id": "vol0126-c02",
-      "summary": "记录作者在巴黎广场咖啡馆连续三天写下所有经过的行人、车辆与鸽子，演示如何用穷尽式注视对抗麻木。",
-      "help": "exemplar",
-      "dilemmas": [
-        {
-          "id": "blocked",
-          "weight": "primary",
-          "reason": "用定点静坐和流水账式白描，直接破除无从下笔的僵局"
-        },
-        {
-          "id": "plateau",
-          "weight": "secondary",
-          "reason": "通过持续注视无事发生之处，重新磨利迟钝的感知力"
-        }
-      ]
-    },
-    {
       "article_id": "vol0071-c03",
       "summary": "对比学校里有明确路径的结构化学习，阐明现实跨界为何必须依靠自己摸索路径的非结构化学习法。",
+      "mental_models": [
+        "非结构化学习",
+        "自学地图自建",
+        "跨界试错迁移"
+      ],
+      "decision_scenarios": [
+        "想转行或进入没有成熟教材的新兴领域无从下手",
+        "发现报再多网课依然无法应对真实职场问题时"
+      ],
+      "tags": [
+        "deep-learning",
+        "agency-and-initiative",
+        "action-over-analysis"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -233,6 +370,20 @@
     {
       "article_id": "vol0130-c15",
       "summary": "重温有限游戏与无限游戏的本质差异，指出领导者与普通人常误把没有终局的事业和生活当成零和竞赛。",
+      "mental_models": [
+        "有限与无限游戏",
+        "去零和化生存",
+        "规则边界玩味"
+      ],
+      "decision_scenarios": [
+        "陷入无休止同行内卷比较而感到精疲力竭时",
+        "领导团队在短期业绩冲刺与长期生命力间取舍时"
+      ],
+      "tags": [
+        "long-term-compass",
+        "systems-thinking",
+        "leadership-and-trust"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -255,6 +406,20 @@
     {
       "article_id": "vol0056-c07",
       "summary": "回溯标准时钟背后的权力与秩序演变，揭示精准计时在带来便利的同时如何压抑人的自然生理节律。",
+      "mental_models": [
+        "时钟规训机制",
+        "工业时间异化",
+        "生理节律主权"
+      ],
+      "decision_scenarios": [
+        "被闹钟与日程精确切割感到焦虑耗竭而自责时",
+        "重新反思工作时间安排与休息进食的自主节律"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "protecting-human-agency",
+        "systems-thinking"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -275,25 +440,22 @@
       ]
     },
     {
-      "article_id": "vol0081-c07",
-      "summary": "借一个“时间倒流双胞胎”的思想实验，将看似私密的大脑意识体验一路追溯到早期宇宙的低熵秩序。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "把日常习以为常的意识放回物理学尺度，刷新对世界的认知"
-        },
-        {
-          "id": "muddled",
-          "weight": "secondary",
-          "reason": "示范如何用一个严谨的思想实验追问看似理所当然的前提"
-        }
-      ]
-    },
-    {
       "article_id": "vol0021-c05",
       "summary": "对比 Photoshop 与 Figma、Canva 的演化，指出新锐产品如何凭更贴合新场景的原子概念切开大公司护城河。",
+      "mental_models": [
+        "产品原子概念重构",
+        "协同原生破局",
+        "巨头范式惯性"
+      ],
+      "decision_scenarios": [
+        "在看似被大厂垄断的赛道寻找切入机会时",
+        "梳理产品核心操作单元以简化复杂工作流时"
+      ],
+      "tags": [
+        "product-strategy",
+        "first-principles",
+        "asymmetric-bets"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -311,6 +473,20 @@
     {
       "article_id": "vol0087-c05",
       "summary": "提出问题不只是向别人索取答案的工具，学会暂时悬置并带着好问题生活，反而能照见隐藏的思维盲点。",
+      "mental_models": [
+        "悬置好问题框架",
+        "隐藏假设照见",
+        "与未知舒适共处"
+      ],
+      "decision_scenarios": [
+        "面对复杂人生课题急于索取标准答案却越问越乱",
+        "需要深挖自己潜意识里的局限预设来打开新思路"
+      ],
+      "tags": [
+        "deep-learning",
+        "first-principles",
+        "mental-calibration"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -331,25 +507,21 @@
       ]
     },
     {
-      "article_id": "vol0082-c06",
-      "summary": "从 IBM 早期磁盘实验室旧址出发，追问人类如何在介质迭代与遗忘浪潮中把数字和物质记忆留存百年。",
-      "help": "exemplar",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "以存储硬件演变史为镜，看懂技术加速迭代背后的脆弱性"
-        },
-        {
-          "id": "lost",
-          "weight": "secondary",
-          "reason": "借百年时间尺度重新掂量当下哪些作品和记录值得留存"
-        }
-      ]
-    },
-    {
       "article_id": "vol0042-c04",
       "summary": "系统分享用 Anki 建立长期记忆库和研读陌生领域论文的实操经验，并驳斥“检索时代不再需要记忆”的误区。",
+      "mental_models": [
+        "间隔重复长期记忆",
+        "主动制卡内化",
+        "检索替代误区"
+      ],
+      "decision_scenarios": [
+        "AI与搜索发达的时代质疑是否还需要记核心概念",
+        "啃陌生专业论文或书籍希望真正内化并长期留存"
+      ],
+      "tags": [
+        "deep-learning",
+        "protecting-human-agency"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -367,6 +539,20 @@
     {
       "article_id": "vol0043-c06",
       "summary": "作者致自己的研究信条，围绕研究与生活的融合、自我打磨以及问题解决与创造两类风格，坦诚拆解科研理想。",
+      "mental_models": [
+        "解题者与提问者二分",
+        "研究生活融合",
+        "真问题品味磨砺"
+      ],
+      "decision_scenarios": [
+        "长期做深度研究或复杂创作遇到瓶颈怀疑方向时",
+        "选择课题时权衡稳妥解已知难题还是冒险开新题"
+      ],
+      "tags": [
+        "deep-learning",
+        "long-term-compass",
+        "craft-and-taste"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -387,25 +573,22 @@
       ]
     },
     {
-      "article_id": "vol0097-c02",
-      "summary": "从一百五十万年前的对称手斧讲起，借助考古长镜头追踪人类如何通过持久器物与公共设施把彼此织进城市网络。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "用考古学百万年尺度看懂现代城市与基础设施如何诞生"
-        },
-        {
-          "id": "people",
-          "weight": "secondary",
-          "reason": "通过共享空间与器物的历史，理解陌生人何以聚居共生"
-        }
-      ]
-    },
-    {
       "article_id": "vol0062-c04",
       "summary": "打破“科技偷走专注”的甩锅心理，指出刷手机只是逃避无聊、疲惫与不安的出口，治本先得直面内在触发因素。",
+      "mental_models": [
+        "分心内在触发点",
+        "不适感逃避机制",
+        "事前承诺防分心"
+      ],
+      "decision_scenarios": [
+        "一坐到桌前面对困难任务就忍不住刷手机拖延时",
+        "试了各种屏蔽软件依然无法保持深度工作专注时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "mental-calibration",
+        "inversion"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -423,6 +606,20 @@
     {
       "article_id": "vol0120-c01",
       "summary": "作者写给十岁女儿的一封长信，用望远镜与侦探破案作比，温和而坚定地讲解什么才算可靠的相信理由。",
+      "mental_models": [
+        "实证与权威二分",
+        "可检验置信度",
+        "反盲从启蒙尺"
+      ],
+      "decision_scenarios": [
+        "面对网络偏方、权威背书或流行说法不知该不该信",
+        "需要向孩子或身边人解释为什么不该轻信传言时"
+      ],
+      "tags": [
+        "first-principles",
+        "mental-calibration",
+        "information-diet"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -438,25 +635,22 @@
       ]
     },
     {
-      "article_id": "vol0120-c02",
-      "summary": "追溯作者从非洲童年、寄宿学校偷看闲书到受家族博物传统熏陶的成长片段，呈现一位学者最初的好奇心起点。",
-      "help": "exemplar",
-      "dilemmas": [
-        {
-          "id": "lost",
-          "weight": "primary",
-          "reason": "看一个人如何从童年阅读与环境耳濡目染中长出毕生志业"
-        },
-        {
-          "id": "plateau",
-          "weight": "secondary",
-          "reason": "重温纯粹出于追问生命起源而读书的热情，找回求知初心"
-        }
-      ]
-    },
-    {
       "article_id": "vol0120-c03",
       "summary": "在专访中与文学出身的主持人对话，探讨好的科学写作如何兼顾严谨逻辑与文学感染力，打破学科壁垒。",
+      "mental_models": [
+        "严谨与诗意统一",
+        "精确隐喻桥接",
+        "读者视角共情"
+      ],
+      "decision_scenarios": [
+        "写技术或专业文章总被吐槽晦涩枯燥没人看时",
+        "非科班出身想跨越专业壁垒阅读硬核前沿著作时"
+      ],
+      "tags": [
+        "communication-craft",
+        "craft-and-taste",
+        "deep-learning"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -474,6 +668,21 @@
     {
       "article_id": "vol0079-c07",
       "summary": "用十八条简练命题剖析交通、医疗等复杂系统的风险本质，说明日常运行为什么靠人兜底、灾难又为何常是隐患叠加。",
+      "mental_models": [
+        "多隐患叠加失效",
+        "一线人类兜底韧性",
+        "事后追责谬误"
+      ],
+      "decision_scenarios": [
+        "项目线上故障或团队出事故后复盘追责时",
+        "评估系统上线、引入AI自动化后人类兜底防线时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "ai-verifiability",
+        "leadership-and-trust",
+        "inversion"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -496,6 +705,20 @@
     {
       "article_id": "vol0100-c02",
       "summary": "回忆初进阿加西教授实验室时被要求反复注视一条普通石鲈鱼的往事，展现扎实观察力如何从枯燥凝视中磨出。",
+      "mental_models": [
+        "长时间凝视法",
+        "一手事实优先",
+        "结构性细节发现"
+      ],
+      "decision_scenarios": [
+        "初学新领域急着看二手总结却缺乏一手体感时",
+        "面对复杂对象不知从何入手、强迫自己先静心观察"
+      ],
+      "tags": [
+        "deep-learning",
+        "tacit-knowledge",
+        "attention-and-energy"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -513,6 +736,20 @@
     {
       "article_id": "vol0024-c03",
       "summary": "不满于非黑即白的争论分级，搭建更细腻的辩论光谱，帮助人看清公共讨论和日常分歧为何总陷于低效互骂。",
+      "mental_models": [
+        "争论光谱分级",
+        "诚实异议与错位",
+        "防稻草人谬误"
+      ],
+      "decision_scenarios": [
+        "团队讨论或社交争执陷入谁也说服不了谁的僵局",
+        "判断一场公开争论是真诚求真还是各自站队输出"
+      ],
+      "tags": [
+        "communication-craft",
+        "mental-calibration",
+        "information-diet"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -530,6 +767,20 @@
     {
       "article_id": "vol0047-c04",
       "summary": "借科幻“电线头”概念与神经科学发现，区分驱动人不断追求的“想要”与真正带来愉悦的“喜欢”。",
+      "mental_models": [
+        "想要与喜欢神经分离",
+        "多巴胺预期陷阱",
+        "空虚奖励循环"
+      ],
+      "decision_scenarios": [
+        "疯狂刷信息流或追逐头衔消费后却感到更空虚时",
+        "辨别哪些目标能带来真实满足而非成瘾性追逐时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "attention-and-energy",
+        "information-diet"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -547,6 +798,20 @@
     {
       "article_id": "vol0048-c07",
       "summary": "指出鸡汤和忠告对不同性格的人往往效果相反，提供一份对照清单帮你反向筛查自己到底该听哪一派建议。",
+      "mental_models": [
+        "建议逆向过滤",
+        "性格象限校准",
+        "盲区过矫补偿"
+      ],
+      "decision_scenarios": [
+        "听到「要勇敢冒险」或「要谨慎沉淀」截然相反忠告时",
+        "发现照着成功学鸡汤执行反而让自己状态更糟时"
+      ],
+      "tags": [
+        "inversion",
+        "mental-calibration",
+        "reversible-decisions"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -564,6 +829,20 @@
     {
       "article_id": "vol0071-c07",
       "summary": "以八种不同超能力药丸为寓言，映照出人在力量、读心、掌控与自由面前隐秘的欲望、恐惧与代价。",
+      "mental_models": [
+        "直觉欲望投射镜",
+        "代价显影思想实验",
+        "控制欲与自由张力"
+      ],
+      "decision_scenarios": [
+        "重大转折期梳理自己潜意识里最害怕失去什么时",
+        "看清内心对掌控感、金钱或社交认同的隐秘权衡"
+      ],
+      "tags": [
+        "second-order-effects",
+        "mental-calibration",
+        "opportunity-cost"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -581,6 +860,20 @@
     {
       "article_id": "vol0081-c04",
       "summary": "以金斯伯格诗中的“摩罗”作喻，剖析多方博弈下每个理性个体如何共同把系统推入人人受损的恶性内卷。",
+      "mental_models": [
+        "多方囚徒困境",
+        "摩罗协调失灵",
+        "个体理性与集体非理性"
+      ],
+      "decision_scenarios": [
+        "陷入职场加班内卷、教育军备竞赛等明知有害却难停局",
+        "分析行业价格战或舆论迎合如何一步步走向恶化"
+      ],
+      "tags": [
+        "incentives-and-games",
+        "systems-thinking",
+        "second-order-effects"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -598,6 +891,20 @@
     {
       "article_id": "vol0084-c04",
       "summary": "借斯科特《国家的视角》中科学林业等案例，揭示自上而下追求整齐可读的宏大改造为何常毁掉地方真实生态。",
+      "mental_models": [
+        "高现代主义盲区",
+        "地方性隐性知识",
+        "整齐报表与真实生态"
+      ],
+      "decision_scenarios": [
+        "推行大一统规范改造团队、产品或工作流之前做自检",
+        "理解为何脱离一线的完美顶层设计常引发灾难性后果"
+      ],
+      "tags": [
+        "systems-thinking",
+        "tacit-knowledge",
+        "second-order-effects"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -615,6 +922,20 @@
     {
       "article_id": "vol0110-c01",
       "summary": "从切斯特顿小说里的“宽恕逻辑”切入，解释为何相似群体内部反而对微小分歧下手最狠、内耗最烈。",
+      "mental_models": [
+        "微小差异自恋",
+        "近亲群体排异",
+        "宽恕尺度倒挂"
+      ],
+      "decision_scenarios": [
+        "团队内部或同路人之间因微小路线分歧互相攻击时",
+        "理解职场派系或观点圈层为何总是内耗大于对外"
+      ],
+      "tags": [
+        "organizational-politics",
+        "incentives-and-games",
+        "relationships-and-empathy"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -632,6 +953,20 @@
     {
       "article_id": "vol0087-c06",
       "summary": "反思“只要逻辑严密就该说服所有人”的念头，指出高明诡辩反而让人警惕论证，真正可靠仍要靠核查。",
+      "mental_models": [
+        "论证说服力悖论",
+        "事实验证高于雄辩",
+        "认知防御警觉"
+      ],
+      "decision_scenarios": [
+        "被一篇逻辑环环相扣、挑不出毛病的文章彻底带偏前",
+        "试图靠纯逻辑推理说服观点对立者却适得其反时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "information-diet",
+        "probabilistic-thinking"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -649,6 +984,20 @@
     {
       "article_id": "vol0012-c05",
       "summary": "Slack 发布前夕的全员备忘录，拆解团队真正要卖给用户的不是零散功能，而是更高效低耗的协作状态。",
+      "mental_models": [
+        "卖用户结果而非功能",
+        "全员心智对齐",
+        "品类价值重定义"
+      ],
+      "decision_scenarios": [
+        "做产品只会罗列功能清单却讲不清核心价值主张时",
+        "产品上线前需要用清晰叙事统一团队对外口径时"
+      ],
+      "tags": [
+        "product-strategy",
+        "communication-craft",
+        "leadership-and-trust"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -666,6 +1015,20 @@
     {
       "article_id": "vol0023-c03",
       "summary": "坦诚复盘 Slack 的崛起离不开时机运气，并分享其从忽视一线体验的传统企业软件中看见增长切口的经历。",
+      "mental_models": [
+        "事后诸葛亮偏见",
+        "B端一线体验切口",
+        "运气与实力拆解"
+      ],
+      "decision_scenarios": [
+        "研究成功公司案例试图照抄打法却水土不服时",
+        "寻找传统企业软件或旧服务流程里的体验突破口时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "product-strategy",
+        "probabilistic-thinking"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -681,30 +1044,21 @@
       ]
     },
     {
-      "article_id": "vol0127-c02",
-      "summary": "借本雅明生前多张跨年代肖像的细致素描，追溯一位敏感沉思者在流亡与时代阴影下逐渐成形的精神气质。",
-      "help": "exemplar",
-      "dilemmas": [
-        {
-          "id": "blocked",
-          "weight": "primary",
-          "reason": "示范如何从几张旧照片出发，写出极富质感的人物批评"
-        },
-        {
-          "id": "anxious",
-          "weight": "secondary",
-          "reason": "在土星式忧郁的共情描写中，安放敏感者对时代的不安"
-        },
-        {
-          "id": "world",
-          "weight": "secondary",
-          "reason": "透过三十年代欧洲知识分子肖像，感受个体与历史的撞击"
-        }
-      ]
-    },
-    {
       "article_id": "vol0010-c05",
       "summary": "反驳靠拉长工时硬撑的做法，从身体、情绪、思维与精神四个维度给出可立即落地的能量恢复方案。",
+      "mental_models": [
+        "四维能量管理",
+        "冲刺与恢复节律",
+        "精力再生仪式"
+      ],
+      "decision_scenarios": [
+        "每天工作超十小时却产出极低且陷入严重倦怠时",
+        "重构工作间歇的饮食、运动与情绪切换微习惯时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "long-term-compass"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -722,6 +1076,19 @@
     {
       "article_id": "vol0097-c03",
       "summary": "作者在威斯康星大学科学馆的告别演讲稿，以温厚而带戏剧感的口吻回顾半世纪学术生涯与“空间、地方、归属”之问。",
+      "mental_models": [
+        "空间与地方转换",
+        "身心在场锚定",
+        "告别与传承仪式"
+      ],
+      "decision_scenarios": [
+        "长期异乡漂泊或换城市工作感到身心无处安放时",
+        "面对职业或人生重要阶段收官思考何为归属感时"
+      ],
+      "tags": [
+        "long-term-compass",
+        "relationships-and-empathy"
+      ],
       "help": "solace",
       "dilemmas": [
         {

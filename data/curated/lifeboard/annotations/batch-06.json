@@ -2,25 +2,23 @@
   "batch": "batch-06",
   "articles": [
     {
-      "article_id": "vol0116-c02",
-      "summary": "透过匈牙利作家拉斯洛的创作谱系，拆解看似压抑繁复的末世长句背后，如何藏着有分寸的幽默与语言节律。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "blocked",
-          "weight": "primary",
-          "reason": "面对宏大主题不敢下笔时，看他如何把密集思辨编织成有呼吸感的句子"
-        },
-        {
-          "id": "world",
-          "weight": "secondary",
-          "reason": "借东欧转型与时代动荡中的文学书写，体会人如何在混乱世界里守住精神尺度"
-        }
-      ]
-    },
-    {
       "article_id": "vol0044-c04",
       "summary": "拆解擅长者学新技能总想放弃的心理根源，提出不必全能精通，用几项普通技能搭配核心长板即可打造职业弹性。",
+      "mental_models": [
+        "最低可行技能组合",
+        "长板叠加普通技能",
+        "去完美主义门槛"
+      ],
+      "decision_scenarios": [
+        "学短板技能总因进度慢想放弃时",
+        "自由职业需跨界拼齐商业技能时",
+        "制定不耗尽精力的学习达标线时"
+      ],
+      "tags": [
+        "deep-learning",
+        "career-positioning",
+        "opportunity-cost"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -43,6 +41,21 @@
     {
       "article_id": "vol0106-c03",
       "summary": "拨开办公室福利与价值观标语的迷雾，指出真正决定组织走向的文化，藏在领导者每次关键取舍与行为标准里。",
+      "mental_models": [
+        "行为标准即组织文化",
+        "关键取舍定义价值观",
+        "警惕表面福利替代文化"
+      ],
+      "decision_scenarios": [
+        "团队扩张前确立奖惩与用人底线时",
+        "价值观标语贴满墙却无人执行时",
+        "评估核心骨干违背原则该不该留时"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "organizational-politics",
+        "second-order-effects"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -60,6 +73,21 @@
     {
       "article_id": "vol0010-c07",
       "summary": "基于多年人际关系研究指出，刻意麻痹痛苦会连带切断快乐，唯有放下完美防备允许自己被看见，才能建立真实联结。",
+      "mental_models": [
+        "选择性麻痹的代价",
+        "脆弱即真实联结起点",
+        "羞耻感与完美主义解耦"
+      ],
+      "decision_scenarios": [
+        "在亲密关系里习惯筑起高墙伪装坚强时",
+        "因怕被看穿不够好而逃避真实沟通时",
+        "陷入自我批判且难以感受日常快乐时"
+      ],
+      "tags": [
+        "relationships-and-empathy",
+        "communication-craft",
+        "mental-calibration"
+      ],
       "help": "solace",
       "dilemmas": [
         {
@@ -77,6 +105,21 @@
     {
       "article_id": "vol0049-c05",
       "summary": "用弹珠罐比喻与 BRAVING 七维框架拆解信任如何由日常小事积累，并强调一切对外信任的前提是先学会信任自己。",
+      "mental_models": [
+        "BRAVING 信任七维度",
+        "弹珠罐日常积累模型",
+        "自我信任前置条件"
+      ],
+      "decision_scenarios": [
+        "觉察对某人逐渐失望却说不清原因时",
+        "团队协作频频越界需要重建信任边界时",
+        "遇事总怀疑自己判断不敢做决定时"
+      ],
+      "tags": [
+        "relationships-and-empathy",
+        "leadership-and-trust",
+        "communication-craft"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -99,6 +142,21 @@
     {
       "article_id": "vol0054-c07",
       "summary": "精准辨析“认识论泡沫”与“回音室”的机制差异：前者只是漏听了外面的声音，后者却会让人主动免疫并排斥一切反证。",
+      "mental_models": [
+        "认识论泡沫",
+        "回音室免疫机制",
+        "信任体系反向校准"
+      ],
+      "decision_scenarios": [
+        "发现公共讨论越辩越极端且互相不信时",
+        "自查是否只听同温层而排斥反面证据时",
+        "想重建对异质信息源的开放验证习惯时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "information-diet",
+        "systems-thinking"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -121,6 +179,21 @@
     {
       "article_id": "vol0015-c06",
       "summary": "戴锦华在对话中反思媒介简化、屏幕自恋与偶像现象，认为人无法直接教化他人，只能从改变自己出发寻找生命乐趣。",
+      "mental_models": [
+        "屏幕自恋与媒介简化",
+        "人格示范先于说教",
+        "从改变自我寻找本心之乐"
+      ],
+      "decision_scenarios": [
+        "被学历和内卷挤压到感受不到热爱时",
+        "面对舆论撕裂想保持清醒距离时",
+        "作为老师或长辈想影响却不知如何开口时"
+      ],
+      "tags": [
+        "long-term-compass",
+        "protecting-human-agency",
+        "information-diet"
+      ],
       "help": "solace",
       "dilemmas": [
         {
@@ -143,6 +216,21 @@
     {
       "article_id": "vol0098-c04",
       "summary": "临床心理学家结合自身在医院团队耗竭的经历，给出调低不切实际期望、设立工作边界与重建支持的倦怠恢复路径。",
+      "mental_models": [
+        "职业倦怠三阶段识别",
+        "降低不切实际期望",
+        "边界设定与支持重建"
+      ],
+      "decision_scenarios": [
+        "对原本热爱的工作变得麻木易怒时",
+        "被加班和照护责任挤占到快崩溃时",
+        "决定对额外任务说不以开启精力恢复时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "opportunity-cost",
+        "long-term-compass"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -160,40 +248,85 @@
     {
       "article_id": "vol0001-c03",
       "summary": "在对话中阐释第一性原理与持续纠错心态：把假设自己有错当成常态，才能在重大工程与决策里不断逼近正确方向。",
+      "mental_models": [
+        "第一性原理",
+        "假设自己有错",
+        "持续反馈纠错"
+      ],
+      "decision_scenarios": [
+        "做重大工程方案怕陷入路径依赖时",
+        "团队争论不休需要回到物理约束验证时",
+        "复盘决策失误并设计低成本试错时"
+      ],
+      "tags": [
+        "first-principles",
+        "mental-calibration",
+        "action-over-analysis"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
           "id": "muddled",
           "weight": "primary",
-          "reason": "第一性原理 + 永远假设自己有错，减少认知傲慢"
+          "reason": "借第一性原理与永远假设自己有错的视角，减少盲目经验主义与认知傲慢"
         },
         {
           "id": "plateau",
           "weight": "secondary",
-          "reason": "持续迭代纠错，而不是固守已有结论"
+          "reason": "用持续迭代纠错的心态打破固守既有结论的惯性，不断逼近更优解"
         }
       ]
     },
     {
       "article_id": "vol0039-c05",
       "summary": "在写给特斯拉全员的效率邮件中直指无意义会议的浪费，主张一旦无法在会议中贡献价值就果断离开，夺回专注时间。",
+      "mental_models": [
+        "无价值即果断退场",
+        "直接沟通原则",
+        "高密度产出优先"
+      ],
+      "decision_scenarios": [
+        "每天被拉进十几个无关紧要的会议时",
+        "设计团队协作规范以砍掉汇报作秀时",
+        "权衡礼貌硬撑还是夺回深度工作时间时"
+      ],
+      "tags": [
+        "opportunity-cost",
+        "attention-and-energy",
+        "leadership-and-trust"
+      ],
       "help": "method",
       "dilemmas": [
         {
           "id": "office",
           "weight": "primary",
-          "reason": "会议没有贡献就该离开：对低效协作的直接规则"
+          "reason": "定下会议无法贡献价值就果断离开的直接规则，整治低效的形式主义协作"
         },
         {
           "id": "overwhelmed",
           "weight": "secondary",
-          "reason": "用退出会议夺回时间，而不是硬撑"
+          "reason": "用主动退出低效会议夺回整块专注时间，而不是为了合群继续硬撑内耗"
         }
       ]
     },
     {
       "article_id": "vol0062-c07",
       "summary": "转述未来学家理查德·沃森的慢阅读习惯，说明戒掉高频刷热点改用长周期信息源，反而能筛掉噪音看懂长期趋势。",
+      "mental_models": [
+        "慢阅读与长周期信息源",
+        "数月尺度噪音过滤",
+        "信源降噪法则"
+      ],
+      "decision_scenarios": [
+        "天天刷突发新闻却依旧看不清趋势时",
+        "被热点情绪裹挟导致精力分散焦虑时",
+        "重构个人每日信息食谱与阅读清单时"
+      ],
+      "tags": [
+        "information-diet",
+        "attention-and-energy",
+        "long-term-compass"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -211,6 +344,21 @@
     {
       "article_id": "vol0130-c12",
       "summary": "节选自《悲剧的诞生》，借象征清晰秩序的日神与象征狂欢融合的酒神两股冲动，阐明伟大创造如何在理性与本能的碰撞中诞生。",
+      "mental_models": [
+        "日神秩序与形式",
+        "酒神本能与生命力",
+        "理性与狂喜张力平衡"
+      ],
+      "decision_scenarios": [
+        "创作过于追求工整导致干瘪无生气时",
+        "陷入纯粹情绪发泄而缺乏结构控制时",
+        "面对人生非理性矛盾想跳出说教视角时"
+      ],
+      "tags": [
+        "craft-and-taste",
+        "long-term-compass",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -228,6 +376,21 @@
     {
       "article_id": "vol0013-c07",
       "summary": "身兼多家公司创始人与父亲的作者，分享他统筹工作、家庭与自我成长的 8+1 生活框架，演示如何有意识地分配精力。",
+      "mental_models": [
+        "8+1 人生分区框架",
+        "精力显性预算分配",
+        "周度生活比重校准"
+      ],
+      "decision_scenarios": [
+        "兼顾创业与育儿却天天忙到失控时",
+        "做季度回顾怕顾了工作却搞砸健康时",
+        "把模糊人生愿景落成具体日程分配时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "systems-thinking",
+        "opportunity-cost"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -245,6 +408,21 @@
     {
       "article_id": "vol0025-c04",
       "summary": "梳理英美自由放任学派与德国李斯特学派的百年分歧，借东亚工业崛起案例解释不同国家经济体制背后的底层逻辑差异。",
+      "mental_models": [
+        "李斯特生产力量论",
+        "自由放任与产业政策对比",
+        "制度语境差异"
+      ],
+      "decision_scenarios": [
+        "理解不同国家贸易摩擦与产业补贴逻辑时",
+        "破除单一标准经济规则的思维定式时",
+        "评估全球产业链变迁下的行业机会时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "incentives-and-games",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -255,30 +433,28 @@
         {
           "id": "muddled",
           "weight": "secondary",
-          "reason": "破除“全世界只有一种标准经济规则”的预设，学会用多套坐标理解现实现象"
-        }
-      ]
-    },
-    {
-      "article_id": "vol0116-c03",
-      "summary": "2025 年诺贝尔物理学奖揭晓后的即时访谈，约翰·克拉克反复致敬四十年前伯克利实验室的同伴，还原长跑式科研的协作温度。",
-      "help": "exemplar",
-      "dilemmas": [
-        {
-          "id": "people",
-          "weight": "primary",
-          "reason": "看到顶尖学者在最高荣誉时刻念念不忘四十年前的战友，感受真正的同行情谊"
-        },
-        {
-          "id": "lost",
-          "weight": "secondary",
-          "reason": "基础研究需要几十年才被世界听见，给正在冷门长跑里怀疑意义的人一份笃定"
+          "reason": "破除全世界只有一种标准经济规则的预设，学会用多套坐标理解现实现象"
         }
       ]
     },
     {
       "article_id": "vol0105-c01",
       "summary": "布罗茨基在毕业典礼上逆向忠告学生：学校从不教人如何对抗无聊，而焦虑、麻木与颓废本质上都是生活重复感引发的病症。",
+      "mental_models": [
+        "无聊即重复感显现",
+        "直面空虚而非逃避刺激",
+        "审美耐受力"
+      ],
+      "decision_scenarios": [
+        "毕业或进入稳定期后突然感到深层空虚时",
+        "总想靠换工作或刷刺激逃避平淡时",
+        "在单调日常中重建内心定力与耐心时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "long-term-compass",
+        "mental-calibration"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -301,6 +477,21 @@
     {
       "article_id": "vol0109-c05",
       "summary": "长篇解读亨利·乔治经典《进步与贫困》，揭示为何工业与科技越发达普通人生活成本越高，还原地租吞噬劳动红利的机制。",
+      "mental_models": [
+        "亨利·乔治地租定律",
+        "土地价值捕获",
+        "劳动与地租分配失衡"
+      ],
+      "decision_scenarios": [
+        "疑惑科技发展却未降低普通人生活成本时",
+        "规划城市定居、买房与长期财务负担时",
+        "跳出单纯个人努力归因看懂经济结构时"
+      ],
+      "tags": [
+        "incentives-and-games",
+        "systems-thinking",
+        "wealth-and-freedom"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -318,6 +509,21 @@
     {
       "article_id": "vol0020-c04",
       "summary": "在播客对谈中回顾从发明验证码、用 reCAPTCHA 数字化图书到创办多邻国的创业历程，展示如何将小灵感做成亿级产品。",
+      "mental_models": [
+        "众包副产品变现",
+        "使命驱动型创业",
+        "免费产品规模化路径"
+      ],
+      "decision_scenarios": [
+        "想把学术技术或小点子做成真实产品时",
+        "在出售成熟项目和开启新事业间抉择时",
+        "设计既惠及大众又能自我造血的商业模式时"
+      ],
+      "tags": [
+        "product-strategy",
+        "asymmetric-bets",
+        "solo-business"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -335,6 +541,21 @@
     {
       "article_id": "vol0036-c03",
       "summary": "剖析多邻国如何在满是短视频甜点的手机里推销学习这盘西兰花，通过免费模式与游戏化心理学把坚持变成有意义的习惯。",
+      "mental_models": [
+        "即时反馈游戏化",
+        "连胜机制与损失厌恶",
+        "免费增值飞轮"
+      ],
+      "decision_scenarios": [
+        "自己学外语或新技能总是三分钟热度时",
+        "做教育或工具产品苦于用户留存率低时",
+        "想夺回被短视频吞噬的碎片化时间时"
+      ],
+      "tags": [
+        "product-strategy",
+        "deep-learning",
+        "incentives-and-games"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -357,6 +578,21 @@
     {
       "article_id": "vol0051-c04",
       "summary": "探讨现代人普遍遭遇的“时间贫困”现象，说明缺时间与缺钱、多线承压一旦叠加，会怎样持续放大焦虑并拖垮生活秩序。",
+      "mental_models": [
+        "时间贫困恶性循环",
+        "认知带宽税",
+        "注意力主权核算"
+      ],
+      "decision_scenarios": [
+        "觉得每天赶截止日期却越忙越穷时",
+        "重新核算工作收入与自由时间的性价比时",
+        "减轻多线承压带来的失控与自我责备时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "wealth-and-freedom",
+        "opportunity-cost"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
@@ -379,6 +615,21 @@
     {
       "article_id": "vol0044-c05",
       "summary": "以 Wait But Why 的 Tim Urban 为例，拆解碎片阅读时代下，深度长文为何反而更能打动聪明读者并自发破圈传播。",
+      "mental_models": [
+        "深度长文护城河",
+        "高密度好奇心牵引",
+        "克制更新保质量"
+      ],
+      "decision_scenarios": [
+        "担心写太长没人看而犹豫是否动笔时",
+        "做内容不想靠标题党和日更内卷时",
+        "规划需要长期打磨的重磅代表作时"
+      ],
+      "tags": [
+        "communication-craft",
+        "craft-and-taste",
+        "long-term-compass"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -396,6 +647,21 @@
     {
       "article_id": "vol0019-c04",
       "summary": "整理自张忠谋的企业策略课程讲义，涵盖创始人主动塑造文化、明确核心优势，以及管理者为何不应追求做个“可爱”的好人。",
+      "mental_models": [
+        "创始人主导文化塑造",
+        "原则优先于讨好",
+        "直觉与数据双验证"
+      ],
+      "decision_scenarios": [
+        "带团队总怕得罪人而和稀泥导致失控时",
+        "创业初期主动定立组织规则与核心优势时",
+        "面临复杂经营拍板需校准管理直觉时"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "product-strategy",
+        "mental-calibration"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -416,116 +682,34 @@
       ]
     },
     {
-      "article_id": "vol0048-c05",
-      "summary": "精炼梳理《Models》的亲密关系框架，指出魅力并非话术套路，而是源于立足自我价值的低需求感、真实表达与接纳脆弱。",
-      "help": "method",
-      "dilemmas": [
-        {
-          "id": "people",
-          "weight": "primary",
-          "reason": "在找伴侣时总忍不住讨好伪装或陷入计算时，帮你把重心拉回真诚展示与情绪连接"
-        },
-        {
-          "id": "anxious",
-          "weight": "secondary",
-          "reason": "过度在意别人怎么看自己时，练习减少向外索取认可的高需求感，稳住自我边界"
-        }
-      ]
-    },
-    {
-      "article_id": "vol0112-c01",
-      "summary": "“电力技术栈”系列开篇，借能量、智能与行动三要素的互补关系，对比中美在闭源模型与开源加硬件落地之间的战略押注。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "只盯着大模型参数竞赛看不懂产业走势时，帮你把能源和制造动作拉回同一张棋盘"
-        },
-        {
-          "id": "venture",
-          "weight": "secondary",
-          "reason": "用“把互补品商品化”的商业原则，看清 AI 创业里究竟哪一层更容易握住筹码"
-        }
-      ]
-    },
-    {
-      "article_id": "vol0112-c02",
-      "summary": "从法拉第、麦克斯韦到洛伦兹的电磁学演进讲起，追溯物理基础如何一步步铺就现代电机、电网与电气化工业的底层技术栈。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "想理解为什么西方重振制造业要从电力抓起时，从物理史源头看清电气化的底座"
-        },
-        {
-          "id": "plateau",
-          "weight": "secondary",
-          "reason": "跳出零碎行业新闻，用从基础科学到工业应用的长链条视角升级认知坐标系"
-        }
-      ]
-    },
-    {
-      "article_id": "vol0112-c03",
-      "summary": "拆解电机为何是电力技术栈的心脏，解释 1983 年钕磁铁突破与全球九成稀土产能格局如何成为电动车和机器人的卡脖子关键。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "新闻总提稀土卡脖子却不知为何如此致命时，一口气讲透永磁铁在现代电机里的不可替代性"
-        },
-        {
-          "id": "venture",
-          "weight": "secondary",
-          "reason": "投身硬件、无人机或具身智能前，提前看清供应链最底层的材料与产能约束"
-        }
-      ]
-    },
-    {
-      "article_id": "vol0112-c04",
-      "summary": "聚焦逆变器与功率半导体等电力电子器件，说明能毫秒级精准编排电流波形的“周围神经系统”如何以大幅降本重写现代工业。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "只知算力芯片不知功率器件时，看懂电力电子如何像神经系统一样让能源听懂指令"
-        },
-        {
-          "id": "plateau",
-          "weight": "secondary",
-          "reason": "用具体成本下降曲线理解硬件领域的隐形复利，不再只盯着消费软件里的指数变化"
-        }
-      ]
-    },
-    {
-      "article_id": "vol0112-c05",
-      "summary": "区分吸睛的 GPU 与决定机器可靠运转的微控制器，指出在电气化与物理世界落地中，确定性控制与嵌入式算力比通用智能更关键。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "world",
-          "weight": "primary",
-          "reason": "被算力炒作晃花眼时，分清训练大模型的芯片与驱动现实机器的嵌入式芯片有何不同"
-        },
-        {
-          "id": "muddled",
-          "weight": "secondary",
-          "reason": "破除“AI 够聪明就能解决一切物理问题”的幻觉，看清工程落地对确定性的刚需"
-        }
-      ]
-    },
-    {
       "article_id": "vol0112-c06",
       "summary": "总结全系列观察：当开源浪潮把智能变成唾手可得的日用品后，真正决定竞争胜负的是谁能最快把想法大规模制造为实物。",
+      "mental_models": [
+        "智能商品化趋势",
+        "制造与落地速度壁垒",
+        "能源与算力基建杠杆"
+      ],
+      "decision_scenarios": [
+        "评估开源大模型普及后创业的护城河在哪时",
+        "判断技术团队该卷模型还是抢实体落地时",
+        "看懂未来科技竞争向制造与能源倾斜时"
+      ],
+      "tags": [
+        "ai-capability-shift",
+        "systems-thinking",
+        "product-strategy"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
           "id": "world",
           "weight": "primary",
           "reason": "面对开源大模型追平前沿实验室的新格局，重新评估算力垄断与制造落地谁更有后劲"
+        },
+        {
+          "id": "ai-shift",
+          "weight": "secondary",
+          "reason": "开源大模型让智能日渐平价时，帮你看清 AI 时代真正稀缺的实体制造与落地壁垒"
         },
         {
           "id": "venture",
@@ -537,6 +721,21 @@
     {
       "article_id": "vol0124-c01",
       "summary": "借重读《安娜·卡列尼娜》后的空落感发出宣言：科技进步不断扩充人类的“手段”，但“意义”的答案只能从我们自己身上找。",
+      "mental_models": [
+        "手段扩充与意义留白",
+        "效率之外的灵魂追问",
+        "文学对照科技叙事"
+      ],
+      "decision_scenarios": [
+        "实现预设目标后突然觉得空虚无聊时",
+        "在效率与技术加速叙事里想慢下来思考时",
+        "重新追问工作与赚钱之外到底为何而活时"
+      ],
+      "tags": [
+        "long-term-compass",
+        "protecting-human-agency",
+        "mental-calibration"
+      ],
       "help": "solace",
       "dilemmas": [
         {
@@ -554,6 +753,21 @@
     {
       "article_id": "vol0015-c04",
       "summary": "帕特里克·科里森在斯坦福对谈中复盘 Stripe 起步经过，分享找首批用户、筛选产品需求及从技术骨干转型管理者的思考。",
+      "mental_models": [
+        "卖铲子修路型切入",
+        "贴身服务首批种子用户",
+        "极客向管理者转型"
+      ],
+      "decision_scenarios": [
+        "想做开发者工具或底层基建不知如何起步时",
+        "从副业痛点找第一批愿意付费的用户时",
+        "技术创始人带团队扩张不知如何放权时"
+      ],
+      "tags": [
+        "product-strategy",
+        "action-over-analysis",
+        "leadership-and-trust"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -571,23 +785,53 @@
     {
       "article_id": "vol0018-c04",
       "summary": "回顾 Stripe 从写出第一行代码到耗时近两年公开发布的 0 到 1 历程，详解早期产品打磨、用户反馈与组织搭建经验。",
+      "mental_models": [
+        "延迟公开发布打磨体验",
+        "高频用户反馈循环",
+        "0 到 1 组织节奏"
+      ],
+      "decision_scenarios": [
+        "新产品该早早公开上线还是内测打磨时",
+        "搭建早期产品与用户共创的迭代机制时",
+        "在 0 到 1 阶段招人与确立工程文化时"
+      ],
+      "tags": [
+        "product-strategy",
+        "craft-and-taste",
+        "leadership-and-trust"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
           "id": "venture",
           "weight": "primary",
-          "reason": "从延迟发布到找用户的实操：Stripe 早期怎么长出来"
+          "reason": "复盘 Stripe 从延迟公开发布到找首批用户的实操，看清产品 0 到 1 怎么长出来"
         },
         {
           "id": "leading",
           "weight": "secondary",
-          "reason": "组织与反馈回路在 0→1 阶段怎么建"
+          "reason": "展示创业初期如何在极小团队内建立高标准组织文化与真实用户反馈回路"
         }
       ]
     },
     {
       "article_id": "vol0041-c08",
       "summary": "公开 Stripe 创始人在日常业务之外长期追踪的一组跨学科问题清单，示范如何用好问题牵引长期观察而不只是低头解决问题。",
+      "mental_models": [
+        "问题清单牵引观察",
+        "跨学科长期立题",
+        "以好问题替代盲目刷资讯"
+      ],
+      "decision_scenarios": [
+        "天天刷信息流却没有思考主线和积累时",
+        "给自己建一份跨年度追踪的个人课题单时",
+        "陷入琐碎执行想拉高视野重新立题时"
+      ],
+      "tags": [
+        "deep-learning",
+        "information-diet",
+        "long-term-compass"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -605,6 +849,21 @@
     {
       "article_id": "vol0036-c05",
       "summary": "回溯“摘录本”这一古老知识工具，说明为什么把读到的金句、笔记和念头存进可检索的个人库里反复搅拌，能让创意持续复利。",
+      "mental_models": [
+        "摘录本复利系统",
+        "可检索知识网络",
+        "跨时间观点碰撞"
+      ],
+      "decision_scenarios": [
+        "读过无数好内容但写东西依然脑袋空空时",
+        "想搭建一套能用十年的个人笔记沉淀库时",
+        "为写作和长期思考积累可随时调用的素材时"
+      ],
+      "tags": [
+        "deep-learning",
+        "information-diet",
+        "craft-and-taste"
+      ],
       "help": "method",
       "dilemmas": [
         {
@@ -622,6 +881,21 @@
     {
       "article_id": "vol0076-c05",
       "summary": "揭穿各种“只管去做”鸡汤无效的真相：很多人迟迟不动笔或拖延，不是懒惰，而是骨子里总能找借口说服自己“我的事没那么重要”。",
+      "mental_models": [
+        "隐性自我矮化识别",
+        "用忙碌逃避真实渴望",
+        "严肃对待表达冲动"
+      ],
+      "decision_scenarios": [
+        "有想做的作品却总找借口一再推迟时",
+        "总把他人期待排在自己心愿之前时",
+        "刷遍鸡汤依旧没动力需要看清心理阻力时"
+      ],
+      "tags": [
+        "agency-and-initiative",
+        "action-over-analysis",
+        "mental-calibration"
+      ],
       "help": "solace",
       "dilemmas": [
         {
@@ -644,6 +918,21 @@
     {
       "article_id": "vol0030-c05",
       "summary": "公开自己打磨几十年的极客级个人基础设施：从带电脑的跑步机、全量历史邮件笔记归档到自建联系人系统，拆解高产背后的系统工程。",
+      "mental_models": [
+        "全量个人数字档案",
+        "环境工具替代脑力记忆",
+        "跨十年系统工程"
+      ],
+      "decision_scenarios": [
+        "被杂事和海量联系人信息搞得手忙脚乱时",
+        "设计个人知识归档与高产工作台结构时",
+        "想把数十年阅读与邮件变成可检索资产时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "deep-learning",
+        "attention-and-energy"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -661,12 +950,32 @@
     {
       "article_id": "vol0042-c05",
       "summary": "论述“计算”作为继语言、数学与逻辑之后的新形式化范式，如何借助计算不可约性等概念重新解释人工智能、宇宙规则与问题求解。",
+      "mental_models": [
+        "计算思维范式",
+        "计算不可约性",
+        "规则推演宇宙观"
+      ],
+      "decision_scenarios": [
+        "面对人工智能与复杂系统感到难以把握时",
+        "总想找捷径公式一眼看穿复杂事物结果时",
+        "重新理解模拟推演与人类探索的边界时"
+      ],
+      "tags": [
+        "ai-capability-shift",
+        "systems-thinking",
+        "first-principles"
+      ],
       "help": "perspective",
       "dilemmas": [
         {
           "id": "world",
           "weight": "primary",
           "reason": "觉得人工智能与复杂系统难以捉摸时，换上“万物皆可计算推演”的底层世界观"
+        },
+        {
+          "id": "ai-shift",
+          "weight": "secondary",
+          "reason": "用计算不可约性理解大模型与智能演进的能力边界，摆脱对 AI 的盲目神化"
         },
         {
           "id": "muddled",
@@ -676,25 +985,23 @@
       ]
     },
     {
-      "article_id": "vol0092-c06",
-      "summary": "从“大脑是信息处理机”的常见比喻出发，对比香农信息论与物理世界中的信息定义，带你看清思考、计算与记忆背后的真实成本。",
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "muddled",
-          "weight": "primary",
-          "reason": "整天用“信息”这个词却说不清它指什么时，帮你把数学定义与物理实体拆解清楚"
-        },
-        {
-          "id": "world",
-          "weight": "secondary",
-          "reason": "对 AI、神经科学和意识的底层边界好奇时，用一杯水、一块电路就能懂的直觉入门"
-        }
-      ]
-    },
-    {
       "article_id": "vol0118-c03",
       "summary": "泰勒·科文专访 83 岁的《全球概览》创办人斯图尔特·布兰德，探讨老年保持好奇、亚文化与创新土壤，以及转向长期“维护”的文明智慧。",
+      "mental_models": [
+        "长期维护哲学",
+        "跨越年龄的好奇心",
+        "亚文化创新土壤"
+      ],
+      "decision_scenarios": [
+        "害怕随年龄增长丧失好奇心与探索欲时",
+        "在追逐颠覆的风气里思考长期维护的价值时",
+        "规划能跨越数十年甚至更久的个人事业时"
+      ],
+      "tags": [
+        "long-term-compass",
+        "systems-thinking",
+        "deep-learning"
+      ],
       "help": "exemplar",
       "dilemmas": [
         {
@@ -712,6 +1019,21 @@
     {
       "article_id": "vol0017-c05",
       "summary": "用极简框架拆解市场的三大核心支柱：信息不对称创造撮合价值，正外部性留住多方参与，市场深度则决定交易活力与规模上限。",
+      "mental_models": [
+        "信息不对称撮合",
+        "多边网络正外部性",
+        "市场深度决定规模"
+      ],
+      "decision_scenarios": [
+        "搭建双边撮合平台却总遇到冷启动卡顿时",
+        "辨别一门生意究竟有没有真实市场壁垒时",
+        "把模糊商业概念拆解成可检查的底层要素时"
+      ],
+      "tags": [
+        "first-principles",
+        "product-strategy",
+        "incentives-and-games"
+      ],
       "help": "method",
       "dilemmas": [
         {

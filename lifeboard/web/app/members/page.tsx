@@ -4,19 +4,24 @@ import {
   loadAuthors,
   loadDilemmaMap,
   loadDilemmas,
+  loadTags,
   toMemberCard,
 } from "@/lib/data";
 
-export const metadata: Metadata = {
-  title: "委员会全景",
-  description: "自由浏览与筛选人生董事会全部 438 位思想者、身份简介与代表长文。",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const authors = await loadAuthors();
+  return {
+    title: "委员会全景",
+    description: `自由浏览与筛选人生董事会全部 ${authors.length} 位思想者、思维透镜与代表长文。`,
+  };
+}
 
 export default async function MembersPage() {
-  const [authors, { groups }, dilemmaMap] = await Promise.all([
+  const [authors, { groups }, dilemmaMap, tags] = await Promise.all([
     loadAuthors(),
     loadDilemmas(),
     loadDilemmaMap(),
+    loadTags(),
   ]);
   const dilemmaNames = Object.fromEntries(
     Object.entries(dilemmaMap).map(([id, d]) => [id, d.name]),
@@ -26,6 +31,7 @@ export default async function MembersPage() {
     <MembersClient
       authors={authors.map(toMemberCard)}
       groups={groups}
+      tags={tags}
       dilemmaNames={dilemmaNames}
     />
   );

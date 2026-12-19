@@ -2,6 +2,12 @@ import type { Metadata, Viewport } from "next";
 import { CommandSearch } from "@/components/CommandSearch";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import {
+  loadArticles,
+  loadAuthors,
+  loadDilemmas,
+  loadTags,
+} from "@/lib/data";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
 import "./globals.css";
 
@@ -9,20 +15,36 @@ export const viewport: Viewport = {
   colorScheme: "light dark",
 };
 
-export const metadata: Metadata = {
-  title: {
-    default: "人生董事会 · Life Committee",
-    template: "%s · 人生董事会",
-  },
-  description:
-    "收录 438 位认真思考过工作、决策与人生的思想者与 591 篇长文索引。昼为策展画廊，夜为思想沙龙；支持纯本地收藏与 GitHub 远程直连 AI Skill。",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const [authors, articles, { groups }] = await Promise.all([
+    loadAuthors(),
+    loadArticles(),
+    loadDilemmas(),
+  ]);
+  const dilemmaCount = groups.reduce((sum, g) => sum + g.dilemmas.length, 0);
 
-export default function RootLayout({
+  return {
+    title: {
+      default: "人生董事会 · Life Committee",
+      template: "%s · 人生董事会",
+    },
+    description: `收录 ${authors.length} 位高半衰期思想者与 ${articles.length} 篇深度长文，覆盖 ${dilemmaCount} 项人生与 AI 时代核心困境。昼为策展画廊，夜为思想沙龙；支持纯本地收藏与远程直连 AI Skill。`,
+  };
+}
+
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const [authors, articles, { groups }, tags] = await Promise.all([
+    loadAuthors(),
+    loadArticles(),
+    loadDilemmas(),
+    loadTags(),
+  ]);
+  const dilemmaCount = groups.reduce((sum, g) => sum + g.dilemmas.length, 0);
+
   return (
     <html lang="zh-Hans" suppressHydrationWarning className="h-full">
       <head>
@@ -35,8 +57,13 @@ export default function RootLayout({
         >
           跳到主要内容
         </a>
-        <SiteHeader />
-        <CommandSearch />
+        <SiteHeader authorCount={authors.length} />
+        <CommandSearch
+          memberCount={authors.length}
+          articleCount={articles.length}
+          dilemmaCount={dilemmaCount}
+          tagCount={tags.length}
+        />
         <main id="main-content" className="flex-1">
           {children}
         </main>

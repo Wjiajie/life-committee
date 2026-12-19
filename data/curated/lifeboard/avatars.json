@@ -3282,6 +3282,64 @@
       "source": {
         "provider": "restored"
       }
+    },
+    "ethan-mollick": {
+      "status": "not_found",
+      "name": "Ethan Mollick",
+      "name_en": "Ethan Mollick",
+      "path": null,
+      "source": null
+    },
+    "andrej-karpathy": {
+      "status": "ok",
+      "name": "Andrej Karpathy",
+      "name_en": "Andrej Karpathy",
+      "path": "/avatars/andrej-karpathy-ink.png",
+      "ink": true,
+      "source": {
+        "provider": "curated_m3",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Andrej_Karpathy%2C_OpenAI.png/330px-Andrej_Karpathy%2C_OpenAI.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      }
+    },
+    "simon-willison": {
+      "status": "ok",
+      "name": "Simon Willison",
+      "name_en": "Simon Willison",
+      "path": "/avatars/simon-willison-ink.png",
+      "ink": true,
+      "source": {
+        "provider": "curated_m3",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Simon_Willison_%282929211382%29_%28cropped%29.jpg/330px-Simon_Willison_%282929211382%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      }
+    },
+    "dwarkesh-patel": {
+      "status": "ok",
+      "name": "Dwarkesh Patel",
+      "name_en": "Dwarkesh Patel",
+      "path": "/avatars/dwarkesh-patel-ink.png",
+      "ink": true,
+      "source": {
+        "provider": "curated_m3",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Dwarkesh-Panel-2026.jpg/330px-Dwarkesh-Panel-2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      }
+    },
+    "maggie-appleton": {
+      "status": "not_found",
+      "name": "Maggie Appleton",
+      "name_en": "Maggie Appleton",
+      "path": null,
+      "source": null
+    },
+    "derek-sivers": {
+      "status": "ok",
+      "name": "Derek Sivers",
+      "name_en": "Derek Sivers",
+      "path": "/avatars/derek-sivers-ink.png",
+      "ink": true,
+      "source": {
+        "provider": "curated_m3",
+        "url": "https://m.sive.rs/og.jpg"
+      }
     }
   }
 }

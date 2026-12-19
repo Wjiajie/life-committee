@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Field — 人生董事会 · Life Committee</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="p-8 max-w-5xl mx-auto bg-light-bg text-light-text font-body">
+
+  <header class="mb-12 border-b border-light-border pb-6">
+    <h1 class="font-headline text-headline-lg text-light-text mb-2">Input Field</h1>
+    <p class="font-body text-body-md text-light-text-2">
+      Crisp 3px-radius search and filter inputs with >= 3:1 control borders.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-text mb-2">search &amp; text</h2>
+    <p class="font-body text-body-sm text-light-text-2 mb-6">
+      Used in the Articles Timeline filter bar to search mental models, titles, and decision scenarios.
+    </p>
+    <div class="max-w-md">
+      <!-- COMPONENT: input-field-icon -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="block">
+        <span data-design-text-token="label-md" class="block font-label text-label-md text-light-text-2 mb-1.5">关键词或思维模型检索</span>
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="absolute left-3 text-light-text-3 pointer-events-none">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+          </span>
+          <input
+            type="search"
+            placeholder="搜索文章标题、思维模型（如：第一性原理）或困境..."
+            class="w-full min-h-[40px] pl-9 pr-3 py-2 rounded-arch bg-light-surface border border-light-control text-light-text placeholder:text-light-text-3 font-body text-body-sm focus:border-light-accent focus:ring-1 focus:ring-light-accent focus:outline-none"
+          >
+        </div>
+      </label>
+    </div>
+  </section>
+
+</body>
+</html>

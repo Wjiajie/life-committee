@@ -1,100 +1,438 @@
 {
-  "version": 1,
-  "decided": "2026-11-28",
-  "note": "id 一经发布不改；改名只改 name / example。校验：每困境 ≥8 位主要命中委员（实现期检查）。",
+  "version": 2,
+  "decided": "2026-12-19",
+  "note": "保持原有 14 项核心困境路由 ID 不变，增设 ai-shift 覆盖 AI 时代能力重构与定位；每困境至少 >= 6 位主要命中委员与 >= 8 篇主命中文章。",
+  "aliases": {},
   "groups": [
     {
       "id": "self",
-      "name": "关于自己",
+      "name": "关于自己与人生定位",
       "dilemmas": [
         {
           "id": "lost",
           "name": "迷失方向",
-          "example": "不知道这辈子要做什么，怕虚度"
+          "example": "找不到长期坐标，不知道该往哪里去、怕虚度"
         },
         {
           "id": "anxious",
           "name": "焦虑内耗",
-          "example": "总对自己不满意，停不下来地想"
+          "example": "反复自我怀疑、被比较裹挟，停不下来地内耗"
         },
         {
           "id": "overwhelmed",
           "name": "忙乱拖延",
-          "example": "事情做不完，越忙越累"
+          "example": "事情做不完，被琐事推着走，越忙越失控"
         },
         {
           "id": "money",
           "name": "钱的不安",
-          "example": "对钱没有安全感，不知如何打理"
+          "example": "对财务安全与财富自由没有底气，不知如何配置"
         }
       ]
     },
     {
       "id": "work",
-      "name": "关于工作",
+      "name": "关于工作与组织",
       "dilemmas": [
         {
           "id": "burnout",
           "name": "工作倦怠",
-          "example": "工作越来越没意义，想逃"
+          "example": "日复一日感到耗竭和无意义，不知该坚持还是离开"
         },
         {
           "id": "office",
           "name": "看不懂职场",
-          "example": "规则、权力、晋升让人困惑"
+          "example": "组织里的潜规则、权力分配、晋升逻辑让人困惑"
         },
         {
           "id": "leading",
           "name": "带人之难",
-          "example": "刚开始管人，或团队不顺"
+          "example": "刚开始带团队或协作不顺，难在信任与效率间平衡"
         },
         {
           "id": "venture",
           "name": "想自己干",
-          "example": "想创业、做产品、做一人公司"
+          "example": "考虑独立创业、做产品或一人公司，不知如何验证可行性"
         }
       ]
     },
     {
       "id": "mind",
-      "name": "关于头脑",
+      "name": "关于头脑与思维训练",
       "dilemmas": [
         {
           "id": "muddled",
           "name": "想不清楚",
-          "example": "容易被偏见和情绪带偏"
+          "example": "容易被直觉偏见、情绪或二手叙事带偏，缺乏判断框架"
         },
         {
           "id": "deciding",
           "name": "难以抉择",
-          "example": "面前有个难做的决定"
+          "example": "面对多目标冲突或重大人生取舍，迟迟下不了决心"
         },
         {
           "id": "plateau",
           "name": "学而不进",
-          "example": "学了很多却没长进，被信息淹没"
+          "example": "信息看了很多却没有长进，在信息过载中失去独立思考"
         },
         {
           "id": "blocked",
           "name": "创作卡壳",
-          "example": "想写、想做作品却下不了笔"
+          "example": "想写作、做作品或表达观点，却总是下不了笔"
         }
       ]
     },
     {
       "id": "world",
-      "name": "关于世界与他人",
+      "name": "关于世界、关系与 AI 时代",
       "dilemmas": [
         {
           "id": "people",
           "name": "关系困扰",
-          "example": "孤独、朋友变少、亲密关系里的摩擦"
+          "example": "亲密关系、友谊、深度沟通与孤独感里的摩擦"
         },
         {
           "id": "world",
           "name": "看不懂世界",
-          "example": "世界变得太快（AI、社会、经济）"
+          "example": "宏观周期、社会规则与技术浪潮剧变，需要底层坐标系"
+        },
+        {
+          "id": "ai-shift",
+          "name": "AI 时代重构",
+          "example": "面对大模型与智能体冲击，不知如何重塑人机协作与个人护城河"
         }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": "first-principles",
+      "name": "第一性原理",
+      "category": "思维模型",
+      "description": "剥离行业惯例与类比假设，从最基本的事实与物理/人性约束出发推演问题。",
+      "dilemma_ids": [
+        "muddled",
+        "deciding",
+        "venture"
+      ]
+    },
+    {
+      "id": "systems-thinking",
+      "name": "系统思维",
+      "category": "思维模型",
+      "description": "识别复杂系统中的反馈回路、延迟效应与高杠杆干预点，警惕治标引发的逆向反噬。",
+      "dilemma_ids": [
+        "world",
+        "leading",
+        "muddled"
+      ]
+    },
+    {
+      "id": "inversion",
+      "name": "逆向思维",
+      "category": "思维模型",
+      "description": "先追问怎样做一定会失败或彻底搞砸，通过避开愚蠢和致命陷阱来提高胜率。",
+      "dilemma_ids": [
+        "muddled",
+        "deciding",
+        "money"
+      ]
+    },
+    {
+      "id": "probabilistic-thinking",
+      "name": "概率与期望",
+      "category": "思维模型",
+      "description": "用概率分布、赔率思维与置信度校准替代非黑即白的确定性幻觉。",
+      "dilemma_ids": [
+        "deciding",
+        "muddled",
+        "money"
+      ]
+    },
+    {
+      "id": "second-order-effects",
+      "name": "二阶效应",
+      "category": "思维模型",
+      "description": "推演短期行动引发的连锁后果与边际妥协代价，看清长期隐性账单。",
+      "dilemma_ids": [
+        "deciding",
+        "lost",
+        "leading"
+      ]
+    },
+    {
+      "id": "mental-calibration",
+      "name": "认知校准",
+      "category": "思维模型",
+      "description": "识别过度自信、幸存者偏差与事后诸葛亮叙事，在争议和迷雾中保持智力诚实。",
+      "dilemma_ids": [
+        "muddled",
+        "plateau",
+        "anxious"
+      ]
+    },
+    {
+      "id": "reversible-decisions",
+      "name": "可逆与不可逆决策",
+      "category": "决策框架",
+      "description": "区分可快速试错回退的双向门与不可逆的单向门，避免在低风险选择上过度犹豫。",
+      "dilemma_ids": [
+        "deciding",
+        "venture",
+        "overwhelmed"
+      ]
+    },
+    {
+      "id": "opportunity-cost",
+      "name": "机会成本与取舍",
+      "category": "决策框架",
+      "description": "明确说“不”的边界，懂得放弃次优选项才能把有限精力集中到真正重要的事。",
+      "dilemma_ids": [
+        "overwhelmed",
+        "deciding",
+        "burnout"
+      ]
+    },
+    {
+      "id": "asymmetric-bets",
+      "name": "非对称下注",
+      "category": "决策框架",
+      "description": "寻找下行风险封顶、上行收益开放且随时间产生复利的职业或人生布局。",
+      "dilemma_ids": [
+        "venture",
+        "money",
+        "deciding"
+      ]
+    },
+    {
+      "id": "long-term-compass",
+      "name": "长期坐标系",
+      "category": "决策框架",
+      "description": "以十年或一生的尺度重新衡量当下得失，摆脱短期外部评价标准的裹挟。",
+      "dilemma_ids": [
+        "lost",
+        "burnout",
+        "deciding"
+      ]
+    },
+    {
+      "id": "action-over-analysis",
+      "name": "行动产生信息",
+      "category": "决策框架",
+      "description": "在推演无法穷尽的不确定地带，用小步真实行动换取一手反馈来修正认知。",
+      "dilemma_ids": [
+        "deciding",
+        "anxious",
+        "blocked"
+      ]
+    },
+    {
+      "id": "career-positioning",
+      "name": "职业定位与护城河",
+      "category": "职业定位",
+      "description": "识别自身独特优势与时代交汇点，在非共识赛道建立难以被复制的个人位置。",
+      "dilemma_ids": [
+        "lost",
+        "burnout",
+        "ai-shift"
+      ]
+    },
+    {
+      "id": "craft-and-taste",
+      "name": "审美、品味与手艺",
+      "category": "职业定位",
+      "description": "在工具日益平权的时代，凭借高标准、细节判断力与作品质感构筑差异化。",
+      "dilemma_ids": [
+        "blocked",
+        "venture",
+        "ai-shift"
+      ]
+    },
+    {
+      "id": "solo-business",
+      "name": "一人公司与独立创业",
+      "category": "职业定位",
+      "description": "探索不依赖庞大组织和融资的独立盈利模式，用小规模高利润换取自主生活。",
+      "dilemma_ids": [
+        "venture",
+        "money",
+        "lost"
+      ]
+    },
+    {
+      "id": "product-strategy",
+      "name": "产品战略与 PMF",
+      "category": "职业定位",
+      "description": "分辨真实用户痛点与伪需求，围绕核心优势打造清晰不可替代的产品切口。",
+      "dilemma_ids": [
+        "venture",
+        "leading",
+        "deciding"
+      ]
+    },
+    {
+      "id": "agency-and-initiative",
+      "name": "高度能动性",
+      "category": "职业定位",
+      "description": "跳出被动等待许可和抱怨环境的脚本，主动定义问题并推动现实改变。",
+      "dilemma_ids": [
+        "lost",
+        "anxious",
+        "office"
+      ]
+    },
+    {
+      "id": "human-ai-workflow",
+      "name": "人机协作工作流",
+      "category": "AI 时代能力",
+      "description": "将大模型与智能体融入研究、编码与创作工作流，人类专注拆解、审校与把关。",
+      "dilemma_ids": [
+        "ai-shift",
+        "overwhelmed",
+        "blocked"
+      ]
+    },
+    {
+      "id": "ai-verifiability",
+      "name": "可验证性与 AI 护城河",
+      "category": "AI 时代能力",
+      "description": "理解任务可验证性如何决定 AI 自动化速度，找到人类判断力和责任的不可替代边界。",
+      "dilemma_ids": [
+        "ai-shift",
+        "world",
+        "lost"
+      ]
+    },
+    {
+      "id": "ai-capability-shift",
+      "name": "AI 能力演进与范式",
+      "category": "AI 时代能力",
+      "description": "跟踪大模型推理、智能体扩散与技术曲线拐点，预判工作与行业结构的长期重写。",
+      "dilemma_ids": [
+        "ai-shift",
+        "world",
+        "venture"
+      ]
+    },
+    {
+      "id": "protecting-human-agency",
+      "name": "守住人类主体性",
+      "category": "AI 时代能力",
+      "description": "警惕把思考完全外包给对话式 AI，刻意保留亲自推演、试错与价值判断的自主权。",
+      "dilemma_ids": [
+        "ai-shift",
+        "plateau",
+        "muddled"
+      ]
+    },
+    {
+      "id": "tacit-knowledge",
+      "name": "隐性知识与品味",
+      "category": "AI 时代能力",
+      "description": "沉淀无法写进 SOP 和提示词的现场体感、经验直觉与组织默会智慧。",
+      "dilemma_ids": [
+        "ai-shift",
+        "plateau",
+        "leading"
+      ]
+    },
+    {
+      "id": "organizational-politics",
+      "name": "组织规则与显隐权力",
+      "category": "组织博弈",
+      "description": "看懂组织层级、话语体系与真实晋升逻辑，看清制度背后人的博弈而不天真。",
+      "dilemma_ids": [
+        "office",
+        "leading",
+        "world"
+      ]
+    },
+    {
+      "id": "leadership-and-trust",
+      "name": "领导力与团队信任",
+      "category": "组织博弈",
+      "description": "从管事转向营造信任与清晰约定，解决团队扩张期协作失灵与信息失真难题。",
+      "dilemma_ids": [
+        "leading",
+        "office",
+        "venture"
+      ]
+    },
+    {
+      "id": "communication-craft",
+      "name": "深度沟通与写作",
+      "category": "组织博弈",
+      "description": "通过清晰写作、真诚对话与结构化表达澄清思考、消除内耗并建立有效连接。",
+      "dilemma_ids": [
+        "blocked",
+        "people",
+        "leading"
+      ]
+    },
+    {
+      "id": "incentives-and-games",
+      "name": "激励结构与博弈",
+      "category": "组织博弈",
+      "description": "顺着激励机制而非表面口号分析人性的真实反应，看懂社会与组织系统为何如此运转。",
+      "dilemma_ids": [
+        "world",
+        "office",
+        "muddled"
+      ]
+    },
+    {
+      "id": "relationships-and-empathy",
+      "name": "亲密关系与依恋",
+      "category": "组织博弈",
+      "description": "在友谊、伴侣与家庭中理解安全依恋、退出伦理与边界感，减少关系消耗。",
+      "dilemma_ids": [
+        "people",
+        "anxious",
+        "lost"
+      ]
+    },
+    {
+      "id": "information-diet",
+      "name": "信息甄别与降噪",
+      "category": "个人系统与认知独立",
+      "description": "过滤短时效资讯、焦虑营销与失真评估指标，保留长半衰期的一手信息源。",
+      "dilemma_ids": [
+        "plateau",
+        "muddled",
+        "anxious"
+      ]
+    },
+    {
+      "id": "deep-learning",
+      "name": "深度习得与提问",
+      "category": "个人系统与认知独立",
+      "description": "围绕真实问题与自建项目设计学习反馈回路，把被动输入转化为可迁移能力。",
+      "dilemma_ids": [
+        "plateau",
+        "blocked",
+        "lost"
+      ]
+    },
+    {
+      "id": "attention-and-energy",
+      "name": "注意力与精力保护",
+      "category": "个人系统与认知独立",
+      "description": "识别倦怠与伪工作对精力的侵蚀，重夺整块专注时间与内在自我契约。",
+      "dilemma_ids": [
+        "burnout",
+        "overwhelmed",
+        "anxious"
+      ]
+    },
+    {
+      "id": "wealth-and-freedom",
+      "name": "财富心理与自由度",
+      "category": "个人系统与认知独立",
+      "description": "梳理金钱观念、消费欲望与资产杠杆，用财务缓冲换取人生选择权而非虚荣炫耀。",
+      "dilemma_ids": [
+        "money",
+        "lost",
+        "deciding"
       ]
     }
   ]

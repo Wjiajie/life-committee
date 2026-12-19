@@ -15,7 +15,7 @@ def main() -> None:
     sub = parser.add_subparsers(dest="command", required=True)
 
     sub.add_parser("export", help="写出静态网站与 Skill 所需的 JSON")
-    sub.add_parser("check", help="校验 438 位委员档案、591 篇文章标注及导出合规性")
+    sub.add_parser("check", help="校验委员档案、文章标注、审计记录与导出合规性")
     fetch_p = sub.add_parser("fetch-avatars", help="从维基百科/个人站拉取委员头像")
     fetch_p.add_argument("--limit", type=int, default=None)
     fetch_p.add_argument("--force", action="store_true")

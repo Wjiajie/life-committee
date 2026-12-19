@@ -140,14 +140,14 @@ export function Mark({
       ) : (
         <div className="relative flex h-full w-full flex-col items-center justify-center bg-surface-2 p-5">
           {noLabel ? (
-            <span className="font-mono-num pointer-events-none absolute left-3.5 top-3 text-[11px] tracking-[0.06em] text-text-3">
+            <span className="font-mono-num pointer-events-none absolute left-3.5 top-3 text-xs tracking-[0.06em] text-text-3">
               {noLabel}
             </span>
           ) : null}
 
           <span
             aria-hidden="true"
-            className="pointer-events-none h-px w-8 bg-border mb-4"
+            className="pointer-events-none mb-4 h-px w-8 bg-border"
             style={{
               transform: `rotate(${(mark.rotate_deg * 1.4).toFixed(1)}deg)`,
             }}
@@ -159,7 +159,7 @@ export function Mark({
           />
 
           {typeof articleCount === "number" ? (
-            <span className="font-mono-num pointer-events-none absolute bottom-3 right-3.5 text-[11px] text-text-3">
+            <span className="font-mono-num pointer-events-none absolute bottom-3 right-3.5 text-xs text-text-3">
               {String(articleCount).padStart(2, "0")} 篇
             </span>
           ) : null}
@@ -168,7 +168,7 @@ export function Mark({
 
       {saved ? (
         <span
-          className="pointer-events-none absolute right-2.5 top-2.5 z-10 inline-flex items-center gap-1 rounded-[2px] bg-accent px-1.5 py-0.5 text-[11px] font-medium leading-none text-accent-fg"
+          className="pointer-events-none absolute right-2.5 top-2.5 z-10 inline-flex items-center gap-1 rounded-[2px] bg-accent px-2 py-0.5 text-xs font-medium leading-none text-accent-fg"
           aria-label="已收藏"
         >
           <span className="h-1.5 w-1.5 rounded-full bg-accent-fg" />

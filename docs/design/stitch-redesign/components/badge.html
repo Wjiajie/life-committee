@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Badge — 人生董事会 · Life Committee</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="p-8 max-w-5xl mx-auto bg-light-bg text-light-text font-body">
+
+  <header class="mb-12 border-b border-light-border pb-6">
+    <h1 class="font-headline text-headline-lg text-light-text mb-2">Badge</h1>
+    <p class="font-body text-body-md text-light-text-2">
+      2px-radius micro tags, cinnabar signature badges, moss read-status toggles, and dashed undated notices.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-text mb-2">numeric &amp; status</h2>
+    <p class="font-body text-body-sm text-light-text-2 mb-6">
+      Used for board saved count, signature essay indicators, read-status pills, and undated classic notices.
+    </p>
+    <div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: badge-numeric -->
+      <span
+        data-component-id="badge-numeric"
+        data-component-type="badge"
+        data-component-variant="numeric"
+        role="status"
+        class="inline-flex items-center px-2 py-0.5 rounded-tag bg-light-accent-soft text-light-on-accent-soft font-mono text-mono-sm"
+      >
+        <span data-design-text-token="mono-sm">3</span>
+      </span>
+
+      <!-- COMPONENT: badge-signature -->
+      <span
+        data-component-id="badge-signature"
+        data-component-type="badge"
+        data-component-variant="status"
+        class="inline-flex items-center px-2 py-0.5 rounded-tag bg-light-accent-soft text-light-on-accent-soft border border-light-accent/25 font-label text-label-md"
+      >
+        <span data-design-text-token="label-md">代表篇</span>
+      </span>
+
+      <!-- COMPONENT: badge-read -->
+      <span
+        data-component-id="badge-read"
+        data-component-type="badge"
+        data-component-variant="success"
+        class="inline-flex items-center gap-1 px-2.5 py-1 rounded-arch bg-light-read-soft text-light-on-read-soft font-label text-label-md"
+      >
+        <span data-design-text-token="label-md">已读 ✓</span>
+      </span>
+
+      <!-- COMPONENT: badge-undated -->
+      <span
+        data-component-id="badge-undated"
+        data-component-type="badge"
+        data-component-variant="status"
+        class="inline-flex items-center px-2 py-0.5 rounded-tag border border-dashed border-light-border text-light-text-3 font-mono text-mono-sm"
+      >
+        <span data-design-text-token="mono-sm">源站未标日期</span>
+      </span>
+    </div>
+  </section>
+
+</body>
+</html>

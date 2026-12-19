@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的董事会 · My Board — 移动端</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    .font-mono-num { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-bg dark:bg-dark-bg text-light-text dark:text-dark-text font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Mobile Header -->
+    <header class="sticky top-0 z-40 min-h-[56px] bg-light-surface dark:bg-dark-surface border-b border-light-border dark:border-dark-border">
+      <div class="px-gutter-md h-[56px] flex items-center justify-between gap-2">
+        <a href="home-mobile.html" class="flex items-center gap-2 min-w-0">
+          <svg class="w-7 h-7 shrink-0" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="26" height="26" rx="3" class="fill-light-accent dark:fill-dark-accent"/>
+            <text x="14" y="19" text-anchor="middle" font-size="14" font-weight="600" class="fill-light-on-accent dark:fill-dark-on-accent" font-family="Noto Sans SC, sans-serif">董</text>
+          </svg>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text">人生董事会</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num px-1.5 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-3 dark:text-dark-text-3 border border-light-border dark:border-dark-border">42</span>
+        </a>
+
+        <div class="flex items-center gap-1.5">
+          <button type="button" id="m-theme-toggle" aria-label="切换昼夜模式" class="inline-flex items-center justify-center w-10 h-10 rounded-arch border border-light-border dark:border-dark-border bg-light-surface dark:bg-dark-surface text-light-text-2 dark:text-dark-text-2">
+            <svg class="w-4 h-4 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path></svg>
+            <svg class="w-4 h-4 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </button>
+
+          <a href="#" aria-current="page" class="inline-flex items-center gap-1 h-10 px-2.5 rounded-arch bg-light-accent dark:bg-dark-accent text-light-on-accent dark:text-dark-on-accent">
+            <span data-design-text-token="label-md" class="font-label text-label-md">收藏</span>
+            <span id="m-board-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num">3</span>
+          </a>
+
+          <button type="button" id="m-nav-toggle" aria-label="展开导航菜单" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded-arch border border-light-border dark:border-dark-border bg-light-surface dark:bg-dark-surface text-light-text dark:text-dark-text">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="m-nav-drawer" hidden aria-label="移动主导航" class="px-gutter-md py-3 border-t border-light-border dark:border-dark-border bg-light-surface dark:bg-dark-surface flex flex-col gap-1">
+        <a href="home-mobile.html" data-design-text-token="label-lg" class="min-h-[44px] px-3 flex items-center rounded-arch text-light-text-2 dark:text-dark-text-2 font-label text-label-lg">探索</a>
+        <a href="articles-mobile.html" data-design-text-token="label-lg" class="min-h-[44px] px-3 flex items-center rounded-arch text-light-text-2 dark:text-dark-text-2 font-label text-label-lg">文章时间线</a>
+        <a href="members-mobile.html" data-design-text-token="label-lg" class="min-h-[44px] px-3 flex items-center rounded-arch text-light-text-2 dark:text-dark-text-2 font-label text-label-lg">委员会</a>
+        <a href="dilemma-detail-mobile.html" data-design-text-token="label-lg" class="min-h-[44px] px-3 flex items-center rounded-arch text-light-text-2 dark:text-dark-text-2 font-label text-label-lg">困境馆</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Board Header -->
+      <section class="px-gutter-md py-section-sm border-b border-light-border dark:border-dark-border bg-light-surface dark:bg-dark-surface flex flex-col gap-3">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-text-3 dark:text-dark-text-3">LOCAL COLLECTION · 纯本地收藏</span>
+        <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-text dark:text-dark-text">我的董事会名册</h1>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-2 dark:text-dark-text-2">已入席 <strong id="m-stat-members" class="font-medium text-light-text dark:text-dark-text">3</strong> 位</span>
+          <span class="text-light-border dark:text-dark-border">·</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-read dark:text-dark-read">已读 5 篇</span>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2 pt-1">
+          <button type="button" id="m-copy-share" class="min-h-[40px] px-2 rounded-arch bg-light-accent dark:bg-dark-accent text-light-on-accent dark:text-dark-on-accent font-label text-label-md">复制链接</button>
+          <button type="button" id="m-print-btn" class="min-h-[40px] px-2 rounded-arch border border-light-control dark:border-dark-control text-light-text dark:text-dark-text font-label text-label-md">打印名册</button>
+          <button type="button" id="m-clear-btn" class="min-h-[40px] px-2 rounded-arch border border-light-border dark:border-dark-border text-light-text-3 dark:text-dark-text-3 font-label text-label-md">清空收藏</button>
+        </div>
+
+        <!-- Incoming Shared Roster Banner -->
+        <div id="m-shared-banner" class="mt-2 p-3.5 rounded-arch bg-light-accent-soft dark:bg-dark-accent-soft border border-light-accent/35 dark:border-dark-accent/35 flex flex-col gap-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2 py-0.5 rounded-tag bg-light-surface dark:bg-dark-surface text-light-on-accent-soft dark:text-dark-on-accent-soft">#v2.004,001,027</span>
+            <button type="button" id="m-dismiss-banner" class="text-light-on-accent-soft dark:text-dark-on-accent-soft font-label text-label-sm underline">关闭</button>
+          </div>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-accent-soft dark:text-dark-on-accent-soft">这是一份分享来的收藏名册</p>
+          <div class="flex flex-wrap gap-1.5">
+            <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-tag bg-light-surface dark:bg-dark-surface text-light-text dark:text-dark-text font-label text-label-sm">查理·芒格</span>
+            <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-tag bg-light-surface dark:bg-dark-surface text-light-text dark:text-dark-text font-label text-label-sm">Paul Graham</span>
+            <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-tag bg-light-surface dark:bg-dark-surface text-light-text dark:text-dark-text font-label text-label-sm">陈嘉映</span>
+          </div>
+          <div class="grid grid-cols-2 gap-2 pt-1">
+            <button type="button" id="m-merge-btn" class="min-h-[40px] px-2 rounded-arch bg-light-accent dark:bg-dark-accent text-light-on-accent dark:text-dark-on-accent font-label text-label-md">合并到我的</button>
+            <button type="button" id="m-replace-btn" class="min-h-[40px] px-2 rounded-arch bg-light-surface dark:bg-dark-surface border border-light-control dark:border-dark-control text-light-text dark:text-dark-text font-label text-label-md">替换为这份</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Single-Column Saved Thinker Cards -->
+      <section class="px-gutter-md py-section-sm border-b border-light-border dark:border-dark-border flex flex-col gap-4">
+        <!-- Card 1 -->
+        <article class="m-saved-card bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border rounded-arch p-4 flex flex-col gap-3">
+          <div class="flex items-start gap-3">
+            <div class="relative w-12 h-12 shrink-0 rounded-arch bg-light-surface-2 dark:bg-dark-surface-2 border border-light-border dark:border-dark-border flex items-center justify-center p-1">
+              <svg class="w-full h-full" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="26" class="stroke-light-text dark:stroke-dark-text" stroke-width="1.5"/>
+                <circle cx="32" cy="24" r="8" class="stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.5"/>
+                <path d="M18 48c3-7.5 8-11 14-11s11 3.5 14 11" class="stroke-light-text-2 dark:stroke-dark-text-2" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <span class="absolute -top-1.5 -right-1.5 w-4 h-4 rounded-tag bg-light-accent dark:bg-dark-accent text-light-on-accent dark:text-dark-on-accent font-label text-label-sm flex items-center justify-center">席</span>
+            </div>
+            <div class="min-w-0 flex-1">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">NO.004</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text">查理·芒格 Charlie Munger</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">伯克希尔·哈撒韦副主席</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5">
+            <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-sm">复杂决策</span>
+            <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-sm">认知偏误</span>
+          </div>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text dark:text-dark-text bg-light-surface-2 dark:bg-dark-surface-2 p-3 rounded-arch border-l-2 border-light-accent dark:border-dark-accent">
+            “反过来想，总是反过来想。避免显而易见的愚蠢，比显得聪明更重要。”
+          </p>
+
+          <div class="p-3 rounded-arch border border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">1995-04-19 · 约 24 分钟</span>
+              <span data-design-text-token="label-sm" class="px-1.5 py-0.5 rounded-tag bg-light-read-soft dark:bg-dark-read-soft text-light-on-read-soft dark:text-dark-on-read-soft font-label text-label-sm">已读 ✓</span>
+            </div>
+            <a href="member-detail-mobile.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text dark:text-dark-text">《人类误判心理学》二十五条倾向 ↗</a>
+          </div>
+
+          <div class="pt-2 border-t border-light-border dark:border-dark-border flex items-center justify-between">
+            <a href="member-detail-mobile.html" data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">查看全部 12 篇 →</a>
+            <button type="button" class="m-remove-btn min-h-[36px] px-3 rounded-tag border border-light-border dark:border-dark-border text-light-text-3 dark:text-dark-text-3 font-label text-label-md">移出</button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="m-saved-card bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border rounded-arch p-4 flex flex-col gap-3">
+          <div class="flex items-start gap-3">
+            <div class="relative w-12 h-12 shrink-0 rounded-arch bg-light-surface-2 dark:bg-dark-surface-2 border border-light-border dark:border-dark-border flex items-center justify-center p-1">
+              <svg class="w-full h-full" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="8" y="8" width="48" height="48" rx="4" class="stroke-light-text dark:stroke-dark-text" stroke-width="1.5"/>
+                <text x="32" y="38" text-anchor="middle" font-size="18" font-weight="500" class="fill-light-text-2 dark:fill-dark-text-2" font-family="IBM Plex Mono, monospace">PG</text>
+              </svg>
+              <span class="absolute -top-1.5 -right-1.5 w-4 h-4 rounded-tag bg-light-accent dark:bg-dark-accent text-light-on-accent dark:text-dark-on-accent font-label text-label-sm flex items-center justify-center">席</span>
+            </div>
+            <div class="min-w-0 flex-1">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">NO.001</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text">Paul Graham</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">Y Combinator 联合创始人</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5">
+            <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-sm">职业重塑</span>
+            <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-sm">组织博弈</span>
+          </div>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text dark:text-dark-text bg-light-surface-2 dark:bg-dark-surface-2 p-3 rounded-arch border-l-2 border-light-accent dark:border-dark-accent">
+            “把时间花在解决真正重要的问题上，而不是模仿主流叙事里的忙碌。”
+          </p>
+
+          <div class="p-3 rounded-arch border border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">2025-09-04 · 约 12 分钟</span>
+              <span data-design-text-token="label-sm" class="px-1.5 py-0.5 rounded-tag bg-light-read-soft dark:bg-dark-read-soft text-light-on-read-soft dark:text-dark-on-read-soft font-label text-label-sm">已读 ✓</span>
+            </div>
+            <a href="member-detail-mobile.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text dark:text-dark-text">Founder Mode 与组织熵减 ↗</a>
+          </div>
+
+          <div class="pt-2 border-t border-light-border dark:border-dark-border flex items-center justify-between">
+            <a href="member-detail-mobile.html" data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">查看全部 18 篇 →</a>
+            <button type="button" class="m-remove-btn min-h-[36px] px-3 rounded-tag border border-light-border dark:border-dark-border text-light-text-3 dark:text-dark-text-3 font-label text-label-md">移出</button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="m-saved-card bg-light-surface dark:bg-dark-surface border border-light-border dark:border-dark-border rounded-arch p-4 flex flex-col gap-3">
+          <div class="flex items-start gap-3">
+            <div class="relative w-12 h-12 shrink-0 rounded-arch bg-light-surface-2 dark:bg-dark-surface-2 border border-light-border dark:border-dark-border flex items-center justify-center p-1">
+              <svg class="w-full h-full" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="26" class="stroke-light-text dark:stroke-dark-text" stroke-width="1.5"/>
+                <text x="32" y="38" text-anchor="middle" font-size="18" font-weight="500" class="fill-light-text-2 dark:fill-dark-text-2" font-family="IBM Plex Mono, monospace">AK</text>
+              </svg>
+              <span class="absolute -top-1.5 -right-1.5 w-4 h-4 rounded-tag bg-light-accent dark:bg-dark-accent text-light-on-accent dark:text-dark-on-accent font-label text-label-sm flex items-center justify-center">席</span>
+            </div>
+            <div class="min-w-0 flex-1">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">NO.038</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text">Andrej Karpathy</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">AI 研究者 · Software 3.0</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5">
+            <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-tag bg-light-surface-2 dark:bg-dark-surface-2 text-light-text-2 dark:text-dark-text-2 font-label text-label-sm">AI 时代能力</span>
+          </div>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text dark:text-dark-text bg-light-surface-2 dark:bg-dark-surface-2 p-3 rounded-arch border-l-2 border-light-accent dark:border-dark-accent">
+            “当执行成本趋近于零，真正稀缺的是判断什么值得被构建的品味。”
+          </p>
+
+          <div class="p-3 rounded-arch border border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm font-mono-num text-light-text-3 dark:text-dark-text-3">2025-11-12 · 约 16 分钟</span>
+              <span data-design-text-token="label-sm" class="px-1.5 py-0.5 rounded-tag bg-light-read-soft dark:bg-dark-read-soft text-light-on-read-soft dark:text-dark-on-read-soft font-label text-label-sm">已读 ✓</span>
+            </div>
+            <a href="member-detail-mobile.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-text dark:text-dark-text">Software 3.0 与个人判断力重构 ↗</a>
+          </div>
+
+          <div class="pt-2 border-t border-light-border dark:border-dark-border flex items-center justify-between">
+            <a href="member-detail-mobile.html" data-design-text-token="label-md" class="font-label text-label-md text-light-accent dark:text-dark-accent">查看全部 5 篇 →</a>
+            <button type="button" class="m-remove-btn min-h-[36px] px-3 rounded-tag border border-light-border dark:border-dark-border text-light-text-3 dark:text-dark-text-3 font-label text-label-md">移出</button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Private Local Reflection Note -->
+      <section class="px-gutter-md py-section-sm bg-light-surface dark:bg-dark-surface flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-text dark:text-dark-text">此刻的备忘</h2>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-read dark:text-dark-read">仅保存在本机 ✓</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">仅保存在本机浏览器，永不进入分享链接。</p>
+        <textarea rows="4" placeholder="写下你当下最纠结的处境：&#10;1. 我正在面对哪个高不确定性的决定？&#10;2. 哪位委员的思维模型能帮我跳出盲区？" class="w-full rounded-arch border border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg p-3 font-body text-body-sm text-light-text dark:text-dark-text placeholder:text-light-text-3 dark:placeholder:text-dark-text-3 focus:border-light-control dark:focus:border-dark-control focus:ring-0"></textarea>
+      </section>
+    </main>
+
+    <footer class="px-gutter-md py-5 border-t border-light-border dark:border-dark-border bg-light-bg dark:bg-dark-bg flex items-center justify-between">
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-text-3 dark:text-dark-text-3">人生董事会 · 我的董事会</span>
+      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-text-3 dark:text-dark-text-3">LOCALSTORAGE</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      document.getElementById('m-theme-toggle')?.addEventListener('click', () => root.classList.toggle('dark'));
+      const navToggle = document.getElementById('m-nav-toggle');
+      const navDrawer = document.getElementById('m-nav-drawer');
+      navToggle?.addEventListener('click', () => {
+        const isHidden = navDrawer.hasAttribute('hidden');
+        if (isHidden) {
+          navDrawer.removeAttribute('hidden');
+          navToggle.setAttribute('aria-expanded', 'true');
+        } else {
+          navDrawer.setAttribute('hidden', '');
+          navToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      const banner = document.getElementById('m-shared-banner');
+      document.getElementById('m-dismiss-banner')?.addEventListener('click', () => banner?.setAttribute('hidden', ''));
+      document.getElementById('m-merge-btn')?.addEventListener('click', () => banner?.setAttribute('hidden', ''));
+      document.getElementById('m-replace-btn')?.addEventListener('click', () => banner?.setAttribute('hidden', ''));
+
+      document.querySelectorAll('.m-remove-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          btn.closest('.m-saved-card')?.remove();
+          const left = document.querySelectorAll('.m-saved-card').length;
+          document.getElementById('m-stat-members').textContent = String(left);
+          document.getElementById('m-board-count').textContent = String(left);
+        });
+      });
+
+      document.getElementById('m-clear-btn')?.addEventListener('click', () => {
+        document.querySelectorAll('.m-saved-card').forEach(c => c.remove());
+        document.getElementById('m-stat-members').textContent = '0';
+        document.getElementById('m-board-count').textContent = '0';
+      });
+    })();
+  </script>
+</body>
+</html>

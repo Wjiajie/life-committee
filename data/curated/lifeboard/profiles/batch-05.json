@@ -172,23 +172,6 @@
       ]
     },
     {
-      "author_id": "helen-fisher",
-      "role": "生物人类学家与爱情机制研究者",
-      "bio": "生物人类学家与《我们为何相爱》作者，长期借助脑科学工具研究欲望、浪漫吸引与长期依恋，揭示“上头”与“恋爱脑”背后的化学机制。",
-      "lens": [
-        "亲密神经学",
-        "恋爱脑",
-        "长期依恋"
-      ],
-      "when_to_consult": "陷入疯狂心动怕失去理智、分不清激情与长久伴侣，或失恋戒断痛苦时",
-      "quote_hook": "热恋像一场不由自主的大脑化学风暴，重大关系决定要等风平浪静再下",
-      "primary_dilemmas": [
-        "people",
-        "deciding",
-        "anxious"
-      ]
-    },
-    {
       "author_id": "james-currier",
       "role": "NFX 联合创始人与连续创业投资人",
       "bio": "五次创办企业并联合创立风投 NFX，早期投资过 DoorDash 与 Lyft。善将商业“网络效应”迁移至个人选择分析，强调环境塑形力。",
@@ -372,7 +355,7 @@
       "primary_dilemmas": [
         "money",
         "deciding",
-        "lost"
+        "ai-shift"
       ]
     },
     {
@@ -461,23 +444,6 @@
       ]
     },
     {
-      "author_id": "susumu-kitagawa",
-      "role": "诺贝尔化学奖得主与材料科学家",
-      "bio": "京都大学高等研究院教授、金属有机框架开拓者，2025 年诺贝尔化学奖得主。九十年代在众人质疑中坚持冷门探索，终成里程碑。",
-      "lens": [
-        "冷门坚守",
-        "好奇驱动",
-        "科研传承"
-      ],
-      "when_to_consult": "做的方向没人看好、被质疑“不可能”，或因没有宏伟规划而自我怀疑时",
-      "quote_hook": "不必事先画出宏伟蓝图，盯住真正吸引你的问题并在质疑声里熬下去",
-      "primary_dilemmas": [
-        "lost",
-        "plateau",
-        "blocked"
-      ]
-    },
-    {
       "author_id": "tulika-bahadur",
       "role": "艺术美学网站创办人与随笔写作者",
       "bio": "美学网站 On Art and Aesthetics 创办人，关注艺术、文学与精神空间营造，倡导建构能抵御外界喧嚣的物理与数字花园。",
@@ -492,23 +458,6 @@
         "overwhelmed",
         "anxious",
         "burnout"
-      ]
-    },
-    {
-      "author_id": "zack-savitsky",
-      "role": "《Quanta Magazine》科学记者",
-      "bio": "《Quanta Magazine》科学撰稿人，擅长把热力学与量子信息等前沿物理概念写得通俗可感，借科学原理叩问人类认知的边界。",
-      "lens": [
-        "物理哲学",
-        "认知边界",
-        "熵与秩序"
-      ],
-      "when_to_consult": "对“一切终将混乱失控”感到无力，或想从物理尺度重新理解认知有限时",
-      "quote_hook": "所谓“熵增混乱”往往不是世界本身失控，而是人类观测与认知能力的边界",
-      "primary_dilemmas": [
-        "world",
-        "muddled",
-        "anxious"
       ]
     }
   ]

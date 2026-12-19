@@ -123,6 +123,23 @@ def _is_excluded_generic_host(host: str) -> bool:
     return False
 
 
+def _normalize_primary_site(raw: Any) -> dict[str, str] | None:
+    if isinstance(raw, dict):
+        url = str(raw.get("url") or "").strip()
+        label = str(raw.get("label") or "").strip()
+    elif isinstance(raw, str):
+        url = raw.strip()
+        label = ""
+    else:
+        return None
+    if not url.startswith(("http://", "https://")):
+        return None
+    host = normalize_host(url)
+    if not host or is_notion_host(host):
+        return None
+    return {"url": url, "label": label or host}
+
+
 def derive_primary_site(
     author: dict[str, Any],
     sources_by_id: dict[str, dict[str, Any]],
@@ -140,6 +157,10 @@ def derive_primary_site(
         if not val:
             return None
         return {"url": val["url"], "label": val.get("label") or normalize_host(val["url"]) or val["url"]}
+
+    direct_site = _normalize_primary_site(author.get("primary_site"))
+    if direct_site is not None:
+        return direct_site
 
     # 收集该作者关联的所有 website 类型来源（含完整 URL，如 personal.substack.com 或 medium/@user）
     website_candidates: list[tuple[int, str, str]] = []
@@ -214,7 +235,7 @@ def pick_signature_article(
             d.get("id") in dset and d.get("weight") == "primary" for d in art_dilemmas
         ) else 0
         hit_any = 1 if any(d.get("id") in dset for d in art_dilemmas) else 0
-        cc = art.get("char_count") or 8000
+        cc = art.get("char_count") or ((art.get("est_minutes") or 20) * 400)
         # 适中阅读时长（4000-14000字）略优
         comfort = 1 if 3500 <= cc <= 15000 else 0
         return (-has_url, -hit_primary, -hit_any, -comfort, art.get("id", ""))

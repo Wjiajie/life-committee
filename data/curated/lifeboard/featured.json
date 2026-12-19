@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "author_ids": [
     "venkatesh-rao",
     "paul-graham",
@@ -20,6 +20,10 @@
     "ben-thompson",
     "brene-brown",
     "dan-silvestre",
-    "daniel-jeffries"
+    "daniel-jeffries",
+    "ethan-mollick",
+    "andrej-karpathy",
+    "simon-willison",
+    "maggie-appleton"
   ]
 }

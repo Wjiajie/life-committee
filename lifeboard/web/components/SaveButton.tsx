@@ -50,7 +50,7 @@ export function SaveButton({
       aria-pressed={isSaved}
       className={`${
         isSaved
-          ? "btn-ghost border-accent text-accent"
+          ? "btn-ghost border-accent bg-[var(--accent-soft)] text-accent-soft-text"
           : "btn-primary"
       } ${className}`}
     >
