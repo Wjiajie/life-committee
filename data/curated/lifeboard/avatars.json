@@ -896,13 +896,6 @@
       "path": null,
       "source": null
     },
-    "ben-kuhn": {
-      "status": "not_found",
-      "name": "Ben Kuhn",
-      "name_en": "Ben Kuhn",
-      "path": null,
-      "source": null
-    },
     "ben-southwood": {
       "status": "ok",
       "name": "Ben Southwood",
@@ -3289,17 +3282,6 @@
       "name_en": "Ethan Mollick",
       "path": null,
       "source": null
-    },
-    "andrej-karpathy": {
-      "status": "ok",
-      "name": "Andrej Karpathy",
-      "name_en": "Andrej Karpathy",
-      "path": "/avatars/andrej-karpathy-ink.png",
-      "ink": true,
-      "source": {
-        "provider": "curated_m3",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Andrej_Karpathy%2C_OpenAI.png/330px-Andrej_Karpathy%2C_OpenAI.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-      }
     },
     "simon-willison": {
       "status": "ok",

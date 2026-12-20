@@ -3,35 +3,36 @@
   "audited_at": "2026-12-19T16:09:32+00:00",
   "summary_counts": {
     "total_catalog_site_articles": 591,
-    "kept": 531,
-    "deleted": 60,
+    "kept": 530,
+    "deleted": 61,
     "deleted_by_reason": {
       "duplicate_article": 6,
       "ephemeral_news_or_pr": 19,
+      "excluded_anthropic_affiliation": 1,
       "no_public_url": 4,
       "off_positioning_lifestyle_or_art": 17,
       "pure_science_or_trivia": 14
     },
     "date_status": {
-      "undated": 63,
+      "undated": 62,
       "verified": 356,
       "year_only": 112
     },
     "date_source": {
       "author_rss_feed": 3,
-      "catalog.date": 61,
+      "catalog.date": 60,
       "catalog.year": 106,
       "json_ld.dateModified": 1,
       "json_ld.datePublished": 198,
       "meta.article:published_time": 42,
       "meta.date": 1,
       "meta.dcterms.created": 1,
-      "page_byline": 13,
+      "page_byline": 14,
       "time_tag": 15,
-      "undated": 63,
+      "undated": 62,
       "url_path": 27
     },
-    "supplemental_articles_added": 45
+    "supplemental_articles_added": 59
   },
   "articles": [
     {
@@ -2380,11 +2381,11 @@
         "half_life": 3
       },
       "date_resolution": {
-        "published_at": null,
-        "date_precision": "unknown",
-        "date_status": "undated",
-        "date_source": "undated",
-        "note": "源站静态页未标注发表日期且原档案无年份"
+        "published_at": "2019-05-11",
+        "date_precision": "day",
+        "date_status": "verified",
+        "date_source": "page_byline",
+        "note": null
       }
     },
     {
@@ -10734,9 +10735,9 @@
       "author_ids": [
         "ben-kuhn"
       ],
-      "decision": "keep",
-      "reason_code": "keep_qualified_fit",
-      "reason": "具备清晰可迁移思考框架与长尾价值，符合决策定位核心标准",
+      "decision": "delete",
+      "reason_code": "excluded_anthropic_affiliation",
+      "reason": "作者 Ben Kuhn 为 Anthropic 在职成员，按站点口径排除 Anthropic 关联内容",
       "scores": {
         "relevance": 2,
         "thinking": 2,

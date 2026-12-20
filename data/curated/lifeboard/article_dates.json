@@ -1,7 +1,7 @@
 {
   "version": 1,
   "resolved_at": "2026-12-19T16:09:32+00:00",
-  "count": 531,
+  "count": 530,
   "articles": {
     "vol0001-c03": {
       "published_at": "2022-11-14",
@@ -721,11 +721,11 @@
       "est_minutes": 24
     },
     "vol0021-c06": {
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "est_minutes": 27
+      "published_at": "2019-05-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 29
     },
     "vol0021-c07": {
       "published_at": null,
@@ -3186,13 +3186,6 @@
       "date_status": "verified",
       "date_note": null,
       "est_minutes": 10
-    },
-    "vol0117-c04": {
-      "published_at": "2022-03-01",
-      "date_precision": "day",
-      "date_status": "verified",
-      "date_note": null,
-      "est_minutes": 23
     },
     "vol0118-c01": {
       "published_at": null,

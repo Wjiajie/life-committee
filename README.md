@@ -2,17 +2,17 @@
 
 一座安静的纯静态思想者书阁 + 配套 Agent Skill，围绕「帮助遇到决策困难的人重新找到定位、锻炼独立思维能力、应对 AI 时代能力重构」构建。
 
-收录经全量审计与源站补充后的 **383 位**委员档案与 **576 篇**高半衰期经典及 AI 时代长文原文外链（含 **15 项**困境分类、**30 个**受控标签、每篇文章的核心**思维模型**与**决策适用场景**，并按发表/更新日期严格从最新到最旧排列）。项目采用**纯静态网站 + Agent Skill** 双端解耦设计，不引入任何后端服务、账号登录或云端数据库：
+收录经全量审计与源站补充后的 **382 位**委员档案与 **589 篇**高半衰期经典及 AI 时代长文原文外链（含 **15 项**困境分类、**30 个**受控标签、每篇文章的核心**思维模型**与**决策适用场景**，并按发表/更新日期严格从最新到最旧排列）。项目采用**纯静态网站 + Agent Skill** 双端解耦设计，不引入任何后端服务、账号登录或云端数据库：
 
-- **纯静态网站（`lifeboard/web`）**：专注编辑排版美学、随机偶遇、全局快捷检索（`⌘K`）、383 篇委员人物志、15 座困境专题馆、全站文章时间线（`/articles/`，严格按日期倒序展示与受控标签筛选），以及基于浏览器 `localStorage` 的轻量本地收藏与 `#` 链接分享。
-- **配套 Agent Skill（`skills/life-committee`）**：安装到你的 AI 客户端（Antigravity / Claude Code / Codex / Cursor）后，依据 383 位委员的真实档案与 576 篇文章索引帮你定焦定位偏差、选出 3–5 位视角互补的委员，拆解核心思维模型与适用场景，并提出锻炼独立思考的反问推演。
+- **纯静态网站（`lifeboard/web`）**：专注编辑排版美学、随机偶遇、全局快捷检索（`⌘K`）、382 篇委员人物志、15 座困境专题馆、全站文章时间线（`/articles/`，严格按日期倒序展示与受控标签筛选），以及基于浏览器 `localStorage` 的轻量本地收藏与 `#` 链接分享。
+- **配套 Agent Skill（`skills/life-committee`）**：安装到你的 AI 客户端（Antigravity / Claude Code / Codex / Cursor）后，依据 382 位委员的真实档案与 589 篇文章索引帮你定焦定位偏差、选出 3–5 位视角互补的委员，拆解核心思维模型与适用场景，并提出锻炼独立思考的反问推演。
 
 ## 目录结构
 
 ```text
 catalog/                   原始资料目录引擎（EPUB 切分、作者归并、出处汇总）
 data/catalog/              目录产物（authors.json / articles.json / sources.json）
-data/curated/lifeboard/    策展数据（15 项困境、30 个受控标签、383 位委员档案、576 篇导读与日期/审计清单、水墨肖像元数据）
+data/curated/lifeboard/    策展数据（15 项困境、30 个受控标签、382 位委员档案、589 篇导读与日期/审计清单、水墨肖像元数据）
 lifeboard/                 数据校验与双端导出引擎（Python，含 dates/inclusion/validate 模块）
 lifeboard/web/             纯静态网站（Next.js 16 output: "export" + Tailwind 4）
 skills/life-committee/     可独立分发的 Agent Skill（SKILL.md + lookup.py + references）

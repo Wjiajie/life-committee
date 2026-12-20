@@ -464,7 +464,7 @@ def extract_title_and_minutes(html_text: str, url: str) -> tuple[str, int]:
         " | Derek Sivers", " | Simon Willison", " - by Ethan Mollick",
         " - One Useful Thing", " — Henrik Karlsson", " - by Henrik Karlsson",
         " | Maggie Appleton", " | Chip Huyen", " | Dan Wang", " | Commoncog",
-        " — Experimental History", " | Andrej Karpathy", " - More To That",
+        " — Experimental History", " - More To That",
     ]:
         if title.endswith(sep):
             title = title[: -len(sep)].strip()

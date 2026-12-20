@@ -2229,7 +2229,7 @@
           ]
         }
       ],
-      "catalog_no": 3
+      "catalog_no": 5
     },
     {
       "id": "scott-alexander",
@@ -2615,7 +2615,7 @@
           ]
         }
       ],
-      "catalog_no": 7
+      "catalog_no": 9
     },
     {
       "id": "naval-ravikant",
@@ -3041,7 +3041,7 @@
           ]
         }
       ],
-      "catalog_no": 4
+      "catalog_no": 6
     },
     {
       "id": "packy-mccormick",
@@ -3194,7 +3194,7 @@
           ]
         }
       ],
-      "catalog_no": 75
+      "catalog_no": 74
     },
     {
       "id": "david-perell",
@@ -3506,7 +3506,7 @@
           ]
         }
       ],
-      "catalog_no": 8
+      "catalog_no": 10
     },
     {
       "id": "lawrence-yeo",
@@ -3898,7 +3898,7 @@
           ]
         }
       ],
-      "catalog_no": 6
+      "catalog_no": 8
     },
     {
       "id": "tim-urban",
@@ -4210,7 +4210,7 @@
           ]
         }
       ],
-      "catalog_no": 9
+      "catalog_no": 11
     },
     {
       "id": "charlie-munger",
@@ -4491,7 +4491,7 @@
           ]
         }
       ],
-      "catalog_no": 12
+      "catalog_no": 14
     },
     {
       "id": "henrik-karlsson",
@@ -4877,7 +4877,7 @@
           ]
         }
       ],
-      "catalog_no": 5
+      "catalog_no": 7
     },
     {
       "id": "james-clear",
@@ -5108,7 +5108,7 @@
           ]
         }
       ],
-      "catalog_no": 17
+      "catalog_no": 19
     },
     {
       "id": "sarah-perry",
@@ -5374,7 +5374,7 @@
           ]
         }
       ],
-      "catalog_no": 13
+      "catalog_no": 15
     },
     {
       "id": "tiago-forte",
@@ -5640,7 +5640,7 @@
           ]
         }
       ],
-      "catalog_no": 14
+      "catalog_no": 16
     },
     {
       "id": "alan-watts",
@@ -5866,7 +5866,7 @@
           ]
         }
       ],
-      "catalog_no": 15
+      "catalog_no": 17
     },
     {
       "id": "bertrand-russell",
@@ -6092,7 +6092,7 @@
           ]
         }
       ],
-      "catalog_no": 16
+      "catalog_no": 18
     },
     {
       "id": "jeff-bezos",
@@ -6327,7 +6327,7 @@
           ]
         }
       ],
-      "catalog_no": 18
+      "catalog_no": 20
     },
     {
       "id": "kevin-kelly",
@@ -6558,7 +6558,7 @@
           ]
         }
       ],
-      "catalog_no": 19
+      "catalog_no": 21
     },
     {
       "id": "adam-mastroianni",
@@ -6824,7 +6824,7 @@
           ]
         }
       ],
-      "catalog_no": 10
+      "catalog_no": 12
     },
     {
       "id": "alan-kay",
@@ -7020,7 +7020,7 @@
           ]
         }
       ],
-      "catalog_no": 20
+      "catalog_no": 22
     },
     {
       "id": "andrew-huberman",
@@ -7206,7 +7206,7 @@
           ]
         }
       ],
-      "catalog_no": 22
+      "catalog_no": 23
     },
     {
       "id": "cedric-chin",
@@ -7472,7 +7472,7 @@
           ]
         }
       ],
-      "catalog_no": 11
+      "catalog_no": 13
     },
     {
       "id": "eliezer-yudkowsky",
@@ -7655,7 +7655,7 @@
           ]
         }
       ],
-      "catalog_no": 30
+      "catalog_no": 29
     },
     {
       "id": "herbert-simon",
@@ -7703,7 +7703,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "santiago-ramon-y-cajal",
+          "id": "andy-matuschak",
           "relation": "同题共鸣"
         },
         {
@@ -7849,7 +7849,7 @@
           ]
         }
       ],
-      "catalog_no": 32
+      "catalog_no": 31
     },
     {
       "id": "jerry-neumann",
@@ -8038,7 +8038,7 @@
           ]
         }
       ],
-      "catalog_no": 33
+      "catalog_no": 32
     },
     {
       "id": "morgan-housel",
@@ -8554,7 +8554,7 @@
           ]
         }
       ],
-      "catalog_no": 79
+      "catalog_no": 78
     },
     {
       "id": "taylor-pearson",
@@ -8791,11 +8791,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "andrej-karpathy",
+          "id": "nicholas-carr",
           "relation": "同题共鸣"
         },
         {
-          "id": "nicholas-carr",
+          "id": "dynomight",
           "relation": "同题共鸣"
         },
         {
@@ -9290,7 +9290,7 @@
           ]
         }
       ],
-      "catalog_no": 92
+      "catalog_no": 91
     },
     {
       "id": "agnes-callard",
@@ -10090,7 +10090,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "venkatesh-rao",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         }
       ],
@@ -10239,11 +10239,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrej-karpathy",
+          "id": "tim-urban",
           "relation": "视角对照"
         },
         {
-          "id": "tim-urban",
+          "id": "venkatesh-rao",
           "relation": "视角对照"
         }
       ],
@@ -10289,7 +10289,7 @@
           ]
         }
       ],
-      "catalog_no": 121
+      "catalog_no": 120
     },
     {
       "id": "brandon-chu",
@@ -10694,7 +10694,7 @@
           ]
         }
       ],
-      "catalog_no": 130
+      "catalog_no": 129
     },
     {
       "id": "c-s-lewis",
@@ -11845,7 +11845,7 @@
           ]
         }
       ],
-      "catalog_no": 155
+      "catalog_no": 154
     },
     {
       "id": "donella-meadows",
@@ -12686,7 +12686,7 @@
           ]
         }
       ],
-      "catalog_no": 196
+      "catalog_no": 195
     },
     {
       "id": "graham-duncan",
@@ -13089,7 +13089,7 @@
           ]
         }
       ],
-      "catalog_no": 211
+      "catalog_no": 210
     },
     {
       "id": "jason-pargin",
@@ -13494,7 +13494,7 @@
           ]
         }
       ],
-      "catalog_no": 235
+      "catalog_no": 234
     },
     {
       "id": "jordan-hall",
@@ -14393,7 +14393,7 @@
       "name": "Michael Nielsen",
       "name_en": "Michael Nielsen",
       "kind": "person",
-      "article_count": 2,
+      "article_count": 3,
       "avatar": null,
       "mark": {
         "glyph": "MN",
@@ -14430,16 +14430,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "friedrich-nietzsche",
+          "id": "tim-cahill",
           "relation": "同题共鸣"
         },
         {
-          "id": "mark-manson",
+          "id": "richard-feynman",
           "relation": "同题共鸣"
-        },
-        {
-          "id": "simon-willison",
-          "relation": "视角对照"
         },
         {
           "id": "paul-graham",
@@ -14448,9 +14444,53 @@
         {
           "id": "alan-watts",
           "relation": "视角对照"
+        },
+        {
+          "id": "bertrand-russell",
+          "relation": "视角对照"
         }
       ],
       "articles": [
+        {
+          "id": "sup-andy-matuschak-8",
+          "title": "How can we develop transformative tools for thought?",
+          "year": "2019",
+          "published_at": "2019-10",
+          "date_precision": "month",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 96,
+          "url": "https://numinous.productions/ttft/",
+          "summary": "与 Michael Nielsen 合著的里程碑长文，剖析记忆媒介原型与思考工具的历史瓶颈，探讨如何发明真正扩展人类可思考边界的新媒介。",
+          "help": "perspective",
+          "mental_models": [
+            "变革性思考工具",
+            "记忆媒介原型",
+            "媒介创新壁垒"
+          ],
+          "decision_scenarios": [
+            "思考好工具为何能扩展人类可思考边界时",
+            "评估知识工具或认知产品的长期演化方向时"
+          ],
+          "tags": [
+            "systems-thinking",
+            "deep-learning",
+            "craft-and-taste"
+          ],
+          "dilemmas": [
+            {
+              "id": "world",
+              "weight": "primary",
+              "reason": "从计算媒介演进史看清工具如何重塑人类思维上限及深层创新为何稀缺"
+            },
+            {
+              "id": "plateau",
+              "weight": "secondary",
+              "reason": "反思现有阅读与软件工具的认知局限，探索主动增强记忆与思考的媒介思路"
+            }
+          ]
+        },
         {
           "id": "vol0042-c04",
           "title": "如何构建你的个人记忆系统",
@@ -14536,7 +14576,7 @@
           ]
         }
       ],
-      "catalog_no": 72
+      "catalog_no": 34
     },
     {
       "id": "nicholas-carr",
@@ -14580,11 +14620,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "andrej-karpathy",
+          "id": "lee-bressler",
           "relation": "同题共鸣"
         },
         {
-          "id": "lee-bressler",
+          "id": "dynomight",
           "relation": "同题共鸣"
         },
         {
@@ -14694,7 +14734,7 @@
           ]
         }
       ],
-      "catalog_no": 74
+      "catalog_no": 73
     },
     {
       "id": "peter-drucker",
@@ -14842,7 +14882,7 @@
           ]
         }
       ],
-      "catalog_no": 76
+      "catalog_no": 75
     },
     {
       "id": "randy-pausch",
@@ -14990,7 +15030,7 @@
           ]
         }
       ],
-      "catalog_no": 77
+      "catalog_no": 76
     },
     {
       "id": "ray-dalio",
@@ -15138,7 +15178,7 @@
           ]
         }
       ],
-      "catalog_no": 78
+      "catalog_no": 77
     },
     {
       "id": "richard-feynman",
@@ -15284,7 +15324,7 @@
           ]
         }
       ],
-      "catalog_no": 80
+      "catalog_no": 79
     },
     {
       "id": "richard-hamming",
@@ -15435,7 +15475,7 @@
           ]
         }
       ],
-      "catalog_no": 81
+      "catalog_no": 80
     },
     {
       "id": "sam-altman",
@@ -15586,7 +15626,7 @@
           ]
         }
       ],
-      "catalog_no": 82
+      "catalog_no": 81
     },
     {
       "id": "scott-young",
@@ -15732,7 +15772,7 @@
           ]
         }
       ],
-      "catalog_no": 83
+      "catalog_no": 82
     },
     {
       "id": "seth-godin",
@@ -15878,7 +15918,7 @@
           ]
         }
       ],
-      "catalog_no": 84
+      "catalog_no": 83
     },
     {
       "id": "simon-sarris",
@@ -16024,7 +16064,7 @@
           ]
         }
       ],
-      "catalog_no": 86
+      "catalog_no": 85
     },
     {
       "id": "stephen-wolfram",
@@ -16177,7 +16217,7 @@
           ]
         }
       ],
-      "catalog_no": 87
+      "catalog_no": 86
     },
     {
       "id": "steve-jobs",
@@ -16328,7 +16368,7 @@
           ]
         }
       ],
-      "catalog_no": 88
+      "catalog_no": 87
     },
     {
       "id": "steven-pinker",
@@ -16474,7 +16514,7 @@
           ]
         }
       ],
-      "catalog_no": 89
+      "catalog_no": 88
     },
     {
       "id": "stewart-butterfield",
@@ -16617,7 +16657,7 @@
           ]
         }
       ],
-      "catalog_no": 90
+      "catalog_no": 89
     },
     {
       "id": "william-deresiewicz",
@@ -16765,7 +16805,7 @@
           ]
         }
       ],
-      "catalog_no": 91
+      "catalog_no": 90
     },
     {
       "id": "37signals",
@@ -16877,7 +16917,7 @@
           ]
         }
       ],
-      "catalog_no": 93
+      "catalog_no": 92
     },
     {
       "id": "aaron-swartz",
@@ -16989,7 +17029,7 @@
           ]
         }
       ],
-      "catalog_no": 94
+      "catalog_no": 93
     },
     {
       "id": "abram-demski",
@@ -17046,7 +17086,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrej-karpathy",
+          "id": "paul-graham",
           "relation": "视角对照"
         }
       ],
@@ -17097,7 +17137,7 @@
           ]
         }
       ],
-      "catalog_no": 95
+      "catalog_no": 94
     },
     {
       "id": "ada-palmer",
@@ -17208,7 +17248,7 @@
           ]
         }
       ],
-      "catalog_no": 96
+      "catalog_no": 95
     },
     {
       "id": "adam-elkus",
@@ -17314,7 +17354,7 @@
           ]
         }
       ],
-      "catalog_no": 97
+      "catalog_no": 96
     },
     {
       "id": "adam-garfinkle",
@@ -17419,7 +17459,7 @@
           ]
         }
       ],
-      "catalog_no": 98
+      "catalog_no": 97
     },
     {
       "id": "adam-grant",
@@ -17525,7 +17565,7 @@
           ]
         }
       ],
-      "catalog_no": 99
+      "catalog_no": 98
     },
     {
       "id": "alan-jacobs",
@@ -17637,7 +17677,7 @@
           ]
         }
       ],
-      "catalog_no": 100
+      "catalog_no": 99
     },
     {
       "id": "alex-mccann",
@@ -17743,7 +17783,7 @@
           ]
         }
       ],
-      "catalog_no": 101
+      "catalog_no": 100
     },
     {
       "id": "alex-murrell",
@@ -17849,7 +17889,7 @@
           ]
         }
       ],
-      "catalog_no": 102
+      "catalog_no": 101
     },
     {
       "id": "alexander-rose",
@@ -17960,7 +18000,7 @@
           ]
         }
       ],
-      "catalog_no": 103
+      "catalog_no": 102
     },
     {
       "id": "alexandra-schwartz",
@@ -18068,7 +18108,7 @@
           ]
         }
       ],
-      "catalog_no": 104
+      "catalog_no": 103
     },
     {
       "id": "alisa-cohn",
@@ -18172,7 +18212,7 @@
           ]
         }
       ],
-      "catalog_no": 105
+      "catalog_no": 104
     },
     {
       "id": "alison-gopnik",
@@ -18228,11 +18268,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "andrej-karpathy",
-          "relation": "视角对照"
+          "id": "brene-brown",
+          "relation": "方法互补"
         },
         {
-          "id": "brene-brown",
+          "id": "charlie-munger",
           "relation": "方法互补"
         }
       ],
@@ -18283,7 +18323,7 @@
           ]
         }
       ],
-      "catalog_no": 106
+      "catalog_no": 105
     },
     {
       "id": "alkjash",
@@ -18389,7 +18429,7 @@
           ]
         }
       ],
-      "catalog_no": 107
+      "catalog_no": 106
     },
     {
       "id": "amy-hoy",
@@ -18501,7 +18541,7 @@
           ]
         }
       ],
-      "catalog_no": 108
+      "catalog_no": 107
     },
     {
       "id": "andrew-mcluhan",
@@ -18612,7 +18652,7 @@
           ]
         }
       ],
-      "catalog_no": 109
+      "catalog_no": 108
     },
     {
       "id": "andrew-solomon",
@@ -18718,7 +18758,7 @@
           ]
         }
       ],
-      "catalog_no": 110
+      "catalog_no": 109
     },
     {
       "id": "andy-masley",
@@ -18825,32 +18865,33 @@
           ]
         }
       ],
-      "catalog_no": 111
+      "catalog_no": 110
     },
     {
       "id": "andy-matuschak",
       "name": "Andy Matuschak",
       "name_en": "Andy Matuschak",
       "kind": "person",
-      "article_count": 3,
+      "article_count": 11,
       "avatar": null,
       "mark": {
         "glyph": "AM",
         "kind": "person",
-        "size": "m",
+        "size": "l",
         "gap_deg": 140.11764705882354,
         "start_deg": 19.764705882352942,
         "stroke_scale": 1.0605882352941176,
         "rotate_deg": -4.0
       },
       "role": "独立研究者 / 学习工具设计师",
-      "bio": "独立研究者与工具设计者，以公开工作笔记探讨记忆、阅读与知识工具。他指出传统非虚构书籍与讲座常陷入传递主义幻觉，让人误把读过句子当成掌握知识，真正有效的学习必须依靠主动建构心智模型与持续的元认知巩固。",
+      "bio": "独立应用研究者与思考工具设计师，曾参与构建 Apple iOS 并领导 Khan Academy 研发，现由读者众筹支持。他持续探索记忆媒介、常青笔记、开放式研究专注力与 AI 时代的学习定位，揭示传统阅读与唯数据论的认知局限，主张打造能主动扩展人类思考边界的工具与习惯。",
       "lens": [
         "传递主义批判",
-        "元认知建模",
-        "媒介限制分析"
+        "常青笔记与记忆媒介",
+        "开放式探索专注",
+        "AI 时代学习定位"
       ],
-      "when_to_consult": "当你读了不少书和长文却发现转头就忘、难以真正用进现实时。",
+      "when_to_consult": "当你读书转头就忘、知识管理只囤不用、在开放式探索中失去方向，或面对 AI 怀疑还有什么值得亲手学习时。",
       "quote_hook": "读完句子不等于学会知识，书籍的传递幻觉恰恰掩盖了艰难的思考过程",
       "primary_dilemmas": [
         "plateau",
@@ -18862,7 +18903,7 @@
         "label": "andymatuschak.org"
       },
       "signature_article_id": "sup-andy-matuschak-1",
-      "featured": false,
+      "featured": true,
       "related": [
         {
           "id": "dan-luu",
@@ -18877,70 +18918,30 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "venkatesh-rao",
+          "id": "patrick-collison",
           "relation": "视角对照"
         },
         {
-          "id": "paul-graham",
+          "id": "dwarkesh-patel",
           "relation": "视角对照"
         },
         {
-          "id": "naval-ravikant",
+          "id": "tyler-cowen",
           "relation": "视角对照"
         }
       ],
       "articles": [
         {
-          "id": "sup-andy-matuschak-1",
-          "title": "How Might We Learn?",
-          "year": null,
-          "published_at": null,
-          "date_precision": "unknown",
-          "date_status": "undated",
-          "date_note": "源站静态文章页未标注明确发表日期",
-          "char_count": null,
-          "est_minutes": 23,
-          "url": "https://andymatuschak.org/hmwl",
-          "summary": "追问在工具与 AI 都能随时给答案的时代，人类为何以及如何进行真正长入血肉的深度习得与记忆建构。",
-          "help": "method",
-          "mental_models": [
-            "生成式学习设计",
-            "记忆内化工具",
-            "深度理解边界"
-          ],
-          "decision_scenarios": [
-            "总觉得看了很多、问了 AI 很多却没真正学会",
-            "重构个人长期知识吸收与复习系统"
-          ],
-          "tags": [
-            "deep-learning",
-            "protecting-human-agency",
-            "information-diet"
-          ],
-          "dilemmas": [
-            {
-              "id": "plateau",
-              "weight": "primary",
-              "reason": "揭露「一看就懂」的伪学习陷阱，提供把知识变成思维直觉的习得原则"
-            },
-            {
-              "id": "ai-shift",
-              "weight": "secondary",
-              "reason": "讨论如何借助科技工具增强而非替代人类自身的记忆与思考力"
-            }
-          ]
-        },
-        {
           "id": "sup-andy-matuschak-2",
           "title": "Apps and programming: two accidental tyrannies",
-          "year": null,
-          "published_at": null,
-          "date_precision": "unknown",
-          "date_status": "undated",
-          "date_note": "源站静态文章页未标注明确发表日期",
+          "year": "2026",
+          "published_at": "2026-04-07",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
           "char_count": null,
-          "est_minutes": 31,
-          "url": "https://andymatuschak.org/tat",
+          "est_minutes": 35,
+          "url": "https://andymatuschak.org/tat/",
           "summary": "分析现成应用与传统编程各自隐含的暴政：前者限制探索自由，后者门槛过高，呼吁打造更贴近思考本身的动态媒介。",
           "help": "perspective",
           "mental_models": [
@@ -18971,15 +18972,296 @@
           ]
         },
         {
+          "id": "sup-andy-matuschak-3",
+          "title": "Five years of evergreen notes",
+          "year": "2024",
+          "published_at": "2024-07",
+          "date_precision": "month",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 20,
+          "url": "https://andymatuschak.org/five-years-of-evergreen-notes/",
+          "summary": "五年实证复盘常青笔记实践：剖析笔记发散与维护摩擦，说明笔记不是资料仓库，而是服务长期写作与迭代思考的脚手架。",
+          "help": "method",
+          "mental_models": [
+            "常青笔记脚手架",
+            "笔记发散与维护成本",
+            "公开思考产物"
+          ],
+          "decision_scenarios": [
+            "笔记越记越多却很少复用产出时",
+            "纠结个人知识库该重整理还是重写作时"
+          ],
+          "tags": [
+            "deep-learning",
+            "information-diet",
+            "long-term-compass"
+          ],
+          "dilemmas": [
+            {
+              "id": "plateau",
+              "weight": "primary",
+              "reason": "跳出为记笔记而记笔记的收集幻觉，建立真正服务长期思考复利的笔记机制"
+            },
+            {
+              "id": "blocked",
+              "weight": "secondary",
+              "reason": "把零散想法沉淀为可反复调用的脚手架，降低深度写作和长文产出的启动摩擦"
+            }
+          ]
+        },
+        {
+          "id": "sup-andy-matuschak-1",
+          "title": "How Might We Learn?",
+          "year": "2024",
+          "published_at": "2024-05-08",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 26,
+          "url": "https://andymatuschak.org/hmwl/",
+          "summary": "追问在工具与 AI 都能随时给答案的时代，人类为何以及如何进行真正长入血肉的深度习得与记忆建构。",
+          "help": "method",
+          "mental_models": [
+            "生成式学习设计",
+            "记忆内化工具",
+            "深度理解边界"
+          ],
+          "decision_scenarios": [
+            "总觉得看了很多、问了 AI 很多却没真正学会",
+            "重构个人长期知识吸收与复习系统"
+          ],
+          "tags": [
+            "deep-learning",
+            "protecting-human-agency",
+            "information-diet"
+          ],
+          "dilemmas": [
+            {
+              "id": "plateau",
+              "weight": "primary",
+              "reason": "揭露「一看就懂」的伪学习陷阱，提供把知识变成思维直觉的习得原则"
+            },
+            {
+              "id": "ai-shift",
+              "weight": "secondary",
+              "reason": "讨论如何借助科技工具增强而非替代人类自身的记忆与思考力"
+            }
+          ]
+        },
+        {
+          "id": "sup-andy-matuschak-4",
+          "title": "What’s worth learning if we have AGI?",
+          "year": "2024",
+          "published_at": "2024-03",
+          "date_precision": "month",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 23,
+          "url": "https://andymatuschak.org/worth-learning-agi/",
+          "summary": "直面通用人工智能前景，拆解为何仍有大量知识值得人类亲手习得：驾驭与校准系统需要内在心智模型，动手实践本身亦是意义来源。",
+          "help": "perspective",
+          "mental_models": [
+            "驾驭与校准能力",
+            "具身实践的意义",
+            "偶然性边界条件"
+          ],
+          "decision_scenarios": [
+            "面对强 AI 怀疑自己还值不值得深耕专业时",
+            "重新规划 AI 时代的长期学习与能力投入时"
+          ],
+          "tags": [
+            "protecting-human-agency",
+            "ai-capability-shift",
+            "career-positioning",
+            "deep-learning"
+          ],
+          "dilemmas": [
+            {
+              "id": "ai-shift",
+              "weight": "primary",
+              "reason": "在 AI 能力跃升期重新锚定人类亲手学习的不可替代价值与能力边界"
+            },
+            {
+              "id": "lost",
+              "weight": "secondary",
+              "reason": "跳出单纯以效率衡量的焦虑，重审技术剧变下个人成长与意义感的坐标"
+            }
+          ]
+        },
+        {
+          "id": "sup-andy-matuschak-5",
+          "title": "Cultivating depth and stillness in research",
+          "year": "2022",
+          "published_at": "2022-11",
+          "date_precision": "month",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 27,
+          "url": "https://andymatuschak.org/stillness/",
+          "summary": "剖析面对复杂无结构难题时为何本能退缩逃避，并给出一套整块晨间窗口、校准休息与微观拆解破冰的深度专注实践法。",
+          "help": "method",
+          "mental_models": [
+            "畏难退缩心理",
+            "整块晨间深度窗口",
+            "微观拆解破冰"
+          ],
+          "decision_scenarios": [
+            "面对高难度开放问题总忍不住刷手机逃避时",
+            "传统待办清单失效、需要重塑深度专注节奏时"
+          ],
+          "tags": [
+            "attention-and-energy",
+            "deep-learning",
+            "craft-and-taste"
+          ],
+          "dilemmas": [
+            {
+              "id": "overwhelmed",
+              "weight": "primary",
+              "reason": "打破琐碎待办与高频打断，建立面向高难度复杂任务的整块安静专注节律"
+            },
+            {
+              "id": "blocked",
+              "weight": "secondary",
+              "reason": "识别动笔或破题前的心理退缩反射，用微小切口重新进入深度研究状态"
+            }
+          ]
+        },
+        {
+          "id": "sup-andy-matuschak-6",
+          "title": "Implicit practice: a sight reading parable",
+          "year": "2022",
+          "published_at": "2022-03",
+          "date_precision": "month",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 21,
+          "url": "https://andymatuschak.org/sight-reading/",
+          "summary": "借乐手盲目视奏却难以精进的寓言，揭示知识工作者把日常忙碌当练习的误区，指出真正突破依赖显性拆解与专项刻意训练。",
+          "help": "perspective",
+          "mental_models": [
+            "隐性练习陷阱",
+            "视奏寓言",
+            "刻意拆解训练"
+          ],
+          "decision_scenarios": [
+            "工作多年很投入却发现核心手艺停滞不前时",
+            "分辨日常忙碌产出与真正能力精进的区别时"
+          ],
+          "tags": [
+            "deep-learning",
+            "tacit-knowledge",
+            "craft-and-taste"
+          ],
+          "dilemmas": [
+            {
+              "id": "plateau",
+              "weight": "primary",
+              "reason": "戳破「干得多自然会变强」的隐性练习幻觉，指出打破能力平台期的训练路径"
+            },
+            {
+              "id": "lost",
+              "weight": "secondary",
+              "reason": "反思知识工作者的专业成长机制，重新审视日常工作是否真正积累核心手艺"
+            }
+          ]
+        },
+        {
+          "id": "sup-andy-matuschak-7",
+          "title": "How to write good prompts: using spaced repetition to create understanding",
+          "year": "2020",
+          "published_at": "2020-12",
+          "date_precision": "month",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 59,
+          "url": "https://andymatuschak.org/prompts/",
+          "summary": "系统阐述如何编写高质量间隔重复提示卡，借助聚焦、原子化与概念显著性提问，把被动记忆工具转化为深度理解的思维引擎。",
+          "help": "method",
+          "mental_models": [
+            "主动提取练习",
+            "原子化提问设计",
+            "概念显著性提示"
+          ],
+          "decision_scenarios": [
+            "想把复杂概念真正内化为可随时调用的思维直觉时",
+            "做卡片或复习时总觉得流于死记硬背时"
+          ],
+          "tags": [
+            "deep-learning",
+            "mental-calibration",
+            "information-diet"
+          ],
+          "dilemmas": [
+            {
+              "id": "plateau",
+              "weight": "primary",
+              "reason": "提供将复杂知识转化为长期理解与思维直觉的可操作提问与提取训练指南"
+            },
+            {
+              "id": "muddled",
+              "weight": "secondary",
+              "reason": "借由追问定义边界与反例来检验自身是否真正理清概念逻辑"
+            }
+          ]
+        },
+        {
+          "id": "sup-andy-matuschak-8",
+          "title": "How can we develop transformative tools for thought?",
+          "year": "2019",
+          "published_at": "2019-10",
+          "date_precision": "month",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 96,
+          "url": "https://numinous.productions/ttft/",
+          "summary": "与 Michael Nielsen 合著的里程碑长文，剖析记忆媒介原型与思考工具的历史瓶颈，探讨如何发明真正扩展人类可思考边界的新媒介。",
+          "help": "perspective",
+          "mental_models": [
+            "变革性思考工具",
+            "记忆媒介原型",
+            "媒介创新壁垒"
+          ],
+          "decision_scenarios": [
+            "思考好工具为何能扩展人类可思考边界时",
+            "评估知识工具或认知产品的长期演化方向时"
+          ],
+          "tags": [
+            "systems-thinking",
+            "deep-learning",
+            "craft-and-taste"
+          ],
+          "dilemmas": [
+            {
+              "id": "world",
+              "weight": "primary",
+              "reason": "从计算媒介演进史看清工具如何重塑人类思维上限及深层创新为何稀缺"
+            },
+            {
+              "id": "plateau",
+              "weight": "secondary",
+              "reason": "反思现有阅读与软件工具的认知局限，探索主动增强记忆与思考的媒介思路"
+            }
+          ]
+        },
+        {
           "id": "vol0021-c06",
           "title": "为什么书籍不起作用？",
-          "year": null,
-          "published_at": null,
-          "date_precision": "unknown",
-          "date_status": "undated",
-          "date_note": "源站静态页未标注发表日期且原档案无年份",
+          "year": "2019",
+          "published_at": "2019-05-11",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
           "char_count": 10682,
-          "est_minutes": 27,
+          "est_minutes": 29,
           "url": "https://andymatuschak.org/books/",
           "summary": "批判非虚构书籍隐含的被动传递假设，揭示读完记不住的原因在于缺乏艰难的元认知建模与主动巩固机制。",
           "help": "perspective",
@@ -19010,9 +19292,89 @@
               "reason": "分不清自己是真的理解还是仅被流畅文字带偏时，引入元认知建构的检验视角"
             }
           ]
+        },
+        {
+          "id": "sup-andy-matuschak-9",
+          "title": "Satisfaction and progress in open-ended work",
+          "year": "2017",
+          "published_at": "2017-04-25",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 6,
+          "url": "https://blog.andymatuschak.org/post/159979927467/satisfaction-and-progress-in-open-ended-work",
+          "summary": "对比清单明确的执行型工作与充满迷雾的开放式探索工作，剖析失去每日勾选成就感后的焦虑来源，并提出在探索期建立进展梯度的方法。",
+          "help": "solace",
+          "mental_models": [
+            "开放式探索迷雾",
+            "无清单进展梯度",
+            "过程义务与结果张力"
+          ],
+          "decision_scenarios": [
+            "从执行岗转向探索型研究或创作、失去每日清单成就感时",
+            "在没有标准答案的长期项目里感到焦虑迷茫时"
+          ],
+          "tags": [
+            "action-over-analysis",
+            "attention-and-energy",
+            "long-term-compass"
+          ],
+          "dilemmas": [
+            {
+              "id": "anxious",
+              "weight": "primary",
+              "reason": "安顿探索型工作中缺乏即时正反馈带来的自我怀疑，重建对未知进展的评估坐标系"
+            },
+            {
+              "id": "blocked",
+              "weight": "secondary",
+              "reason": "解释为什么常规效率清单在原创研究里会失灵，帮助在迷雾中保持推进节奏"
+            }
+          ]
+        },
+        {
+          "id": "sup-andy-matuschak-10",
+          "title": "Exalting data, missing meaning",
+          "year": "2017",
+          "published_at": "2017-04-08",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 11,
+          "url": "https://blog.andymatuschak.org/post/159340765257/exalting-data-missing-meaning",
+          "summary": "反思产品与教育领域盲目崇拜数据指标的决策误区，指出缺乏底层理论与概念模型支撑的测量只会让人测得很准却彻底偏离真实意义。",
+          "help": "perspective",
+          "mental_models": [
+            "无理论测量幻觉",
+            "数据崇拜失真",
+            "概念模型先行"
+          ],
+          "decision_scenarios": [
+            "团队沉迷 A/B 测试和 KPI 指标却越做越偏时",
+            "面对海量数据报表却看不清真正因果机制时"
+          ],
+          "tags": [
+            "first-principles",
+            "mental-calibration",
+            "systems-thinking"
+          ],
+          "dilemmas": [
+            {
+              "id": "muddled",
+              "weight": "primary",
+              "reason": "刺穿「唯数据论」的伪科学幻觉，提醒在量化评估前先建立清晰的因果理论与判断框架"
+            },
+            {
+              "id": "deciding",
+              "weight": "secondary",
+              "reason": "避免被易测指标劫持决策方向，在复杂取舍中把关注点拉回难以直接量化的核心价值"
+            }
+          ]
         }
       ],
-      "catalog_no": 23
+      "catalog_no": 3
     },
     {
       "id": "anne-raimondi",
@@ -19123,7 +19485,7 @@
           ]
         }
       ],
-      "catalog_no": 114
+      "catalog_no": 113
     },
     {
       "id": "anne-laure-le-cunff",
@@ -19234,7 +19596,7 @@
           ]
         }
       ],
-      "catalog_no": 112
+      "catalog_no": 111
     },
     {
       "id": "anne-marie-slaughter",
@@ -19345,7 +19707,7 @@
           ]
         }
       ],
-      "catalog_no": 113
+      "catalog_no": 112
     },
     {
       "id": "applied-divinity-studies",
@@ -19456,7 +19818,7 @@
           ]
         }
       ],
-      "catalog_no": 115
+      "catalog_no": 114
     },
     {
       "id": "arnold-bennett",
@@ -19560,7 +19922,7 @@
           ]
         }
       ],
-      "catalog_no": 116
+      "catalog_no": 115
     },
     {
       "id": "arthur-schopenhauer",
@@ -19619,7 +19981,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrej-karpathy",
+          "id": "richard-dawkins",
           "relation": "视角对照"
         }
       ],
@@ -19664,7 +20026,7 @@
           ]
         }
       ],
-      "catalog_no": 117
+      "catalog_no": 116
     },
     {
       "id": "autotranslucence",
@@ -19775,7 +20137,7 @@
           ]
         }
       ],
-      "catalog_no": 118
+      "catalog_no": 117
     },
     {
       "id": "barry-schwartz",
@@ -19886,7 +20248,7 @@
           ]
         }
       ],
-      "catalog_no": 119
+      "catalog_no": 118
     },
     {
       "id": "ben-horowitz",
@@ -19993,193 +20355,7 @@
           ]
         }
       ],
-      "catalog_no": 120
-    },
-    {
-      "id": "ben-kuhn",
-      "name": "Ben Kuhn",
-      "name_en": "Ben Kuhn",
-      "kind": "person",
-      "article_count": 3,
-      "avatar": null,
-      "mark": {
-        "glyph": "BK",
-        "kind": "person",
-        "size": "m",
-        "gap_deg": 91.17647058823529,
-        "start_deg": 340.2352941176471,
-        "stroke_scale": 0.9641176470588235,
-        "rotate_deg": -1.3333333333333335
-      },
-      "role": "技术从业者 / 个人博客作者",
-      "bio": "长期运营个人博客的技术从业者与观察者，曾就职于 Wave 公司。他习惯结合多年持续写作与工程实践做坦诚复盘，剖析成果分布里的极端幂律特征，提醒创作者别用短期平均回报率否定长期试错的价值。",
-      "lens": [
-        "幂律与异常值",
-        "高产试错",
-        "长期反馈复盘"
-      ],
-      "when_to_consult": "当你写了很多内容或做了不少尝试却反响平平，开始怀疑要不要放弃时。",
-      "quote_hook": "少数改变局面的异常值，只能靠足够多的持续产出和试错去撞见",
-      "primary_dilemmas": [
-        "blocked",
-        "plateau"
-      ],
-      "primary_site": {
-        "url": "https://www.benkuhn.net/",
-        "label": "benkuhn.net"
-      },
-      "signature_article_id": "vol0117-c04",
-      "featured": false,
-      "related": [
-        {
-          "id": "claude-shannon",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "tim-cahill",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "cate-hall",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "herbert-simon",
-          "relation": "方法互补"
-        },
-        {
-          "id": "taylor-pearson",
-          "relation": "方法互补"
-        },
-        {
-          "id": "paul-graham",
-          "relation": "方法互补"
-        }
-      ],
-      "articles": [
-        {
-          "id": "sup-ben-kuhn-1",
-          "title": "Impact, agency, and taste",
-          "year": "2025",
-          "published_at": "2025-04-19",
-          "date_precision": "day",
-          "date_status": "verified",
-          "date_note": "HTTP 200 源站文章核验，发表日期取自作者同域名官方 RSS/Atom 订阅源",
-          "char_count": null,
-          "est_minutes": 10,
-          "url": "https://www.benkuhn.net/impact/",
-          "summary": "拆解放大个人长期贡献的三大支柱——能动性、影响半径与品味，指出为什么高能动性加挑剔品味远胜盲目勤奋。",
-          "help": "perspective",
-          "mental_models": [
-            "影响力公式",
-            "高能动性",
-            "品味校准"
-          ],
-          "decision_scenarios": [
-            "工作很努力却觉得成果平平、想跃迁到更高产出层级",
-            "评估职业机会是否能锻炼关键影响力"
-          ],
-          "tags": [
-            "agency-and-initiative",
-            "craft-and-taste",
-            "career-positioning"
-          ],
-          "dilemmas": [
-            {
-              "id": "lost",
-              "weight": "primary",
-              "reason": "用「影响力、能动性与品味」三角定位你的职业短板和发力杠杆"
-            },
-            {
-              "id": "burnout",
-              "weight": "secondary",
-              "reason": "提醒用机械加班换低杠杆产出只会耗尽自己，关键是提升品味与能动性"
-            }
-          ]
-        },
-        {
-          "id": "sup-ben-kuhn-2",
-          "title": "Trust as a bottleneck to growing teams quickly",
-          "year": "2024",
-          "published_at": "2024-07-13",
-          "date_precision": "day",
-          "date_status": "verified",
-          "date_note": "HTTP 200 源站文章核验，发表日期取自作者同域名官方 RSS/Atom 订阅源",
-          "char_count": null,
-          "est_minutes": 6,
-          "url": "https://www.benkuhn.net/trust/",
-          "summary": "结合高速扩张团队的亲历教训指出：组织规模扩大时最先卡住效率的往往不是人才能力，而是成员间的信任密度。",
-          "help": "perspective",
-          "mental_models": [
-            "信任密度瓶颈",
-            "沟通摩擦系数",
-            "组织规模化约束"
-          ],
-          "decision_scenarios": [
-            "团队人数翻倍后突然变得推诿低效、协作卡顿",
-            "判断扩招节奏与核心骨干授权深度"
-          ],
-          "tags": [
-            "leadership-and-trust",
-            "second-order-effects",
-            "organizational-politics"
-          ],
-          "dilemmas": [
-            {
-              "id": "leading",
-              "weight": "primary",
-              "reason": "点破团队扩编后效率反降的隐形瓶颈，教你把建构信任放到流程之前"
-            },
-            {
-              "id": "venture",
-              "weight": "secondary",
-              "reason": "提醒创业公司切忌只顾招人却稀释了早期高信任协作文化"
-            }
-          ]
-        },
-        {
-          "id": "vol0117-c04",
-          "title": "寻找异常值",
-          "year": "2022",
-          "published_at": "2022-03-01",
-          "date_precision": "day",
-          "date_status": "verified",
-          "date_note": null,
-          "char_count": 9241,
-          "est_minutes": 23,
-          "url": "https://www.benkuhn.net/outliers/",
-          "summary": "复盘个人博客百余篇文章的极端长尾传播数据，说明高产与持续试错才是遇见少数改变局面的异常值的前提。",
-          "help": "perspective",
-          "mental_models": [
-            "内容传播幂律分布",
-            "高产试错换异常值",
-            "长尾复利心态"
-          ],
-          "decision_scenarios": [
-            "因总想每篇都出爆款而迟迟不敢发布时",
-            "持续输出却遇平淡期怀疑自己没长进时",
-            "规划博客或实验项目的长期试错频率时"
-          ],
-          "tags": [
-            "asymmetric-bets",
-            "probabilistic-thinking",
-            "action-over-analysis"
-          ],
-          "dilemmas": [
-            {
-              "id": "blocked",
-              "weight": "primary",
-              "reason": "减轻你总想每篇都写出爆款的心理包袱，用平时九成平庸去换少数关键突破"
-            },
-            {
-              "id": "plateau",
-              "weight": "secondary",
-              "reason": "帮你理解创作与积累的幂律分布，不在漫长平淡期过早怀疑自己停滞不前"
-            }
-          ]
-        }
-      ],
-      "catalog_no": 24
+      "catalog_no": 119
     },
     {
       "id": "benjamin-hardy",
@@ -20291,7 +20467,7 @@
           ]
         }
       ],
-      "catalog_no": 122
+      "catalog_no": 121
     },
     {
       "id": "bill-gates",
@@ -20403,7 +20579,7 @@
           ]
         }
       ],
-      "catalog_no": 123
+      "catalog_no": 122
     },
     {
       "id": "bill-george",
@@ -20509,7 +20685,7 @@
           ]
         }
       ],
-      "catalog_no": 124
+      "catalog_no": 123
     },
     {
       "id": "blaise-pascal",
@@ -20615,7 +20791,7 @@
           ]
         }
       ],
-      "catalog_no": 125
+      "catalog_no": 124
     },
     {
       "id": "bowen-h-mccoy",
@@ -20723,7 +20899,7 @@
           ]
         }
       ],
-      "catalog_no": 126
+      "catalog_no": 125
     },
     {
       "id": "bret-victor",
@@ -20828,7 +21004,7 @@
           ]
         }
       ],
-      "catalog_no": 127
+      "catalog_no": 126
     },
     {
       "id": "brian-armstrong",
@@ -20939,7 +21115,7 @@
           ]
         }
       ],
-      "catalog_no": 128
+      "catalog_no": 127
     },
     {
       "id": "brian-chesky",
@@ -21044,7 +21220,7 @@
           ]
         }
       ],
-      "catalog_no": 129
+      "catalog_no": 128
     },
     {
       "id": "brie-wolfson",
@@ -21155,7 +21331,7 @@
           ]
         }
       ],
-      "catalog_no": 131
+      "catalog_no": 130
     },
     {
       "id": "bronwyn-fryer",
@@ -21260,7 +21436,7 @@
           ]
         }
       ],
-      "catalog_no": 132
+      "catalog_no": 131
     },
     {
       "id": "c-thi-nguyen",
@@ -21372,7 +21548,7 @@
           ]
         }
       ],
-      "catalog_no": 133
+      "catalog_no": 132
     },
     {
       "id": "carl-rogers",
@@ -21478,7 +21654,7 @@
           ]
         }
       ],
-      "catalog_no": 134
+      "catalog_no": 133
     },
     {
       "id": "cate-hall",
@@ -21670,7 +21846,7 @@
           ]
         }
       ],
-      "catalog_no": 25
+      "catalog_no": 24
     },
     {
       "id": "catherine-mccarthy",
@@ -21774,7 +21950,7 @@
           ]
         }
       ],
-      "catalog_no": 135
+      "catalog_no": 134
     },
     {
       "id": "celine-nguyen",
@@ -21880,7 +22056,7 @@
           ]
         }
       ],
-      "catalog_no": 136
+      "catalog_no": 135
     },
     {
       "id": "chen-jiaying",
@@ -21991,7 +22167,7 @@
           ]
         }
       ],
-      "catalog_no": 137
+      "catalog_no": 136
     },
     {
       "id": "chip-huyen",
@@ -22177,7 +22353,7 @@
           ]
         }
       ],
-      "catalog_no": 26
+      "catalog_no": 25
     },
     {
       "id": "chip-wilson",
@@ -22283,7 +22459,7 @@
           ]
         }
       ],
-      "catalog_no": 138
+      "catalog_no": 137
     },
     {
       "id": "chris-anderson",
@@ -22386,7 +22562,7 @@
           ]
         }
       ],
-      "catalog_no": 139
+      "catalog_no": 138
     },
     {
       "id": "claude-shannon",
@@ -22438,15 +22614,15 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "andrej-karpathy",
-          "relation": "视角对照"
-        },
-        {
           "id": "james-clear",
           "relation": "视角对照"
         },
         {
           "id": "richard-dawkins",
+          "relation": "视角对照"
+        },
+        {
+          "id": "patrick-collison",
           "relation": "视角对照"
         }
       ],
@@ -22492,7 +22668,7 @@
           ]
         }
       ],
-      "catalog_no": 140
+      "catalog_no": 139
     },
     {
       "id": "clay-christensen",
@@ -22604,7 +22780,7 @@
           ]
         }
       ],
-      "catalog_no": 141
+      "catalog_no": 140
     },
     {
       "id": "clifford-geertz",
@@ -22709,7 +22885,7 @@
           ]
         }
       ],
-      "catalog_no": 142
+      "catalog_no": 141
     },
     {
       "id": "conor-barnes",
@@ -22820,7 +22996,7 @@
           ]
         }
       ],
-      "catalog_no": 143
+      "catalog_no": 142
     },
     {
       "id": "craig-mod",
@@ -23077,7 +23253,7 @@
           ]
         }
       ],
-      "catalog_no": 144
+      "catalog_no": 143
     },
     {
       "id": "dai-jinhua",
@@ -23189,7 +23365,7 @@
           ]
         }
       ],
-      "catalog_no": 145
+      "catalog_no": 144
     },
     {
       "id": "dan-luu",
@@ -23376,7 +23552,7 @@
           ]
         }
       ],
-      "catalog_no": 27
+      "catalog_no": 26
     },
     {
       "id": "dan-shipper",
@@ -23482,7 +23658,7 @@
           ]
         }
       ],
-      "catalog_no": 146
+      "catalog_no": 145
     },
     {
       "id": "daniel-duane",
@@ -23589,7 +23765,7 @@
           ]
         }
       ],
-      "catalog_no": 147
+      "catalog_no": 146
     },
     {
       "id": "daniel-ek",
@@ -23701,7 +23877,7 @@
           ]
         }
       ],
-      "catalog_no": 148
+      "catalog_no": 147
     },
     {
       "id": "daniel-f-chambliss",
@@ -23748,7 +23924,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "brie-wolfson",
+          "id": "michael-nielsen",
           "relation": "同题共鸣"
         },
         {
@@ -23806,7 +23982,7 @@
           ]
         }
       ],
-      "catalog_no": 149
+      "catalog_no": 148
     },
     {
       "id": "daniel-goleman",
@@ -23917,7 +24093,7 @@
           ]
         }
       ],
-      "catalog_no": 150
+      "catalog_no": 149
     },
     {
       "id": "daniel-kahneman",
@@ -23969,15 +24145,15 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "andrej-karpathy",
-          "relation": "视角对照"
-        },
-        {
           "id": "jeff-bezos",
           "relation": "视角对照"
         },
         {
           "id": "richard-dawkins",
+          "relation": "视角对照"
+        },
+        {
+          "id": "tim-urban",
           "relation": "视角对照"
         }
       ],
@@ -24028,7 +24204,7 @@
           ]
         }
       ],
-      "catalog_no": 151
+      "catalog_no": 150
     },
     {
       "id": "david-chapman",
@@ -24134,7 +24310,7 @@
           ]
         }
       ],
-      "catalog_no": 152
+      "catalog_no": 151
     },
     {
       "id": "david-dunning",
@@ -24239,7 +24415,7 @@
           ]
         }
       ],
-      "catalog_no": 153
+      "catalog_no": 152
     },
     {
       "id": "david-foster-wallace",
@@ -24344,7 +24520,7 @@
           ]
         }
       ],
-      "catalog_no": 154
+      "catalog_no": 153
     },
     {
       "id": "david-harvey",
@@ -24449,7 +24625,7 @@
           ]
         }
       ],
-      "catalog_no": 156
+      "catalog_no": 155
     },
     {
       "id": "david-manheim",
@@ -24560,7 +24736,7 @@
           ]
         }
       ],
-      "catalog_no": 157
+      "catalog_no": 156
     },
     {
       "id": "david-robson",
@@ -24665,7 +24841,7 @@
           ]
         }
       ],
-      "catalog_no": 158
+      "catalog_no": 157
     },
     {
       "id": "debbie-sorensen",
@@ -24772,7 +24948,7 @@
           ]
         }
       ],
-      "catalog_no": 159
+      "catalog_no": 158
     },
     {
       "id": "deborah-m-gordon",
@@ -24878,7 +25054,7 @@
           ]
         }
       ],
-      "catalog_no": 160
+      "catalog_no": 159
     },
     {
       "id": "delian-asparouhov",
@@ -24984,7 +25160,7 @@
           ]
         }
       ],
-      "catalog_no": 161
+      "catalog_no": 160
     },
     {
       "id": "devin-kelly",
@@ -25091,7 +25267,7 @@
           ]
         }
       ],
-      "catalog_no": 162
+      "catalog_no": 161
     },
     {
       "id": "donald-l-wass",
@@ -25194,7 +25370,7 @@
           ]
         }
       ],
-      "catalog_no": 163
+      "catalog_no": 162
     },
     {
       "id": "douglas-engelbart",
@@ -25305,7 +25481,7 @@
           ]
         }
       ],
-      "catalog_no": 164
+      "catalog_no": 163
     },
     {
       "id": "douglas-r-hofstadter",
@@ -25411,7 +25587,7 @@
           ]
         }
       ],
-      "catalog_no": 165
+      "catalog_no": 164
     },
     {
       "id": "drew-austin",
@@ -25516,7 +25692,7 @@
           ]
         }
       ],
-      "catalog_no": 166
+      "catalog_no": 165
     },
     {
       "id": "drew-houston",
@@ -25627,7 +25803,7 @@
           ]
         }
       ],
-      "catalog_no": 167
+      "catalog_no": 166
     },
     {
       "id": "duan-yongping",
@@ -25730,7 +25906,7 @@
           ]
         }
       ],
-      "catalog_no": 168
+      "catalog_no": 167
     },
     {
       "id": "duncan-sabien",
@@ -25836,7 +26012,7 @@
           ]
         }
       ],
-      "catalog_no": 169
+      "catalog_no": 168
     },
     {
       "id": "dynomight",
@@ -25876,15 +26052,15 @@
       "featured": false,
       "related": [
         {
-          "id": "andrej-karpathy",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "ted-chiang",
           "relation": "同题共鸣"
         },
         {
           "id": "nicholas-carr",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "lee-bressler",
           "relation": "同题共鸣"
         },
         {
@@ -25947,7 +26123,7 @@
           ]
         }
       ],
-      "catalog_no": 170
+      "catalog_no": 169
     },
     {
       "id": "e-m-forster",
@@ -26057,7 +26233,7 @@
           ]
         }
       ],
-      "catalog_no": 171
+      "catalog_no": 170
     },
     {
       "id": "edward-jay-epstein",
@@ -26159,7 +26335,7 @@
           ]
         }
       ],
-      "catalog_no": 172
+      "catalog_no": 171
     },
     {
       "id": "eli-dourado",
@@ -26264,7 +26440,7 @@
           ]
         }
       ],
-      "catalog_no": 173
+      "catalog_no": 172
     },
     {
       "id": "elna-schutz",
@@ -26369,7 +26545,7 @@
           ]
         }
       ],
-      "catalog_no": 174
+      "catalog_no": 173
     },
     {
       "id": "ephrat-livni",
@@ -26476,7 +26652,7 @@
           ]
         }
       ],
-      "catalog_no": 175
+      "catalog_no": 174
     },
     {
       "id": "eric-norden",
@@ -26582,7 +26758,7 @@
           ]
         }
       ],
-      "catalog_no": 176
+      "catalog_no": 175
     },
     {
       "id": "erich-fromm",
@@ -26685,7 +26861,7 @@
           ]
         }
       ],
-      "catalog_no": 177
+      "catalog_no": 176
     },
     {
       "id": "ethan-evans",
@@ -26792,7 +26968,7 @@
           ]
         }
       ],
-      "catalog_no": 178
+      "catalog_no": 177
     },
     {
       "id": "ethan-morse",
@@ -26898,7 +27074,7 @@
           ]
         }
       ],
-      "catalog_no": 179
+      "catalog_no": 178
     },
     {
       "id": "ev-williams",
@@ -27004,7 +27180,7 @@
           ]
         }
       ],
-      "catalog_no": 180
+      "catalog_no": 179
     },
     {
       "id": "evan-thompson",
@@ -27110,7 +27286,7 @@
           ]
         }
       ],
-      "catalog_no": 181
+      "catalog_no": 180
     },
     {
       "id": "ezra-klein",
@@ -27218,7 +27394,7 @@
           ]
         }
       ],
-      "catalog_no": 182
+      "catalog_no": 181
     },
     {
       "id": "frank-slootman",
@@ -27326,7 +27502,7 @@
           ]
         }
       ],
-      "catalog_no": 183
+      "catalog_no": 182
     },
     {
       "id": "fred-kofman",
@@ -27433,7 +27609,7 @@
           ]
         }
       ],
-      "catalog_no": 184
+      "catalog_no": 183
     },
     {
       "id": "frederic-laloux",
@@ -27538,7 +27714,7 @@
           ]
         }
       ],
-      "catalog_no": 185
+      "catalog_no": 184
     },
     {
       "id": "frederick-wiseman",
@@ -27643,7 +27819,7 @@
           ]
         }
       ],
-      "catalog_no": 186
+      "catalog_no": 185
     },
     {
       "id": "freeman-dyson",
@@ -27754,7 +27930,7 @@
           ]
         }
       ],
-      "catalog_no": 187
+      "catalog_no": 186
     },
     {
       "id": "friedrich-hayek",
@@ -27860,7 +28036,7 @@
           ]
         }
       ],
-      "catalog_no": 188
+      "catalog_no": 187
     },
     {
       "id": "friedrich-nietzsche",
@@ -27967,7 +28143,7 @@
           ]
         }
       ],
-      "catalog_no": 189
+      "catalog_no": 188
     },
     {
       "id": "fu-sheng",
@@ -28074,7 +28250,7 @@
           ]
         }
       ],
-      "catalog_no": 190
+      "catalog_no": 189
     },
     {
       "id": "gareth-jones",
@@ -28181,7 +28357,7 @@
           ]
         }
       ],
-      "catalog_no": 191
+      "catalog_no": 190
     },
     {
       "id": "george-kedenburg",
@@ -28288,7 +28464,7 @@
           ]
         }
       ],
-      "catalog_no": 192
+      "catalog_no": 191
     },
     {
       "id": "george-mack",
@@ -28394,7 +28570,7 @@
           ]
         }
       ],
-      "catalog_no": 193
+      "catalog_no": 192
     },
     {
       "id": "george-r-r-martin",
@@ -28499,7 +28675,7 @@
           ]
         }
       ],
-      "catalog_no": 194
+      "catalog_no": 193
     },
     {
       "id": "george-soros",
@@ -28610,7 +28786,7 @@
           ]
         }
       ],
-      "catalog_no": 195
+      "catalog_no": 194
     },
     {
       "id": "glenna-gerard",
@@ -28716,7 +28892,7 @@
           ]
         }
       ],
-      "catalog_no": 197
+      "catalog_no": 196
     },
     {
       "id": "graydon-hoare",
@@ -28822,7 +28998,7 @@
           ]
         }
       ],
-      "catalog_no": 198
+      "catalog_no": 197
     },
     {
       "id": "guan-jie-fung",
@@ -28928,7 +29104,7 @@
           ]
         }
       ],
-      "catalog_no": 199
+      "catalog_no": 198
     },
     {
       "id": "guy-debord",
@@ -29034,7 +29210,7 @@
           ]
         }
       ],
-      "catalog_no": 200
+      "catalog_no": 199
     },
     {
       "id": "harry-f-harlow",
@@ -29139,7 +29315,7 @@
           ]
         }
       ],
-      "catalog_no": 201
+      "catalog_no": 200
     },
     {
       "id": "harry-frankfurt",
@@ -29244,7 +29420,7 @@
           ]
         }
       ],
-      "catalog_no": 202
+      "catalog_no": 201
     },
     {
       "id": "harvey-whitehouse",
@@ -29349,7 +29525,7 @@
           ]
         }
       ],
-      "catalog_no": 203
+      "catalog_no": 202
     },
     {
       "id": "haseeb-qureshi",
@@ -29455,7 +29631,7 @@
           ]
         }
       ],
-      "catalog_no": 204
+      "catalog_no": 203
     },
     {
       "id": "helen-pluckrose",
@@ -29558,7 +29734,7 @@
           ]
         }
       ],
-      "catalog_no": 205
+      "catalog_no": 204
     },
     {
       "id": "henrik-werdelin",
@@ -29665,7 +29841,7 @@
           ]
         }
       ],
-      "catalog_no": 206
+      "catalog_no": 205
     },
     {
       "id": "howard-h-stevenson",
@@ -29771,7 +29947,7 @@
           ]
         }
       ],
-      "catalog_no": 207
+      "catalog_no": 206
     },
     {
       "id": "howard-marks",
@@ -29878,7 +30054,7 @@
           ]
         }
       ],
-      "catalog_no": 208
+      "catalog_no": 207
     },
     {
       "id": "howard-raiffa",
@@ -29918,11 +30094,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "donella-meadows",
+          "id": "gwern",
           "relation": "同题共鸣"
         },
         {
-          "id": "howard-marks",
+          "id": "donella-meadows",
           "relation": "同题共鸣"
         },
         {
@@ -29980,7 +30156,7 @@
           ]
         }
       ],
-      "catalog_no": 209
+      "catalog_no": 208
     },
     {
       "id": "howard-schubiner",
@@ -30086,7 +30262,7 @@
           ]
         }
       ],
-      "catalog_no": 210
+      "catalog_no": 209
     },
     {
       "id": "isaiah-berlin",
@@ -30193,7 +30369,7 @@
           ]
         }
       ],
-      "catalog_no": 212
+      "catalog_no": 211
     },
     {
       "id": "italo-calvino",
@@ -30299,7 +30475,7 @@
           ]
         }
       ],
-      "catalog_no": 213
+      "catalog_no": 212
     },
     {
       "id": "ivan-zhao",
@@ -30408,7 +30584,7 @@
           ]
         }
       ],
-      "catalog_no": 214
+      "catalog_no": 213
     },
     {
       "id": "ivaylo-durmonski",
@@ -30513,7 +30689,7 @@
           ]
         }
       ],
-      "catalog_no": 215
+      "catalog_no": 214
     },
     {
       "id": "j-b-s-haldane",
@@ -30621,7 +30797,7 @@
           ]
         }
       ],
-      "catalog_no": 216
+      "catalog_no": 215
     },
     {
       "id": "j-robert-oppenheimer",
@@ -30673,15 +30849,15 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "andrej-karpathy",
-          "relation": "视角对照"
-        },
-        {
           "id": "dan-silvestre",
           "relation": "方法互补"
         },
         {
           "id": "venkatesh-rao",
+          "relation": "方法互补"
+        },
+        {
+          "id": "kevin-kelly",
           "relation": "方法互补"
         }
       ],
@@ -30727,7 +30903,7 @@
           ]
         }
       ],
-      "catalog_no": 217
+      "catalog_no": 216
     },
     {
       "id": "jacob-falkovich",
@@ -30832,7 +31008,7 @@
           ]
         }
       ],
-      "catalog_no": 218
+      "catalog_no": 217
     },
     {
       "id": "jakub-jilek",
@@ -30887,11 +31063,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrej-karpathy",
+          "id": "simon-willison",
           "relation": "视角对照"
         },
         {
-          "id": "simon-willison",
+          "id": "charlie-munger",
           "relation": "视角对照"
         }
       ],
@@ -30937,7 +31113,7 @@
           ]
         }
       ],
-      "catalog_no": 219
+      "catalog_no": 218
     },
     {
       "id": "james-a-lindsay",
@@ -31042,7 +31218,7 @@
           ]
         }
       ],
-      "catalog_no": 220
+      "catalog_no": 219
     },
     {
       "id": "james-altucher",
@@ -31147,7 +31323,7 @@
           ]
         }
       ],
-      "catalog_no": 221
+      "catalog_no": 220
     },
     {
       "id": "james-carse",
@@ -31258,7 +31434,7 @@
           ]
         }
       ],
-      "catalog_no": 222
+      "catalog_no": 221
     },
     {
       "id": "james-currier",
@@ -31364,7 +31540,7 @@
           ]
         }
       ],
-      "catalog_no": 223
+      "catalog_no": 222
     },
     {
       "id": "james-fallows",
@@ -31470,7 +31646,7 @@
           ]
         }
       ],
-      "catalog_no": 224
+      "catalog_no": 223
     },
     {
       "id": "james-somers",
@@ -31576,7 +31752,7 @@
           ]
         }
       ],
-      "catalog_no": 225
+      "catalog_no": 224
     },
     {
       "id": "janani-ramanathan",
@@ -31682,7 +31858,7 @@
           ]
         }
       ],
-      "catalog_no": 226
+      "catalog_no": 225
     },
     {
       "id": "jason-ho",
@@ -31788,7 +31964,7 @@
           ]
         }
       ],
-      "catalog_no": 227
+      "catalog_no": 226
     },
     {
       "id": "javier-grillo-marxuach",
@@ -31899,7 +32075,7 @@
           ]
         }
       ],
-      "catalog_no": 228
+      "catalog_no": 227
     },
     {
       "id": "jeremy-bernstein",
@@ -32002,7 +32178,7 @@
           ]
         }
       ],
-      "catalog_no": 229
+      "catalog_no": 228
     },
     {
       "id": "jerry-chen",
@@ -32114,7 +32290,7 @@
           ]
         }
       ],
-      "catalog_no": 230
+      "catalog_no": 229
     },
     {
       "id": "jessica-livingston",
@@ -32221,7 +32397,7 @@
           ]
         }
       ],
-      "catalog_no": 231
+      "catalog_no": 230
     },
     {
       "id": "jim-dethmer",
@@ -32325,7 +32501,7 @@
           ]
         }
       ],
-      "catalog_no": 232
+      "catalog_no": 231
     },
     {
       "id": "jimmy-soni",
@@ -32429,7 +32605,7 @@
           ]
         }
       ],
-      "catalog_no": 233
+      "catalog_no": 232
     },
     {
       "id": "joe-zadeh",
@@ -32540,7 +32716,7 @@
           ]
         }
       ],
-      "catalog_no": 234
+      "catalog_no": 233
     },
     {
       "id": "john-brockman",
@@ -32646,7 +32822,7 @@
           ]
         }
       ],
-      "catalog_no": 236
+      "catalog_no": 235
     },
     {
       "id": "john-cleese",
@@ -32752,7 +32928,7 @@
           ]
         }
       ],
-      "catalog_no": 237
+      "catalog_no": 236
     },
     {
       "id": "john-j-gabarro",
@@ -32859,7 +33035,7 @@
           ]
         }
       ],
-      "catalog_no": 239
+      "catalog_no": 238
     },
     {
       "id": "john-odonohue",
@@ -32971,7 +33147,7 @@
           ]
         }
       ],
-      "catalog_no": 240
+      "catalog_no": 239
     },
     {
       "id": "john-p-kotter",
@@ -33077,7 +33253,7 @@
           ]
         }
       ],
-      "catalog_no": 241
+      "catalog_no": 240
     },
     {
       "id": "john-r-boyd",
@@ -33183,7 +33359,7 @@
           ]
         }
       ],
-      "catalog_no": 242
+      "catalog_no": 241
     },
     {
       "id": "john-rosengren",
@@ -33294,7 +33470,7 @@
           ]
         }
       ],
-      "catalog_no": 243
+      "catalog_no": 242
     },
     {
       "id": "john-s-hammond",
@@ -33350,11 +33526,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrej-karpathy",
+          "id": "james-clear",
           "relation": "视角对照"
         },
         {
-          "id": "james-clear",
+          "id": "jeff-bezos",
           "relation": "视角对照"
         }
       ],
@@ -33400,7 +33576,7 @@
           ]
         }
       ],
-      "catalog_no": 244
+      "catalog_no": 243
     },
     {
       "id": "john-salvatier",
@@ -33511,7 +33687,7 @@
           ]
         }
       ],
-      "catalog_no": 245
+      "catalog_no": 244
     },
     {
       "id": "john-tierney",
@@ -33622,7 +33798,7 @@
           ]
         }
       ],
-      "catalog_no": 246
+      "catalog_no": 245
     },
     {
       "id": "john-gardner",
@@ -33728,7 +33904,7 @@
           ]
         }
       ],
-      "catalog_no": 238
+      "catalog_no": 237
     },
     {
       "id": "johnny-uzan",
@@ -33834,7 +34010,7 @@
           ]
         }
       ],
-      "catalog_no": 247
+      "catalog_no": 246
     },
     {
       "id": "jonathan-rowson",
@@ -33945,7 +34121,7 @@
           ]
         }
       ],
-      "catalog_no": 248
+      "catalog_no": 247
     },
     {
       "id": "jordan-fisher-smith",
@@ -34050,7 +34226,7 @@
           ]
         }
       ],
-      "catalog_no": 249
+      "catalog_no": 248
     },
     {
       "id": "joseph-brodsky",
@@ -34162,7 +34338,7 @@
           ]
         }
       ],
-      "catalog_no": 250
+      "catalog_no": 249
     },
     {
       "id": "joseph-henrich",
@@ -34268,7 +34444,7 @@
           ]
         }
       ],
-      "catalog_no": 251
+      "catalog_no": 250
     },
     {
       "id": "joshua-rothman",
@@ -34371,7 +34547,7 @@
           ]
         }
       ],
-      "catalog_no": 252
+      "catalog_no": 251
     },
     {
       "id": "joshua-wolf-shenk",
@@ -34427,11 +34603,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrej-karpathy",
-          "relation": "视角对照"
+          "id": "brene-brown",
+          "relation": "方法互补"
         },
         {
-          "id": "brene-brown",
+          "id": "tim-urban",
           "relation": "方法互补"
         }
       ],
@@ -34478,7 +34654,7 @@
           ]
         }
       ],
-      "catalog_no": 253
+      "catalog_no": 252
     },
     {
       "id": "julian-lehr",
@@ -34589,7 +34765,7 @@
           ]
         }
       ],
-      "catalog_no": 254
+      "catalog_no": 253
     },
     {
       "id": "julie-beck",
@@ -34695,7 +34871,7 @@
           ]
         }
       ],
-      "catalog_no": 255
+      "catalog_no": 254
     },
     {
       "id": "jurgen-schmidhuber",
@@ -34800,7 +34976,7 @@
           ]
         }
       ],
-      "catalog_no": 256
+      "catalog_no": 255
     },
     {
       "id": "kaj-sotala",
@@ -34906,7 +35082,7 @@
           ]
         }
       ],
-      "catalog_no": 257
+      "catalog_no": 256
     },
     {
       "id": "karri-saarinen",
@@ -35012,7 +35188,7 @@
           ]
         }
       ],
-      "catalog_no": 258
+      "catalog_no": 257
     },
     {
       "id": "kazuo-inamori",
@@ -35116,7 +35292,7 @@
           ]
         }
       ],
-      "catalog_no": 259
+      "catalog_no": 258
     },
     {
       "id": "kevin-kwok",
@@ -35221,7 +35397,7 @@
           ]
         }
       ],
-      "catalog_no": 260
+      "catalog_no": 259
     },
     {
       "id": "kurt-armstrong",
@@ -35327,7 +35503,7 @@
           ]
         }
       ],
-      "catalog_no": 261
+      "catalog_no": 260
     },
     {
       "id": "lars-doucet",
@@ -35434,7 +35610,7 @@
           ]
         }
       ],
-      "catalog_no": 262
+      "catalog_no": 261
     },
     {
       "id": "laura-nash",
@@ -35541,7 +35717,7 @@
           ]
         }
       ],
-      "catalog_no": 263
+      "catalog_no": 262
     },
     {
       "id": "lee-bressler",
@@ -35589,7 +35765,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "andrej-karpathy",
+          "id": "dynomight",
           "relation": "同题共鸣"
         },
         {
@@ -35653,7 +35829,7 @@
           ]
         }
       ],
-      "catalog_no": 264
+      "catalog_no": 263
     },
     {
       "id": "lee-fischman",
@@ -35760,7 +35936,7 @@
           ]
         }
       ],
-      "catalog_no": 265
+      "catalog_no": 264
     },
     {
       "id": "lenny-rachitsky",
@@ -35864,7 +36040,7 @@
           ]
         }
       ],
-      "catalog_no": 266
+      "catalog_no": 265
     },
     {
       "id": "leonard-e-read",
@@ -35969,7 +36145,7 @@
           ]
         }
       ],
-      "catalog_no": 267
+      "catalog_no": 266
     },
     {
       "id": "lera-boroditsky",
@@ -36080,7 +36256,7 @@
           ]
         }
       ],
-      "catalog_no": 268
+      "catalog_no": 267
     },
     {
       "id": "li-jin",
@@ -36191,7 +36367,7 @@
           ]
         }
       ],
-      "catalog_no": 269
+      "catalog_no": 268
     },
     {
       "id": "li-ka-shing",
@@ -36302,7 +36478,7 @@
           ]
         }
       ],
-      "catalog_no": 270
+      "catalog_no": 269
     },
     {
       "id": "linda-ellinor",
@@ -36407,7 +36583,7 @@
           ]
         }
       ],
-      "catalog_no": 271
+      "catalog_no": 270
     },
     {
       "id": "luke-burgis",
@@ -36512,7 +36688,7 @@
           ]
         }
       ],
-      "catalog_no": 272
+      "catalog_no": 271
     },
     {
       "id": "malcolm-ocean",
@@ -36572,7 +36748,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrej-karpathy",
+          "id": "andrew-huberman",
           "relation": "视角对照"
         }
       ],
@@ -36623,7 +36799,7 @@
           ]
         }
       ],
-      "catalog_no": 273
+      "catalog_no": 272
     },
     {
       "id": "marc-randolph",
@@ -36729,7 +36905,7 @@
           ]
         }
       ],
-      "catalog_no": 274
+      "catalog_no": 273
     },
     {
       "id": "maria-konnikova",
@@ -36841,7 +37017,7 @@
           ]
         }
       ],
-      "catalog_no": 275
+      "catalog_no": 274
     },
     {
       "id": "mariam-mahmoud",
@@ -36947,7 +37123,7 @@
           ]
         }
       ],
-      "catalog_no": 276
+      "catalog_no": 275
     },
     {
       "id": "marilyn-paul",
@@ -37053,7 +37229,7 @@
           ]
         }
       ],
-      "catalog_no": 277
+      "catalog_no": 276
     },
     {
       "id": "mario-gabriele",
@@ -37160,7 +37336,7 @@
           ]
         }
       ],
-      "catalog_no": 278
+      "catalog_no": 277
     },
     {
       "id": "mark-leary",
@@ -37266,7 +37442,7 @@
           ]
         }
       ],
-      "catalog_no": 279
+      "catalog_no": 278
     },
     {
       "id": "mark-manson",
@@ -37372,7 +37548,7 @@
           ]
         }
       ],
-      "catalog_no": 280
+      "catalog_no": 279
     },
     {
       "id": "mark-monmonier",
@@ -37478,7 +37654,7 @@
           ]
         }
       ],
-      "catalog_no": 281
+      "catalog_no": 280
     },
     {
       "id": "mark-zuckerberg",
@@ -37584,7 +37760,7 @@
           ]
         }
       ],
-      "catalog_no": 282
+      "catalog_no": 281
     },
     {
       "id": "marshall-mcluhan",
@@ -37690,7 +37866,7 @@
           ]
         }
       ],
-      "catalog_no": 283
+      "catalog_no": 282
     },
     {
       "id": "matt-mochary",
@@ -37795,7 +37971,7 @@
           ]
         }
       ],
-      "catalog_no": 284
+      "catalog_no": 283
     },
     {
       "id": "matthew-b-crawford",
@@ -37906,7 +38082,7 @@
           ]
         }
       ],
-      "catalog_no": 285
+      "catalog_no": 284
     },
     {
       "id": "mencius",
@@ -38011,7 +38187,7 @@
           ]
         }
       ],
-      "catalog_no": 286
+      "catalog_no": 285
     },
     {
       "id": "michael-grothaus",
@@ -38117,7 +38293,7 @@
           ]
         }
       ],
-      "catalog_no": 287
+      "catalog_no": 286
     },
     {
       "id": "michael-hudson",
@@ -38223,7 +38399,7 @@
           ]
         }
       ],
-      "catalog_no": 288
+      "catalog_no": 287
     },
     {
       "id": "michael-j-prietula",
@@ -38335,7 +38511,7 @@
           ]
         }
       ],
-      "catalog_no": 289
+      "catalog_no": 288
     },
     {
       "id": "michael-manapat",
@@ -38441,7 +38617,7 @@
           ]
         }
       ],
-      "catalog_no": 290
+      "catalog_no": 289
     },
     {
       "id": "michael-mauboussin",
@@ -38553,7 +38729,7 @@
           ]
         }
       ],
-      "catalog_no": 291
+      "catalog_no": 290
     },
     {
       "id": "michael-porter",
@@ -38659,7 +38835,7 @@
           ]
         }
       ],
-      "catalog_no": 292
+      "catalog_no": 291
     },
     {
       "id": "michael-simmons",
@@ -38765,7 +38941,7 @@
           ]
         }
       ],
-      "catalog_no": 293
+      "catalog_no": 292
     },
     {
       "id": "michele-gelfand",
@@ -38876,7 +39052,7 @@
           ]
         }
       ],
-      "catalog_no": 294
+      "catalog_no": 293
     },
     {
       "id": "mihir-a-desai",
@@ -38982,7 +39158,7 @@
           ]
         }
       ],
-      "catalog_no": 295
+      "catalog_no": 294
     },
     {
       "id": "mike-cannon-brookes",
@@ -39093,7 +39269,7 @@
           ]
         }
       ],
-      "catalog_no": 296
+      "catalog_no": 295
     },
     {
       "id": "mike-caulfield",
@@ -39204,7 +39380,7 @@
           ]
         }
       ],
-      "catalog_no": 297
+      "catalog_no": 296
     },
     {
       "id": "mike-travers",
@@ -39310,7 +39486,7 @@
           ]
         }
       ],
-      "catalog_no": 298
+      "catalog_no": 297
     },
     {
       "id": "milan-cvitkovic",
@@ -39414,7 +39590,7 @@
           ]
         }
       ],
-      "catalog_no": 299
+      "catalog_no": 298
     },
     {
       "id": "morgan-shipley",
@@ -39519,7 +39695,7 @@
           ]
         }
       ],
-      "catalog_no": 300
+      "catalog_no": 299
     },
     {
       "id": "morris-chang",
@@ -39631,7 +39807,7 @@
           ]
         }
       ],
-      "catalog_no": 301
+      "catalog_no": 300
     },
     {
       "id": "mortimer-j-adler",
@@ -39674,11 +39850,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "georges-perec",
+          "id": "michael-nielsen",
           "relation": "同题共鸣"
         },
         {
-          "id": "tim-cahill",
+          "id": "georges-perec",
           "relation": "同题共鸣"
         },
         {
@@ -39737,7 +39913,7 @@
           ]
         }
       ],
-      "catalog_no": 302
+      "catalog_no": 301
     },
     {
       "id": "mrcbarbier",
@@ -39840,7 +40016,7 @@
           ]
         }
       ],
-      "catalog_no": 303
+      "catalog_no": 302
     },
     {
       "id": "murray-gell-mann",
@@ -39946,7 +40122,7 @@
           ]
         }
       ],
-      "catalog_no": 304
+      "catalog_no": 303
     },
     {
       "id": "n-gregory-mankiw",
@@ -40049,7 +40225,7 @@
           ]
         }
       ],
-      "catalog_no": 305
+      "catalog_no": 304
     },
     {
       "id": "nabeel-qureshi",
@@ -40195,7 +40371,7 @@
           ]
         }
       ],
-      "catalog_no": 73
+      "catalog_no": 72
     },
     {
       "id": "nadia-asparouhova",
@@ -40300,7 +40476,7 @@
           ]
         }
       ],
-      "catalog_no": 306
+      "catalog_no": 305
     },
     {
       "id": "nassim-taleb",
@@ -40411,7 +40587,7 @@
           ]
         }
       ],
-      "catalog_no": 307
+      "catalog_no": 306
     },
     {
       "id": "nate-soares",
@@ -40522,7 +40698,7 @@
           ]
         }
       ],
-      "catalog_no": 308
+      "catalog_no": 307
     },
     {
       "id": "nathan-barry",
@@ -40633,7 +40809,7 @@
           ]
         }
       ],
-      "catalog_no": 309
+      "catalog_no": 308
     },
     {
       "id": "neil-kakkar",
@@ -40689,11 +40865,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrej-karpathy",
+          "id": "simon-willison",
           "relation": "视角对照"
         },
         {
-          "id": "simon-willison",
+          "id": "james-clear",
           "relation": "视角对照"
         }
       ],
@@ -40738,7 +40914,7 @@
           ]
         }
       ],
-      "catalog_no": 310
+      "catalog_no": 309
     },
     {
       "id": "neil-postman",
@@ -40843,7 +41019,7 @@
           ]
         }
       ],
-      "catalog_no": 311
+      "catalog_no": 310
     },
     {
       "id": "nintil",
@@ -40947,7 +41123,7 @@
           ]
         }
       ],
-      "catalog_no": 312
+      "catalog_no": 311
     },
     {
       "id": "nir-eyal",
@@ -41053,7 +41229,7 @@
           ]
         }
       ],
-      "catalog_no": 313
+      "catalog_no": 312
     },
     {
       "id": "oliver-burkeman",
@@ -41159,7 +41335,7 @@
           ]
         }
       ],
-      "catalog_no": 314
+      "catalog_no": 313
     },
     {
       "id": "paras-chopra",
@@ -41265,7 +41441,7 @@
           ]
         }
       ],
-      "catalog_no": 315
+      "catalog_no": 314
     },
     {
       "id": "patrick-ewers",
@@ -41371,7 +41547,7 @@
           ]
         }
       ],
-      "catalog_no": 316
+      "catalog_no": 315
     },
     {
       "id": "patrick-oshaughnessy",
@@ -41478,7 +41654,7 @@
           ]
         }
       ],
-      "catalog_no": 317
+      "catalog_no": 316
     },
     {
       "id": "paul-buchheit",
@@ -41581,7 +41757,7 @@
           ]
         }
       ],
-      "catalog_no": 318
+      "catalog_no": 317
     },
     {
       "id": "peter-kaufman",
@@ -41692,7 +41868,7 @@
           ]
         }
       ],
-      "catalog_no": 319
+      "catalog_no": 318
     },
     {
       "id": "piotr-wozniak",
@@ -41798,7 +41974,7 @@
           ]
         }
       ],
-      "catalog_no": 320
+      "catalog_no": 319
     },
     {
       "id": "plato",
@@ -41904,7 +42080,7 @@
           ]
         }
       ],
-      "catalog_no": 321
+      "catalog_no": 320
     },
     {
       "id": "polina-pompliano",
@@ -42010,7 +42186,7 @@
           ]
         }
       ],
-      "catalog_no": 322
+      "catalog_no": 321
     },
     {
       "id": "rahul-vohra",
@@ -42115,7 +42291,7 @@
           ]
         }
       ],
-      "catalog_no": 323
+      "catalog_no": 322
     },
     {
       "id": "ralph-l-keeney",
@@ -42221,7 +42397,7 @@
           ]
         }
       ],
-      "catalog_no": 324
+      "catalog_no": 323
     },
     {
       "id": "ramit-sethi",
@@ -42332,7 +42508,7 @@
           ]
         }
       ],
-      "catalog_no": 325
+      "catalog_no": 324
     },
     {
       "id": "renee-mauborgne",
@@ -42437,7 +42613,7 @@
           ]
         }
       ],
-      "catalog_no": 326
+      "catalog_no": 325
     },
     {
       "id": "richard-i-cook",
@@ -42549,7 +42725,7 @@
           ]
         }
       ],
-      "catalog_no": 327
+      "catalog_no": 326
     },
     {
       "id": "richard-lewis",
@@ -42655,7 +42831,7 @@
           ]
         }
       ],
-      "catalog_no": 328
+      "catalog_no": 327
     },
     {
       "id": "richard-meadows",
@@ -42761,7 +42937,7 @@
           ]
         }
       ],
-      "catalog_no": 329
+      "catalog_no": 328
     },
     {
       "id": "richard-schwartz",
@@ -42868,7 +43044,7 @@
           ]
         }
       ],
-      "catalog_no": 330
+      "catalog_no": 329
     },
     {
       "id": "rob-goodman",
@@ -42920,11 +43096,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "andrej-karpathy",
-          "relation": "视角对照"
+          "id": "ben-thompson",
+          "relation": "方法互补"
         },
         {
-          "id": "ben-thompson",
+          "id": "kevin-kelly",
           "relation": "方法互补"
         }
       ],
@@ -42971,7 +43147,7 @@
           ]
         }
       ],
-      "catalog_no": 331
+      "catalog_no": 330
     },
     {
       "id": "robert-cialdini",
@@ -43083,7 +43259,7 @@
           ]
         }
       ],
-      "catalog_no": 333
+      "catalog_no": 332
     },
     {
       "id": "robert-breedlove",
@@ -43189,7 +43365,7 @@
           ]
         }
       ],
-      "catalog_no": 332
+      "catalog_no": 331
     },
     {
       "id": "robert-goffee",
@@ -43295,7 +43471,7 @@
           ]
         }
       ],
-      "catalog_no": 334
+      "catalog_no": 333
     },
     {
       "id": "robin-sloan",
@@ -43401,7 +43577,7 @@
           ]
         }
       ],
-      "catalog_no": 335
+      "catalog_no": 334
     },
     {
       "id": "ronald-coase",
@@ -43512,7 +43688,7 @@
           ]
         }
       ],
-      "catalog_no": 336
+      "catalog_no": 335
     },
     {
       "id": "ronald-siegel",
@@ -43619,7 +43795,7 @@
           ]
         }
       ],
-      "catalog_no": 337
+      "catalog_no": 336
     },
     {
       "id": "ronald-w-dworkin",
@@ -43725,7 +43901,7 @@
           ]
         }
       ],
-      "catalog_no": 338
+      "catalog_no": 337
     },
     {
       "id": "rory-sutherland",
@@ -43836,7 +44012,7 @@
           ]
         }
       ],
-      "catalog_no": 339
+      "catalog_no": 338
     },
     {
       "id": "rosie-spinks",
@@ -43942,7 +44118,7 @@
           ]
         }
       ],
-      "catalog_no": 340
+      "catalog_no": 339
     },
     {
       "id": "russell-ackoff",
@@ -44048,7 +44224,7 @@
           ]
         }
       ],
-      "catalog_no": 341
+      "catalog_no": 340
     },
     {
       "id": "russell-roberts",
@@ -44153,7 +44329,7 @@
           ]
         }
       ],
-      "catalog_no": 342
+      "catalog_no": 341
     },
     {
       "id": "ryan-holiday",
@@ -44200,7 +44376,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "georges-perec",
+          "id": "michael-nielsen",
           "relation": "同题共鸣"
         },
         {
@@ -44258,7 +44434,7 @@
           ]
         }
       ],
-      "catalog_no": 343
+      "catalog_no": 342
     },
     {
       "id": "samuel-h-scudder",
@@ -44363,7 +44539,7 @@
           ]
         }
       ],
-      "catalog_no": 344
+      "catalog_no": 343
     },
     {
       "id": "santiago-ramon-y-cajal",
@@ -44468,7 +44644,7 @@
           ]
         }
       ],
-      "catalog_no": 345
+      "catalog_no": 344
     },
     {
       "id": "sarah-cooper",
@@ -44577,7 +44753,7 @@
           ]
         }
       ],
-      "catalog_no": 346
+      "catalog_no": 345
     },
     {
       "id": "sascha-fast",
@@ -44684,7 +44860,7 @@
           ]
         }
       ],
-      "catalog_no": 347
+      "catalog_no": 346
     },
     {
       "id": "sb-tang",
@@ -44790,7 +44966,7 @@
           ]
         }
       ],
-      "catalog_no": 348
+      "catalog_no": 347
     },
     {
       "id": "scott-aaronson",
@@ -44897,7 +45073,7 @@
           ]
         }
       ],
-      "catalog_no": 349
+      "catalog_no": 348
     },
     {
       "id": "scott-adams",
@@ -45000,7 +45176,7 @@
           ]
         }
       ],
-      "catalog_no": 350
+      "catalog_no": 349
     },
     {
       "id": "shawn-wang",
@@ -45146,7 +45322,7 @@
           ]
         }
       ],
-      "catalog_no": 85
+      "catalog_no": 84
     },
     {
       "id": "simon-sinek",
@@ -45257,7 +45433,7 @@
           ]
         }
       ],
-      "catalog_no": 351
+      "catalog_no": 350
     },
     {
       "id": "sonal-chokshi",
@@ -45362,7 +45538,7 @@
           ]
         }
       ],
-      "catalog_no": 352
+      "catalog_no": 351
     },
     {
       "id": "stanley-kubrick",
@@ -45465,7 +45641,7 @@
           ]
         }
       ],
-      "catalog_no": 353
+      "catalog_no": 352
     },
     {
       "id": "stefano-zorzi",
@@ -45571,7 +45747,7 @@
           ]
         }
       ],
-      "catalog_no": 354
+      "catalog_no": 353
     },
     {
       "id": "steve-pavlina",
@@ -45676,7 +45852,7 @@
           ]
         }
       ],
-      "catalog_no": 355
+      "catalog_no": 354
     },
     {
       "id": "stewart-brand",
@@ -45781,7 +45957,7 @@
           ]
         }
       ],
-      "catalog_no": 356
+      "catalog_no": 355
     },
     {
       "id": "sven-schnieders",
@@ -45888,7 +46064,7 @@
           ]
         }
       ],
-      "catalog_no": 357
+      "catalog_no": 356
     },
     {
       "id": "teppo-felin",
@@ -45994,7 +46170,7 @@
           ]
         }
       ],
-      "catalog_no": 358
+      "catalog_no": 357
     },
     {
       "id": "theodore-levitt",
@@ -46098,7 +46274,7 @@
           ]
         }
       ],
-      "catalog_no": 359
+      "catalog_no": 358
     },
     {
       "id": "thom-hartmann",
@@ -46204,7 +46380,7 @@
           ]
         }
       ],
-      "catalog_no": 360
+      "catalog_no": 359
     },
     {
       "id": "thomas-waschenfelder",
@@ -46310,7 +46486,7 @@
           ]
         }
       ],
-      "catalog_no": 361
+      "catalog_no": 360
     },
     {
       "id": "tim-brown",
@@ -46366,11 +46542,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrej-karpathy",
+          "id": "charlie-munger",
           "relation": "视角对照"
         },
         {
-          "id": "charlie-munger",
+          "id": "paul-graham",
           "relation": "视角对照"
         }
       ],
@@ -46416,7 +46592,7 @@
           ]
         }
       ],
-      "catalog_no": 362
+      "catalog_no": 361
     },
     {
       "id": "tim-cahill",
@@ -46522,7 +46698,7 @@
           ]
         }
       ],
-      "catalog_no": 363
+      "catalog_no": 362
     },
     {
       "id": "tim-francis",
@@ -46628,7 +46804,7 @@
           ]
         }
       ],
-      "catalog_no": 364
+      "catalog_no": 363
     },
     {
       "id": "tim-ingold",
@@ -46734,7 +46910,7 @@
           ]
         }
       ],
-      "catalog_no": 365
+      "catalog_no": 364
     },
     {
       "id": "tobi-lutke",
@@ -46840,7 +47016,7 @@
           ]
         }
       ],
-      "catalog_no": 366
+      "catalog_no": 365
     },
     {
       "id": "tom-morgan",
@@ -46944,7 +47120,7 @@
           ]
         }
       ],
-      "catalog_no": 367
+      "catalog_no": 366
     },
     {
       "id": "tomas-pueyo",
@@ -47048,7 +47224,7 @@
           ]
         }
       ],
-      "catalog_no": 368
+      "catalog_no": 367
     },
     {
       "id": "tony-schwartz",
@@ -47152,7 +47328,7 @@
           ]
         }
       ],
-      "catalog_no": 369
+      "catalog_no": 368
     },
     {
       "id": "tulika-bahadur",
@@ -47258,7 +47434,7 @@
           ]
         }
       ],
-      "catalog_no": 370
+      "catalog_no": 369
     },
     {
       "id": "tyler-cowen",
@@ -47318,8 +47494,8 @@
           "relation": "方法互补"
         },
         {
-          "id": "andrej-karpathy",
-          "relation": "视角对照"
+          "id": "herbert-simon",
+          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -47365,7 +47541,7 @@
           ]
         }
       ],
-      "catalog_no": 371
+      "catalog_no": 370
     },
     {
       "id": "unreal",
@@ -47469,7 +47645,7 @@
           ]
         }
       ],
-      "catalog_no": 372
+      "catalog_no": 371
     },
     {
       "id": "utsav-mamoria",
@@ -47575,7 +47751,7 @@
           ]
         }
       ],
-      "catalog_no": 373
+      "catalog_no": 372
     },
     {
       "id": "vannevar-bush",
@@ -47687,7 +47863,7 @@
           ]
         }
       ],
-      "catalog_no": 374
+      "catalog_no": 373
     },
     {
       "id": "visakan-veerasamy",
@@ -47793,7 +47969,7 @@
           ]
         }
       ],
-      "catalog_no": 375
+      "catalog_no": 374
     },
     {
       "id": "w-chan-kim",
@@ -47899,7 +48075,7 @@
           ]
         }
       ],
-      "catalog_no": 376
+      "catalog_no": 375
     },
     {
       "id": "wang-xing",
@@ -48010,7 +48186,7 @@
           ]
         }
       ],
-      "catalog_no": 377
+      "catalog_no": 376
     },
     {
       "id": "warren-buffett",
@@ -48121,7 +48297,7 @@
           ]
         }
       ],
-      "catalog_no": 378
+      "catalog_no": 377
     },
     {
       "id": "william-james",
@@ -48227,7 +48403,7 @@
           ]
         }
       ],
-      "catalog_no": 379
+      "catalog_no": 378
     },
     {
       "id": "william-oncken-jr",
@@ -48330,7 +48506,7 @@
           ]
         }
       ],
-      "catalog_no": 380
+      "catalog_no": 379
     },
     {
       "id": "wu-guosheng",
@@ -48440,7 +48616,7 @@
           ]
         }
       ],
-      "catalog_no": 381
+      "catalog_no": 380
     },
     {
       "id": "yi-fu-tuan",
@@ -48545,7 +48721,7 @@
           ]
         }
       ],
-      "catalog_no": 382
+      "catalog_no": 381
     },
     {
       "id": "zhang-kaifu",
@@ -48652,7 +48828,7 @@
           ]
         }
       ],
-      "catalog_no": 383
+      "catalog_no": 382
     },
     {
       "id": "ethan-mollick",
@@ -48838,193 +49014,7 @@
           ]
         }
       ],
-      "catalog_no": 31
-    },
-    {
-      "id": "andrej-karpathy",
-      "name": "Andrej Karpathy",
-      "name_en": "Andrej Karpathy",
-      "kind": "person",
-      "article_count": 3,
-      "avatar": "/avatars/andrej-karpathy-ink.png",
-      "mark": {
-        "glyph": "AK",
-        "kind": "person",
-        "size": "m",
-        "gap_deg": 139.1764705882353,
-        "start_deg": 187.76470588235296,
-        "stroke_scale": 0.9817647058823529,
-        "rotate_deg": 0.42352941176470615
-      },
-      "role": "AI 先驱研究者 / 软件 2.0 提出者",
-      "bio": "前 OpenAI 联合创始人与特斯拉 AI 总监，以清晰直觉拆解深度学习与大语言模型本质而闻名。他跳出算力竞赛表象，从「心智空间」「任务可验证性」与技术逆向扩散出发，给出判断个人长期护城河与 AI 能力边界的第一性原理坐标。",
-      "lens": [
-        "可验证性护城河",
-        "心智空间图谱",
-        "技术逆向扩散"
-      ],
-      "when_to_consult": "当你焦虑哪些能力会被 AI 取代、想从底层原理判断未来护城河与发力方向时。",
-      "quote_hook": "一切可被清晰验证的任务终将加速自动化，人类真正的护城河在验证之外的判断力",
-      "primary_dilemmas": [
-        "ai-shift",
-        "world",
-        "muddled"
-      ],
-      "primary_site": {
-        "url": "https://karpathy.bearblog.dev",
-        "label": "karpathy.bearblog.dev"
-      },
-      "signature_article_id": "sup-andrej-karpathy-1",
-      "featured": true,
-      "related": [
-        {
-          "id": "ted-chiang",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "lee-bressler",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "nicholas-carr",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "simon-willison",
-          "relation": "方法互补"
-        },
-        {
-          "id": "paul-graham",
-          "relation": "方法互补"
-        },
-        {
-          "id": "herbert-simon",
-          "relation": "方法互补"
-        }
-      ],
-      "articles": [
-        {
-          "id": "sup-andrej-karpathy-1",
-          "title": "The space of minds",
-          "year": "2025",
-          "published_at": "2025-11-29",
-          "date_precision": "day",
-          "date_status": "verified",
-          "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
-          "char_count": null,
-          "est_minutes": 3,
-          "url": "https://karpathy.bearblog.dev/the-space-of-minds/",
-          "summary": "用「心智空间」图谱重新定位大语言模型在智能谱系中的位置，纠正把人类智能与 AI 等同看待的认知误区。",
-          "help": "perspective",
-          "mental_models": [
-            "心智空间分布",
-            "非人智能坐标系",
-            "第一性原理"
-          ],
-          "decision_scenarios": [
-            "理解大模型强项与怪异盲区的底层来源",
-            "摆脱拟人化期待重新设计人机协作"
-          ],
-          "tags": [
-            "ai-capability-shift",
-            "first-principles",
-            "mental-calibration"
-          ],
-          "dilemmas": [
-            {
-              "id": "ai-shift",
-              "weight": "primary",
-              "reason": "帮你在心智坐标里准确定位大模型本质，不再用拟人滤镜误判能力边界"
-            },
-            {
-              "id": "world",
-              "weight": "secondary",
-              "reason": "以第一性原理看清技术演进在智能谱系中的真实位置"
-            }
-          ]
-        },
-        {
-          "id": "sup-andrej-karpathy-2",
-          "title": "Verifiability",
-          "year": "2025",
-          "published_at": "2025-11-17",
-          "date_precision": "day",
-          "date_status": "verified",
-          "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
-          "char_count": null,
-          "est_minutes": 3,
-          "url": "https://karpathy.bearblog.dev/verifiability/",
-          "summary": "提出判断 AI 替代速度的核心标尺：任务越容易被客观验证就越快自动化，人类护城河在于不可验证地带的判断力。",
-          "help": "perspective",
-          "mental_models": [
-            "可验证性标尺",
-            "强化学习边界",
-            "能力护城河"
-          ],
-          "decision_scenarios": [
-            "评估自身职业技能在 AI 浪潮下的抗替代韧性",
-            "规划未来三到五年的个人能力升级重心"
-          ],
-          "tags": [
-            "ai-verifiability",
-            "career-positioning",
-            "first-principles"
-          ],
-          "dilemmas": [
-            {
-              "id": "ai-shift",
-              "weight": "primary",
-              "reason": "用「可验证性」一把尺子看透哪些工作最先被自动化、哪里该筑护城河"
-            },
-            {
-              "id": "lost",
-              "weight": "secondary",
-              "reason": "帮助你避开纯规则可验证赛道，向品味、定题与跨界判断迁移"
-            }
-          ]
-        },
-        {
-          "id": "sup-andrej-karpathy-3",
-          "title": "Power to the people: How LLMs flip the script on technology diffusion",
-          "year": "2025",
-          "published_at": "2025-04-07",
-          "date_precision": "day",
-          "date_status": "verified",
-          "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
-          "char_count": null,
-          "est_minutes": 4,
-          "url": "https://karpathy.bearblog.dev/power-to-the-people/",
-          "summary": "剖析大模型打破传统「军工与巨头先用再普及」的技术扩散路径，让普通个体比大组织更早握有杠杆工具。",
-          "help": "perspective",
-          "mental_models": [
-            "逆向技术扩散",
-            "个人杠杆平权",
-            "组织滞后效应"
-          ],
-          "decision_scenarios": [
-            "思考普通个体如何抢先于传统机构借用 AI 杠杆",
-            "判断一人公司与独立创作者的新窗口期"
-          ],
-          "tags": [
-            "ai-capability-shift",
-            "solo-business",
-            "asymmetric-bets"
-          ],
-          "dilemmas": [
-            {
-              "id": "ai-shift",
-              "weight": "primary",
-              "reason": "指出大模型首次让个体率先获得前沿能力红利，颠覆自上而下的扩散旧例"
-            },
-            {
-              "id": "venture",
-              "weight": "secondary",
-              "reason": "为小团队和个人开发者利用 AI 杠杆挑战大机构提供战略信心"
-            }
-          ]
-        }
-      ],
-      "catalog_no": 21
+      "catalog_no": 30
     },
     {
       "id": "simon-willison",
@@ -49072,7 +49062,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "stephen-wolfram",
+          "id": "andy-matuschak",
           "relation": "同题共鸣"
         },
         {
@@ -49396,7 +49386,7 @@
           ]
         }
       ],
-      "catalog_no": 29
+      "catalog_no": 28
     },
     {
       "id": "maggie-appleton",
@@ -49582,7 +49572,7 @@
           ]
         }
       ],
-      "catalog_no": 34
+      "catalog_no": 33
     },
     {
       "id": "derek-sivers",
@@ -49768,7 +49758,513 @@
           ]
         }
       ],
-      "catalog_no": 28
+      "catalog_no": 27
+    },
+    {
+      "id": "gwern",
+      "name": "Gwern Branwen",
+      "name_en": "Gwern Branwen",
+      "kind": "person",
+      "article_count": 11,
+      "avatar": null,
+      "mark": {
+        "glyph": "GB",
+        "kind": "person",
+        "size": "l",
+        "gap_deg": 111.41176470588236,
+        "start_deg": 306.35294117647055,
+        "stroke_scale": 0.9299999999999999,
+        "rotate_deg": 0.5803921568627448
+      },
+      "role": "独立研究者 / 实证与决策随笔家",
+      "bio": "长期以极高密度长文著称的独立研究者与数据分析师，运营常青知识站 gwern.net，2026 年联合创办个人 AI 公司 Guardian Angel。他以统计实证、决策论与商业经济学视角剖析大模型缩放规律、研究方法批判、互补品战略、写作幂律与 AI 委托外包边界，用冷峻的一手考据校准直觉偏差。",
+      "lens": [
+        "统计与实证考据",
+        "商业与幂律策略",
+        "AI 范式与委托边界",
+        "反直觉认知校准"
+      ],
+      "when_to_consult": "当你想用硬核实证破除流行叙事、评估 AI 委托边界、审视研究证据，或优化写作与战略投入时。",
+      "quote_hook": "真正改变决策结论的批评与信息密度，远比把平庸作品打磨及格更有复利",
+      "primary_dilemmas": [
+        "muddled",
+        "ai-shift",
+        "deciding"
+      ],
+      "primary_site": {
+        "url": "https://gwern.net",
+        "label": "gwern.net"
+      },
+      "signature_article_id": "sup-gwern-11",
+      "featured": false,
+      "related": [
+        {
+          "id": "j-robert-oppenheimer",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "naval-ravikant",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "andy-matuschak",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "paul-graham",
+          "relation": "视角对照"
+        },
+        {
+          "id": "jeff-bezos",
+          "relation": "视角对照"
+        },
+        {
+          "id": "herbert-simon",
+          "relation": "视角对照"
+        }
+      ],
+      "articles": [
+        {
+          "id": "sup-gwern-1",
+          "title": "Guardian Angels: LLM Personalization for Productivity and Security",
+          "year": "2026",
+          "published_at": "2026-06-10",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 57,
+          "url": "https://gwern.net/guardian-angel",
+          "summary": "剖析通用大模型天然对齐平台公司而非个人用户的结构张力，提出围绕个人上下文与信息安全构建专属个性化 AI 代理的系统设想。",
+          "help": "perspective",
+          "mental_models": [
+            "个人对齐模型",
+            "数字守护天使",
+            "委托人利益冲突"
+          ],
+          "decision_scenarios": [
+            "评估大厂通用 AI 助手与个人长期利益的分歧时",
+            "思考如何构建真正效忠个人的 AI 协作与安全防线时"
+          ],
+          "tags": [
+            "protecting-human-agency",
+            "ai-capability-shift",
+            "human-ai-workflow"
+          ],
+          "dilemmas": [
+            {
+              "id": "ai-shift",
+              "weight": "primary",
+              "reason": "看清通用模型背后的企业利益对齐，重新设计真正服务个人主体性的 AI 协作关系"
+            },
+            {
+              "id": "world",
+              "weight": "secondary",
+              "reason": "理解前沿 AI 生态中平台、用户与信息安全之间的长期权力博弈"
+            }
+          ]
+        },
+        {
+          "id": "sup-gwern-2",
+          "title": "Useful Outsourcing Is Hard",
+          "year": "2026",
+          "published_at": "2026-06-02",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 13,
+          "url": "https://gwern.net/blog/2024/outsourcing",
+          "summary": "提出「只靠邮件指挥一个失忆通才」的思想实验，深刻拆解白领脑力工作与 AI 协作中隐性上下文传递和验收外包的真实摩擦。",
+          "help": "perspective",
+          "mental_models": [
+            "失忆助手思想实验",
+            "隐性上下文摩擦",
+            "脑力外包成本"
+          ],
+          "decision_scenarios": [
+            "尝试把复杂白领工作全盘交给 AI 却屡屡返工时",
+            "判断哪些环节适合外包自动化、哪些必须自己把关时"
+          ],
+          "tags": [
+            "human-ai-workflow",
+            "ai-verifiability",
+            "tacit-knowledge"
+          ],
+          "dilemmas": [
+            {
+              "id": "ai-shift",
+              "weight": "primary",
+              "reason": "用清晰思想实验界定人类默会上下文与 AI 外包任务的真实边界"
+            },
+            {
+              "id": "leading",
+              "weight": "secondary",
+              "reason": "揭示把模糊任务委派给他人或代理时的沟通成本与验收难点"
+            }
+          ]
+        },
+        {
+          "id": "sup-gwern-3",
+          "title": "Top-k Reading: Against Polishing the Median Essay",
+          "year": "2026",
+          "published_at": "2026-05-11",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 9,
+          "url": "https://gwern.net/polish",
+          "summary": "建立 Top-k 读者注意力模型，论证创作者应把精力押在探索高上限新作上，而非耗费大量时间把平庸中位数文章打磨到及格。",
+          "help": "method",
+          "mental_models": [
+            "Top-k 注意力窗口",
+            "发表与打磨权衡",
+            "创作幂律分布"
+          ],
+          "decision_scenarios": [
+            "反复修改一篇平庸草稿却迟迟不敢发布新作时",
+            "规划写作与作品集的时间分配、追求头部突破时"
+          ],
+          "tags": [
+            "opportunity-cost",
+            "asymmetric-bets",
+            "communication-craft"
+          ],
+          "dilemmas": [
+            {
+              "id": "deciding",
+              "weight": "primary",
+              "reason": "用数学直觉指导创作精力分配，避免在中位数作品上陷入低回报打磨"
+            },
+            {
+              "id": "blocked",
+              "weight": "secondary",
+              "reason": "松开对每篇草稿都必须完美的执念，提高优质高上限作品的尝试频次"
+            }
+          ]
+        },
+        {
+          "id": "sup-gwern-4",
+          "title": "First, Make Me Care",
+          "year": "2026",
+          "published_at": "2026-01-14",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 8,
+          "url": "https://gwern.net/blog/2026/make-me-care",
+          "summary": "一针见血指出非虚构写作失败的常见根源是开篇堆砌背景，主张先找到最令人意外的反常现象或核心问题，第一时间让读者在意。",
+          "help": "method",
+          "mental_models": [
+            "关切优先开场",
+            "反常现象钩子",
+            "读者注意力阈值"
+          ],
+          "decision_scenarios": [
+            "写深度文章或做汇报时铺垫太长导致听众迅速流失时",
+            "提炼复杂议题的核心切口以快速建立共鸣时"
+          ],
+          "tags": [
+            "communication-craft",
+            "craft-and-taste"
+          ],
+          "dilemmas": [
+            {
+              "id": "blocked",
+              "weight": "primary",
+              "reason": "直接给出非虚构写作破题方法：删去冗长背景，用最反常的问题抓牢开场"
+            },
+            {
+              "id": "people",
+              "weight": "secondary",
+              "reason": "先建立对方为何要关心的共同切口，提升深度表达与沟通的有效性"
+            }
+          ]
+        },
+        {
+          "id": "sup-gwern-5",
+          "title": "Adding Bits Beats AI Slop",
+          "year": "2025",
+          "published_at": "2025-03-24",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 13,
+          "url": "https://gwern.net/blog/2025/good-ai-samples",
+          "summary": "揭示 AI 垃圾内容令人乏味的本质在于缺乏真实信息比特与思考计算量，提出用高密度事实、反直觉洞察与真实探索对抗空热量文本。",
+          "help": "perspective",
+          "mental_models": [
+            "信息比特密度",
+            "AI 垃圾空热量",
+            "真实搜索与计算投入"
+          ],
+          "decision_scenarios": [
+            "被流畅却空洞的 AI 生成文本包围、失去信息质感时",
+            "思考自己的内容产出如何与廉价生成物拉开差距时"
+          ],
+          "tags": [
+            "information-diet",
+            "ai-verifiability",
+            "craft-and-taste"
+          ],
+          "dilemmas": [
+            {
+              "id": "muddled",
+              "weight": "primary",
+              "reason": "建立分辨「流畅空热量」与高密度真信息的标尺，抵御 AI 垃圾内容污染判断"
+            },
+            {
+              "id": "ai-shift",
+              "weight": "secondary",
+              "reason": "指出内容生产廉价化之后，真实探索与稀缺信息密度才是个人作品护城河"
+            }
+          ]
+        },
+        {
+          "id": "sup-gwern-6",
+          "title": "‘Tools For Thought’ Failure",
+          "year": "2024",
+          "published_at": "2024-12-10",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 5,
+          "url": "https://gwern.net/blog/2024/tools-for-thought-failure",
+          "summary": "冷静复盘「思考工具」运动为何屡屡不及预期：用户常常花大量精力维护复杂笔记系统却几乎未省下思考成本，倒逼人回归真实问题。",
+          "help": "perspective",
+          "mental_models": [
+            "工具维护反噬",
+            "笔记形式主义",
+            "思考外包盲区"
+          ],
+          "decision_scenarios": [
+            "花大量时间折腾双链笔记软件却没产出更好思考时",
+            "需要冷峻的反方视角来审视个人知识管理系统时"
+          ],
+          "tags": [
+            "mental-calibration",
+            "information-diet",
+            "deep-learning"
+          ],
+          "dilemmas": [
+            {
+              "id": "plateau",
+              "weight": "primary",
+              "reason": "提供强有力的反方校准，戳破靠堆砌精致笔记软件就能自然变聪明的幻觉"
+            },
+            {
+              "id": "muddled",
+              "weight": "secondary",
+              "reason": "区分真正的深度思考与围绕工具结构打转的形式主义忙乱"
+            }
+          ]
+        },
+        {
+          "id": "sup-gwern-7",
+          "title": "You Should Write More Online",
+          "year": "2024",
+          "published_at": "2024-08-22",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 4,
+          "url": "https://gwern.net/blog/2024/writing-online",
+          "summary": "反驳「网络已过度拥挤」的悲观假设，说明当多数人因顾虑而退缩沉默时，持续公开写作反而在人类读者与 AI 检索生态中拥有稀缺杠杆。",
+          "help": "method",
+          "mental_models": [
+            "公开写作长尾复利",
+            "稀缺表达红利",
+            "思想信标效应"
+          ],
+          "decision_scenarios": [
+            "因害怕说错或觉得没人看而长期只输入不输出时",
+            "想在 AI 时代通过持续公开表达建立长期个人坐标时"
+          ],
+          "tags": [
+            "career-positioning",
+            "asymmetric-bets",
+            "communication-craft"
+          ],
+          "dilemmas": [
+            {
+              "id": "lost",
+              "weight": "primary",
+              "reason": "借助公开写作持续释放思想信号，以极低成本为自己吸引长尾机遇与坐标"
+            },
+            {
+              "id": "blocked",
+              "weight": "secondary",
+              "reason": "打破「别人都写过了我没必要写」的畏缩心态，重新启动在线输出"
+            }
+          ]
+        },
+        {
+          "id": "sup-gwern-8",
+          "title": "Internet Search Tips",
+          "year": "2023",
+          "published_at": "2023-08-08",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 60,
+          "url": "https://gwern.net/search",
+          "summary": "系统总结互联网深度检索、文献溯源与一手资料考据的实战技法，帮助独立思考者绕开二手失真转述，直接定位原始证据与长尾资料。",
+          "help": "method",
+          "mental_models": [
+            "一手源头追溯",
+            "多维检索语法",
+            "跨源交叉核验"
+          ],
+          "decision_scenarios": [
+            "厌倦二手搬运和失真摘要、想直达一手论文与原始数据时",
+            "面对争议话题需要独立检索证据而非轻信权威结论时"
+          ],
+          "tags": [
+            "information-diet",
+            "deep-learning",
+            "mental-calibration"
+          ],
+          "dilemmas": [
+            {
+              "id": "plateau",
+              "weight": "primary",
+              "reason": "传授直达一手论文与长尾文献的检索手艺，大幅提升独立学习与考据效率"
+            },
+            {
+              "id": "muddled",
+              "weight": "secondary",
+              "reason": "用交叉核验与源头溯源替代二手情绪化转述，夯实判断的证据基础"
+            }
+          ]
+        },
+        {
+          "id": "sup-gwern-9",
+          "title": "The Scaling Hypothesis",
+          "year": "2023",
+          "published_at": "2023-03-26",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 80,
+          "url": "https://gwern.net/scaling-hypothesis",
+          "summary": "理解当代 AI 浪潮的里程碑长文：从算力、数据与元学习机制解释神经网络为何随规模扩张涌现通用能力，为判断技术大周期提供底层坐标。",
+          "help": "perspective",
+          "mental_models": [
+            "神经网络缩放假说",
+            "算力数据相变",
+            "元学习能力涌现"
+          ],
+          "decision_scenarios": [
+            "想从底层机制而非新闻炒作理解大模型能力为何持续跃迁时",
+            "判断未来数年 AI 演进趋势并调整个人长期规划时"
+          ],
+          "tags": [
+            "ai-capability-shift",
+            "systems-thinking",
+            "first-principles"
+          ],
+          "dilemmas": [
+            {
+              "id": "world",
+              "weight": "primary",
+              "reason": "跳出零碎热点消息，从缩放定律第一性原理看懂这一轮技术浪潮的底层驱动力"
+            },
+            {
+              "id": "ai-shift",
+              "weight": "secondary",
+              "reason": "帮助预判通用模型能力的长期演进轨迹，提前调整自身能力布局"
+            }
+          ]
+        },
+        {
+          "id": "sup-gwern-10",
+          "title": "Laws of Tech: Commoditize Your Complement",
+          "year": "2022",
+          "published_at": "2022-01-11",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 39,
+          "url": "https://gwern.net/complement",
+          "summary": "深度展开「把互补品商品化」这一科技商业铁律，结合大量行业史案例拆解价值链各层如何借开源与低价把利润收束到自己的稀缺壁垒上。",
+          "help": "perspective",
+          "mental_models": [
+            "互补品商品化",
+            "价值链利润转移",
+            "开源竞争博弈"
+          ],
+          "decision_scenarios": [
+            "评估创业赛道壁垒、担心自身核心环节被巨头免费化时",
+            "看懂科技巨头开源或补贴背后的真实商业战略时"
+          ],
+          "tags": [
+            "product-strategy",
+            "incentives-and-games",
+            "systems-thinking"
+          ],
+          "dilemmas": [
+            {
+              "id": "venture",
+              "weight": "primary",
+              "reason": "剖析价值链上哪些环节会被巨头免费商品化，帮助找准创业与产品的真正壁垒"
+            },
+            {
+              "id": "world",
+              "weight": "secondary",
+              "reason": "透视科技行业开源策略与平台竞争背后的底层商业激励逻辑"
+            }
+          ]
+        },
+        {
+          "id": "sup-gwern-11",
+          "title": "How Should We Critique Research?",
+          "year": "2020",
+          "published_at": "2020-08-14",
+          "date_precision": "day",
+          "date_status": "verified",
+          "date_note": null,
+          "char_count": null,
+          "est_minutes": 36,
+          "url": "https://gwern.net/research-criticism",
+          "summary": "剖析为何对研究报告挑刺很容易却大多毫无意义，提出唯有能实质改变概率判断与最终行动决策的批评才是真正有价值的批判性思考。",
+          "help": "method",
+          "mental_models": [
+            "决策级有效批评",
+            "贝叶斯证据更新",
+            "吹毛求疵陷阱"
+          ],
+          "decision_scenarios": [
+            "面对互相矛盾的学术论文或行业报告不知该信谁时",
+            "训练自己抓主要矛盾而非陷入细枝末节反驳的判断力时"
+          ],
+          "tags": [
+            "mental-calibration",
+            "probabilistic-thinking",
+            "first-principles"
+          ],
+          "dilemmas": [
+            {
+              "id": "muddled",
+              "weight": "primary",
+              "reason": "区分流于形式的挑错与真正影响结论的批判，显著提升证据评估与独立思考水准"
+            },
+            {
+              "id": "deciding",
+              "weight": "secondary",
+              "reason": "围绕「是否会改变最终决策」来分配信息核查精力，提高复杂判断效率"
+            }
+          ]
+        }
+      ],
+      "catalog_no": 4
     }
   ]
 }

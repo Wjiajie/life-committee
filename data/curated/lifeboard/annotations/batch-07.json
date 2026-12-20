@@ -103,38 +103,6 @@
       ]
     },
     {
-      "article_id": "vol0117-c04",
-      "summary": "复盘个人博客百余篇文章的极端长尾传播数据，说明高产与持续试错才是遇见少数改变局面的异常值的前提。",
-      "mental_models": [
-        "内容传播幂律分布",
-        "高产试错换异常值",
-        "长尾复利心态"
-      ],
-      "decision_scenarios": [
-        "因总想每篇都出爆款而迟迟不敢发布时",
-        "持续输出却遇平淡期怀疑自己没长进时",
-        "规划博客或实验项目的长期试错频率时"
-      ],
-      "tags": [
-        "asymmetric-bets",
-        "probabilistic-thinking",
-        "action-over-analysis"
-      ],
-      "help": "perspective",
-      "dilemmas": [
-        {
-          "id": "blocked",
-          "weight": "primary",
-          "reason": "减轻你总想每篇都写出爆款的心理包袱，用平时九成平庸去换少数关键突破"
-        },
-        {
-          "id": "plateau",
-          "weight": "secondary",
-          "reason": "帮你理解创作与积累的幂律分布，不在漫长平淡期过早怀疑自己停滞不前"
-        }
-      ]
-    },
-    {
       "article_id": "vol0060-c05",
       "summary": "借数学中的树与半格结构对比自然城市与人造规划，揭示真实有生命力的系统依赖功能交叠而非机械分区。",
       "mental_models": [

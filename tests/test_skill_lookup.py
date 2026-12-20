@@ -81,10 +81,10 @@ def test_sort_latest_and_article_fields():
 
 def test_query_recalls_mental_models_and_decision_scenarios():
     # 按思维模型精确召回
-    p1 = _run_lookup("--query", "可验证性标尺", "--limit", "5")
+    p1 = _run_lookup("--query", "组织 AI 鸿沟", "--limit", "5")
     r1 = json.loads(p1.stdout)
     assert r1["total_matched"] >= 1
-    assert any(c["id"] == "andrej-karpathy" for c in r1["candidates"])
+    assert any(c["id"] == "ethan-mollick" for c in r1["candidates"])
 
     # 按决策场景召回
     p2 = _run_lookup("--query", "单向门 双向门 不可逆", "--limit", "5")

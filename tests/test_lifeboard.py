@@ -176,10 +176,10 @@ def test_derive_primary_site_excludes_notion_and_passes_through_supplemental():
     assert sup_dict == {"url": "https://simonwillison.net", "label": "simonwillison.net"}
 
     sup_str = profiles.derive_primary_site(
-        {"id": "andrej-karpathy", "primary_site": "https://karpathy.ai"},
+        {"id": "derek-sivers", "primary_site": "https://sive.rs"},
         {},
     )
-    assert sup_str == {"url": "https://karpathy.ai", "label": "karpathy.ai"}
+    assert sup_str == {"url": "https://sive.rs", "label": "sive.rs"}
 
     sup_notion = profiles.derive_primary_site(
         {"id": "bad-sup", "primary_site": {"url": "https://ouranswers.notion.site/page", "label": "notion"}},

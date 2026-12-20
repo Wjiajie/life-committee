@@ -48,51 +48,6 @@
       "source_checked_at": "2026-12-19T16:09:32+00:00"
     },
     {
-      "id": "sup-andrej-karpathy-1",
-      "title": "The space of minds",
-      "author_ids": [
-        "andrej-karpathy"
-      ],
-      "url": "https://karpathy.bearblog.dev/the-space-of-minds/",
-      "published_at": "2025-11-29",
-      "date_precision": "day",
-      "date_status": "verified",
-      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
-      "est_minutes": 3,
-      "topic": "AI与认知边界",
-      "source_checked_at": "2026-12-19T16:09:32+00:00"
-    },
-    {
-      "id": "sup-andrej-karpathy-2",
-      "title": "Verifiability",
-      "author_ids": [
-        "andrej-karpathy"
-      ],
-      "url": "https://karpathy.bearblog.dev/verifiability/",
-      "published_at": "2025-11-17",
-      "date_precision": "day",
-      "date_status": "verified",
-      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
-      "est_minutes": 3,
-      "topic": "AI时代的验证与护城河",
-      "source_checked_at": "2026-12-19T16:09:32+00:00"
-    },
-    {
-      "id": "sup-andrej-karpathy-3",
-      "title": "Power to the people: How LLMs flip the script on technology diffusion",
-      "author_ids": [
-        "andrej-karpathy"
-      ],
-      "url": "https://karpathy.bearblog.dev/power-to-the-people/",
-      "published_at": "2025-04-07",
-      "date_precision": "day",
-      "date_status": "verified",
-      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
-      "est_minutes": 4,
-      "topic": "AI时代技术扩散",
-      "source_checked_at": "2026-12-19T16:09:32+00:00"
-    },
-    {
       "id": "sup-simon-willison-1",
       "title": "Here’s how I use LLMs to help me write code",
       "author_ids": [
@@ -503,14 +458,14 @@
       "author_ids": [
         "andy-matuschak"
       ],
-      "url": "https://andymatuschak.org/hmwl",
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站静态文章页未标注明确发表日期",
-      "est_minutes": 23,
+      "url": "https://andymatuschak.org/hmwl/",
+      "published_at": "2024-05-08",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 26,
       "topic": "AI时代的深度习得",
-      "source_checked_at": "2026-12-19T16:09:32+00:00"
+      "source_checked_at": "2026-12-20T04:55:00+00:00"
     },
     {
       "id": "sup-andy-matuschak-2",
@@ -518,14 +473,14 @@
       "author_ids": [
         "andy-matuschak"
       ],
-      "url": "https://andymatuschak.org/tat",
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站静态文章页未标注明确发表日期",
-      "est_minutes": 31,
+      "url": "https://andymatuschak.org/tat/",
+      "published_at": "2026-04-07",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 35,
       "topic": "工具边界与创造自由",
-      "source_checked_at": "2026-12-19T16:09:32+00:00"
+      "source_checked_at": "2026-12-20T04:55:00+00:00"
     },
     {
       "id": "sup-lawrence-yeo-1",
@@ -618,36 +573,6 @@
       "source_checked_at": "2026-12-19T16:09:32+00:00"
     },
     {
-      "id": "sup-ben-kuhn-1",
-      "title": "Impact, agency, and taste",
-      "author_ids": [
-        "ben-kuhn"
-      ],
-      "url": "https://www.benkuhn.net/impact/",
-      "published_at": "2025-04-19",
-      "date_precision": "day",
-      "date_status": "verified",
-      "date_note": "HTTP 200 源站文章核验，发表日期取自作者同域名官方 RSS/Atom 订阅源",
-      "est_minutes": 10,
-      "topic": "影响力、能动性与品味",
-      "source_checked_at": "2026-12-19T16:09:32+00:00"
-    },
-    {
-      "id": "sup-ben-kuhn-2",
-      "title": "Trust as a bottleneck to growing teams quickly",
-      "author_ids": [
-        "ben-kuhn"
-      ],
-      "url": "https://www.benkuhn.net/trust/",
-      "published_at": "2024-07-13",
-      "date_precision": "day",
-      "date_status": "verified",
-      "date_note": "HTTP 200 源站文章核验，发表日期取自作者同域名官方 RSS/Atom 订阅源",
-      "est_minutes": 6,
-      "topic": "组织信任与团队成长",
-      "source_checked_at": "2026-12-19T16:09:32+00:00"
-    },
-    {
       "id": "sup-shawn-wang-1",
       "title": "What you can do in a decade",
       "author_ids": [
@@ -676,6 +601,292 @@
       "est_minutes": 5,
       "topic": "数字阅读与专注秩序",
       "source_checked_at": "2026-12-19T16:09:32+00:00"
+    },
+    {
+      "id": "sup-andy-matuschak-3",
+      "title": "Five years of evergreen notes",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "url": "https://andymatuschak.org/five-years-of-evergreen-notes/",
+      "published_at": "2024-07",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 20,
+      "topic": "常青笔记与知识复利",
+      "source_checked_at": "2026-12-20T04:55:00+00:00"
+    },
+    {
+      "id": "sup-andy-matuschak-4",
+      "title": "What’s worth learning if we have AGI?",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "url": "https://andymatuschak.org/worth-learning-agi/",
+      "published_at": "2024-03",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 23,
+      "topic": "AI时代学习定位",
+      "source_checked_at": "2026-12-20T04:55:00+00:00"
+    },
+    {
+      "id": "sup-andy-matuschak-5",
+      "title": "Cultivating depth and stillness in research",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "url": "https://andymatuschak.org/stillness/",
+      "published_at": "2022-11",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 27,
+      "topic": "深度专注与心力",
+      "source_checked_at": "2026-12-20T04:55:00+00:00"
+    },
+    {
+      "id": "sup-andy-matuschak-6",
+      "title": "Implicit practice: a sight reading parable",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "url": "https://andymatuschak.org/sight-reading/",
+      "published_at": "2022-03",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 21,
+      "topic": "刻意练习与专业精进",
+      "source_checked_at": "2026-12-20T04:55:00+00:00"
+    },
+    {
+      "id": "sup-andy-matuschak-7",
+      "title": "How to write good prompts: using spaced repetition to create understanding",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "url": "https://andymatuschak.org/prompts/",
+      "published_at": "2020-12",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 59,
+      "topic": "间隔重复与深度理解",
+      "source_checked_at": "2026-12-20T04:55:00+00:00"
+    },
+    {
+      "id": "sup-andy-matuschak-8",
+      "title": "How can we develop transformative tools for thought?",
+      "author_ids": [
+        "andy-matuschak",
+        "michael-nielsen"
+      ],
+      "url": "https://numinous.productions/ttft/",
+      "published_at": "2019-10",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 96,
+      "topic": "变革性思考媒介",
+      "source_checked_at": "2026-12-20T04:55:00+00:00"
+    },
+    {
+      "id": "sup-andy-matuschak-9",
+      "title": "Satisfaction and progress in open-ended work",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "url": "https://blog.andymatuschak.org/post/159979927467/satisfaction-and-progress-in-open-ended-work",
+      "published_at": "2017-04-25",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 6,
+      "topic": "开放式探索工作",
+      "source_checked_at": "2026-12-20T04:55:00+00:00"
+    },
+    {
+      "id": "sup-andy-matuschak-10",
+      "title": "Exalting data, missing meaning",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "url": "https://blog.andymatuschak.org/post/159340765257/exalting-data-missing-meaning",
+      "published_at": "2017-04-08",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 11,
+      "topic": "数据崇拜与理论判断",
+      "source_checked_at": "2026-12-20T04:55:00+00:00"
+    },
+    {
+      "id": "sup-gwern-1",
+      "title": "Guardian Angels: LLM Personalization for Productivity and Security",
+      "author_ids": [
+        "gwern"
+      ],
+      "url": "https://gwern.net/guardian-angel",
+      "published_at": "2026-06-10",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 57,
+      "topic": "个人对齐的深度个性化 AI",
+      "source_checked_at": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "id": "sup-gwern-2",
+      "title": "Useful Outsourcing Is Hard",
+      "author_ids": [
+        "gwern"
+      ],
+      "url": "https://gwern.net/blog/2024/outsourcing",
+      "published_at": "2026-06-02",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 13,
+      "topic": "AI 与脑力外包边界",
+      "source_checked_at": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "id": "sup-gwern-3",
+      "title": "Top-k Reading: Against Polishing the Median Essay",
+      "author_ids": [
+        "gwern"
+      ],
+      "url": "https://gwern.net/polish",
+      "published_at": "2026-05-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 9,
+      "topic": "写作与注意力的幂律策略",
+      "source_checked_at": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "id": "sup-gwern-4",
+      "title": "First, Make Me Care",
+      "author_ids": [
+        "gwern"
+      ],
+      "url": "https://gwern.net/blog/2026/make-me-care",
+      "published_at": "2026-01-14",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 8,
+      "topic": "非虚构写作与说服入口",
+      "source_checked_at": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "id": "sup-gwern-5",
+      "title": "Adding Bits Beats AI Slop",
+      "author_ids": [
+        "gwern"
+      ],
+      "url": "https://gwern.net/blog/2025/good-ai-samples",
+      "published_at": "2025-03-24",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 13,
+      "topic": "对抗 AI 垃圾的信息密度",
+      "source_checked_at": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "id": "sup-gwern-6",
+      "title": "‘Tools For Thought’ Failure",
+      "author_ids": [
+        "gwern"
+      ],
+      "url": "https://gwern.net/blog/2024/tools-for-thought-failure",
+      "published_at": "2024-12-10",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 5,
+      "topic": "思考工具热潮的冷静反思",
+      "source_checked_at": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "id": "sup-gwern-7",
+      "title": "You Should Write More Online",
+      "author_ids": [
+        "gwern"
+      ],
+      "url": "https://gwern.net/blog/2024/writing-online",
+      "published_at": "2024-08-22",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 4,
+      "topic": "公开写作的长尾杠杆",
+      "source_checked_at": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "id": "sup-gwern-8",
+      "title": "Internet Search Tips",
+      "author_ids": [
+        "gwern"
+      ],
+      "url": "https://gwern.net/search",
+      "published_at": "2023-08-08",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 60,
+      "topic": "一手资料检索与独立考据",
+      "source_checked_at": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "id": "sup-gwern-9",
+      "title": "The Scaling Hypothesis",
+      "author_ids": [
+        "gwern"
+      ],
+      "url": "https://gwern.net/scaling-hypothesis",
+      "published_at": "2023-03-26",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 80,
+      "topic": "大模型缩放定律与能力涌现",
+      "source_checked_at": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "id": "sup-gwern-10",
+      "title": "Laws of Tech: Commoditize Your Complement",
+      "author_ids": [
+        "gwern"
+      ],
+      "url": "https://gwern.net/complement",
+      "published_at": "2022-01-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 39,
+      "topic": "互补品商品化与商业护城河",
+      "source_checked_at": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "id": "sup-gwern-11",
+      "title": "How Should We Critique Research?",
+      "author_ids": [
+        "gwern"
+      ],
+      "url": "https://gwern.net/research-criticism",
+      "published_at": "2020-08-14",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 36,
+      "topic": "科研批判与决策级证据校准",
+      "source_checked_at": "2026-12-20T05:05:00+00:00"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:09:32+00:00",
+  "updated_at": "2026-12-20T05:05:00+00:00",
   "authors": [
     {
       "id": "ethan-mollick",
@@ -14,19 +14,6 @@
       "aliases": [
         "Ethan Mollick",
         "One Useful Thing"
-      ]
-    },
-    {
-      "id": "andrej-karpathy",
-      "name": "Andrej Karpathy",
-      "name_en": "Andrej Karpathy",
-      "kind": "person",
-      "primary_site": {
-        "url": "https://karpathy.bearblog.dev",
-        "label": "karpathy.bearblog.dev"
-      },
-      "aliases": [
-        "Andrej Karpathy"
       ]
     },
     {
@@ -79,6 +66,21 @@
       },
       "aliases": [
         "Derek Sivers"
+      ]
+    },
+    {
+      "id": "gwern",
+      "name": "Gwern Branwen",
+      "name_en": "Gwern Branwen",
+      "kind": "person",
+      "primary_site": {
+        "url": "https://gwern.net",
+        "label": "gwern.net"
+      },
+      "aliases": [
+        "Gwern",
+        "Gwern Branwen",
+        "gwern.net"
       ]
     }
   ]

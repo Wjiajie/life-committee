@@ -313,6 +313,12 @@ DELETED_ARTICLES: dict[str, tuple[str, str, dict[str, int]]] = {
         "纪录片《拾穗者与我》迷你 DV 拍摄经历访谈，偏电影制作工艺花絮",
         {"relevance": 0, "thinking": 1, "half_life": 2},
     ),
+    # 5. 按站点口径排除 Anthropic 关联人员及内容 (1 篇基线)
+    "vol0117-c04": (
+        "excluded_anthropic_affiliation",
+        "作者 Ben Kuhn 为 Anthropic 在职成员，按站点口径排除 Anthropic 关联内容",
+        {"relevance": 0, "thinking": 0, "half_life": 0},
+    ),
 }
 
 # 已核验的非 Notion 高质量原文 URL 覆盖（修复原始目录空缺/Notion/百科/二传链接）
@@ -441,14 +447,6 @@ SUPPLEMENTAL_AUTHORS: list[dict[str, Any]] = [
         "aliases": ["Ethan Mollick", "One Useful Thing"],
     },
     {
-        "id": "andrej-karpathy",
-        "name": "Andrej Karpathy",
-        "name_en": "Andrej Karpathy",
-        "kind": "person",
-        "primary_site": {"url": "https://karpathy.bearblog.dev", "label": "karpathy.bearblog.dev"},
-        "aliases": ["Andrej Karpathy"],
-    },
-    {
         "id": "simon-willison",
         "name": "Simon Willison",
         "name_en": "Simon Willison",
@@ -480,6 +478,14 @@ SUPPLEMENTAL_AUTHORS: list[dict[str, Any]] = [
         "primary_site": {"url": "https://sive.rs", "label": "sive.rs"},
         "aliases": ["Derek Sivers"],
     },
+    {
+        "id": "gwern",
+        "name": "Gwern Branwen",
+        "name_en": "Gwern Branwen",
+        "kind": "person",
+        "primary_site": {"url": "https://gwern.net", "label": "gwern.net"},
+        "aliases": ["Gwern", "Gwern Branwen", "gwern.net"],
+    },
 ]
 
 # 源站核验补充文章候选（每篇均须在运行阶段通过真实 HTTP 200 核验标题与日期）
@@ -502,24 +508,6 @@ CURATED_SUPPLEMENTAL_CANDIDATES: list[dict[str, Any]] = [
         "author_ids": ["ethan-mollick"],
         "url": "https://www.oneusefulthing.org/p/choosing-to-stay-human",
         "topic": "AI时代个人定位",
-    },
-    {
-        "id": "sup-andrej-karpathy-1",
-        "author_ids": ["andrej-karpathy"],
-        "url": "https://karpathy.bearblog.dev/the-space-of-minds/",
-        "topic": "AI与认知边界",
-    },
-    {
-        "id": "sup-andrej-karpathy-2",
-        "author_ids": ["andrej-karpathy"],
-        "url": "https://karpathy.bearblog.dev/verifiability/",
-        "topic": "AI时代的验证与护城河",
-    },
-    {
-        "id": "sup-andrej-karpathy-3",
-        "author_ids": ["andrej-karpathy"],
-        "url": "https://karpathy.bearblog.dev/power-to-the-people/",
-        "topic": "AI时代技术扩散",
     },
     {
         "id": "sup-simon-willison-1",
@@ -687,14 +675,62 @@ CURATED_SUPPLEMENTAL_CANDIDATES: list[dict[str, Any]] = [
     {
         "id": "sup-andy-matuschak-1",
         "author_ids": ["andy-matuschak"],
-        "url": "https://andymatuschak.org/hmwl",
+        "url": "https://andymatuschak.org/hmwl/",
         "topic": "AI时代的深度习得",
     },
     {
         "id": "sup-andy-matuschak-2",
         "author_ids": ["andy-matuschak"],
-        "url": "https://andymatuschak.org/tat",
+        "url": "https://andymatuschak.org/tat/",
         "topic": "工具边界与创造自由",
+    },
+    {
+        "id": "sup-andy-matuschak-3",
+        "author_ids": ["andy-matuschak"],
+        "url": "https://andymatuschak.org/five-years-of-evergreen-notes/",
+        "topic": "常青笔记与知识复利",
+    },
+    {
+        "id": "sup-andy-matuschak-4",
+        "author_ids": ["andy-matuschak"],
+        "url": "https://andymatuschak.org/worth-learning-agi/",
+        "topic": "AI时代学习定位",
+    },
+    {
+        "id": "sup-andy-matuschak-5",
+        "author_ids": ["andy-matuschak"],
+        "url": "https://andymatuschak.org/stillness/",
+        "topic": "深度专注与心力",
+    },
+    {
+        "id": "sup-andy-matuschak-6",
+        "author_ids": ["andy-matuschak"],
+        "url": "https://andymatuschak.org/sight-reading/",
+        "topic": "刻意练习与专业精进",
+    },
+    {
+        "id": "sup-andy-matuschak-7",
+        "author_ids": ["andy-matuschak"],
+        "url": "https://andymatuschak.org/prompts/",
+        "topic": "间隔重复与深度理解",
+    },
+    {
+        "id": "sup-andy-matuschak-8",
+        "author_ids": ["andy-matuschak", "michael-nielsen"],
+        "url": "https://numinous.productions/ttft/",
+        "topic": "变革性思考媒介",
+    },
+    {
+        "id": "sup-andy-matuschak-9",
+        "author_ids": ["andy-matuschak"],
+        "url": "https://blog.andymatuschak.org/post/159979927467/satisfaction-and-progress-in-open-ended-work",
+        "topic": "开放式探索工作",
+    },
+    {
+        "id": "sup-andy-matuschak-10",
+        "author_ids": ["andy-matuschak"],
+        "url": "https://blog.andymatuschak.org/post/159340765257/exalting-data-missing-meaning",
+        "topic": "数据崇拜与理论判断",
     },
     {
         "id": "sup-lawrence-yeo-1",
@@ -733,18 +769,6 @@ CURATED_SUPPLEMENTAL_CANDIDATES: list[dict[str, Any]] = [
         "topic": "个人原则与决策框架",
     },
     {
-        "id": "sup-ben-kuhn-1",
-        "author_ids": ["ben-kuhn"],
-        "url": "https://www.benkuhn.net/impact/",
-        "topic": "影响力、能动性与品味",
-    },
-    {
-        "id": "sup-ben-kuhn-2",
-        "author_ids": ["ben-kuhn"],
-        "url": "https://www.benkuhn.net/trust/",
-        "topic": "组织信任与团队成长",
-    },
-    {
         "id": "sup-shawn-wang-1",
         "author_ids": ["shawn-wang"],
         "url": "https://swyx.io/decade",
@@ -761,5 +785,71 @@ CURATED_SUPPLEMENTAL_CANDIDATES: list[dict[str, Any]] = [
         "author_ids": ["craig-mod"],
         "url": "https://craigmod.com/essays/as_we_may_read/",
         "topic": "数字阅读与专注秩序",
+    },
+    {
+        "id": "sup-gwern-1",
+        "author_ids": ["gwern"],
+        "url": "https://gwern.net/guardian-angel",
+        "topic": "个人对齐的深度个性化 AI",
+    },
+    {
+        "id": "sup-gwern-2",
+        "author_ids": ["gwern"],
+        "url": "https://gwern.net/blog/2024/outsourcing",
+        "topic": "AI 与脑力外包边界",
+    },
+    {
+        "id": "sup-gwern-3",
+        "author_ids": ["gwern"],
+        "url": "https://gwern.net/polish",
+        "topic": "写作与注意力的幂律策略",
+    },
+    {
+        "id": "sup-gwern-4",
+        "author_ids": ["gwern"],
+        "url": "https://gwern.net/blog/2026/make-me-care",
+        "topic": "非虚构写作与说服入口",
+    },
+    {
+        "id": "sup-gwern-5",
+        "author_ids": ["gwern"],
+        "url": "https://gwern.net/blog/2025/good-ai-samples",
+        "topic": "对抗 AI 垃圾的信息密度",
+    },
+    {
+        "id": "sup-gwern-6",
+        "author_ids": ["gwern"],
+        "url": "https://gwern.net/blog/2024/tools-for-thought-failure",
+        "topic": "思考工具热潮的冷静反思",
+    },
+    {
+        "id": "sup-gwern-7",
+        "author_ids": ["gwern"],
+        "url": "https://gwern.net/blog/2024/writing-online",
+        "topic": "公开写作的长尾杠杆",
+    },
+    {
+        "id": "sup-gwern-8",
+        "author_ids": ["gwern"],
+        "url": "https://gwern.net/search",
+        "topic": "一手资料检索与独立考据",
+    },
+    {
+        "id": "sup-gwern-9",
+        "author_ids": ["gwern"],
+        "url": "https://gwern.net/scaling-hypothesis",
+        "topic": "大模型缩放定律与能力涌现",
+    },
+    {
+        "id": "sup-gwern-10",
+        "author_ids": ["gwern"],
+        "url": "https://gwern.net/complement",
+        "topic": "互补品商品化与商业护城河",
+    },
+    {
+        "id": "sup-gwern-11",
+        "author_ids": ["gwern"],
+        "url": "https://gwern.net/research-criticism",
+        "topic": "科研批判与决策级证据校准",
     },
 ]

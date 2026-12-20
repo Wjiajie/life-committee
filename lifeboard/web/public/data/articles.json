@@ -1199,6 +1199,132 @@
       }
     },
     {
+      "id": "sup-gwern-1",
+      "title": "Guardian Angels: LLM Personalization for Productivity and Security",
+      "author_ids": [
+        "gwern"
+      ],
+      "year": "2026",
+      "published_at": "2026-06-10",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 57,
+      "topic": "个人对齐的深度个性化 AI",
+      "url": "https://gwern.net/guardian-angel",
+      "summary": "剖析通用大模型天然对齐平台公司而非个人用户的结构张力，提出围绕个人上下文与信息安全构建专属个性化 AI 代理的系统设想。",
+      "help": "perspective",
+      "mental_models": [
+        "个人对齐模型",
+        "数字守护天使",
+        "委托人利益冲突"
+      ],
+      "decision_scenarios": [
+        "评估大厂通用 AI 助手与个人长期利益的分歧时",
+        "思考如何构建真正效忠个人的 AI 协作与安全防线时"
+      ],
+      "tags": [
+        "protecting-human-agency",
+        "ai-capability-shift",
+        "human-ai-workflow"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "ai-shift",
+            "weight": "primary",
+            "reason": "看清通用模型背后的企业利益对齐，重新设计真正服务个人主体性的 AI 协作关系"
+          },
+          {
+            "id": "world",
+            "weight": "secondary",
+            "reason": "理解前沿 AI 生态中平台、用户与信息安全之间的长期权力博弈"
+          }
+        ],
+        "help": "perspective",
+        "summary": "剖析通用大模型天然对齐平台公司而非个人用户的结构张力，提出围绕个人上下文与信息安全构建专属个性化 AI 代理的系统设想。",
+        "mental_models": [
+          "个人对齐模型",
+          "数字守护天使",
+          "委托人利益冲突"
+        ],
+        "decision_scenarios": [
+          "评估大厂通用 AI 助手与个人长期利益的分歧时",
+          "思考如何构建真正效忠个人的 AI 协作与安全防线时"
+        ],
+        "tags": [
+          "protecting-human-agency",
+          "ai-capability-shift",
+          "human-ai-workflow"
+        ],
+        "reason": "看清通用模型背后的企业利益对齐，重新设计真正服务个人主体性的 AI 协作关系"
+      }
+    },
+    {
+      "id": "sup-gwern-2",
+      "title": "Useful Outsourcing Is Hard",
+      "author_ids": [
+        "gwern"
+      ],
+      "year": "2026",
+      "published_at": "2026-06-02",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 13,
+      "topic": "AI 与脑力外包边界",
+      "url": "https://gwern.net/blog/2024/outsourcing",
+      "summary": "提出「只靠邮件指挥一个失忆通才」的思想实验，深刻拆解白领脑力工作与 AI 协作中隐性上下文传递和验收外包的真实摩擦。",
+      "help": "perspective",
+      "mental_models": [
+        "失忆助手思想实验",
+        "隐性上下文摩擦",
+        "脑力外包成本"
+      ],
+      "decision_scenarios": [
+        "尝试把复杂白领工作全盘交给 AI 却屡屡返工时",
+        "判断哪些环节适合外包自动化、哪些必须自己把关时"
+      ],
+      "tags": [
+        "human-ai-workflow",
+        "ai-verifiability",
+        "tacit-knowledge"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "ai-shift",
+            "weight": "primary",
+            "reason": "用清晰思想实验界定人类默会上下文与 AI 外包任务的真实边界"
+          },
+          {
+            "id": "leading",
+            "weight": "secondary",
+            "reason": "揭示把模糊任务委派给他人或代理时的沟通成本与验收难点"
+          }
+        ],
+        "help": "perspective",
+        "summary": "提出「只靠邮件指挥一个失忆通才」的思想实验，深刻拆解白领脑力工作与 AI 协作中隐性上下文传递和验收外包的真实摩擦。",
+        "mental_models": [
+          "失忆助手思想实验",
+          "隐性上下文摩擦",
+          "脑力外包成本"
+        ],
+        "decision_scenarios": [
+          "尝试把复杂白领工作全盘交给 AI 却屡屡返工时",
+          "判断哪些环节适合外包自动化、哪些必须自己把关时"
+        ],
+        "tags": [
+          "human-ai-workflow",
+          "ai-verifiability",
+          "tacit-knowledge"
+        ],
+        "reason": "用清晰思想实验界定人类默会上下文与 AI 外包任务的真实边界"
+      }
+    },
+    {
       "id": "sup-naval-ravikant-2",
       "title": "Waste Tokens, Save Time",
       "author_ids": [
@@ -1322,6 +1448,69 @@
           "relationships-and-empathy"
         ],
         "reason": "在算法生成内容泛滥时，重新锚定人类真实体验、责任与陪伴的价值"
+      }
+    },
+    {
+      "id": "sup-gwern-3",
+      "title": "Top-k Reading: Against Polishing the Median Essay",
+      "author_ids": [
+        "gwern"
+      ],
+      "year": "2026",
+      "published_at": "2026-05-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 9,
+      "topic": "写作与注意力的幂律策略",
+      "url": "https://gwern.net/polish",
+      "summary": "建立 Top-k 读者注意力模型，论证创作者应把精力押在探索高上限新作上，而非耗费大量时间把平庸中位数文章打磨到及格。",
+      "help": "method",
+      "mental_models": [
+        "Top-k 注意力窗口",
+        "发表与打磨权衡",
+        "创作幂律分布"
+      ],
+      "decision_scenarios": [
+        "反复修改一篇平庸草稿却迟迟不敢发布新作时",
+        "规划写作与作品集的时间分配、追求头部突破时"
+      ],
+      "tags": [
+        "opportunity-cost",
+        "asymmetric-bets",
+        "communication-craft"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "deciding",
+            "weight": "primary",
+            "reason": "用数学直觉指导创作精力分配，避免在中位数作品上陷入低回报打磨"
+          },
+          {
+            "id": "blocked",
+            "weight": "secondary",
+            "reason": "松开对每篇草稿都必须完美的执念，提高优质高上限作品的尝试频次"
+          }
+        ],
+        "help": "method",
+        "summary": "建立 Top-k 读者注意力模型，论证创作者应把精力押在探索高上限新作上，而非耗费大量时间把平庸中位数文章打磨到及格。",
+        "mental_models": [
+          "Top-k 注意力窗口",
+          "发表与打磨权衡",
+          "创作幂律分布"
+        ],
+        "decision_scenarios": [
+          "反复修改一篇平庸草稿却迟迟不敢发布新作时",
+          "规划写作与作品集的时间分配、追求头部突破时"
+        ],
+        "tags": [
+          "opportunity-cost",
+          "asymmetric-bets",
+          "communication-craft"
+        ],
+        "reason": "用数学直觉指导创作精力分配，避免在中位数作品上陷入低回报打磨"
       }
     },
     {
@@ -1451,6 +1640,69 @@
       }
     },
     {
+      "id": "sup-andy-matuschak-2",
+      "title": "Apps and programming: two accidental tyrannies",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "year": "2026",
+      "published_at": "2026-04-07",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 35,
+      "topic": "工具边界与创造自由",
+      "url": "https://andymatuschak.org/tat/",
+      "summary": "分析现成应用与传统编程各自隐含的暴政：前者限制探索自由，后者门槛过高，呼吁打造更贴近思考本身的动态媒介。",
+      "help": "perspective",
+      "mental_models": [
+        "工具媒介暴政",
+        "动态可塑工具",
+        "创造自由度"
+      ],
+      "decision_scenarios": [
+        "思考现有效率软件为什么反而束缚了你的思考流",
+        "设计或挑选适合个人深度研究与创作的数字工具"
+      ],
+      "tags": [
+        "craft-and-taste",
+        "deep-learning",
+        "human-ai-workflow"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "blocked",
+            "weight": "primary",
+            "reason": "解释为什么死板的现成软件常常卡住你的思路，启发你定制顺手的思考媒介"
+          },
+          {
+            "id": "world",
+            "weight": "secondary",
+            "reason": "理解数字工具如何悄悄塑造并限制了现代人的思考方式"
+          }
+        ],
+        "help": "perspective",
+        "summary": "分析现成应用与传统编程各自隐含的暴政：前者限制探索自由，后者门槛过高，呼吁打造更贴近思考本身的动态媒介。",
+        "mental_models": [
+          "工具媒介暴政",
+          "动态可塑工具",
+          "创造自由度"
+        ],
+        "decision_scenarios": [
+          "思考现有效率软件为什么反而束缚了你的思考流",
+          "设计或挑选适合个人深度研究与创作的数字工具"
+        ],
+        "tags": [
+          "craft-and-taste",
+          "deep-learning",
+          "human-ai-workflow"
+        ],
+        "reason": "解释为什么死板的现成软件常常卡住你的思路，启发你定制顺手的思考媒介"
+      }
+    },
+    {
       "id": "vol0047-c05",
       "title": "创造力不是天赋，而是一种做事方式",
       "author_ids": [
@@ -1513,6 +1765,67 @@
           "opportunity-cost"
         ],
         "reason": "给出构建创意时空的具体步骤，帮你解除紧绷状态、重新找回灵光与幽默感"
+      }
+    },
+    {
+      "id": "sup-gwern-4",
+      "title": "First, Make Me Care",
+      "author_ids": [
+        "gwern"
+      ],
+      "year": "2026",
+      "published_at": "2026-01-14",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 8,
+      "topic": "非虚构写作与说服入口",
+      "url": "https://gwern.net/blog/2026/make-me-care",
+      "summary": "一针见血指出非虚构写作失败的常见根源是开篇堆砌背景，主张先找到最令人意外的反常现象或核心问题，第一时间让读者在意。",
+      "help": "method",
+      "mental_models": [
+        "关切优先开场",
+        "反常现象钩子",
+        "读者注意力阈值"
+      ],
+      "decision_scenarios": [
+        "写深度文章或做汇报时铺垫太长导致听众迅速流失时",
+        "提炼复杂议题的核心切口以快速建立共鸣时"
+      ],
+      "tags": [
+        "communication-craft",
+        "craft-and-taste"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "blocked",
+            "weight": "primary",
+            "reason": "直接给出非虚构写作破题方法：删去冗长背景，用最反常的问题抓牢开场"
+          },
+          {
+            "id": "people",
+            "weight": "secondary",
+            "reason": "先建立对方为何要关心的共同切口，提升深度表达与沟通的有效性"
+          }
+        ],
+        "help": "method",
+        "summary": "一针见血指出非虚构写作失败的常见根源是开篇堆砌背景，主张先找到最令人意外的反常现象或核心问题，第一时间让读者在意。",
+        "mental_models": [
+          "关切优先开场",
+          "反常现象钩子",
+          "读者注意力阈值"
+        ],
+        "decision_scenarios": [
+          "写深度文章或做汇报时铺垫太长导致听众迅速流失时",
+          "提炼复杂议题的核心切口以快速建立共鸣时"
+        ],
+        "tags": [
+          "communication-craft",
+          "craft-and-taste"
+        ],
+        "reason": "直接给出非虚构写作破题方法：删去冗长背景，用最反常的问题抓牢开场"
       }
     },
     {
@@ -1775,69 +2088,6 @@
       }
     },
     {
-      "id": "sup-andrej-karpathy-1",
-      "title": "The space of minds",
-      "author_ids": [
-        "andrej-karpathy"
-      ],
-      "year": "2025",
-      "published_at": "2025-11-29",
-      "date_precision": "day",
-      "date_status": "verified",
-      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
-      "char_count": null,
-      "est_minutes": 3,
-      "topic": "AI与认知边界",
-      "url": "https://karpathy.bearblog.dev/the-space-of-minds/",
-      "summary": "用「心智空间」图谱重新定位大语言模型在智能谱系中的位置，纠正把人类智能与 AI 等同看待的认知误区。",
-      "help": "perspective",
-      "mental_models": [
-        "心智空间分布",
-        "非人智能坐标系",
-        "第一性原理"
-      ],
-      "decision_scenarios": [
-        "理解大模型强项与怪异盲区的底层来源",
-        "摆脱拟人化期待重新设计人机协作"
-      ],
-      "tags": [
-        "ai-capability-shift",
-        "first-principles",
-        "mental-calibration"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "ai-shift",
-            "weight": "primary",
-            "reason": "帮你在心智坐标里准确定位大模型本质，不再用拟人滤镜误判能力边界"
-          },
-          {
-            "id": "world",
-            "weight": "secondary",
-            "reason": "以第一性原理看清技术演进在智能谱系中的真实位置"
-          }
-        ],
-        "help": "perspective",
-        "summary": "用「心智空间」图谱重新定位大语言模型在智能谱系中的位置，纠正把人类智能与 AI 等同看待的认知误区。",
-        "mental_models": [
-          "心智空间分布",
-          "非人智能坐标系",
-          "第一性原理"
-        ],
-        "decision_scenarios": [
-          "理解大模型强项与怪异盲区的底层来源",
-          "摆脱拟人化期待重新设计人机协作"
-        ],
-        "tags": [
-          "ai-capability-shift",
-          "first-principles",
-          "mental-calibration"
-        ],
-        "reason": "帮你在心智坐标里准确定位大模型本质，不再用拟人滤镜误判能力边界"
-      }
-    },
-    {
       "id": "vol0119-c03",
       "title": "克里斯托弗·亚历山大：如何创造一个生生不息的世界",
       "author_ids": [
@@ -1900,69 +2150,6 @@
           "first-principles"
         ],
         "reason": "跨越建筑与软件两个领域，帮你理解人造世界如何才能长出和谐的秩序感"
-      }
-    },
-    {
-      "id": "sup-andrej-karpathy-2",
-      "title": "Verifiability",
-      "author_ids": [
-        "andrej-karpathy"
-      ],
-      "year": "2025",
-      "published_at": "2025-11-17",
-      "date_precision": "day",
-      "date_status": "verified",
-      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
-      "char_count": null,
-      "est_minutes": 3,
-      "topic": "AI时代的验证与护城河",
-      "url": "https://karpathy.bearblog.dev/verifiability/",
-      "summary": "提出判断 AI 替代速度的核心标尺：任务越容易被客观验证就越快自动化，人类护城河在于不可验证地带的判断力。",
-      "help": "perspective",
-      "mental_models": [
-        "可验证性标尺",
-        "强化学习边界",
-        "能力护城河"
-      ],
-      "decision_scenarios": [
-        "评估自身职业技能在 AI 浪潮下的抗替代韧性",
-        "规划未来三到五年的个人能力升级重心"
-      ],
-      "tags": [
-        "ai-verifiability",
-        "career-positioning",
-        "first-principles"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "ai-shift",
-            "weight": "primary",
-            "reason": "用「可验证性」一把尺子看透哪些工作最先被自动化、哪里该筑护城河"
-          },
-          {
-            "id": "lost",
-            "weight": "secondary",
-            "reason": "帮助你避开纯规则可验证赛道，向品味、定题与跨界判断迁移"
-          }
-        ],
-        "help": "perspective",
-        "summary": "提出判断 AI 替代速度的核心标尺：任务越容易被客观验证就越快自动化，人类护城河在于不可验证地带的判断力。",
-        "mental_models": [
-          "可验证性标尺",
-          "强化学习边界",
-          "能力护城河"
-        ],
-        "decision_scenarios": [
-          "评估自身职业技能在 AI 浪潮下的抗替代韧性",
-          "规划未来三到五年的个人能力升级重心"
-        ],
-        "tags": [
-          "ai-verifiability",
-          "career-positioning",
-          "first-principles"
-        ],
-        "reason": "用「可验证性」一把尺子看透哪些工作最先被自动化、哪里该筑护城河"
       }
     },
     {
@@ -2886,129 +3073,66 @@
       }
     },
     {
-      "id": "sup-ben-kuhn-1",
-      "title": "Impact, agency, and taste",
+      "id": "sup-gwern-5",
+      "title": "Adding Bits Beats AI Slop",
       "author_ids": [
-        "ben-kuhn"
+        "gwern"
       ],
       "year": "2025",
-      "published_at": "2025-04-19",
+      "published_at": "2025-03-24",
       "date_precision": "day",
       "date_status": "verified",
-      "date_note": "HTTP 200 源站文章核验，发表日期取自作者同域名官方 RSS/Atom 订阅源",
+      "date_note": null,
       "char_count": null,
-      "est_minutes": 10,
-      "topic": "影响力、能动性与品味",
-      "url": "https://www.benkuhn.net/impact/",
-      "summary": "拆解放大个人长期贡献的三大支柱——能动性、影响半径与品味，指出为什么高能动性加挑剔品味远胜盲目勤奋。",
+      "est_minutes": 13,
+      "topic": "对抗 AI 垃圾的信息密度",
+      "url": "https://gwern.net/blog/2025/good-ai-samples",
+      "summary": "揭示 AI 垃圾内容令人乏味的本质在于缺乏真实信息比特与思考计算量，提出用高密度事实、反直觉洞察与真实探索对抗空热量文本。",
       "help": "perspective",
       "mental_models": [
-        "影响力公式",
-        "高能动性",
-        "品味校准"
+        "信息比特密度",
+        "AI 垃圾空热量",
+        "真实搜索与计算投入"
       ],
       "decision_scenarios": [
-        "工作很努力却觉得成果平平、想跃迁到更高产出层级",
-        "评估职业机会是否能锻炼关键影响力"
+        "被流畅却空洞的 AI 生成文本包围、失去信息质感时",
+        "思考自己的内容产出如何与廉价生成物拉开差距时"
       ],
       "tags": [
-        "agency-and-initiative",
-        "craft-and-taste",
-        "career-positioning"
+        "information-diet",
+        "ai-verifiability",
+        "craft-and-taste"
       ],
       "annotation": {
         "dilemmas": [
           {
-            "id": "lost",
+            "id": "muddled",
             "weight": "primary",
-            "reason": "用「影响力、能动性与品味」三角定位你的职业短板和发力杠杆"
+            "reason": "建立分辨「流畅空热量」与高密度真信息的标尺，抵御 AI 垃圾内容污染判断"
           },
-          {
-            "id": "burnout",
-            "weight": "secondary",
-            "reason": "提醒用机械加班换低杠杆产出只会耗尽自己，关键是提升品味与能动性"
-          }
-        ],
-        "help": "perspective",
-        "summary": "拆解放大个人长期贡献的三大支柱——能动性、影响半径与品味，指出为什么高能动性加挑剔品味远胜盲目勤奋。",
-        "mental_models": [
-          "影响力公式",
-          "高能动性",
-          "品味校准"
-        ],
-        "decision_scenarios": [
-          "工作很努力却觉得成果平平、想跃迁到更高产出层级",
-          "评估职业机会是否能锻炼关键影响力"
-        ],
-        "tags": [
-          "agency-and-initiative",
-          "craft-and-taste",
-          "career-positioning"
-        ],
-        "reason": "用「影响力、能动性与品味」三角定位你的职业短板和发力杠杆"
-      }
-    },
-    {
-      "id": "sup-andrej-karpathy-3",
-      "title": "Power to the people: How LLMs flip the script on technology diffusion",
-      "author_ids": [
-        "andrej-karpathy"
-      ],
-      "year": "2025",
-      "published_at": "2025-04-07",
-      "date_precision": "day",
-      "date_status": "verified",
-      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
-      "char_count": null,
-      "est_minutes": 4,
-      "topic": "AI时代技术扩散",
-      "url": "https://karpathy.bearblog.dev/power-to-the-people/",
-      "summary": "剖析大模型打破传统「军工与巨头先用再普及」的技术扩散路径，让普通个体比大组织更早握有杠杆工具。",
-      "help": "perspective",
-      "mental_models": [
-        "逆向技术扩散",
-        "个人杠杆平权",
-        "组织滞后效应"
-      ],
-      "decision_scenarios": [
-        "思考普通个体如何抢先于传统机构借用 AI 杠杆",
-        "判断一人公司与独立创作者的新窗口期"
-      ],
-      "tags": [
-        "ai-capability-shift",
-        "solo-business",
-        "asymmetric-bets"
-      ],
-      "annotation": {
-        "dilemmas": [
           {
             "id": "ai-shift",
-            "weight": "primary",
-            "reason": "指出大模型首次让个体率先获得前沿能力红利，颠覆自上而下的扩散旧例"
-          },
-          {
-            "id": "venture",
             "weight": "secondary",
-            "reason": "为小团队和个人开发者利用 AI 杠杆挑战大机构提供战略信心"
+            "reason": "指出内容生产廉价化之后，真实探索与稀缺信息密度才是个人作品护城河"
           }
         ],
         "help": "perspective",
-        "summary": "剖析大模型打破传统「军工与巨头先用再普及」的技术扩散路径，让普通个体比大组织更早握有杠杆工具。",
+        "summary": "揭示 AI 垃圾内容令人乏味的本质在于缺乏真实信息比特与思考计算量，提出用高密度事实、反直觉洞察与真实探索对抗空热量文本。",
         "mental_models": [
-          "逆向技术扩散",
-          "个人杠杆平权",
-          "组织滞后效应"
+          "信息比特密度",
+          "AI 垃圾空热量",
+          "真实搜索与计算投入"
         ],
         "decision_scenarios": [
-          "思考普通个体如何抢先于传统机构借用 AI 杠杆",
-          "判断一人公司与独立创作者的新窗口期"
+          "被流畅却空洞的 AI 生成文本包围、失去信息质感时",
+          "思考自己的内容产出如何与廉价生成物拉开差距时"
         ],
         "tags": [
-          "ai-capability-shift",
-          "solo-business",
-          "asymmetric-bets"
+          "information-diet",
+          "ai-verifiability",
+          "craft-and-taste"
         ],
-        "reason": "指出大模型首次让个体率先获得前沿能力红利，颠覆自上而下的扩散旧例"
+        "reason": "建立分辨「流畅空热量」与高密度真信息的标尺，抵御 AI 垃圾内容污染判断"
       }
     },
     {
@@ -3589,6 +3713,69 @@
       }
     },
     {
+      "id": "sup-gwern-6",
+      "title": "‘Tools For Thought’ Failure",
+      "author_ids": [
+        "gwern"
+      ],
+      "year": "2024",
+      "published_at": "2024-12-10",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 5,
+      "topic": "思考工具热潮的冷静反思",
+      "url": "https://gwern.net/blog/2024/tools-for-thought-failure",
+      "summary": "冷静复盘「思考工具」运动为何屡屡不及预期：用户常常花大量精力维护复杂笔记系统却几乎未省下思考成本，倒逼人回归真实问题。",
+      "help": "perspective",
+      "mental_models": [
+        "工具维护反噬",
+        "笔记形式主义",
+        "思考外包盲区"
+      ],
+      "decision_scenarios": [
+        "花大量时间折腾双链笔记软件却没产出更好思考时",
+        "需要冷峻的反方视角来审视个人知识管理系统时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "information-diet",
+        "deep-learning"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "plateau",
+            "weight": "primary",
+            "reason": "提供强有力的反方校准，戳破靠堆砌精致笔记软件就能自然变聪明的幻觉"
+          },
+          {
+            "id": "muddled",
+            "weight": "secondary",
+            "reason": "区分真正的深度思考与围绕工具结构打转的形式主义忙乱"
+          }
+        ],
+        "help": "perspective",
+        "summary": "冷静复盘「思考工具」运动为何屡屡不及预期：用户常常花大量精力维护复杂笔记系统却几乎未省下思考成本，倒逼人回归真实问题。",
+        "mental_models": [
+          "工具维护反噬",
+          "笔记形式主义",
+          "思考外包盲区"
+        ],
+        "decision_scenarios": [
+          "花大量时间折腾双链笔记软件却没产出更好思考时",
+          "需要冷峻的反方视角来审视个人知识管理系统时"
+        ],
+        "tags": [
+          "mental-calibration",
+          "information-diet",
+          "deep-learning"
+        ],
+        "reason": "提供强有力的反方校准，戳破靠堆砌精致笔记软件就能自然变聪明的幻觉"
+      }
+    },
+    {
       "id": "vol0108-c03",
       "title": "学习的策略",
       "author_ids": [
@@ -3983,6 +4170,69 @@
       }
     },
     {
+      "id": "sup-gwern-7",
+      "title": "You Should Write More Online",
+      "author_ids": [
+        "gwern"
+      ],
+      "year": "2024",
+      "published_at": "2024-08-22",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 4,
+      "topic": "公开写作的长尾杠杆",
+      "url": "https://gwern.net/blog/2024/writing-online",
+      "summary": "反驳「网络已过度拥挤」的悲观假设，说明当多数人因顾虑而退缩沉默时，持续公开写作反而在人类读者与 AI 检索生态中拥有稀缺杠杆。",
+      "help": "method",
+      "mental_models": [
+        "公开写作长尾复利",
+        "稀缺表达红利",
+        "思想信标效应"
+      ],
+      "decision_scenarios": [
+        "因害怕说错或觉得没人看而长期只输入不输出时",
+        "想在 AI 时代通过持续公开表达建立长期个人坐标时"
+      ],
+      "tags": [
+        "career-positioning",
+        "asymmetric-bets",
+        "communication-craft"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "lost",
+            "weight": "primary",
+            "reason": "借助公开写作持续释放思想信号，以极低成本为自己吸引长尾机遇与坐标"
+          },
+          {
+            "id": "blocked",
+            "weight": "secondary",
+            "reason": "打破「别人都写过了我没必要写」的畏缩心态，重新启动在线输出"
+          }
+        ],
+        "help": "method",
+        "summary": "反驳「网络已过度拥挤」的悲观假设，说明当多数人因顾虑而退缩沉默时，持续公开写作反而在人类读者与 AI 检索生态中拥有稀缺杠杆。",
+        "mental_models": [
+          "公开写作长尾复利",
+          "稀缺表达红利",
+          "思想信标效应"
+        ],
+        "decision_scenarios": [
+          "因害怕说错或觉得没人看而长期只输入不输出时",
+          "想在 AI 时代通过持续公开表达建立长期个人坐标时"
+        ],
+        "tags": [
+          "career-positioning",
+          "asymmetric-bets",
+          "communication-craft"
+        ],
+        "reason": "借助公开写作持续释放思想信号，以极低成本为自己吸引长尾机遇与坐标"
+      }
+    },
+    {
       "id": "vol0066-c07",
       "title": "如何寻找新的灵性实践方法？",
       "author_ids": [
@@ -4041,69 +4291,6 @@
           "long-term-compass"
         ],
         "reason": "给没有特定宗教信仰的人提供寻找精神依托和意义的实操路径"
-      }
-    },
-    {
-      "id": "sup-ben-kuhn-2",
-      "title": "Trust as a bottleneck to growing teams quickly",
-      "author_ids": [
-        "ben-kuhn"
-      ],
-      "year": "2024",
-      "published_at": "2024-07-13",
-      "date_precision": "day",
-      "date_status": "verified",
-      "date_note": "HTTP 200 源站文章核验，发表日期取自作者同域名官方 RSS/Atom 订阅源",
-      "char_count": null,
-      "est_minutes": 6,
-      "topic": "组织信任与团队成长",
-      "url": "https://www.benkuhn.net/trust/",
-      "summary": "结合高速扩张团队的亲历教训指出：组织规模扩大时最先卡住效率的往往不是人才能力，而是成员间的信任密度。",
-      "help": "perspective",
-      "mental_models": [
-        "信任密度瓶颈",
-        "沟通摩擦系数",
-        "组织规模化约束"
-      ],
-      "decision_scenarios": [
-        "团队人数翻倍后突然变得推诿低效、协作卡顿",
-        "判断扩招节奏与核心骨干授权深度"
-      ],
-      "tags": [
-        "leadership-and-trust",
-        "second-order-effects",
-        "organizational-politics"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "leading",
-            "weight": "primary",
-            "reason": "点破团队扩编后效率反降的隐形瓶颈，教你把建构信任放到流程之前"
-          },
-          {
-            "id": "venture",
-            "weight": "secondary",
-            "reason": "提醒创业公司切忌只顾招人却稀释了早期高信任协作文化"
-          }
-        ],
-        "help": "perspective",
-        "summary": "结合高速扩张团队的亲历教训指出：组织规模扩大时最先卡住效率的往往不是人才能力，而是成员间的信任密度。",
-        "mental_models": [
-          "信任密度瓶颈",
-          "沟通摩擦系数",
-          "组织规模化约束"
-        ],
-        "decision_scenarios": [
-          "团队人数翻倍后突然变得推诿低效、协作卡顿",
-          "判断扩招节奏与核心骨干授权深度"
-        ],
-        "tags": [
-          "leadership-and-trust",
-          "second-order-effects",
-          "organizational-politics"
-        ],
-        "reason": "点破团队扩编后效率反降的隐形瓶颈，教你把建构信任放到流程之前"
       }
     },
     {
@@ -4169,6 +4356,69 @@
           "agency-and-initiative"
         ],
         "reason": "当你刷完一个又一个外部成就却感到内心空洞时，帮你把重心拉回热爱的日常实践"
+      }
+    },
+    {
+      "id": "sup-andy-matuschak-3",
+      "title": "Five years of evergreen notes",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "year": "2024",
+      "published_at": "2024-07",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 20,
+      "topic": "常青笔记与知识复利",
+      "url": "https://andymatuschak.org/five-years-of-evergreen-notes/",
+      "summary": "五年实证复盘常青笔记实践：剖析笔记发散与维护摩擦，说明笔记不是资料仓库，而是服务长期写作与迭代思考的脚手架。",
+      "help": "method",
+      "mental_models": [
+        "常青笔记脚手架",
+        "笔记发散与维护成本",
+        "公开思考产物"
+      ],
+      "decision_scenarios": [
+        "笔记越记越多却很少复用产出时",
+        "纠结个人知识库该重整理还是重写作时"
+      ],
+      "tags": [
+        "deep-learning",
+        "information-diet",
+        "long-term-compass"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "plateau",
+            "weight": "primary",
+            "reason": "跳出为记笔记而记笔记的收集幻觉，建立真正服务长期思考复利的笔记机制"
+          },
+          {
+            "id": "blocked",
+            "weight": "secondary",
+            "reason": "把零散想法沉淀为可反复调用的脚手架，降低深度写作和长文产出的启动摩擦"
+          }
+        ],
+        "help": "method",
+        "summary": "五年实证复盘常青笔记实践：剖析笔记发散与维护摩擦，说明笔记不是资料仓库，而是服务长期写作与迭代思考的脚手架。",
+        "mental_models": [
+          "常青笔记脚手架",
+          "笔记发散与维护成本",
+          "公开思考产物"
+        ],
+        "decision_scenarios": [
+          "笔记越记越多却很少复用产出时",
+          "纠结个人知识库该重整理还是重写作时"
+        ],
+        "tags": [
+          "deep-learning",
+          "information-diet",
+          "long-term-compass"
+        ],
+        "reason": "跳出为记笔记而记笔记的收集幻觉，建立真正服务长期思考复利的笔记机制"
       }
     },
     {
@@ -4426,6 +4676,69 @@
           "craft-and-taste"
         ],
         "reason": "把自我提升与资料整理做成机械加班而疲惫时，提供将研究当成休闲滋养的新视角"
+      }
+    },
+    {
+      "id": "sup-andy-matuschak-1",
+      "title": "How Might We Learn?",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "year": "2024",
+      "published_at": "2024-05-08",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 26,
+      "topic": "AI时代的深度习得",
+      "url": "https://andymatuschak.org/hmwl/",
+      "summary": "追问在工具与 AI 都能随时给答案的时代，人类为何以及如何进行真正长入血肉的深度习得与记忆建构。",
+      "help": "method",
+      "mental_models": [
+        "生成式学习设计",
+        "记忆内化工具",
+        "深度理解边界"
+      ],
+      "decision_scenarios": [
+        "总觉得看了很多、问了 AI 很多却没真正学会",
+        "重构个人长期知识吸收与复习系统"
+      ],
+      "tags": [
+        "deep-learning",
+        "protecting-human-agency",
+        "information-diet"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "plateau",
+            "weight": "primary",
+            "reason": "揭露「一看就懂」的伪学习陷阱，提供把知识变成思维直觉的习得原则"
+          },
+          {
+            "id": "ai-shift",
+            "weight": "secondary",
+            "reason": "讨论如何借助科技工具增强而非替代人类自身的记忆与思考力"
+          }
+        ],
+        "help": "method",
+        "summary": "追问在工具与 AI 都能随时给答案的时代，人类为何以及如何进行真正长入血肉的深度习得与记忆建构。",
+        "mental_models": [
+          "生成式学习设计",
+          "记忆内化工具",
+          "深度理解边界"
+        ],
+        "decision_scenarios": [
+          "总觉得看了很多、问了 AI 很多却没真正学会",
+          "重构个人长期知识吸收与复习系统"
+        ],
+        "tags": [
+          "deep-learning",
+          "protecting-human-agency",
+          "information-diet"
+        ],
+        "reason": "揭露「一看就懂」的伪学习陷阱，提供把知识变成思维直觉的习得原则"
       }
     },
     {
@@ -4741,6 +5054,71 @@
           "deep-learning"
         ],
         "reason": "当你被外部KPI绑架觉得自己毫无长进时，提供一套回归内在蜕变的尺子"
+      }
+    },
+    {
+      "id": "sup-andy-matuschak-4",
+      "title": "What’s worth learning if we have AGI?",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "year": "2024",
+      "published_at": "2024-03",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 23,
+      "topic": "AI时代学习定位",
+      "url": "https://andymatuschak.org/worth-learning-agi/",
+      "summary": "直面通用人工智能前景，拆解为何仍有大量知识值得人类亲手习得：驾驭与校准系统需要内在心智模型，动手实践本身亦是意义来源。",
+      "help": "perspective",
+      "mental_models": [
+        "驾驭与校准能力",
+        "具身实践的意义",
+        "偶然性边界条件"
+      ],
+      "decision_scenarios": [
+        "面对强 AI 怀疑自己还值不值得深耕专业时",
+        "重新规划 AI 时代的长期学习与能力投入时"
+      ],
+      "tags": [
+        "protecting-human-agency",
+        "ai-capability-shift",
+        "career-positioning",
+        "deep-learning"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "ai-shift",
+            "weight": "primary",
+            "reason": "在 AI 能力跃升期重新锚定人类亲手学习的不可替代价值与能力边界"
+          },
+          {
+            "id": "lost",
+            "weight": "secondary",
+            "reason": "跳出单纯以效率衡量的焦虑，重审技术剧变下个人成长与意义感的坐标"
+          }
+        ],
+        "help": "perspective",
+        "summary": "直面通用人工智能前景，拆解为何仍有大量知识值得人类亲手习得：驾驭与校准系统需要内在心智模型，动手实践本身亦是意义来源。",
+        "mental_models": [
+          "驾驭与校准能力",
+          "具身实践的意义",
+          "偶然性边界条件"
+        ],
+        "decision_scenarios": [
+          "面对强 AI 怀疑自己还值不值得深耕专业时",
+          "重新规划 AI 时代的长期学习与能力投入时"
+        ],
+        "tags": [
+          "protecting-human-agency",
+          "ai-capability-shift",
+          "career-positioning",
+          "deep-learning"
+        ],
+        "reason": "在 AI 能力跃升期重新锚定人类亲手学习的不可替代价值与能力边界"
       }
     },
     {
@@ -5854,6 +6232,69 @@
       }
     },
     {
+      "id": "sup-gwern-8",
+      "title": "Internet Search Tips",
+      "author_ids": [
+        "gwern"
+      ],
+      "year": "2023",
+      "published_at": "2023-08-08",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 60,
+      "topic": "一手资料检索与独立考据",
+      "url": "https://gwern.net/search",
+      "summary": "系统总结互联网深度检索、文献溯源与一手资料考据的实战技法，帮助独立思考者绕开二手失真转述，直接定位原始证据与长尾资料。",
+      "help": "method",
+      "mental_models": [
+        "一手源头追溯",
+        "多维检索语法",
+        "跨源交叉核验"
+      ],
+      "decision_scenarios": [
+        "厌倦二手搬运和失真摘要、想直达一手论文与原始数据时",
+        "面对争议话题需要独立检索证据而非轻信权威结论时"
+      ],
+      "tags": [
+        "information-diet",
+        "deep-learning",
+        "mental-calibration"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "plateau",
+            "weight": "primary",
+            "reason": "传授直达一手论文与长尾文献的检索手艺，大幅提升独立学习与考据效率"
+          },
+          {
+            "id": "muddled",
+            "weight": "secondary",
+            "reason": "用交叉核验与源头溯源替代二手情绪化转述，夯实判断的证据基础"
+          }
+        ],
+        "help": "method",
+        "summary": "系统总结互联网深度检索、文献溯源与一手资料考据的实战技法，帮助独立思考者绕开二手失真转述，直接定位原始证据与长尾资料。",
+        "mental_models": [
+          "一手源头追溯",
+          "多维检索语法",
+          "跨源交叉核验"
+        ],
+        "decision_scenarios": [
+          "厌倦二手搬运和失真摘要、想直达一手论文与原始数据时",
+          "面对争议话题需要独立检索证据而非轻信权威结论时"
+        ],
+        "tags": [
+          "information-diet",
+          "deep-learning",
+          "mental-calibration"
+        ],
+        "reason": "传授直达一手论文与长尾文献的检索手艺，大幅提升独立学习与考据效率"
+      }
+    },
+    {
       "id": "sup-paul-graham-1",
       "title": "How to Do Great Work",
       "author_ids": [
@@ -6578,6 +7019,69 @@
           "protecting-human-agency"
         ],
         "reason": "用低门槛的无目的散步打破整齐划一的日常窒息感"
+      }
+    },
+    {
+      "id": "sup-gwern-9",
+      "title": "The Scaling Hypothesis",
+      "author_ids": [
+        "gwern"
+      ],
+      "year": "2023",
+      "published_at": "2023-03-26",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 80,
+      "topic": "大模型缩放定律与能力涌现",
+      "url": "https://gwern.net/scaling-hypothesis",
+      "summary": "理解当代 AI 浪潮的里程碑长文：从算力、数据与元学习机制解释神经网络为何随规模扩张涌现通用能力，为判断技术大周期提供底层坐标。",
+      "help": "perspective",
+      "mental_models": [
+        "神经网络缩放假说",
+        "算力数据相变",
+        "元学习能力涌现"
+      ],
+      "decision_scenarios": [
+        "想从底层机制而非新闻炒作理解大模型能力为何持续跃迁时",
+        "判断未来数年 AI 演进趋势并调整个人长期规划时"
+      ],
+      "tags": [
+        "ai-capability-shift",
+        "systems-thinking",
+        "first-principles"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "world",
+            "weight": "primary",
+            "reason": "跳出零碎热点消息，从缩放定律第一性原理看懂这一轮技术浪潮的底层驱动力"
+          },
+          {
+            "id": "ai-shift",
+            "weight": "secondary",
+            "reason": "帮助预判通用模型能力的长期演进轨迹，提前调整自身能力布局"
+          }
+        ],
+        "help": "perspective",
+        "summary": "理解当代 AI 浪潮的里程碑长文：从算力、数据与元学习机制解释神经网络为何随规模扩张涌现通用能力，为判断技术大周期提供底层坐标。",
+        "mental_models": [
+          "神经网络缩放假说",
+          "算力数据相变",
+          "元学习能力涌现"
+        ],
+        "decision_scenarios": [
+          "想从底层机制而非新闻炒作理解大模型能力为何持续跃迁时",
+          "判断未来数年 AI 演进趋势并调整个人长期规划时"
+        ],
+        "tags": [
+          "ai-capability-shift",
+          "systems-thinking",
+          "first-principles"
+        ],
+        "reason": "跳出零碎热点消息，从缩放定律第一性原理看懂这一轮技术浪潮的底层驱动力"
       }
     },
     {
@@ -7623,6 +8127,69 @@
       }
     },
     {
+      "id": "sup-andy-matuschak-5",
+      "title": "Cultivating depth and stillness in research",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "year": "2022",
+      "published_at": "2022-11",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 27,
+      "topic": "深度专注与心力",
+      "url": "https://andymatuschak.org/stillness/",
+      "summary": "剖析面对复杂无结构难题时为何本能退缩逃避，并给出一套整块晨间窗口、校准休息与微观拆解破冰的深度专注实践法。",
+      "help": "method",
+      "mental_models": [
+        "畏难退缩心理",
+        "整块晨间深度窗口",
+        "微观拆解破冰"
+      ],
+      "decision_scenarios": [
+        "面对高难度开放问题总忍不住刷手机逃避时",
+        "传统待办清单失效、需要重塑深度专注节奏时"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "deep-learning",
+        "craft-and-taste"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "overwhelmed",
+            "weight": "primary",
+            "reason": "打破琐碎待办与高频打断，建立面向高难度复杂任务的整块安静专注节律"
+          },
+          {
+            "id": "blocked",
+            "weight": "secondary",
+            "reason": "识别动笔或破题前的心理退缩反射，用微小切口重新进入深度研究状态"
+          }
+        ],
+        "help": "method",
+        "summary": "剖析面对复杂无结构难题时为何本能退缩逃避，并给出一套整块晨间窗口、校准休息与微观拆解破冰的深度专注实践法。",
+        "mental_models": [
+          "畏难退缩心理",
+          "整块晨间深度窗口",
+          "微观拆解破冰"
+        ],
+        "decision_scenarios": [
+          "面对高难度开放问题总忍不住刷手机逃避时",
+          "传统待办清单失效、需要重塑深度专注节奏时"
+        ],
+        "tags": [
+          "attention-and-energy",
+          "deep-learning",
+          "craft-and-taste"
+        ],
+        "reason": "打破琐碎待办与高频打断，建立面向高难度复杂任务的整块安静专注节律"
+      }
+    },
+    {
       "id": "vol0040-c06",
       "title": "写作即搜索：我遇到的最酷的人，都是通过写作找到的",
       "author_ids": [
@@ -8452,68 +9019,66 @@
       }
     },
     {
-      "id": "vol0117-c04",
-      "title": "寻找异常值",
+      "id": "sup-andy-matuschak-6",
+      "title": "Implicit practice: a sight reading parable",
       "author_ids": [
-        "ben-kuhn"
+        "andy-matuschak"
       ],
       "year": "2022",
-      "published_at": "2022-03-01",
-      "date_precision": "day",
+      "published_at": "2022-03",
+      "date_precision": "month",
       "date_status": "verified",
       "date_note": null,
-      "char_count": 9241,
-      "est_minutes": 23,
-      "topic": null,
-      "url": "https://www.benkuhn.net/outliers/",
-      "summary": "复盘个人博客百余篇文章的极端长尾传播数据，说明高产与持续试错才是遇见少数改变局面的异常值的前提。",
+      "char_count": null,
+      "est_minutes": 21,
+      "topic": "刻意练习与专业精进",
+      "url": "https://andymatuschak.org/sight-reading/",
+      "summary": "借乐手盲目视奏却难以精进的寓言，揭示知识工作者把日常忙碌当练习的误区，指出真正突破依赖显性拆解与专项刻意训练。",
       "help": "perspective",
       "mental_models": [
-        "内容传播幂律分布",
-        "高产试错换异常值",
-        "长尾复利心态"
+        "隐性练习陷阱",
+        "视奏寓言",
+        "刻意拆解训练"
       ],
       "decision_scenarios": [
-        "因总想每篇都出爆款而迟迟不敢发布时",
-        "持续输出却遇平淡期怀疑自己没长进时",
-        "规划博客或实验项目的长期试错频率时"
+        "工作多年很投入却发现核心手艺停滞不前时",
+        "分辨日常忙碌产出与真正能力精进的区别时"
       ],
       "tags": [
-        "asymmetric-bets",
-        "probabilistic-thinking",
-        "action-over-analysis"
+        "deep-learning",
+        "tacit-knowledge",
+        "craft-and-taste"
       ],
       "annotation": {
         "dilemmas": [
           {
-            "id": "blocked",
+            "id": "plateau",
             "weight": "primary",
-            "reason": "减轻你总想每篇都写出爆款的心理包袱，用平时九成平庸去换少数关键突破"
+            "reason": "戳破「干得多自然会变强」的隐性练习幻觉，指出打破能力平台期的训练路径"
           },
           {
-            "id": "plateau",
+            "id": "lost",
             "weight": "secondary",
-            "reason": "帮你理解创作与积累的幂律分布，不在漫长平淡期过早怀疑自己停滞不前"
+            "reason": "反思知识工作者的专业成长机制，重新审视日常工作是否真正积累核心手艺"
           }
         ],
         "help": "perspective",
-        "summary": "复盘个人博客百余篇文章的极端长尾传播数据，说明高产与持续试错才是遇见少数改变局面的异常值的前提。",
+        "summary": "借乐手盲目视奏却难以精进的寓言，揭示知识工作者把日常忙碌当练习的误区，指出真正突破依赖显性拆解与专项刻意训练。",
         "mental_models": [
-          "内容传播幂律分布",
-          "高产试错换异常值",
-          "长尾复利心态"
+          "隐性练习陷阱",
+          "视奏寓言",
+          "刻意拆解训练"
         ],
         "decision_scenarios": [
-          "因总想每篇都出爆款而迟迟不敢发布时",
-          "持续输出却遇平淡期怀疑自己没长进时",
-          "规划博客或实验项目的长期试错频率时"
+          "工作多年很投入却发现核心手艺停滞不前时",
+          "分辨日常忙碌产出与真正能力精进的区别时"
         ],
         "tags": [
-          "asymmetric-bets",
-          "probabilistic-thinking",
-          "action-over-analysis"
+          "deep-learning",
+          "tacit-knowledge",
+          "craft-and-taste"
         ],
-        "reason": "减轻你总想每篇都写出爆款的心理包袱，用平时九成平庸去换少数关键突破"
+        "reason": "戳破「干得多自然会变强」的隐性练习幻觉，指出打破能力平台期的训练路径"
       }
     },
     {
@@ -8903,6 +9468,69 @@
           "deep-learning"
         ],
         "reason": "害怕随着年纪增长失去探索热情时，看 83 岁的布兰德如何依然对世界保持旺盛好奇"
+      }
+    },
+    {
+      "id": "sup-gwern-10",
+      "title": "Laws of Tech: Commoditize Your Complement",
+      "author_ids": [
+        "gwern"
+      ],
+      "year": "2022",
+      "published_at": "2022-01-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 39,
+      "topic": "互补品商品化与商业护城河",
+      "url": "https://gwern.net/complement",
+      "summary": "深度展开「把互补品商品化」这一科技商业铁律，结合大量行业史案例拆解价值链各层如何借开源与低价把利润收束到自己的稀缺壁垒上。",
+      "help": "perspective",
+      "mental_models": [
+        "互补品商品化",
+        "价值链利润转移",
+        "开源竞争博弈"
+      ],
+      "decision_scenarios": [
+        "评估创业赛道壁垒、担心自身核心环节被巨头免费化时",
+        "看懂科技巨头开源或补贴背后的真实商业战略时"
+      ],
+      "tags": [
+        "product-strategy",
+        "incentives-and-games",
+        "systems-thinking"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "venture",
+            "weight": "primary",
+            "reason": "剖析价值链上哪些环节会被巨头免费商品化，帮助找准创业与产品的真正壁垒"
+          },
+          {
+            "id": "world",
+            "weight": "secondary",
+            "reason": "透视科技行业开源策略与平台竞争背后的底层商业激励逻辑"
+          }
+        ],
+        "help": "perspective",
+        "summary": "深度展开「把互补品商品化」这一科技商业铁律，结合大量行业史案例拆解价值链各层如何借开源与低价把利润收束到自己的稀缺壁垒上。",
+        "mental_models": [
+          "互补品商品化",
+          "价值链利润转移",
+          "开源竞争博弈"
+        ],
+        "decision_scenarios": [
+          "评估创业赛道壁垒、担心自身核心环节被巨头免费化时",
+          "看懂科技巨头开源或补贴背后的真实商业战略时"
+        ],
+        "tags": [
+          "product-strategy",
+          "incentives-and-games",
+          "systems-thinking"
+        ],
+        "reason": "剖析价值链上哪些环节会被巨头免费商品化，帮助找准创业与产品的真正壁垒"
       }
     },
     {
@@ -11359,6 +11987,69 @@
       }
     },
     {
+      "id": "sup-andy-matuschak-7",
+      "title": "How to write good prompts: using spaced repetition to create understanding",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "year": "2020",
+      "published_at": "2020-12",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 59,
+      "topic": "间隔重复与深度理解",
+      "url": "https://andymatuschak.org/prompts/",
+      "summary": "系统阐述如何编写高质量间隔重复提示卡，借助聚焦、原子化与概念显著性提问，把被动记忆工具转化为深度理解的思维引擎。",
+      "help": "method",
+      "mental_models": [
+        "主动提取练习",
+        "原子化提问设计",
+        "概念显著性提示"
+      ],
+      "decision_scenarios": [
+        "想把复杂概念真正内化为可随时调用的思维直觉时",
+        "做卡片或复习时总觉得流于死记硬背时"
+      ],
+      "tags": [
+        "deep-learning",
+        "mental-calibration",
+        "information-diet"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "plateau",
+            "weight": "primary",
+            "reason": "提供将复杂知识转化为长期理解与思维直觉的可操作提问与提取训练指南"
+          },
+          {
+            "id": "muddled",
+            "weight": "secondary",
+            "reason": "借由追问定义边界与反例来检验自身是否真正理清概念逻辑"
+          }
+        ],
+        "help": "method",
+        "summary": "系统阐述如何编写高质量间隔重复提示卡，借助聚焦、原子化与概念显著性提问，把被动记忆工具转化为深度理解的思维引擎。",
+        "mental_models": [
+          "主动提取练习",
+          "原子化提问设计",
+          "概念显著性提示"
+        ],
+        "decision_scenarios": [
+          "想把复杂概念真正内化为可随时调用的思维直觉时",
+          "做卡片或复习时总觉得流于死记硬背时"
+        ],
+        "tags": [
+          "deep-learning",
+          "mental-calibration",
+          "information-diet"
+        ],
+        "reason": "提供将复杂知识转化为长期理解与思维直觉的可操作提问与提取训练指南"
+      }
+    },
+    {
       "id": "vol0098-c03",
       "title": "痛苦不是衡量努力的标准",
       "author_ids": [
@@ -12064,6 +12755,69 @@
           "probabilistic-thinking"
         ],
         "reason": "框架算不出的地方：先行动，信息才会来"
+      }
+    },
+    {
+      "id": "sup-gwern-11",
+      "title": "How Should We Critique Research?",
+      "author_ids": [
+        "gwern"
+      ],
+      "year": "2020",
+      "published_at": "2020-08-14",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 36,
+      "topic": "科研批判与决策级证据校准",
+      "url": "https://gwern.net/research-criticism",
+      "summary": "剖析为何对研究报告挑刺很容易却大多毫无意义，提出唯有能实质改变概率判断与最终行动决策的批评才是真正有价值的批判性思考。",
+      "help": "method",
+      "mental_models": [
+        "决策级有效批评",
+        "贝叶斯证据更新",
+        "吹毛求疵陷阱"
+      ],
+      "decision_scenarios": [
+        "面对互相矛盾的学术论文或行业报告不知该信谁时",
+        "训练自己抓主要矛盾而非陷入细枝末节反驳的判断力时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "probabilistic-thinking",
+        "first-principles"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "muddled",
+            "weight": "primary",
+            "reason": "区分流于形式的挑错与真正影响结论的批判，显著提升证据评估与独立思考水准"
+          },
+          {
+            "id": "deciding",
+            "weight": "secondary",
+            "reason": "围绕「是否会改变最终决策」来分配信息核查精力，提高复杂判断效率"
+          }
+        ],
+        "help": "method",
+        "summary": "剖析为何对研究报告挑刺很容易却大多毫无意义，提出唯有能实质改变概率判断与最终行动决策的批评才是真正有价值的批判性思考。",
+        "mental_models": [
+          "决策级有效批评",
+          "贝叶斯证据更新",
+          "吹毛求疵陷阱"
+        ],
+        "decision_scenarios": [
+          "面对互相矛盾的学术论文或行业报告不知该信谁时",
+          "训练自己抓主要矛盾而非陷入细枝末节反驳的判断力时"
+        ],
+        "tags": [
+          "mental-calibration",
+          "probabilistic-thinking",
+          "first-principles"
+        ],
+        "reason": "区分流于形式的挑错与真正影响结论的批判，显著提升证据评估与独立思考水准"
       }
     },
     {
@@ -13940,6 +14694,70 @@
       }
     },
     {
+      "id": "sup-andy-matuschak-8",
+      "title": "How can we develop transformative tools for thought?",
+      "author_ids": [
+        "andy-matuschak",
+        "michael-nielsen"
+      ],
+      "year": "2019",
+      "published_at": "2019-10",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 96,
+      "topic": "变革性思考媒介",
+      "url": "https://numinous.productions/ttft/",
+      "summary": "与 Michael Nielsen 合著的里程碑长文，剖析记忆媒介原型与思考工具的历史瓶颈，探讨如何发明真正扩展人类可思考边界的新媒介。",
+      "help": "perspective",
+      "mental_models": [
+        "变革性思考工具",
+        "记忆媒介原型",
+        "媒介创新壁垒"
+      ],
+      "decision_scenarios": [
+        "思考好工具为何能扩展人类可思考边界时",
+        "评估知识工具或认知产品的长期演化方向时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "deep-learning",
+        "craft-and-taste"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "world",
+            "weight": "primary",
+            "reason": "从计算媒介演进史看清工具如何重塑人类思维上限及深层创新为何稀缺"
+          },
+          {
+            "id": "plateau",
+            "weight": "secondary",
+            "reason": "反思现有阅读与软件工具的认知局限，探索主动增强记忆与思考的媒介思路"
+          }
+        ],
+        "help": "perspective",
+        "summary": "与 Michael Nielsen 合著的里程碑长文，剖析记忆媒介原型与思考工具的历史瓶颈，探讨如何发明真正扩展人类可思考边界的新媒介。",
+        "mental_models": [
+          "变革性思考工具",
+          "记忆媒介原型",
+          "媒介创新壁垒"
+        ],
+        "decision_scenarios": [
+          "思考好工具为何能扩展人类可思考边界时",
+          "评估知识工具或认知产品的长期演化方向时"
+        ],
+        "tags": [
+          "systems-thinking",
+          "deep-learning",
+          "craft-and-taste"
+        ],
+        "reason": "从计算媒介演进史看清工具如何重塑人类思维上限及深层创新为何稀缺"
+      }
+    },
+    {
       "id": "vol0070-c06",
       "title": "卡片笔记法的原教旨应用",
       "author_ids": [
@@ -14322,6 +15140,71 @@
           "relationships-and-empathy"
         ],
         "reason": "在狂热追逐财富的路上按下暂停键，校准人生真正想要的东西"
+      }
+    },
+    {
+      "id": "vol0021-c06",
+      "title": "为什么书籍不起作用？",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "year": "2019",
+      "published_at": "2019-05-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 10682,
+      "est_minutes": 29,
+      "topic": "思考技巧",
+      "url": "https://andymatuschak.org/books/",
+      "summary": "批判非虚构书籍隐含的被动传递假设，揭示读完记不住的原因在于缺乏艰难的元认知建模与主动巩固机制。",
+      "help": "perspective",
+      "mental_models": [
+        "被动传递学习幻觉",
+        "元认知主动建模",
+        "间隔巩固机制"
+      ],
+      "decision_scenarios": [
+        "读完很多专业书合上书就忘得一干二净时",
+        "分不清自己是真懂还是仅被流畅文风说服时",
+        "设计带有主动回忆与检验机制的学习工具时"
+      ],
+      "tags": [
+        "deep-learning",
+        "mental-calibration",
+        "systems-thinking"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "plateau",
+            "weight": "primary",
+            "reason": "读了很多专业书却依然用不出来时，拆解传统阅读媒介的局限与破局关键"
+          },
+          {
+            "id": "muddled",
+            "weight": "secondary",
+            "reason": "分不清自己是真的理解还是仅被流畅文字带偏时，引入元认知建构的检验视角"
+          }
+        ],
+        "help": "perspective",
+        "summary": "批判非虚构书籍隐含的被动传递假设，揭示读完记不住的原因在于缺乏艰难的元认知建模与主动巩固机制。",
+        "mental_models": [
+          "被动传递学习幻觉",
+          "元认知主动建模",
+          "间隔巩固机制"
+        ],
+        "decision_scenarios": [
+          "读完很多专业书合上书就忘得一干二净时",
+          "分不清自己是真懂还是仅被流畅文风说服时",
+          "设计带有主动回忆与检验机制的学习工具时"
+        ],
+        "tags": [
+          "deep-learning",
+          "mental-calibration",
+          "systems-thinking"
+        ],
+        "reason": "读了很多专业书却依然用不出来时，拆解传统阅读媒介的局限与破局关键"
       }
     },
     {
@@ -19043,6 +19926,132 @@
           "reversible-decisions"
         ],
         "reason": "直击既要又要、总想留后路的决策拖延病，促使你明确目标后勇敢做减法"
+      }
+    },
+    {
+      "id": "sup-andy-matuschak-9",
+      "title": "Satisfaction and progress in open-ended work",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "year": "2017",
+      "published_at": "2017-04-25",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 6,
+      "topic": "开放式探索工作",
+      "url": "https://blog.andymatuschak.org/post/159979927467/satisfaction-and-progress-in-open-ended-work",
+      "summary": "对比清单明确的执行型工作与充满迷雾的开放式探索工作，剖析失去每日勾选成就感后的焦虑来源，并提出在探索期建立进展梯度的方法。",
+      "help": "solace",
+      "mental_models": [
+        "开放式探索迷雾",
+        "无清单进展梯度",
+        "过程义务与结果张力"
+      ],
+      "decision_scenarios": [
+        "从执行岗转向探索型研究或创作、失去每日清单成就感时",
+        "在没有标准答案的长期项目里感到焦虑迷茫时"
+      ],
+      "tags": [
+        "action-over-analysis",
+        "attention-and-energy",
+        "long-term-compass"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "anxious",
+            "weight": "primary",
+            "reason": "安顿探索型工作中缺乏即时正反馈带来的自我怀疑，重建对未知进展的评估坐标系"
+          },
+          {
+            "id": "blocked",
+            "weight": "secondary",
+            "reason": "解释为什么常规效率清单在原创研究里会失灵，帮助在迷雾中保持推进节奏"
+          }
+        ],
+        "help": "solace",
+        "summary": "对比清单明确的执行型工作与充满迷雾的开放式探索工作，剖析失去每日勾选成就感后的焦虑来源，并提出在探索期建立进展梯度的方法。",
+        "mental_models": [
+          "开放式探索迷雾",
+          "无清单进展梯度",
+          "过程义务与结果张力"
+        ],
+        "decision_scenarios": [
+          "从执行岗转向探索型研究或创作、失去每日清单成就感时",
+          "在没有标准答案的长期项目里感到焦虑迷茫时"
+        ],
+        "tags": [
+          "action-over-analysis",
+          "attention-and-energy",
+          "long-term-compass"
+        ],
+        "reason": "安顿探索型工作中缺乏即时正反馈带来的自我怀疑，重建对未知进展的评估坐标系"
+      }
+    },
+    {
+      "id": "sup-andy-matuschak-10",
+      "title": "Exalting data, missing meaning",
+      "author_ids": [
+        "andy-matuschak"
+      ],
+      "year": "2017",
+      "published_at": "2017-04-08",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": null,
+      "est_minutes": 11,
+      "topic": "数据崇拜与理论判断",
+      "url": "https://blog.andymatuschak.org/post/159340765257/exalting-data-missing-meaning",
+      "summary": "反思产品与教育领域盲目崇拜数据指标的决策误区，指出缺乏底层理论与概念模型支撑的测量只会让人测得很准却彻底偏离真实意义。",
+      "help": "perspective",
+      "mental_models": [
+        "无理论测量幻觉",
+        "数据崇拜失真",
+        "概念模型先行"
+      ],
+      "decision_scenarios": [
+        "团队沉迷 A/B 测试和 KPI 指标却越做越偏时",
+        "面对海量数据报表却看不清真正因果机制时"
+      ],
+      "tags": [
+        "first-principles",
+        "mental-calibration",
+        "systems-thinking"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "muddled",
+            "weight": "primary",
+            "reason": "刺穿「唯数据论」的伪科学幻觉，提醒在量化评估前先建立清晰的因果理论与判断框架"
+          },
+          {
+            "id": "deciding",
+            "weight": "secondary",
+            "reason": "避免被易测指标劫持决策方向，在复杂取舍中把关注点拉回难以直接量化的核心价值"
+          }
+        ],
+        "help": "perspective",
+        "summary": "反思产品与教育领域盲目崇拜数据指标的决策误区，指出缺乏底层理论与概念模型支撑的测量只会让人测得很准却彻底偏离真实意义。",
+        "mental_models": [
+          "无理论测量幻觉",
+          "数据崇拜失真",
+          "概念模型先行"
+        ],
+        "decision_scenarios": [
+          "团队沉迷 A/B 测试和 KPI 指标却越做越偏时",
+          "面对海量数据报表却看不清真正因果机制时"
+        ],
+        "tags": [
+          "first-principles",
+          "mental-calibration",
+          "systems-thinking"
+        ],
+        "reason": "刺穿「唯数据论」的伪科学幻觉，提醒在量化评估前先建立清晰的因果理论与判断框架"
       }
     },
     {
@@ -32820,132 +33829,6 @@
       }
     },
     {
-      "id": "sup-andy-matuschak-1",
-      "title": "How Might We Learn?",
-      "author_ids": [
-        "andy-matuschak"
-      ],
-      "year": null,
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站静态文章页未标注明确发表日期",
-      "char_count": null,
-      "est_minutes": 23,
-      "topic": "AI时代的深度习得",
-      "url": "https://andymatuschak.org/hmwl",
-      "summary": "追问在工具与 AI 都能随时给答案的时代，人类为何以及如何进行真正长入血肉的深度习得与记忆建构。",
-      "help": "method",
-      "mental_models": [
-        "生成式学习设计",
-        "记忆内化工具",
-        "深度理解边界"
-      ],
-      "decision_scenarios": [
-        "总觉得看了很多、问了 AI 很多却没真正学会",
-        "重构个人长期知识吸收与复习系统"
-      ],
-      "tags": [
-        "deep-learning",
-        "protecting-human-agency",
-        "information-diet"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "plateau",
-            "weight": "primary",
-            "reason": "揭露「一看就懂」的伪学习陷阱，提供把知识变成思维直觉的习得原则"
-          },
-          {
-            "id": "ai-shift",
-            "weight": "secondary",
-            "reason": "讨论如何借助科技工具增强而非替代人类自身的记忆与思考力"
-          }
-        ],
-        "help": "method",
-        "summary": "追问在工具与 AI 都能随时给答案的时代，人类为何以及如何进行真正长入血肉的深度习得与记忆建构。",
-        "mental_models": [
-          "生成式学习设计",
-          "记忆内化工具",
-          "深度理解边界"
-        ],
-        "decision_scenarios": [
-          "总觉得看了很多、问了 AI 很多却没真正学会",
-          "重构个人长期知识吸收与复习系统"
-        ],
-        "tags": [
-          "deep-learning",
-          "protecting-human-agency",
-          "information-diet"
-        ],
-        "reason": "揭露「一看就懂」的伪学习陷阱，提供把知识变成思维直觉的习得原则"
-      }
-    },
-    {
-      "id": "sup-andy-matuschak-2",
-      "title": "Apps and programming: two accidental tyrannies",
-      "author_ids": [
-        "andy-matuschak"
-      ],
-      "year": null,
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站静态文章页未标注明确发表日期",
-      "char_count": null,
-      "est_minutes": 31,
-      "topic": "工具边界与创造自由",
-      "url": "https://andymatuschak.org/tat",
-      "summary": "分析现成应用与传统编程各自隐含的暴政：前者限制探索自由，后者门槛过高，呼吁打造更贴近思考本身的动态媒介。",
-      "help": "perspective",
-      "mental_models": [
-        "工具媒介暴政",
-        "动态可塑工具",
-        "创造自由度"
-      ],
-      "decision_scenarios": [
-        "思考现有效率软件为什么反而束缚了你的思考流",
-        "设计或挑选适合个人深度研究与创作的数字工具"
-      ],
-      "tags": [
-        "craft-and-taste",
-        "deep-learning",
-        "human-ai-workflow"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "blocked",
-            "weight": "primary",
-            "reason": "解释为什么死板的现成软件常常卡住你的思路，启发你定制顺手的思考媒介"
-          },
-          {
-            "id": "world",
-            "weight": "secondary",
-            "reason": "理解数字工具如何悄悄塑造并限制了现代人的思考方式"
-          }
-        ],
-        "help": "perspective",
-        "summary": "分析现成应用与传统编程各自隐含的暴政：前者限制探索自由，后者门槛过高，呼吁打造更贴近思考本身的动态媒介。",
-        "mental_models": [
-          "工具媒介暴政",
-          "动态可塑工具",
-          "创造自由度"
-        ],
-        "decision_scenarios": [
-          "思考现有效率软件为什么反而束缚了你的思考流",
-          "设计或挑选适合个人深度研究与创作的数字工具"
-        ],
-        "tags": [
-          "craft-and-taste",
-          "deep-learning",
-          "human-ai-workflow"
-        ],
-        "reason": "解释为什么死板的现成软件常常卡住你的思路，启发你定制顺手的思考媒介"
-      }
-    },
-    {
       "id": "sup-craig-mod-1",
       "title": "As We May Read",
       "author_ids": [
@@ -33907,71 +34790,6 @@
           "probabilistic-thinking"
         ],
         "reason": "帮你校准脑中的认知地图与真实世界的偏差，不再拿错误信念指导行动"
-      }
-    },
-    {
-      "id": "vol0021-c06",
-      "title": "为什么书籍不起作用？",
-      "author_ids": [
-        "andy-matuschak"
-      ],
-      "year": null,
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "char_count": 10682,
-      "est_minutes": 27,
-      "topic": "思考技巧",
-      "url": "https://andymatuschak.org/books/",
-      "summary": "批判非虚构书籍隐含的被动传递假设，揭示读完记不住的原因在于缺乏艰难的元认知建模与主动巩固机制。",
-      "help": "perspective",
-      "mental_models": [
-        "被动传递学习幻觉",
-        "元认知主动建模",
-        "间隔巩固机制"
-      ],
-      "decision_scenarios": [
-        "读完很多专业书合上书就忘得一干二净时",
-        "分不清自己是真懂还是仅被流畅文风说服时",
-        "设计带有主动回忆与检验机制的学习工具时"
-      ],
-      "tags": [
-        "deep-learning",
-        "mental-calibration",
-        "systems-thinking"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "plateau",
-            "weight": "primary",
-            "reason": "读了很多专业书却依然用不出来时，拆解传统阅读媒介的局限与破局关键"
-          },
-          {
-            "id": "muddled",
-            "weight": "secondary",
-            "reason": "分不清自己是真的理解还是仅被流畅文字带偏时，引入元认知建构的检验视角"
-          }
-        ],
-        "help": "perspective",
-        "summary": "批判非虚构书籍隐含的被动传递假设，揭示读完记不住的原因在于缺乏艰难的元认知建模与主动巩固机制。",
-        "mental_models": [
-          "被动传递学习幻觉",
-          "元认知主动建模",
-          "间隔巩固机制"
-        ],
-        "decision_scenarios": [
-          "读完很多专业书合上书就忘得一干二净时",
-          "分不清自己是真懂还是仅被流畅文风说服时",
-          "设计带有主动回忆与检验机制的学习工具时"
-        ],
-        "tags": [
-          "deep-learning",
-          "mental-calibration",
-          "systems-thinking"
-        ],
-        "reason": "读了很多专业书却依然用不出来时，拆解传统阅读媒介的局限与破局关键"
       }
     },
     {

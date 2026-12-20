@@ -2,25 +2,81 @@
   "version": 1,
   "note": "显式主站点覆盖表，同步维护核心委员与新增 AI 时代作者官方主页。",
   "overrides": {
-    "paul-graham": {"url": "https://paulgraham.com", "label": "paulgraham.com"},
-    "venkatesh-rao": {"url": "https://www.ribbonfarm.com", "label": "ribbonfarm.com"},
-    "scott-alexander": {"url": "https://www.astralcodexten.com", "label": "astralcodexten.com"},
-    "naval-ravikant": {"url": "https://nav.al", "label": "nav.al"},
-    "tim-urban": {"url": "https://waitbutwhy.com", "label": "waitbutwhy.com"},
-    "kevin-simler": {"url": "https://meltingasphalt.com", "label": "meltingasphalt.com"},
-    "37signals": {"url": "https://37signals.com", "label": "37signals.com"},
-    "jeff-bezos": {"url": "https://www.aboutamazon.com", "label": "aboutamazon.com"},
-    "henrik-karlsson": {"url": "https://www.henrikkarlsson.xyz", "label": "henrikkarlsson.xyz"},
-    "david-perell": {"url": "https://perell.com", "label": "perell.com"},
-    "lawrence-yeo": {"url": "https://moretothat.com", "label": "moretothat.com"},
-    "packy-mccormick": {"url": "https://www.notboring.co", "label": "notboring.co"},
-    "craig-mod": {"url": "https://craigmod.com", "label": "craigmod.com"},
-    "farnam-street": {"url": "https://fs.blog", "label": "fs.blog"},
-    "ethan-mollick": {"url": "https://www.oneusefulthing.org", "label": "oneusefulthing.org"},
-    "andrej-karpathy": {"url": "https://karpathy.bearblog.dev", "label": "karpathy.bearblog.dev"},
-    "simon-willison": {"url": "https://simonwillison.net", "label": "simonwillison.net"},
-    "dwarkesh-patel": {"url": "https://www.dwarkesh.com", "label": "dwarkesh.com"},
-    "maggie-appleton": {"url": "https://maggieappleton.com", "label": "maggieappleton.com"},
-    "derek-sivers": {"url": "https://sive.rs", "label": "sive.rs"}
+    "paul-graham": {
+      "url": "https://paulgraham.com",
+      "label": "paulgraham.com"
+    },
+    "venkatesh-rao": {
+      "url": "https://www.ribbonfarm.com",
+      "label": "ribbonfarm.com"
+    },
+    "scott-alexander": {
+      "url": "https://www.astralcodexten.com",
+      "label": "astralcodexten.com"
+    },
+    "naval-ravikant": {
+      "url": "https://nav.al",
+      "label": "nav.al"
+    },
+    "tim-urban": {
+      "url": "https://waitbutwhy.com",
+      "label": "waitbutwhy.com"
+    },
+    "kevin-simler": {
+      "url": "https://meltingasphalt.com",
+      "label": "meltingasphalt.com"
+    },
+    "37signals": {
+      "url": "https://37signals.com",
+      "label": "37signals.com"
+    },
+    "jeff-bezos": {
+      "url": "https://www.aboutamazon.com",
+      "label": "aboutamazon.com"
+    },
+    "henrik-karlsson": {
+      "url": "https://www.henrikkarlsson.xyz",
+      "label": "henrikkarlsson.xyz"
+    },
+    "david-perell": {
+      "url": "https://perell.com",
+      "label": "perell.com"
+    },
+    "lawrence-yeo": {
+      "url": "https://moretothat.com",
+      "label": "moretothat.com"
+    },
+    "packy-mccormick": {
+      "url": "https://www.notboring.co",
+      "label": "notboring.co"
+    },
+    "craig-mod": {
+      "url": "https://craigmod.com",
+      "label": "craigmod.com"
+    },
+    "farnam-street": {
+      "url": "https://fs.blog",
+      "label": "fs.blog"
+    },
+    "ethan-mollick": {
+      "url": "https://www.oneusefulthing.org",
+      "label": "oneusefulthing.org"
+    },
+    "simon-willison": {
+      "url": "https://simonwillison.net",
+      "label": "simonwillison.net"
+    },
+    "dwarkesh-patel": {
+      "url": "https://www.dwarkesh.com",
+      "label": "dwarkesh.com"
+    },
+    "maggie-appleton": {
+      "url": "https://maggieappleton.com",
+      "label": "maggieappleton.com"
+    },
+    "derek-sivers": {
+      "url": "https://sive.rs",
+      "label": "sive.rs"
+    }
   }
 }

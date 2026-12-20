@@ -3,12 +3,12 @@
   "audited_at": "2026-12-19T16:09:32+00:00",
   "summary_counts": {
     "total_catalog_site_authors": 438,
-    "kept": 377,
-    "deleted": 61,
+    "kept": 376,
+    "deleted": 62,
     "source_check_status": {
       "blocked_or_403": 27,
       "no_site": 33,
-      "reachable": 293,
+      "reachable": 292,
       "unreachable": 24
     },
     "supplemental_authors_added": 6
@@ -2825,9 +2825,9 @@
         "primary_site": "https://andymatuschak.org/",
         "status": "reachable",
         "http_status": 200,
-        "checked_at": "2026-12-19T16:09:32+00:00",
-        "added_article_count": 2,
-        "note": "源站可达并已核验补充 2 篇代表作"
+        "checked_at": "2026-12-20T04:55:00+00:00",
+        "added_article_count": 10,
+        "note": "源站可达（2026-12-20 复核），已补全既有 3 篇精确日期并累计核验补充 10 篇代表作（含与 Michael Nielsen 合著 1 篇）"
       }
     },
     {
@@ -3097,25 +3097,25 @@
     {
       "author_id": "ben-kuhn",
       "name": "Ben Kuhn",
-      "decision": "keep",
-      "reason_code": "keep_active_thinker",
-      "reason": "名下保留 1 篇高半衰期文章（淘汰 0 篇），视角与思维框架契合定位",
+      "decision": "delete",
+      "reason_code": "excluded_anthropic_affiliation",
+      "reason": "Anthropic 在职成员（Member of Technical Staff），按站点口径排除 Anthropic 关联人员及内容",
       "scores": {
         "relevance": 2,
         "thinking": 2,
         "half_life": 2
       },
-      "kept_article_ids": [
+      "kept_article_ids": [],
+      "deleted_article_ids": [
         "vol0117-c04"
       ],
-      "deleted_article_ids": [],
       "source_check": {
         "primary_site": "https://www.benkuhn.net/",
         "status": "reachable",
         "http_status": 200,
         "checked_at": "2026-12-19T16:09:32+00:00",
-        "added_article_count": 2,
-        "note": "源站可达并已核验补充 2 篇代表作"
+        "added_article_count": 0,
+        "note": "作者为 Anthropic 在职成员，已按站点口径整体剔除"
       }
     },
     {
