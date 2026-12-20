@@ -452,7 +452,7 @@ function ArticlesTimelineInner({
 
                   {/* 右侧文章标题、摘要、思维模型与决策场景 */}
                   <div className="flex min-w-0 flex-col gap-3 md:col-span-9">
-                    <div className="flex flex-wrap items-start justify-between gap-3">
+                    <div className="flex flex-col gap-2.5 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
                       <h2 className="min-w-0 flex-1 text-lg font-semibold leading-snug text-text">
                         <PreviewTrigger
                           target={{ kind: "article", id: art.id }}

@@ -628,6 +628,13 @@ export function StarAtlasClient({
 
   function onSvgPointerDown(e: React.PointerEvent<SVGSVGElement>) {
     if (e.button !== 0) return;
+    if (
+      !isDesktop &&
+      mobileRadarMode === "compact" &&
+      e.pointerType === "touch"
+    ) {
+      return;
+    }
     const targetEl = e.target as Element | null;
     if (targetEl?.closest("[data-atlas-node='true']")) {
       dragRef.current.active = false;
@@ -1163,7 +1170,7 @@ export function StarAtlasClient({
                 </span>
 
                 {/* 移动端雷达尺寸控制（仅 < lg 可见） */}
-                <div className="inline-flex items-center gap-1 lg:hidden">
+                <div className="inline-flex items-center gap-1.5 lg:hidden">
                   <button
                     type="button"
                     onClick={() =>
@@ -1171,7 +1178,7 @@ export function StarAtlasClient({
                         m === "expanded" ? "compact" : "expanded",
                       )
                     }
-                    className={`rounded-[2px] border px-1.5 py-0.5 text-[10px] leading-tight ${
+                    className={`inline-flex min-h-8 items-center rounded-[2px] border px-2.5 text-[11px] font-medium leading-none ${
                       isCosmic
                         ? "border-slate-600/80 bg-slate-900/90 text-sky-200"
                         : "border-border bg-bg text-text-2"
@@ -1186,7 +1193,7 @@ export function StarAtlasClient({
                         m === "collapsed" ? "compact" : "collapsed",
                       )
                     }
-                    className={`rounded-[2px] border px-1.5 py-0.5 text-[10px] leading-tight ${
+                    className={`inline-flex min-h-8 items-center rounded-[2px] border px-2.5 text-[11px] font-medium leading-none ${
                       isCosmic
                         ? "border-slate-600/80 bg-slate-900/90 text-slate-300"
                         : "border-border bg-bg text-text-3"
@@ -1225,7 +1232,9 @@ export function StarAtlasClient({
                     setPinnedSpotlightId(null);
                   }
                 }}
-                className={`block cursor-grab select-none active:cursor-grabbing ${svgHeightClass}`}
+                className={`block cursor-grab select-none active:cursor-grabbing ${
+                  mobileRadarMode === "compact" ? "touch-pan-y lg:touch-auto" : ""
+                } ${svgHeightClass}`}
               >
                 <defs>
                   <filter

@@ -28,7 +28,7 @@ type Props = {
 
 const CX = 50;
 const CY = 50;
-const SEAT_R = 39;
+const SEAT_R = 37.5;
 const TABLE_R = 21.5;
 const ARC_R = 24;
 const ARC_CIRC = 2 * Math.PI * ARC_R;
@@ -92,7 +92,8 @@ export function RoundtableStage({
   return (
     <div className="space-y-3">
       {/* 7 席动态圆形议事桌舞台 */}
-      <div className="relative mx-auto my-3 aspect-square w-full max-w-[390px] select-none pt-4 pb-2">
+      <div className="pt-4 pb-2">
+        <div className="relative mx-auto mt-3 mb-2 aspect-square w-full max-w-[390px] select-none">
         {/* SVG 桌面、轨道环、进度弧与思维张力连线 */}
         <svg
           viewBox="0 0 100 100"
@@ -302,7 +303,7 @@ export function RoundtableStage({
 
               {/* 精简姓名标签（正上方席位 #1 外置到头像顶部，避开进度弧） */}
               <span
-                className={`pointer-events-none absolute left-1/2 max-w-[76px] -translate-x-1/2 truncate rounded-[2px] bg-surface/92 px-1 py-0.5 text-center text-[10px] font-medium leading-none shadow-2xs sm:max-w-[84px] sm:text-[10.5px] ${
+                className={`pointer-events-none absolute left-1/2 max-w-[76px] -translate-x-1/2 truncate rounded-[2px] border border-border/60 bg-surface px-1 py-0.5 text-center text-[10px] font-medium leading-none shadow-2xs sm:max-w-[84px] sm:text-[10.5px] ${
                   idx === 0 ? "bottom-full mb-1.5" : "top-full mt-1.5"
                 } ${isSelected ? "text-accent" : "text-text"}`}
               >
@@ -311,6 +312,7 @@ export function RoundtableStage({
             </div>
           );
         })}
+        </div>
       </div>
 
       {/* 选中席位紧凑控制条（仅在点选某个已入席头像后显现） */}

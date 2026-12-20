@@ -87,8 +87,8 @@
     --backdrop: var(--backdrop-d);
   }
 
-  /* 将 <meta name="color-scheme"> 覆盖映射回 CSS color-scheme 与全部语义色变量（避免 Chromium light-dark() 动态重绘卡死） */
-  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+  /* 将 html[data-theme] 覆盖映射回 CSS color-scheme 与全部语义色变量（避免 Chromium :has(meta) 动态重绘滞后） */
+  &[data-theme="dark"] {
     color-scheme: dark;
     --resolved-scheme: dark;
     --bg: var(--bg-d);
@@ -110,7 +110,7 @@
     --backdrop: var(--backdrop-d);
   }
 
-  &:has(> head > meta[name="color-scheme"][content="light"]) {
+  &[data-theme="light"] {
     color-scheme: light;
     --resolved-scheme: light;
     --bg: var(--bg-l);
@@ -185,6 +185,14 @@ html {
   scroll-padding-bottom: 5.5rem;
   accent-color: var(--accent);
   scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+}
+
+/* 主题切换瞬间禁用过渡，防止 Chromium CSS 变量过渡卡在灰底/灰字中间帧 */
+html[data-theme-switching="true"],
+html[data-theme-switching="true"] *,
+html[data-theme-switching="true"] *::before,
+html[data-theme-switching="true"] *::after {
+  transition: none !important;
 }
 
 body {
@@ -342,6 +350,10 @@ h4 {
 }
 
 /* 双主题非颜色分支 */
+.show-when-light {
+  display: inline-flex;
+}
+
 .show-when-dark {
   display: none;
 }
@@ -356,39 +368,39 @@ h4 {
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) body {
+  :root:not([data-theme="light"]) body {
     letter-spacing: 0.01em;
   }
-  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .show-when-light {
+  :root:not([data-theme="light"]) .show-when-light {
     display: none;
   }
-  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .show-when-dark {
+  :root:not([data-theme="light"]) .show-when-dark {
     display: inline-flex;
   }
-  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .portrait-ink {
+  :root:not([data-theme="light"]) .portrait-ink {
     mix-blend-mode: normal;
     filter: grayscale(1) sepia(0.08) contrast(1.06) brightness(0.76);
   }
-  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .portrait-vignette {
+  :root:not([data-theme="light"]) .portrait-vignette {
     display: block;
     box-shadow: inset 0 0 36px rgba(9, 11, 17, 0.56);
   }
 }
 
-:root:has(> head > meta[name="color-scheme"][content="dark"]) body {
+:root[data-theme="dark"] body {
   letter-spacing: 0.01em;
 }
-:root:has(> head > meta[name="color-scheme"][content="dark"]) .show-when-light {
+:root[data-theme="dark"] .show-when-light {
   display: none;
 }
-:root:has(> head > meta[name="color-scheme"][content="dark"]) .show-when-dark {
+:root[data-theme="dark"] .show-when-dark {
   display: inline-flex;
 }
-:root:has(> head > meta[name="color-scheme"][content="dark"]) .portrait-ink {
+:root[data-theme="dark"] .portrait-ink {
   mix-blend-mode: normal;
   filter: grayscale(1) sepia(0.08) contrast(1.06) brightness(0.76);
 }
-:root:has(> head > meta[name="color-scheme"][content="dark"]) .portrait-vignette {
+:root[data-theme="dark"] .portrait-vignette {
   display: block;
   box-shadow: inset 0 0 36px rgba(9, 11, 17, 0.56);
 }
@@ -729,11 +741,11 @@ dialog.cmd-dialog::backdrop {
 @keyframes roundtable-seat-pop {
   from {
     opacity: 0;
-    transform: translate(-50%, -50%) scale(0.76);
+    transform: scale(0.76);
   }
   to {
     opacity: 1;
-    transform: translate(-50%, -50%) scale(1);
+    transform: scale(1);
   }
 }
 

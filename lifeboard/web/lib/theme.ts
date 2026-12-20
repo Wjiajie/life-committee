@@ -7,7 +7,7 @@ export type ThemeOverride = "light" | "dark" | null;
  * 极简同步内联脚本：放在 <meta name="color-scheme" content="light dark"> 紧下方，
  * 首帧渲染前同步 localStorage 覆盖值，防止亮/暗闪烁。
  */
-export const THEME_INIT_SCRIPT = `try{var v=localStorage.getItem("${THEME_STORAGE_KEY}");var m=document.querySelector('meta[name="color-scheme"]');if(!m){m=document.createElement("meta");m.name="color-scheme";m.content="light dark";document.head.appendChild(m);}if(v==="light"||v==="dark"){m.content=v;}}catch(e){}`;
+export const THEME_INIT_SCRIPT = `try{var v=localStorage.getItem("${THEME_STORAGE_KEY}");var m=document.querySelector('meta[name="color-scheme"]');if(!m){m=document.createElement("meta");m.name="color-scheme";m.content="light dark";document.head.appendChild(m);}if(v==="light"||v==="dark"){m.content=v;document.documentElement.dataset.theme=v;}else{delete document.documentElement.dataset.theme;}}catch(e){}`;
 
 function getMetaEl(): HTMLMetaElement | null {
   if (typeof document === "undefined") return null;
@@ -37,10 +37,45 @@ export function getSystemTheme(): "light" | "dark" {
     : "light";
 }
 
+let switchingRaf1: number | null = null;
+let switchingRaf2: number | null = null;
+
 export function applyMetaTheme(override: ThemeOverride): void {
   const meta = getMetaEl();
-  if (!meta) return;
-  meta.content = override ?? "light dark";
+  if (meta) {
+    meta.content = override ?? "light dark";
+  }
+  if (typeof document !== "undefined") {
+    const root = document.documentElement;
+    if (typeof window !== "undefined") {
+      if (switchingRaf1 !== null) {
+        window.cancelAnimationFrame(switchingRaf1);
+        switchingRaf1 = null;
+      }
+      if (switchingRaf2 !== null) {
+        window.cancelAnimationFrame(switchingRaf2);
+        switchingRaf2 = null;
+      }
+    }
+    root.dataset.themeSwitching = "true";
+    if (override === "light" || override === "dark") {
+      root.dataset.theme = override;
+    } else {
+      delete root.dataset.theme;
+    }
+    if (typeof window !== "undefined") {
+      void window.getComputedStyle(root).backgroundColor;
+      switchingRaf1 = window.requestAnimationFrame(() => {
+        switchingRaf1 = null;
+        switchingRaf2 = window.requestAnimationFrame(() => {
+          switchingRaf2 = null;
+          delete root.dataset.themeSwitching;
+        });
+      });
+    } else {
+      delete root.dataset.themeSwitching;
+    }
+  }
 }
 
 export function setThemePreference(pref: "system" | "light" | "dark"): void {
@@ -63,6 +98,10 @@ export function setThemePreference(pref: "system" | "light" | "dark"): void {
 export function getActiveThemeOverride(): ThemeOverride {
   const stored = getStoredTheme();
   if (stored !== null) return stored;
+  if (typeof document !== "undefined") {
+    const attr = document.documentElement.dataset.theme;
+    if (attr === "light" || attr === "dark") return attr;
+  }
   const meta = getMetaEl();
   if (!meta) return null;
   return meta.content === "light" || meta.content === "dark"

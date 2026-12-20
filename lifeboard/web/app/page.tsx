@@ -230,7 +230,7 @@ export default async function HomePage() {
                 </div>
 
                 <div className="flex min-w-0 flex-col gap-2 md:col-span-9">
-                  <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
                     <h3 className="min-w-0 flex-1 text-base font-semibold leading-snug text-text">
                       <PreviewTrigger
                         target={{ kind: "article", id: art.id }}

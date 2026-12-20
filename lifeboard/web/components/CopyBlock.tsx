@@ -5,9 +5,10 @@ import { useState } from "react";
 type Props = {
   label: string;
   content: string;
+  wrap?: boolean;
 };
 
-export function CopyBlock({ label, content }: Props) {
+export function CopyBlock({ label, content, wrap = true }: Props) {
   const [copied, setCopied] = useState(false);
 
   async function copy() {
@@ -32,7 +33,13 @@ export function CopyBlock({ label, content }: Props) {
           {copied ? "已复制 ✓" : "复制"}
         </button>
       </div>
-      <pre className="overflow-x-auto p-4 font-mono text-xs leading-relaxed text-text">
+      <pre
+        className={
+          wrap
+            ? "whitespace-pre-wrap break-words [overflow-wrap:anywhere] p-4 font-mono text-xs leading-relaxed text-text"
+            : "overflow-x-auto p-4 font-mono text-xs leading-relaxed text-text"
+        }
+      >
         <code>{content}</code>
       </pre>
     </div>

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Mark } from "@/components/Mark";
 import { MAX_ROUNDTABLE_SEATS } from "@/lib/cache-core";
 import {
@@ -45,6 +45,16 @@ export function RoundtableDeskTray() {
   );
   const [quickQuery, setQuickQuery] = useState("");
   const [copyFallback, setCopyFallback] = useState<string | null>(null);
+  const [copiedPrompt, setCopiedPrompt] = useState(false);
+  const copiedTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (copiedTimerRef.current !== null) {
+        window.clearTimeout(copiedTimerRef.current);
+      }
+    };
+  }, []);
 
   const seats = cache.data.roundtableSeats;
 
@@ -146,8 +156,17 @@ export function RoundtableDeskTray() {
     setCopyFallback(null);
     try {
       await navigator.clipboard.writeText(promptPreview);
+      setCopiedPrompt(true);
+      if (copiedTimerRef.current !== null) {
+        window.clearTimeout(copiedTimerRef.current);
+      }
+      copiedTimerRef.current = window.setTimeout(() => {
+        setCopiedPrompt(false);
+        copiedTimerRef.current = null;
+      }, 2000);
       emitToast("已复制圆桌辩论 Prompt（可直接粘贴给任意 AI Agent 开展动态阵营讨论）", "success");
     } catch {
+      setCopiedPrompt(false);
       setCopyFallback(promptPreview);
       emitToast("剪贴板受限，已在下方展开可全选复制的 Prompt 框", "warn");
     }
@@ -187,7 +206,7 @@ export function RoundtableDeskTray() {
 
             {/* 已入席微缩徽章 */}
             <div className="hidden min-w-0 items-center gap-1.5 overflow-hidden md:flex">
-              {seats.slice(0, 5).map((s) => {
+              {seats.slice(0, 5).map((s, idx) => {
                 const a = corpus?.authorById[s.id];
                 return (
                   <span
@@ -203,7 +222,7 @@ export function RoundtableDeskTray() {
                       />
                     ) : null}
                     <span className="max-w-[64px] truncate">
-                      {a?.name || s.id}
+                      {a?.name || `席位 #${idx + 1}`}
                     </span>
                   </span>
                 );
@@ -424,7 +443,9 @@ export function RoundtableDeskTray() {
                     >
                       {isLoadingCorpusForSeats
                         ? "载入文章档案中…"
-                        : "一键复制圆桌辩论 Prompt"}
+                        : copiedPrompt
+                          ? "已复制 ✓"
+                          : "一键复制圆桌辩论 Prompt"}
                     </button>
                     <Link
                       href="/board/"

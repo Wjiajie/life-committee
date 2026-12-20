@@ -73,6 +73,7 @@ export function SerendipityCard({ pool, dilemmaNames }: Props) {
               articleCount={current.article_count}
               saved={isSaved}
               variant="plate"
+              eager
             />
           </Link>
           <div className="min-w-0 flex-1">

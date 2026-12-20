@@ -86,52 +86,74 @@ function computeCardPos(
   const vw = window.innerWidth;
   const vh = window.innerHeight;
   const margin = 12;
+  const topSafe = 68; // 56px sticky SiteHeader + 12px 呼吸间距
   const bottomSafe = 76; // 为底部常驻圆桌托盘留出安全间距
   const usableVh = vh - bottomSafe;
+  const availH = Math.max(220, usableVh - topSafe);
   const cardW = cardEl?.offsetWidth || (avoidRect ? 410 : 440);
   const rawH = cardEl?.offsetHeight || 420;
-  let maxHeight = Math.min(Math.round(usableVh * 0.8), 600);
+  let maxHeight = Math.min(Math.round(availH * 0.88), 580, availH);
   let cardH = Math.min(rawH, maxHeight);
   let left = margin;
-  let top = margin;
+  let top = topSafe;
 
   if (avoidRect) {
     const rightSpace = vw - avoidRect.right - margin;
     const leftSpace = avoidRect.left - margin;
     if (rightSpace >= cardW + 10) {
       left = avoidRect.right + 10;
+      top = Math.min(
+        Math.max(topSafe, avoidRect.top),
+        Math.max(topSafe, usableVh - cardH),
+      );
     } else if (leftSpace >= cardW + 10) {
       left = avoidRect.left - cardW - 10;
+      top = Math.min(
+        Math.max(topSafe, avoidRect.top),
+        Math.max(topSafe, usableVh - cardH),
+      );
     } else {
-      left = Math.max(margin, vw - cardW - margin);
+      // 中屏阶梯错位：确保 L1 与 L2 顶栏标题同时可见且可点击
+      const preferRight = rightSpace >= leftSpace;
+      const rawLeft = preferRight
+        ? avoidRect.left + 44
+        : avoidRect.left - 44;
+      left = Math.min(
+        Math.max(margin, rawLeft),
+        Math.max(margin, vw - cardW - margin),
+      );
+      const staggeredTop = avoidRect.top + 32;
+      top = Math.min(
+        Math.max(topSafe, staggeredTop),
+        Math.max(topSafe, usableVh - cardH),
+      );
     }
-    const availH = usableVh - margin;
     if (cardH > availH) {
       maxHeight = availH;
       cardH = availH;
     }
-    top = Math.min(
-      Math.max(margin, avoidRect.top),
-      Math.max(margin, usableVh - cardH),
-    );
   } else if (anchorRect) {
     left = Math.min(
       Math.max(margin, anchorRect.left),
       Math.max(margin, vw - cardW - margin),
     );
     const belowSpace = usableVh - anchorRect.bottom - 8;
-    const aboveSpace = anchorRect.top - margin - 8;
+    const aboveSpace = anchorRect.top - topSafe - 8;
     if (belowSpace >= cardH || (belowSpace >= 250 && belowSpace >= aboveSpace)) {
       maxHeight = Math.min(maxHeight, Math.max(220, belowSpace));
-      top = anchorRect.bottom + 8;
+      cardH = Math.min(rawH, maxHeight);
+      top = Math.min(
+        Math.max(topSafe, anchorRect.bottom + 8),
+        Math.max(topSafe, usableVh - cardH),
+      );
     } else {
       maxHeight = Math.min(maxHeight, Math.max(220, aboveSpace));
       cardH = Math.min(rawH, maxHeight);
-      top = Math.max(margin, anchorRect.top - cardH - 8);
+      top = Math.max(topSafe, anchorRect.top - cardH - 8);
     }
   } else {
     left = Math.max(margin, Math.round((vw - cardW) / 2));
-    top = Math.max(margin, Math.round((usableVh - cardH) / 4));
+    top = Math.max(topSafe, Math.round(topSafe + (availH - cardH) / 4));
   }
 
   return {
@@ -208,6 +230,8 @@ export function RecursivePreviewProvider({
     clearTimers();
     setLayer2(null);
     setLayer1(null);
+    setPos1(null);
+    setPos2(null);
     setHistory([]);
   }, [clearTimers]);
 
@@ -380,10 +404,20 @@ export function RecursivePreviewProvider({
         setPos2(null);
       }
     };
+    recalc();
     const frame = window.requestAnimationFrame(recalc);
+    let ro: ResizeObserver | null = null;
+    if (typeof ResizeObserver !== "undefined") {
+      ro = new ResizeObserver(() => {
+        recalc();
+      });
+      if (card1Ref.current) ro.observe(card1Ref.current);
+      if (card2Ref.current) ro.observe(card2Ref.current);
+    }
     window.addEventListener("resize", recalc);
     return () => {
       window.cancelAnimationFrame(frame);
+      if (ro) ro.disconnect();
       window.removeEventListener("resize", recalc);
     };
   }, [layer1, layer2, corpus, isMobile]);

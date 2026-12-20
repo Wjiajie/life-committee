@@ -138,6 +138,12 @@ export function CommandSearch({
   useEffect(() => {
     const onOpenEvent = () => openModal();
     const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && dialogRef.current?.open) {
+        e.preventDefault();
+        closeModal();
+        return;
+      }
+
       const target = e.target as HTMLElement | null;
       const inEditable =
         target?.tagName === "INPUT" ||

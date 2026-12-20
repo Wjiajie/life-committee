@@ -31,7 +31,7 @@ export function PreviewCardHeader({
   onClose,
 }: HeaderProps) {
   return (
-    <div className="sticky top-0 z-10 flex items-center justify-between gap-2 border-b border-border bg-surface/95 px-3.5 py-2 backdrop-blur-sm">
+    <div className="sticky top-0 z-10 flex items-center justify-between gap-2 border-b border-border bg-surface px-3.5 py-2">
       <div className="flex items-center gap-2">
         <span className="font-mono-num text-[10.5px] font-semibold tracking-[0.08em] text-accent">
           L{depth} · {depth === 1 ? "原地预判" : "嵌套穿透"}
@@ -156,7 +156,11 @@ export function RecursivePreviewCardBody({
               <button
                 key={aid}
                 type="button"
-                onClick={() => onDrill({ kind: "author", id: aid })}
+                data-preview-drill="true"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  onDrill({ kind: "author", id: aid });
+                }}
                 className="gwern-trigger inline-flex items-center gap-1.5 font-medium text-text"
               >
                 <Mark
@@ -190,13 +194,15 @@ export function RecursivePreviewCardBody({
                 <button
                   key={m}
                   type="button"
-                  onClick={() =>
+                  data-preview-drill="true"
+                  onClick={(e) => {
+                    e.stopPropagation();
                     onDrill({
                       kind: "model",
                       id: m,
                       sourceArticleId: art.id,
-                    })
-                  }
+                    });
+                  }}
                   className="rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-[11.5px] text-text transition-colors hover:border-accent hover:text-accent"
                 >
                   {m} ↗
@@ -225,7 +231,11 @@ export function RecursivePreviewCardBody({
               <button
                 key={tid}
                 type="button"
-                onClick={() => onDrill({ kind: "tag", id: tid })}
+                data-preview-drill="true"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  onDrill({ kind: "tag", id: tid });
+                }}
                 className="font-mono-num rounded-[2px] border border-border px-2 py-0.5 text-[11px] text-text-3 hover:border-accent hover:text-accent"
               >
                 #{corpus.tagById[tid]?.name || tid}
@@ -374,7 +384,11 @@ export function RecursivePreviewCardBody({
                   <button
                     key={art.id}
                     type="button"
-                    onClick={() => onDrill({ kind: "article", id: art.id })}
+                    data-preview-drill="true"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onDrill({ kind: "article", id: art.id });
+                    }}
                     className="flex w-full items-baseline justify-between gap-2 rounded-[2px] border border-border bg-bg px-2.5 py-2 text-left transition-colors hover:border-accent"
                   >
                     <span className="gwern-trigger font-medium text-text">
@@ -465,7 +479,11 @@ export function RecursivePreviewCardBody({
                 <div className="flex items-start justify-between gap-2">
                   <button
                     type="button"
-                    onClick={() => onDrill({ kind: "article", id: art.id })}
+                    data-preview-drill="true"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onDrill({ kind: "article", id: art.id });
+                    }}
                     className="gwern-trigger text-left font-serif-display text-[13.5px] font-semibold text-text"
                   >
                     《{art.title}》
@@ -484,7 +502,11 @@ export function RecursivePreviewCardBody({
                   {auth ? (
                     <button
                       type="button"
-                      onClick={() => onDrill({ kind: "author", id: auth.id })}
+                      data-preview-drill="true"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        onDrill({ kind: "author", id: auth.id });
+                      }}
                       className="text-text-2 underline decoration-dotted hover:text-accent"
                     >
                       {auth.name}
@@ -549,7 +571,11 @@ export function RecursivePreviewCardBody({
             >
               <button
                 type="button"
-                onClick={() => onDrill({ kind: "article", id: art.id })}
+                data-preview-drill="true"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  onDrill({ kind: "article", id: art.id });
+                }}
                 className="gwern-trigger text-left font-medium text-text"
               >
                 《{art.title}》

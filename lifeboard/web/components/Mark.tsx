@@ -10,29 +10,34 @@ type Props = {
   /** plate: 4:5 策展展板；square: 方形紧凑徽章；circle: 微型叠影圆标 */
   variant?: "plate" | "square" | "circle";
   size?: number;
+  eager?: boolean;
   className?: string;
 };
 
 function MonogramGlyph({
   mark,
   compact = false,
+  tiny = false,
 }: {
   mark: MarkDef;
   compact?: boolean;
+  tiny?: boolean;
 }) {
   const isOrg = mark.kind !== "person";
   return (
     <span
-      className={`inline-flex items-center justify-center font-semibold tracking-tight text-text ${
-        isOrg ? "border border-control/60 px-2 py-1" : ""
+      className={`inline-flex items-center justify-center font-semibold leading-none tracking-tight text-text ${
+        isOrg && !tiny ? "border border-control/60 px-2 py-1" : ""
       } ${
-        compact
-          ? mark.glyph.length > 1
-            ? "text-xs"
-            : "text-sm"
-          : mark.glyph.length > 1
-            ? "text-4xl tracking-[0.06em]"
-            : "text-5xl"
+        tiny
+          ? "text-[10px]"
+          : compact
+            ? mark.glyph.length > 1
+              ? "text-xs"
+              : "text-sm"
+            : mark.glyph.length > 1
+              ? "text-4xl tracking-[0.06em]"
+              : "text-5xl"
       }`}
       aria-hidden="true"
     >
@@ -50,6 +55,7 @@ export function Mark({
   saved = false,
   variant = "plate",
   size = 56,
+  eager = false,
   className = "",
 }: Props) {
   if (variant === "circle") {
@@ -68,13 +74,13 @@ export function Mark({
               width={size}
               height={size}
               className="portrait-ink h-full w-full object-cover object-top"
-              loading="lazy"
-              decoding="async"
+              loading="eager"
+              decoding="sync"
             />
             <span className="portrait-vignette pointer-events-none absolute inset-0 rounded-full" />
           </>
         ) : (
-          <MonogramGlyph mark={mark} compact />
+          <MonogramGlyph mark={mark} compact tiny={size <= 28} />
         )}
       </span>
     );
@@ -96,8 +102,8 @@ export function Mark({
               width={size}
               height={size}
               className="portrait-ink h-full w-full object-cover object-top"
-              loading="lazy"
-              decoding="async"
+              loading={eager ? "eager" : "lazy"}
+              decoding={eager ? "sync" : "async"}
             />
             <span className="portrait-vignette pointer-events-none absolute inset-0" />
           </>
@@ -132,8 +138,8 @@ export function Mark({
             src={avatar}
             alt={name ? `${name} 黑白肖像` : ""}
             className="portrait-ink h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-            loading="lazy"
-            decoding="async"
+            loading={eager ? "eager" : "lazy"}
+            decoding={eager ? "sync" : "async"}
           />
           <span className="portrait-vignette pointer-events-none absolute inset-0" />
         </div>

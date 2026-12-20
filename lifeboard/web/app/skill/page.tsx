@@ -99,7 +99,7 @@ export default async function SkillPage() {
           <h3 className="text-sm font-semibold text-text">
             方式二：使用 skills CLI 一键安装
           </h3>
-          <CopyBlock label="npx skills add" content={CLI_CMD} />
+          <CopyBlock label="npx skills add" content={CLI_CMD} wrap={false} />
         </div>
 
         <div className="space-y-2.5">
