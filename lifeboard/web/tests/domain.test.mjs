@@ -1063,4 +1063,75 @@ describe("performance assets: WebP 头像映射、预计算星图与客户端数
     });
     assert.deepEqual(fastFrame, baseFrame);
   });
+
+  it("buildFullStarfield: 同 members 引用但 sectors/memberSectorMap 变化时不会命中过期缓存", () => {
+    const rawDilemmas = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "dilemmas.json"), "utf8"),
+    ).groups;
+    const rawTags = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "tags.json"), "utf8"),
+    ).tags;
+    const clientMembers = JSON.parse(
+      fs.readFileSync(
+        path.join(dataDir, "client", "members-index.json"),
+        "utf8",
+      ),
+    );
+    const atlasMembers = clientMembers.slice(0, 20).map((item) => ({
+      id: item.id,
+      catalog_no: item.catalog_no,
+      name: item.name,
+      name_en: item.name_en,
+      role: item.role,
+      mark: item.mark,
+      avatar: item.avatar ?? null,
+      featured: item.featured,
+      article_count: item.article_count,
+      primary_dilemmas: item.primary_dilemmas,
+      all_dilemmas: item.all_dilemmas,
+      tags: item.tags,
+      lens: item.lens,
+      when_to_consult: item.when_to_consult,
+      quote_hook: item.quote_hook,
+      sig_id: item.signature_article?.id ?? null,
+      sig_title: item.signature_article?.title ?? null,
+      sig_url: item.signature_article?.url ?? null,
+      sig_date: item.signature_article?.published_at ?? null,
+      sig_status: item.signature_article?.date_status ?? "undated",
+      sig_minutes: item.signature_article?.est_minutes ?? null,
+      sig_models: (item.signature_article?.mental_models || []).slice(0, 3),
+    }));
+
+    const { sectors, memberSectorMap } = atlasMod.buildAtlasTopology(
+      atlasMembers,
+      rawDilemmas,
+      rawTags,
+    );
+    const first = atlasMod.buildFullStarfield(
+      atlasMembers,
+      sectors,
+      memberSectorMap,
+    );
+    const sameRef = atlasMod.buildFullStarfield(
+      atlasMembers,
+      sectors,
+      memberSectorMap,
+    );
+    assert.equal(sameRef, first, "完全相同输入引用应命中 WeakMap 缓存");
+
+    const reversedSectors = [...sectors].reverse();
+    const shiftedMap = Object.fromEntries(
+      atlasMembers.map((m) => [m.id, [reversedSectors[0].id]]),
+    );
+    const updated = atlasMod.buildFullStarfield(
+      atlasMembers,
+      reversedSectors,
+      shiftedMap,
+    );
+    assert.notEqual(updated, first, "sectors/memberSectorMap 变化不得返回旧缓存引用");
+    assert.ok(
+      updated.every((pt) => pt.sectorId === reversedSectors[0].id),
+      "所有星点应映射到更新后的主星域",
+    );
+  });
 });

@@ -208,20 +208,34 @@ export function RecursivePreviewProvider({
 
   const hoverOpenTimerRef = useRef<number | null>(null);
   const hoverCloseTimerRef = useRef<number | null>(null);
+  const isMountedRef = useRef(true);
+
+  useEffect(() => {
+    isMountedRef.current = true;
+    return () => {
+      isMountedRef.current = false;
+    };
+  }, []);
 
   const ensureCorpus = useCallback(() => {
-    if (getCachedPreviewCorpus()) {
-      setCorpus(getCachedPreviewCorpus());
+    const cached = getCachedPreviewCorpus();
+    if (cached) {
+      setCorpus(cached);
+      setCorpusError(null);
+      setLoadingCorpus(false);
       return;
     }
     setLoadingCorpus(true);
     setCorpusError(null);
     loadPreviewCorpus()
       .then((c) => {
+        if (!isMountedRef.current) return;
         setCorpus(c);
+        setCorpusError(null);
         setLoadingCorpus(false);
       })
       .catch(() => {
+        if (!isMountedRef.current) return;
         setCorpusError("档案索引未能加载，请稍后重试。");
         setLoadingCorpus(false);
       });
@@ -496,6 +510,7 @@ export function RecursivePreviewProvider({
                 corpus,
                 loadingCorpus,
                 corpusError,
+                onRetryCorpus: ensureCorpus,
                 cache,
                 onDrill: drillFromLayer2,
                 onNavigateClose: closeAll,
@@ -524,6 +539,7 @@ export function RecursivePreviewProvider({
               corpus,
               loadingCorpus,
               corpusError,
+              onRetryCorpus: ensureCorpus,
               cache,
               onDrill: openLayer2,
               onNavigateClose: closeAll,
@@ -568,6 +584,7 @@ export function RecursivePreviewProvider({
               corpus,
               loadingCorpus,
               corpusError,
+              onRetryCorpus: ensureCorpus,
               cache,
               onDrill: openLayer2,
               onNavigateClose: closeAll,
@@ -605,6 +622,7 @@ export function RecursivePreviewProvider({
                 corpus,
                 loadingCorpus,
                 corpusError,
+                onRetryCorpus: ensureCorpus,
                 cache,
                 onDrill: drillFromLayer2,
                 onNavigateClose: closeAll,

@@ -146,22 +146,32 @@ export function CommandSearch({
     };
   }, [closeModal, openModal]);
 
-  // Safari 等暂不支持 <dialog closedby="any"> 的点击遮罩轻关闭兜底
+  // Safari 等暂不支持 <dialog closedby="any"> 的点击遮罩轻关闭兜底（双端校验，防止框选文本拖出弹窗误关）
   useEffect(() => {
     const dlg = dialogRef.current;
     if (!dlg || "closedBy" in HTMLDialogElement.prototype) return;
-    const onClick = (event: MouseEvent) => {
-      if (event.target !== dlg) return;
-      const rect = dlg.getBoundingClientRect();
-      const inside =
-        rect.top <= event.clientY &&
-        event.clientY <= rect.top + rect.height &&
-        rect.left <= event.clientX &&
-        event.clientX <= rect.left + rect.width;
-      if (!inside) dlg.close();
+    let pressedOutside = false;
+    const isOutside = (e: PointerEvent) => {
+      const r = dlg.getBoundingClientRect();
+      return (
+        e.clientX < r.left ||
+        e.clientX > r.right ||
+        e.clientY < r.top ||
+        e.clientY > r.bottom
+      );
     };
-    dlg.addEventListener("click", onClick);
-    return () => dlg.removeEventListener("click", onClick);
+    const onDown = (e: PointerEvent) => {
+      pressedOutside = isOutside(e);
+    };
+    const onUp = (e: PointerEvent) => {
+      if (pressedOutside && isOutside(e)) dlg.close();
+    };
+    dlg.addEventListener("pointerdown", onDown);
+    dlg.addEventListener("pointerup", onUp);
+    return () => {
+      dlg.removeEventListener("pointerdown", onDown);
+      dlg.removeEventListener("pointerup", onUp);
+    };
   }, []);
 
   const memberNameMap = useMemo(() => {

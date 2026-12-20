@@ -171,14 +171,20 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
   const isLoadingCorpus = !corpus && (!corpusError || isRetryingCorpus);
   const isLoadingCorpusForSeats = seats.length > 0 && isLoadingCorpus;
   const hasCorpusError = Boolean(corpusError) && !corpus && !isRetryingCorpus;
+  const hasOnlyStaleSeats =
+    Boolean(corpus) && seats.length > 0 && seatMembers.length === 0;
 
   async function handleCopyPrompt() {
     if (hasCorpusError) {
       emitToast("委员文章档案未能载入，请点击「重新载入文章档案」重试。", "warn");
       return;
     }
-    if (isLoadingCorpusForSeats || seatMembers.length === 0) {
+    if (isLoadingCorpusForSeats) {
       emitToast("正在载入委员文章档案，请稍候片刻再复制。", "info");
+      return;
+    }
+    if (seatMembers.length === 0) {
+      emitToast("当前席位中暂无已收录的有效委员，请重新添加或清空席位。", "warn");
       return;
     }
     setCopyFallback(null);
@@ -293,6 +299,11 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
                   重试载入
                 </button>
               </div>
+            ) : isLoadingCorpus &&
+              (isRetryingCorpus || quickQuery.trim().length > 0) ? (
+              <p role="status" className="mt-1.5 text-[11px] text-text-3">
+                正在载入委员档案……
+              </p>
             ) : null}
             {quickSearchMatches.length > 0 ? (
               <ul className="mt-1 divide-y divide-border rounded-[3px] border border-border bg-surface">
@@ -387,7 +398,10 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
               <button
                 type="button"
                 disabled={
-                  seats.length === 0 || isLoadingCorpusForSeats || hasCorpusError
+                  seats.length === 0 ||
+                  isLoadingCorpusForSeats ||
+                  hasCorpusError ||
+                  hasOnlyStaleSeats
                 }
                 onClick={handleCopyPrompt}
                 className="btn-primary min-h-8 px-3 py-1 text-xs"
@@ -396,11 +410,13 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
                   ? "载入文章档案中…"
                   : hasCorpusError && seats.length > 0
                     ? "文章档案未载入"
-                    : copiedPrompt
-                      ? "已复制 ✓"
-                      : "一键复制圆桌辩论 Prompt"}
+                    : hasOnlyStaleSeats
+                      ? "暂无有效席位"
+                      : copiedPrompt
+                        ? "已复制 ✓"
+                        : "一键复制圆桌辩论 Prompt"}
               </button>
-              {hasCorpusError ? (
+              {hasCorpusError && seats.length > 0 ? (
                 <button
                   type="button"
                   onClick={retryCorpusLoad}

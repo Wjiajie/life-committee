@@ -97,6 +97,13 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
   );
 
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const isMountedRef = useRef(true);
+  useEffect(() => {
+    isMountedRef.current = true;
+    return () => {
+      isMountedRef.current = false;
+    };
+  }, []);
   const [authorsById, setAuthorsById] = useState<Record<string, MemberCardItem>>(
     () => getCachedMembersIndex()?.byId ?? {},
   );
@@ -122,10 +129,12 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
     setIndexError(null);
     loadMembersIndexClient()
       .then((bundle) => {
+        if (!isMountedRef.current) return;
         setAuthorsById(bundle.byId);
         setIndexLoaded(true);
       })
       .catch(() => {
+        if (!isMountedRef.current) return;
         setIndexError("委员索引未能载入，请检查网络连接后重试。");
       });
   }, []);
@@ -157,17 +166,27 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
     setCorpusError(null);
     loadPreviewCorpus()
       .then((c) => {
+        if (!isMountedRef.current) return;
         setCorpus(c);
         setCorpusError(null);
       })
       .catch(() => {
+        if (!isMountedRef.current) return;
         setCorpusError("完整文章语料未能载入，请稍后重试。");
       });
   }, []);
 
   // 仅当存在已入席委员或待读文章时，再按需加载单包压缩 preview-corpus.json（节省空桌场景 1.2MB）
   useEffect(() => {
-    if (!needsFullCorpus || getCachedPreviewCorpus()) return;
+    if (!needsFullCorpus || corpus) return;
+    const cached = getCachedPreviewCorpus();
+    if (cached) {
+      const id = window.requestAnimationFrame(() => {
+        setCorpus(cached);
+        setCorpusError(null);
+      });
+      return () => window.cancelAnimationFrame(id);
+    }
     let alive = true;
     loadPreviewCorpus()
       .then((c) => {
@@ -181,7 +200,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
     return () => {
       alive = false;
     };
-  }, [needsFullCorpus]);
+  }, [needsFullCorpus, corpus]);
 
   useEffect(() => {
     if (!undoSeat) return;

@@ -44,10 +44,11 @@ export function RoundtableDeskTray() {
 
   // 仅当有席位需要在折叠条展示头像与姓名时，复用轻量共享委员索引（避免下载完整 preview-corpus）
   useEffect(() => {
-    if (seats.length === 0) return;
-    if (getCachedMembersIndex()) {
+    if (seats.length === 0 || membersById) return;
+    const cached = getCachedMembersIndex();
+    if (cached) {
       const id = window.requestAnimationFrame(() =>
-        setMembersById(getCachedMembersIndex()?.byId ?? null),
+        setMembersById(cached.byId),
       );
       return () => window.cancelAnimationFrame(id);
     }
@@ -60,7 +61,7 @@ export function RoundtableDeskTray() {
     return () => {
       alive = false;
     };
-  }, [seats.length]);
+  }, [seats.length, membersById, pathname, expanded]);
 
   useEffect(() => {
     const onOpenTray = () => setExpanded(true);

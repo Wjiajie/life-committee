@@ -310,6 +310,7 @@ export function StarAtlasClient({
   });
 
   // 零 React 重渲染相机平移：拖拽中通过 rAF 直接更新 SVG <g> transform
+  const svgRef = useRef<SVGSVGElement>(null);
   const cameraGroupRef = useRef<SVGGElement>(null);
   const panRef = useRef({ x: 0, y: 0 });
   const zoomRef = useRef(1);
@@ -801,12 +802,19 @@ export function StarAtlasClient({
     }, 0);
   }
 
-  function onSvgWheel(e: React.WheelEvent<SVGSVGElement>) {
-    if (!e.ctrlKey && !e.metaKey) return;
-    e.preventDefault();
-    const delta = e.deltaY < 0 ? 0.12 : -0.12;
-    setZoom((z) => Math.max(0.75, Math.min(2.0, +(z + delta).toFixed(2))));
-  }
+  // 使用原生 non-passive wheel 监听阻止 Ctrl/Cmd+滚轮触发页面缩放，避免 Chromium passive 报错
+  useEffect(() => {
+    const svg = svgRef.current;
+    if (!svg) return;
+    const onWheel = (e: WheelEvent) => {
+      if (!e.ctrlKey && !e.metaKey) return;
+      e.preventDefault();
+      const delta = e.deltaY < 0 ? 0.12 : -0.12;
+      setZoom((z) => Math.max(0.75, Math.min(2.0, +(z + delta).toFixed(2))));
+    };
+    svg.addEventListener("wheel", onWheel, { passive: false });
+    return () => svg.removeEventListener("wheel", onWheel);
+  }, []);
 
   const briefingMeta = useMemo<BriefingMeta>(() => {
     if (focus?.type === "sector") {
@@ -1045,6 +1053,7 @@ export function StarAtlasClient({
               }
             >
               <svg
+                ref={svgRef}
                 viewBox={`0 0 ${VIEW_W} ${VIEW_H}`}
                 preserveAspectRatio="xMidYMid meet"
                 role="img"
@@ -1058,7 +1067,6 @@ export function StarAtlasClient({
                 onPointerUp={onSvgPointerUp}
                 onPointerCancel={onSvgPointerUp}
                 onLostPointerCapture={onSvgLostPointerCapture}
-                onWheel={onSvgWheel}
                 onClick={() => {
                   if (!dragRef.current.moved && focus) {
                     setFocus(null);

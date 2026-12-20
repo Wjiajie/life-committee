@@ -233,7 +233,14 @@ const topologyCache = new WeakMap<
 
 const starfieldCache = new WeakMap<
   AtlasMemberNode[],
-  Map<string, StarfieldPoint[]>
+  Map<
+    string,
+    {
+      sectors: AtlasSector[];
+      memberSectorMap: Record<string, string[]>;
+      points: StarfieldPoint[];
+    }
+  >
 >();
 
 /** 构建 6 大【星域】与 15 项【交战区】拓扑模型 */
@@ -444,7 +451,9 @@ export function buildFullStarfield(
   const cacheKey = `${cx}:${cy}:${sectors.length}`;
   let byKey = starfieldCache.get(members);
   const hit = byKey?.get(cacheKey);
-  if (hit) return hit;
+  if (hit && hit.sectors === sectors && hit.memberSectorMap === memberSectorMap) {
+    return hit.points;
+  }
 
   const sectorCount = Math.max(1, sectors.length);
   const sectorIdxById = new Map(sectors.map((s, i) => [s.id, i]));
@@ -662,7 +671,7 @@ export function buildFullStarfield(
     byKey = new Map();
     starfieldCache.set(members, byKey);
   }
-  byKey.set(cacheKey, result);
+  byKey.set(cacheKey, { sectors, memberSectorMap, points: result });
   return result;
 }
 

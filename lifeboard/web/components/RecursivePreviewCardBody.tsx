@@ -77,6 +77,7 @@ type BodyProps = {
   corpus: PreviewCorpus | null;
   loadingCorpus: boolean;
   corpusError: string | null;
+  onRetryCorpus?: () => void;
   cache: UserCacheState;
   onDrill: (next: PreviewTarget) => void;
   onNavigateClose: () => void;
@@ -103,12 +104,29 @@ export function RecursivePreviewCardBody({
   corpus,
   loadingCorpus,
   corpusError,
+  onRetryCorpus,
   cache,
   onDrill,
   onNavigateClose,
 }: BodyProps) {
-  if (corpusError) {
-    return <p className="p-4 text-xs text-accent">{corpusError}</p>;
+  if (corpusError && !corpus) {
+    return (
+      <div role="alert" className="space-y-2.5 p-4 text-xs">
+        <p className="text-accent">{corpusError}</p>
+        {onRetryCorpus ? (
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              onRetryCorpus();
+            }}
+            className="btn-ghost min-h-8 px-2.5 py-1 text-xs"
+          >
+            重新载入档案
+          </button>
+        ) : null}
+      </div>
+    );
   }
   if (loadingCorpus || !corpus) {
     return (

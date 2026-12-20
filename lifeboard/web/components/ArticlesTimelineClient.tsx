@@ -1,7 +1,14 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { useCallback, useDeferredValue, useEffect, useMemo, useState } from "react";
+import {
+  useCallback,
+  useDeferredValue,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { ReadToggle } from "@/components/ReadToggle";
 import { SmartLink } from "@/components/SmartLink";
@@ -88,6 +95,14 @@ function ArticlesTimelineInner({
   >("all");
   const [showAllTags, setShowAllTags] = useState(initialTag !== "all");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const isMountedRef = useRef(true);
+
+  useEffect(() => {
+    isMountedRef.current = true;
+    return () => {
+      isMountedRef.current = false;
+    };
+  }, []);
 
   const hasActiveFilters =
     query.trim() !== "" ||
@@ -102,10 +117,12 @@ function ArticlesTimelineInner({
     setFullLoadError(null);
     loadArticlesTimelineClient()
       .then((list) => {
+        if (!isMountedRef.current) return;
         setFullArticles(list);
         setFullLoadError(null);
       })
       .catch(() => {
+        if (!isMountedRef.current) return;
         setFullLoadError("完整文章时间线索引未能载入，当前仅显示最新 40 篇。");
       });
   }, [fullArticles]);
@@ -114,6 +131,9 @@ function ArticlesTimelineInner({
     if (fullArticles) return;
     let alive = true;
     const load = () => {
+      queueMicrotask(() => {
+        if (alive) setFullLoadError(null);
+      });
       loadArticlesTimelineClient()
         .then((list) => {
           if (!alive) return;
@@ -691,10 +711,12 @@ function ArticlesTimelineInner({
                 setFullLoadError(null);
                 loadArticlesTimelineClient()
                   .then((list) => {
+                    if (!isMountedRef.current) return;
                     setFullArticles(list);
                     setVisibleCount(list.length);
                   })
                   .catch(() => {
+                    if (!isMountedRef.current) return;
                     setFullLoadError("完整文章时间线索引未能载入，当前仅显示最新 40 篇。");
                   });
               } else {

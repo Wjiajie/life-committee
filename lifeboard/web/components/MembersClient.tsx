@@ -1,7 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useDeferredValue, useEffect, useMemo, useState } from "react";
+import {
+  useCallback,
+  useDeferredValue,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import {
   IconAtlas,
   IconBookmark,
@@ -63,6 +70,14 @@ export function MembersClient({
   const [viewMode, setViewMode] = useState<ViewMode>("gallery");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [hoveredId, setHoveredId] = useState<string | null>(null);
+  const isMountedRef = useRef(true);
+
+  useEffect(() => {
+    isMountedRef.current = true;
+    return () => {
+      isMountedRef.current = false;
+    };
+  }, []);
 
   const hasActiveFilters =
     query.trim() !== "" ||
@@ -79,10 +94,12 @@ export function MembersClient({
     setFullLoadError(null);
     loadMembersIndexClient()
       .then((bundle) => {
+        if (!isMountedRef.current) return;
         setFullAuthors(bundle.memberCards);
         setFullLoadError(null);
       })
       .catch(() => {
+        if (!isMountedRef.current) return;
         setFullLoadError("完整委员索引未能载入，当前仅显示首屏 48 位。");
       });
   }, [fullAuthors]);
@@ -92,6 +109,9 @@ export function MembersClient({
     if (fullAuthors) return;
     let alive = true;
     const load = () => {
+      queueMicrotask(() => {
+        if (alive) setFullLoadError(null);
+      });
       loadMembersIndexClient()
         .then((bundle) => {
           if (!alive) return;
@@ -691,10 +711,12 @@ export function MembersClient({
                 setFullLoadError(null);
                 loadMembersIndexClient()
                   .then((bundle) => {
+                    if (!isMountedRef.current) return;
                     setFullAuthors(bundle.memberCards);
                     setVisibleCount(bundle.memberCards.length);
                   })
                   .catch(() => {
+                    if (!isMountedRef.current) return;
                     setFullLoadError("完整委员索引未能载入，当前仅显示首屏 48 位。");
                   });
               } else {
