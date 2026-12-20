@@ -43,18 +43,49 @@ export function applyMetaTheme(override: ThemeOverride): void {
   meta.content = override ?? "light dark";
 }
 
+export function setThemePreference(pref: "system" | "light" | "dark"): void {
+  const nextOverride: ThemeOverride = pref === "system" ? null : pref;
+  try {
+    if (nextOverride === null) {
+      window.localStorage.removeItem(THEME_STORAGE_KEY);
+    } else {
+      window.localStorage.setItem(THEME_STORAGE_KEY, nextOverride);
+    }
+  } catch {
+    // 隐私模式或存储受限时仍更新当前文档的 <meta>
+  }
+  applyMetaTheme(nextOverride);
+  if (typeof window !== "undefined") {
+    window.dispatchEvent(new Event(THEME_CHANGE_EVENT));
+  }
+}
+
+export function getActiveThemeOverride(): ThemeOverride {
+  const stored = getStoredTheme();
+  if (stored !== null) return stored;
+  const meta = getMetaEl();
+  if (!meta) return null;
+  return meta.content === "light" || meta.content === "dark"
+    ? meta.content
+    : null;
+}
+
 /**
- * 两态切换（底层三态模型）：
- * - 目标色系 = 当前实际渲染色系的反面
+ * 两态切换（底层三态模型），返回切换后的实际主题与对应偏好值：
+ * - 目标色系 = 当前实际渲染色系的反面（优先读 localStorage，受限时回退读 <meta> 避免隐私模式失效）
  * - 若目标与系统当前偏好不同，持久化写入 literal 值
  * - 若目标与系统当前偏好一致，删除 localStorage 键，恢复跟随系统
  */
-export function toggleTheme(): "light" | "dark" {
+export function toggleThemeWithPreference(): {
+  target: "light" | "dark";
+  preference: "system" | "light" | "dark";
+} {
   const sys = getSystemTheme();
-  const stored = getStoredTheme();
-  const current = stored ?? sys;
+  const currentOverride = getActiveThemeOverride();
+  const current = currentOverride ?? sys;
   const target: "light" | "dark" = current === "dark" ? "light" : "dark";
   const nextOverride: ThemeOverride = target === sys ? null : target;
+  const preference: "system" | "light" | "dark" = nextOverride ?? "system";
 
   try {
     if (nextOverride === null) {
@@ -70,7 +101,11 @@ export function toggleTheme(): "light" | "dark" {
   if (typeof window !== "undefined") {
     window.dispatchEvent(new Event(THEME_CHANGE_EVENT));
   }
-  return target;
+  return { target, preference };
+}
+
+export function toggleTheme(): "light" | "dark" {
+  return toggleThemeWithPreference().target;
 }
 
 export function subscribeThemeStorage(): () => void {

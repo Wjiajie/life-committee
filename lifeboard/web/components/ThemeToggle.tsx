@@ -1,15 +1,24 @@
 "use client";
 
 import { useEffect } from "react";
-import { subscribeThemeStorage, toggleTheme } from "@/lib/theme";
+import {
+  subscribeThemeStorage,
+  toggleThemeWithPreference,
+} from "@/lib/theme";
+import { updateUserPreferences } from "@/lib/user-cache";
 
 export function ThemeToggle() {
   useEffect(() => subscribeThemeStorage(), []);
 
+  function handleToggle() {
+    const { preference } = toggleThemeWithPreference();
+    updateUserPreferences({ theme: preference });
+  }
+
   return (
     <button
       type="button"
-      onClick={() => toggleTheme()}
+      onClick={handleToggle}
       className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-[3px] border border-border bg-transparent px-2 text-text-2 transition-colors hover:border-control hover:bg-surface-2 hover:text-text"
       title="切换昼 / 夜主题"
     >

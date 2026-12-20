@@ -1,0 +1,875 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import module from "node:module";
+import os from "node:os";
+import path from "node:path";
+import { describe, it } from "node:test";
+import { fileURLToPath, pathToFileURL } from "node:url";
+
+// 让 Node 26 原生 TS 执行器支持 Next.js 风格的无扩展名相对导入（如 "./cache-core"）
+module.registerHooks({
+  resolve(specifier, context, nextResolve) {
+    if (
+      (specifier.startsWith("./") || specifier.startsWith("../")) &&
+      !/\.[a-z0-9]+$/i.test(specifier) &&
+      context.parentURL
+    ) {
+      const parentDir = path.dirname(fileURLToPath(context.parentURL));
+      const tsPath = path.resolve(parentDir, `${specifier}.ts`);
+      if (fs.existsSync(tsPath)) {
+        return { url: pathToFileURL(tsPath).href, shortCircuit: true };
+      }
+    }
+    return nextResolve(specifier, context);
+  },
+});
+
+const cacheCore = await import("../lib/cache-core.ts");
+const promptMod = await import("../lib/roundtable-prompt.ts");
+const atlasMod = await import("../lib/atlas-graph.ts");
+const exportFixMod = await import("../scripts/fix-export-segments.mjs");
+
+const webRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const dataDir = path.join(webRoot, "public", "data");
+
+describe("cache-core: 7 席圆桌上限与迁移规则", () => {
+  it("严格限制董事会圆桌最多 7 位委员，拒绝第 8 位并防重复", () => {
+    let state = cacheCore.normalizeUserCache(null, "2026-12-20T00:00:00.000Z");
+    for (let i = 1; i <= 7; i++) {
+      const res = cacheCore.addRoundtableSeat(
+        state,
+        `member-${i}`,
+        "2026-12-20T00:00:00.000Z",
+      );
+      assert.equal(res.status, "added");
+      assert.equal(res.seatCount, i);
+      state = res.state;
+    }
+
+    const dup = cacheCore.addRoundtableSeat(state, "member-3");
+    assert.equal(dup.status, "already_seated");
+    assert.equal(dup.seatCount, 7);
+
+    const eighth = cacheCore.addRoundtableSeat(state, "member-8");
+    assert.equal(eighth.status, "full");
+    assert.equal(eighth.seatCount, 7);
+    assert.equal(eighth.state.data.roundtableSeats.length, 7);
+  });
+
+  it("支持席位上下调序并安全处理边界", () => {
+    let state = cacheCore.normalizeUserCache(null);
+    state = cacheCore.addRoundtableSeat(state, "a").state;
+    state = cacheCore.addRoundtableSeat(state, "b").state;
+    state = cacheCore.addRoundtableSeat(state, "c").state;
+
+    // 边界不动
+    assert.equal(cacheCore.moveRoundtableSeat(state, "a", "up"), state);
+    assert.equal(cacheCore.moveRoundtableSeat(state, "c", "down"), state);
+
+    state = cacheCore.moveRoundtableSeat(state, "b", "up");
+    assert.deepEqual(
+      state.data.roundtableSeats.map((s) => s.id),
+      ["b", "a", "c"],
+    );
+  });
+
+  it("旧版 v2 迁移：保留全部收藏，前 7 位同步入席圆桌", () => {
+    const members = Array.from({ length: 9 }, (_, i) => ({
+      id: `m-${i + 1}`,
+      savedAt: "2026-01-01T00:00:00.000Z",
+    }));
+    const migrated = cacheCore.migrateFromLegacySavedV2(
+      {
+        version: 2,
+        members,
+        readArticles: ["art-1"],
+        note: "我的旧笔记",
+      },
+      "dark",
+    );
+    assert.equal(migrated.schemaVersion, 3);
+    assert.equal(migrated.preferences.theme, "dark");
+    assert.equal(migrated.data.roundtableSeats.length, 7);
+    assert.equal(migrated.data.savedMembers.length, 9);
+    assert.deepEqual(migrated.data.readArticles, ["art-1"]);
+    assert.equal(migrated.data.note, "我的旧笔记");
+  });
+
+  it("标记已读时自动移出待读队列", () => {
+    let state = cacheCore.normalizeUserCache(null);
+    state = cacheCore.toggleWantToReadInState(state, "art-42").state;
+    assert.deepEqual(state.data.wantToReadArticles, ["art-42"]);
+
+    const res = cacheCore.toggleReadArticleInState(state, "art-42");
+    assert.equal(res.isRead, true);
+    assert.deepEqual(res.state.data.readArticles, ["art-42"]);
+    assert.deepEqual(res.state.data.wantToReadArticles, []);
+  });
+
+  it("取消收藏或清空已入席委员时同步维护 roundtableSeats ⊆ savedMembers 不变量（防刷新复活）", () => {
+    let state = cacheCore.normalizeUserCache(null);
+    state = cacheCore.addRoundtableSeat(state, "ethan-mollick").state;
+    assert.deepEqual(
+      state.data.roundtableSeats.map((s) => s.id),
+      ["ethan-mollick"],
+    );
+    assert.deepEqual(
+      state.data.savedMembers.map((m) => m.id),
+      ["ethan-mollick"],
+    );
+
+    const toggled = cacheCore.toggleSavedMemberInState(state, "ethan-mollick");
+    assert.equal(toggled.isSaved, false);
+    assert.equal(toggled.alsoRemovedFromSeat, true);
+    assert.equal(toggled.state.data.roundtableSeats.length, 0);
+    assert.equal(toggled.state.data.savedMembers.length, 0);
+
+    // 模拟刷新重新 normalize：绝不会僵尸复活
+    const afterReload = cacheCore.normalizeUserCache(toggled.state);
+    assert.equal(afterReload.data.roundtableSeats.length, 0);
+    assert.equal(afterReload.data.savedMembers.length, 0);
+
+    // 批量入席严守 7 席上限
+    const batch = cacheCore.addRoundtableSeatsBatchInState(afterReload, [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+    ]);
+    assert.equal(batch.addedIds.length, 7);
+    assert.equal(batch.skippedFull, 2);
+    assert.equal(batch.seatCount, 7);
+
+    const cleared = cacheCore.clearSavedMembersInState(batch.state);
+    assert.equal(cleared.data.savedMembers.length, 0);
+    assert.equal(cleared.data.roundtableSeats.length, 0);
+  });
+});
+
+describe("cache-core: 本地 JSON 备份导出、严格校验与合并/覆盖恢复", () => {
+  it("完整往返（export -> JSON -> parse -> replace restore）零信息丢失", () => {
+    let state = cacheCore.normalizeUserCache(null, "2026-12-20T01:00:00.000Z");
+    state = cacheCore.addRoundtableSeat(state, "charlie-munger").state;
+    state = cacheCore.addRoundtableSeat(state, "ethan-mollick").state;
+    state = cacheCore.toggleWantToReadInState(state, "art-100").state;
+    state = cacheCore.toggleReadArticleInState(state, "art-200").state;
+    state = {
+      ...state,
+      preferences: {
+        ...state.preferences,
+        theme: "dark",
+        atlasMode: "zones",
+        hoverPreview: false,
+        debateStyle: "socratic",
+      },
+      data: {
+        ...state.data,
+        debateTopic: "AI 时代我的护城河在哪里？",
+        note: "只保存在本地的私密反思",
+      },
+    };
+
+    const envelope = cacheCore.buildBackupPayload(state, "2026-12-20T02:00:00.000Z");
+    assert.equal(envelope.format, "life-committee-backup");
+    assert.equal(envelope.summary.roundtableSeatCount, 2);
+    assert.equal(envelope.summary.wantToReadCount, 1);
+
+    const parsed = cacheCore.parseBackupPayload(
+      JSON.stringify(envelope),
+      new Set(["charlie-munger", "ethan-mollick"]),
+    );
+    assert.equal(parsed.ok, true);
+    assert.equal(parsed.warnings.length, 0);
+
+    const restored = cacheCore.applyBackupRestore(
+      cacheCore.normalizeUserCache(null),
+      parsed.state,
+      "replace",
+    );
+    assert.equal(restored.state.preferences.theme, "dark");
+    assert.equal(restored.state.preferences.atlasMode, "zones");
+    assert.equal(restored.state.preferences.hoverPreview, false);
+    assert.equal(restored.state.preferences.debateStyle, "socratic");
+    assert.deepEqual(
+      restored.state.data.roundtableSeats.map((s) => s.id),
+      ["charlie-munger", "ethan-mollick"],
+    );
+    assert.equal(restored.state.data.debateTopic, "AI 时代我的护城河在哪里？");
+    assert.equal(restored.state.data.note, "只保存在本地的私密反思");
+  });
+
+  it("合并恢复超出 7 席时准确截断至 7 席并将溢出保留在收藏库", () => {
+    let local = cacheCore.normalizeUserCache(null);
+    for (const id of ["a", "b", "c", "d", "e"]) {
+      local = cacheCore.addRoundtableSeat(local, id).state;
+    }
+    let incoming = cacheCore.normalizeUserCache(null);
+    for (const id of ["e", "f", "g", "h", "i"]) {
+      incoming = cacheCore.addRoundtableSeat(incoming, id).state;
+    }
+    const merged = cacheCore.applyBackupRestore(local, incoming, "merge");
+    assert.equal(merged.truncatedSeats, 2);
+    assert.deepEqual(
+      merged.state.data.roundtableSeats.map((s) => s.id),
+      ["a", "b", "c", "d", "e", "f", "g"],
+    );
+    assert.equal(merged.state.data.savedMembers.length, 9);
+  });
+
+  it("拒绝损坏 JSON、数组、无关对象与超体积文件，且过滤已淘汰 ID 并提示", () => {
+    assert.equal(cacheCore.parseBackupPayload("").ok, false);
+    assert.equal(cacheCore.parseBackupPayload("{bad json").ok, false);
+    assert.equal(cacheCore.parseBackupPayload("[]").ok, false);
+    assert.equal(cacheCore.parseBackupPayload('{"hello":"world"}').ok, false);
+    assert.equal(
+      cacheCore.parseBackupPayload("x".repeat(cacheCore.MAX_BACKUP_FILE_BYTES + 10))
+        .ok,
+      false,
+    );
+
+    const payloadWithRetired = cacheCore.buildBackupPayload(
+      cacheCore.addRoundtableSeat(
+        cacheCore.addRoundtableSeat(cacheCore.normalizeUserCache(null), "valid-1")
+          .state,
+        "retired-999",
+      ).state,
+    );
+    const parsed = cacheCore.parseBackupPayload(
+      JSON.stringify(payloadWithRetired),
+      new Set(["valid-1"]),
+    );
+    assert.equal(parsed.ok, true);
+    assert.deepEqual(
+      parsed.state.data.roundtableSeats.map((s) => s.id),
+      ["valid-1"],
+    );
+    assert.ok(parsed.warnings.length > 0);
+  });
+
+  it("解析超 7 席 v3 备份时不丢失溢出席位、校验 prismPair，且合并旧版 v2 保留本机偏好与备忘长度限制", () => {
+    // 构造 9 席但 savedMembers 为空的 v3 备份：第 8、9 席必须被保留进 savedMembers
+    const nineSeatsPayload = JSON.stringify({
+      app: "life-committee",
+      format: "life-committee-backup",
+      schemaVersion: 3,
+      preferences: { theme: "light" },
+      data: {
+        roundtableSeats: Array.from({ length: 9 }, (_, i) => ({
+          id: `m-${i + 1}`,
+          savedAt: "2026-01-01T00:00:00.000Z",
+        })),
+        savedMembers: [],
+        prismPair: ["retired-x", "m-2"],
+      },
+    });
+    const validIds = new Set(Array.from({ length: 9 }, (_, i) => `m-${i + 1}`));
+    const parsed9 = cacheCore.parseBackupPayload(nineSeatsPayload, validIds);
+    assert.equal(parsed9.ok, true);
+    assert.equal(parsed9.state.data.roundtableSeats.length, 7);
+    assert.equal(parsed9.state.data.savedMembers.length, 9);
+    assert.ok(validIds.has(parsed9.state.data.prismPair[0]));
+    assert.equal(parsed9.state.data.prismPair[1], "m-2");
+
+    // 合并旧版 v2 备份时保留本机偏好，且超长备忘不突破 20000 字符
+    let local = cacheCore.normalizeUserCache(null);
+    local = {
+      ...local,
+      preferences: {
+        ...local.preferences,
+        theme: "dark",
+        atlasTheme: "archival",
+        hoverPreview: false,
+      },
+      data: {
+        ...local.data,
+        note: "A".repeat(15000),
+      },
+    };
+    const v2Parsed = cacheCore.parseBackupPayload(
+      JSON.stringify({
+        version: 2,
+        members: [{ id: "m-1", savedAt: "2026-01-01T00:00:00.000Z" }],
+        readArticles: [],
+        note: "B".repeat(15000),
+      }),
+    );
+    assert.equal(v2Parsed.ok, true);
+    const merged = cacheCore.applyBackupRestore(local, v2Parsed.state, "merge");
+    assert.equal(merged.state.preferences.theme, "dark");
+    assert.equal(merged.state.preferences.atlasTheme, "archival");
+    assert.equal(merged.state.preferences.hoverPreview, false);
+    assert.ok(merged.state.data.note.length <= 20000);
+  });
+});
+
+describe("roundtable-prompt: 动态阵营圆桌辩论 Prompt 生成", () => {
+  const sampleSeats = Array.from({ length: 9 }, (_, i) => ({
+    id: `m-${i + 1}`,
+    catalog_no: i + 1,
+    name: `委员${i + 1}`,
+    name_en: `Member ${i + 1}`,
+    role: "思想者",
+    lens: ["透镜A", "透镜B"],
+    when_to_consult: "遇到复杂决策时",
+    quote_hook: "保持清醒判断",
+    articles: [
+      {
+        title: `代表作 ${i + 1}`,
+        published_at: i === 0 ? null : "2026-01-10",
+        date_status: i === 0 ? "undated" : "verified",
+        mental_models: ["第一性原理"],
+        summary: "原创导读摘要",
+        url: `https://example.com/${i + 1}`,
+      },
+    ],
+  }));
+
+  it("0 席时给出清晰提示而非崩溃", () => {
+    const out = promptMod.buildRoundtableDebatePrompt({
+      topic: "测试议题",
+      seats: [],
+    });
+    assert.match(out, /尚未召集圆桌委员/);
+    assert.match(out, /测试议题/);
+  });
+
+  it("超过 7 席传入时严格截断为 7 席并写入 1–7 阵营自主划分指令", () => {
+    const out = promptMod.buildRoundtableDebatePrompt({
+      topic: "要不要离开大厂做独立产品？",
+      seats: sampleSeats,
+      style: "sharp",
+      includeArticleBriefs: true,
+      includeNote: false,
+      userNote: "绝不应泄露的私密笔记",
+    });
+    assert.match(out, /共 7 \/ 7 席/);
+    assert.match(out, /最少 1 个阵营 ～ 最多 7 个阵营/);
+    assert.match(out, /源站未标日期/);
+    assert.match(out, /代表作 7/);
+    assert.doesNotMatch(out, /代表作 8/);
+    assert.doesNotMatch(out, /绝不应泄露的私密笔记/);
+  });
+
+  it("开启 includeNote 时正确注入补充背景", () => {
+    const out = promptMod.buildRoundtableDebatePrompt({
+      topic: "测试",
+      seats: sampleSeats.slice(0, 3),
+      includeNote: true,
+      userNote: "这是我的补充背景",
+    });
+    assert.match(out, /最少 1 个阵营 ～ 最多 3 个阵营/);
+    assert.match(out, /这是我的补充背景/);
+  });
+
+  it("1 席与 2 席 Prompt 不出现数学矛盾/空区间，且 lookup 命令使用真实 --id 参数", () => {
+    const one = promptMod.buildRoundtableDebatePrompt({
+      topic: "单席压力测试",
+      seats: sampleSeats.slice(0, 1),
+    });
+    assert.doesNotMatch(one, /2 ≤ M < 1/);
+    assert.match(one, /外部反方审计员/);
+
+    const two = promptMod.buildRoundtableDebatePrompt({
+      topic: "双席对撞测试",
+      seats: sampleSeats.slice(0, 2),
+    });
+    assert.doesNotMatch(two, /2 ≤ M < 2/);
+    assert.match(two, /最少 1 个阵营 ～ 最多 2 个阵营/);
+
+    const cmd = promptMod.buildSkillLookupCommand(["charlie-munger", "ethan-mollick"]);
+    assert.equal(
+      cmd,
+      "python skills/life-committee/scripts/lookup.py --id charlie-munger,ethan-mollick",
+    );
+    assert.doesNotMatch(cmd, /--member/);
+    assert.doesNotMatch(cmd, /&&/);
+  });
+});
+
+describe("atlas-graph: 基于真实 382 委员数据的【星域】与【交战区】拓扑计算", () => {
+  const rawAuthors = JSON.parse(
+    fs.readFileSync(path.join(dataDir, "authors.json"), "utf8"),
+  ).authors;
+  const rawDilemmas = JSON.parse(
+    fs.readFileSync(path.join(dataDir, "dilemmas.json"), "utf8"),
+  ).groups;
+  const rawTags = JSON.parse(
+    fs.readFileSync(path.join(dataDir, "tags.json"), "utf8"),
+  ).tags;
+
+  const atlasMembers = rawAuthors.map((a) => {
+    const sig =
+      a.articles.find((x) => x.id === a.signature_article_id) ??
+      a.articles[0] ??
+      null;
+    const tagSet = new Set();
+    const dilSet = new Set(a.primary_dilemmas);
+    for (const art of a.articles) {
+      for (const t of art.tags || []) tagSet.add(t);
+      for (const d of art.dilemmas || []) dilSet.add(d.id);
+    }
+    return {
+      id: a.id,
+      catalog_no: a.catalog_no,
+      name: a.name,
+      name_en: a.name_en,
+      role: a.role,
+      mark: a.mark,
+      avatar: a.avatar ?? null,
+      featured: a.featured,
+      article_count: a.article_count,
+      primary_dilemmas: a.primary_dilemmas,
+      all_dilemmas: Array.from(dilSet),
+      tags: Array.from(tagSet),
+      lens: a.lens,
+      when_to_consult: a.when_to_consult,
+      quote_hook: a.quote_hook,
+      sig_id: sig?.id ?? null,
+      sig_title: sig?.title ?? null,
+      sig_url: sig?.url ?? null,
+      sig_date: sig?.published_at ?? null,
+      sig_status: sig?.date_status ?? "undated",
+      sig_minutes: sig?.est_minutes ?? null,
+      sig_models: (sig?.mental_models || []).slice(0, 3),
+    };
+  });
+
+  const { sectors, zones, memberSectorMap } = atlasMod.buildAtlasTopology(
+    atlasMembers,
+    rawDilemmas,
+    rawTags,
+  );
+
+  it("固定银河 382 颗星坐标安全、严格避开内环核心、低重叠且绝对确定", () => {
+    assert.equal(atlasMembers.length, 382);
+    assert.equal(sectors.length, 6);
+    assert.equal(zones.length, 15);
+    for (const s of sectors) {
+      assert.ok(s.memberIds.length > 0, `星域 ${s.name} 应有关联委员`);
+    }
+    for (const z of zones) {
+      assert.ok(z.primaryMemberIds.length >= 6, `交战区 ${z.name} 应有主攻委员`);
+    }
+
+    const starsA = atlasMod.buildFullStarfield(
+      atlasMembers,
+      sectors,
+      memberSectorMap,
+    );
+    const starsB = atlasMod.buildFullStarfield(
+      atlasMembers,
+      sectors,
+      memberSectorMap,
+    );
+    assert.equal(starsA.length, 382);
+    assert.deepEqual(starsA, starsB, "两次计算结果必须逐位一致");
+
+    for (const st of starsA) {
+      assert.ok(Number.isFinite(st.x) && Number.isFinite(st.y));
+      assert.equal(st.x, Math.round(st.x * 10) / 10);
+      assert.equal(st.y, Math.round(st.y * 10) / 10);
+      assert.ok(
+        st.x >= 58 && st.x <= 942 && st.y >= 48 && st.y <= 672,
+        `恒星 ${st.id} 坐标越界: (${st.x}, ${st.y})`,
+      );
+      const innerNorm =
+        ((st.x - 500) / 220) ** 2 + ((st.y - 360) / 186) ** 2;
+      assert.ok(
+        innerNorm >= 0.98,
+        `恒星 ${st.id} 侵入内环禁区: (${st.x}, ${st.y}) norm=${innerNorm.toFixed(3)}`,
+      );
+    }
+
+    let minPairDist = Infinity;
+    const nearestDists = [];
+    for (let i = 0; i < starsA.length; i++) {
+      let nearest = Infinity;
+      for (let j = 0; j < starsA.length; j++) {
+        if (i === j) continue;
+        const d = Math.hypot(starsA[i].x - starsA[j].x, starsA[i].y - starsA[j].y);
+        if (d < nearest) nearest = d;
+        if (j > i && d < minPairDist) minPairDist = d;
+      }
+      nearestDists.push(nearest);
+    }
+    nearestDists.sort((a, b) => a - b);
+    const medianNearest = nearestDists[Math.floor(nearestDists.length / 2)];
+    assert.ok(
+      minPairDist >= 14,
+      `两两最小间距过小: ${minPairDist.toFixed(2)}px（要求 >= 14px）`,
+    );
+    assert.ok(
+      medianNearest >= 20,
+      `中位最近邻间距过小: ${medianNearest.toFixed(2)}px（要求 >= 20px）`,
+    );
+  });
+
+  it("filterAndSortAtlasMembers: 全量返回无截断，支持星域子标、交战区角色与排序模式", () => {
+    const allMembers = atlasMod.filterAndSortAtlasMembers({
+      mode: "sectors",
+      focus: null,
+      members: atlasMembers,
+      sectors,
+      zones,
+      memberSectorMap,
+      seatedIds: [],
+    });
+    assert.equal(allMembers.length, 382);
+
+    const aiSector = sectors.find((s) => s.id === "sector-ai");
+    assert.ok(aiSector);
+    const byTag = atlasMod.filterAndSortAtlasMembers({
+      mode: "sectors",
+      focus: { type: "sector", id: aiSector.id, tagId: "human-ai-workflow" },
+      members: atlasMembers,
+      sectors,
+      zones,
+      memberSectorMap,
+      seatedIds: [],
+    });
+    assert.ok(byTag.length > 0);
+    for (const m of byTag) assert.ok(m.tags.includes("human-ai-workflow"));
+
+    const zonePrim = atlasMod.filterAndSortAtlasMembers({
+      mode: "zones",
+      focus: { type: "zone", id: "ai-shift" },
+      members: atlasMembers,
+      sectors,
+      zones,
+      memberSectorMap,
+      seatedIds: [],
+      zoneRoleFilter: "primary",
+    });
+    assert.ok(zonePrim.length > 0);
+    for (const m of zonePrim) assert.ok(m.primary_dilemmas.includes("ai-shift"));
+
+    const zoneSec = atlasMod.filterAndSortAtlasMembers({
+      mode: "zones",
+      focus: { type: "zone", id: "ai-shift" },
+      members: atlasMembers,
+      sectors,
+      zones,
+      memberSectorMap,
+      seatedIds: [],
+      zoneRoleFilter: "secondary",
+    });
+    for (const m of zoneSec) assert.ok(!m.primary_dilemmas.includes("ai-shift"));
+
+    const byArticles = atlasMod.filterAndSortAtlasMembers({
+      mode: "sectors",
+      focus: null,
+      members: atlasMembers,
+      sectors,
+      zones,
+      memberSectorMap,
+      seatedIds: [],
+      sortMode: "articles",
+    });
+    for (let i = 1; i < byArticles.length; i++) {
+      assert.ok(byArticles[i - 1].article_count >= byArticles[i].article_count);
+    }
+
+    const byLatest = atlasMod.filterAndSortAtlasMembers({
+      mode: "sectors",
+      focus: null,
+      members: atlasMembers,
+      sectors,
+      zones,
+      memberSectorMap,
+      seatedIds: [],
+      sortMode: "latest",
+    });
+    const dateKey = (m) => (!m.sig_date || m.sig_status === "undated" ? "" : m.sig_date);
+    for (let i = 1; i < byLatest.length; i++) {
+      assert.ok(dateKey(byLatest[i - 1]) >= dateKey(byLatest[i]));
+    }
+
+    const tailMember = atlasMembers[atlasMembers.length - 1];
+    const memberLocked = atlasMod.filterAndSortAtlasMembers({
+      mode: "sectors",
+      focus: { type: "member", id: tailMember.id },
+      members: atlasMembers,
+      sectors,
+      zones,
+      memberSectorMap,
+      seatedIds: [],
+    });
+    assert.equal(memberLocked[0].id, tailMember.id);
+  });
+
+  it("computeVirtualWindow: 正确处理空集、首屏、中段、触底、超大视口截断与预热不重叠", () => {
+    const empty = atlasMod.computeVirtualWindow({
+      scrollTop: 0,
+      viewportHeight: 600,
+      itemHeight: 112,
+      totalCount: 0,
+    });
+    assert.equal(empty.visibleEnd, -1);
+    assert.deepEqual(empty.prewarmIndices, []);
+
+    const top = atlasMod.computeVirtualWindow({
+      scrollTop: 0,
+      viewportHeight: 620,
+      itemHeight: 112,
+      totalCount: 198,
+    });
+    assert.equal(top.visibleStart, 0);
+    assert.ok(top.visibleEnd >= 4 && top.visibleEnd <= 5);
+    assert.equal(top.primaryIndex, 0);
+    assert.ok(top.prewarmIndices.every((idx) => idx > top.visibleEnd));
+
+    const mid = atlasMod.computeVirtualWindow({
+      scrollTop: 60 * 112,
+      viewportHeight: 620,
+      itemHeight: 112,
+      totalCount: 198,
+    });
+    assert.equal(mid.visibleStart, 60);
+    assert.ok(mid.visibleEnd <= 65);
+    assert.ok(
+      mid.prewarmIndices.every(
+        (idx) => idx < mid.visibleStart || idx > mid.visibleEnd,
+      ),
+    );
+
+    const end = atlasMod.computeVirtualWindow({
+      scrollTop: 99999,
+      viewportHeight: 620,
+      itemHeight: 112,
+      totalCount: 198,
+    });
+    assert.equal(end.visibleEnd, 197);
+
+    const huge = atlasMod.computeVirtualWindow({
+      scrollTop: 0,
+      viewportHeight: 2400,
+      itemHeight: 112,
+      totalCount: 198,
+      maxVisibleStars: 6,
+    });
+    assert.equal(huge.visibleEnd - huge.visibleStart + 1, 6);
+  });
+
+  it("resolveActiveLabelPositions: 6 颗紧密相邻同象限与边缘恒星标签零越界零重叠", () => {
+    const crowded = [
+      { id: "a", x: 860, y: 180, label: "Scott Alexander" },
+      { id: "b", x: 870, y: 190, label: "Paul Graham" },
+      { id: "c", x: 855, y: 202, label: "Andy Matuschak" },
+      { id: "d", x: 865, y: 212, label: "Gwern Branwen" },
+      { id: "e", x: 848, y: 222, label: "Derek Sivers" },
+      { id: "f", x: 872, y: 230, label: "Naval Ravikant" },
+    ];
+    const resolved = atlasMod.resolveActiveLabelPositions(crowded);
+    assert.equal(resolved.length, 6);
+
+    const estimateW = (t) => {
+      let w = 0;
+      for (let i = 0; i < t.length; i++) w += t.charCodeAt(i) > 127 ? 11.2 : 6.6;
+      return Math.max(28, w + 12);
+    };
+    const boxes = resolved.map((p, idx) => {
+      const w = estimateW(crowded[idx].label);
+      const left =
+        p.anchor === "start" ? p.lx : p.anchor === "end" ? p.lx - w : p.lx - w / 2;
+      return {
+        id: p.id,
+        left,
+        right: left + w,
+        top: p.ly - 9,
+        bottom: p.ly + 9,
+      };
+    });
+    for (const b of boxes) {
+      assert.ok(b.left >= 15 && b.right <= 985, `标签 ${b.id} 水平越界`);
+      assert.ok(b.top >= 12 && b.bottom <= 710, `标签 ${b.id} 垂直越界`);
+    }
+    for (let i = 0; i < boxes.length; i++) {
+      for (let j = i + 1; j < boxes.length; j++) {
+        const a = boxes[i];
+        const b = boxes[j];
+        const overlapX = Math.min(a.right, b.right) - Math.max(a.left, b.left);
+        const overlapY = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
+        assert.ok(
+          !(overlapX > 0 && overlapY > 0),
+          `标签 ${a.id} 与 ${b.id} 发生重叠: (${overlapX.toFixed(1)}, ${overlapY.toFixed(1)})`,
+        );
+      }
+    }
+  });
+
+  it("computeGalaxyFrame: 全部 6 大星域与 15 项交战区首/中/末三窗口激活星均零断链", () => {
+    const starfield = atlasMod.buildFullStarfield(
+      atlasMembers,
+      sectors,
+      memberSectorMap,
+    );
+    const starById = new Map(starfield.map((st) => [st.id, st]));
+    const sectorInners = atlasMod.buildInnerNodes("sectors", sectors, zones);
+    const zoneInners = atlasMod.buildInnerNodes("zones", sectors, zones);
+
+    for (const node of sectorInners) {
+      assert.equal(node.x, Math.round(node.x * 10) / 10);
+      assert.equal(node.y, Math.round(node.y * 10) / 10);
+      assert.match(node.archivalHex, /^#[0-9A-F]{6}$/i);
+      assert.notEqual(node.archivalHex, node.accentHex);
+    }
+    for (const node of zoneInners) {
+      assert.equal(node.x, Math.round(node.x * 10) / 10);
+      assert.equal(node.y, Math.round(node.y * 10) / 10);
+      assert.match(node.archivalHex, /^#[0-9A-F]{6}$/i);
+    }
+
+    for (const s of sectors) {
+      const matched = atlasMod.filterAndSortAtlasMembers({
+        mode: "sectors",
+        focus: { type: "sector", id: s.id },
+        members: atlasMembers,
+        sectors,
+        zones,
+        memberSectorMap,
+        seatedIds: [],
+      });
+      const sampleStarts = [0, Math.floor(matched.length / 2), Math.max(0, matched.length - 6)];
+      for (const startIdx of sampleStarts) {
+        const win = atlasMod.computeVirtualWindow({
+          scrollTop: startIdx * 112,
+          viewportHeight: 620,
+          itemHeight: 112,
+          totalCount: matched.length,
+        });
+        const frame = atlasMod.computeGalaxyFrame({
+          mode: "sectors",
+          focus: { type: "sector", id: s.id },
+          innerNodes: sectorInners,
+          starById,
+          matchedMembers: matched,
+          window: win,
+          spotlightMemberId: null,
+          memberSectorMap,
+          seatedSet: new Set(),
+        });
+        const linked = new Set(
+          frame.edges
+            .filter((e) => e.sourceId === s.id && e.tier !== "prewarm")
+            .map((e) => e.targetId),
+        );
+        for (const st of frame.activeStars) {
+          assert.ok(
+            linked.has(st.member.id),
+            `星域 ${s.id} 窗口 @${startIdx} 遗漏 ${st.member.id} 主航线`,
+          );
+        }
+      }
+    }
+
+    for (const z of zones) {
+      const matched = atlasMod.filterAndSortAtlasMembers({
+        mode: "zones",
+        focus: { type: "zone", id: z.id },
+        members: atlasMembers,
+        sectors,
+        zones,
+        memberSectorMap,
+        seatedIds: [],
+      });
+      const sampleStarts = [0, Math.floor(matched.length / 2), Math.max(0, matched.length - 6)];
+      for (const startIdx of sampleStarts) {
+        const win = atlasMod.computeVirtualWindow({
+          scrollTop: startIdx * 112,
+          viewportHeight: 620,
+          itemHeight: 112,
+          totalCount: matched.length,
+        });
+        const frame = atlasMod.computeGalaxyFrame({
+          mode: "zones",
+          focus: { type: "zone", id: z.id },
+          innerNodes: zoneInners,
+          starById,
+          matchedMembers: matched,
+          window: win,
+          spotlightMemberId: null,
+          memberSectorMap,
+          seatedSet: new Set(),
+        });
+        const linked = new Set(
+          frame.edges
+            .filter((e) => e.sourceId === z.id && e.tier !== "prewarm")
+            .map((e) => e.targetId),
+        );
+        for (const st of frame.activeStars) {
+          assert.ok(
+            linked.has(st.member.id),
+            `交战区 ${z.id} 窗口 @${startIdx} 遗漏 ${st.member.id} 航线`,
+          );
+        }
+      }
+    }
+  });
+});
+
+describe("fix-export-segments: 扁平化 Windows 静态导出异常 RSC 目录", () => {
+  it("将单层与多层动态 __next.* 目录还原为点分平面文件，保护 _next/ 且幂等", () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "lifeboard-export-fix-"));
+    try {
+      // 模拟 Windows 下 Next.js 16.4.6 错误输出的目录结构
+      fs.mkdirSync(path.join(tmp, "_next", "static", "chunks"), { recursive: true });
+      fs.writeFileSync(path.join(tmp, "_next", "static", "chunks", "app.js"), "ok");
+
+      fs.mkdirSync(path.join(tmp, "board", "__next.board"), { recursive: true });
+      fs.writeFileSync(
+        path.join(tmp, "board", "__next.board", "__PAGE__.txt"),
+        "board-rsc",
+      );
+
+      fs.mkdirSync(path.join(tmp, "dilemmas", "office", "__next.dilemmas", "$d$id"), {
+        recursive: true,
+      });
+      fs.writeFileSync(
+        path.join(tmp, "dilemmas", "office", "__next.dilemmas", "$d$id", "__PAGE__.txt"),
+        "office-rsc",
+      );
+
+      const first = exportFixMod.flattenBrokenStaticSegmentDirs(tmp);
+      assert.equal(first.flattenedDirs, 2);
+      assert.equal(first.movedFiles, 2);
+
+      assert.equal(
+        fs.readFileSync(path.join(tmp, "board", "__next.board.__PAGE__.txt"), "utf8"),
+        "board-rsc",
+      );
+      assert.equal(
+        fs.readFileSync(
+          path.join(tmp, "dilemmas", "office", "__next.dilemmas.$d$id.__PAGE__.txt"),
+          "utf8",
+        ),
+        "office-rsc",
+      );
+      assert.equal(fs.existsSync(path.join(tmp, "board", "__next.board")), false);
+      assert.equal(
+        fs.existsSync(path.join(tmp, "dilemmas", "office", "__next.dilemmas")),
+        false,
+      );
+      assert.equal(
+        fs.readFileSync(path.join(tmp, "_next", "static", "chunks", "app.js"), "utf8"),
+        "ok",
+      );
+
+      // 幂等二次运行：不报错且无额外改动
+      const second = exportFixMod.flattenBrokenStaticSegmentDirs(tmp);
+      assert.equal(second.flattenedDirs, 0);
+      assert.equal(second.movedFiles, 0);
+
+      // 目录不存在时明确报错
+      assert.throws(() =>
+        exportFixMod.flattenBrokenStaticSegmentDirs(path.join(tmp, "missing-dir")),
+      );
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+});

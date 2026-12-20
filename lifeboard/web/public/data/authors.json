@@ -1757,7 +1757,7 @@
       "name_en": "Kevin Simler",
       "kind": "person",
       "article_count": 10,
-      "avatar": null,
+      "avatar": "/avatars/kevin-simler-ink.png",
       "mark": {
         "glyph": "KS",
         "kind": "person",
@@ -2277,7 +2277,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "john-s-hammond",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
@@ -2289,7 +2289,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "jeff-bezos",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         }
       ],
@@ -3202,7 +3202,7 @@
       "name_en": "David Perell",
       "kind": "person",
       "article_count": 6,
-      "avatar": null,
+      "avatar": "/avatars/david-perell-ink.png",
       "mark": {
         "glyph": "DP",
         "kind": "person",
@@ -3550,11 +3550,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "richard-dawkins",
+          "id": "maggie-appleton",
           "relation": "同题共鸣"
         },
         {
-          "id": "friedrich-nietzsche",
+          "id": "richard-dawkins",
           "relation": "同题共鸣"
         },
         {
@@ -4499,7 +4499,7 @@
       "name_en": "Henrik Karlsson",
       "kind": "person",
       "article_count": 8,
-      "avatar": null,
+      "avatar": "/avatars/henrik-karlsson-ink.png",
       "mark": {
         "glyph": "HK",
         "kind": "person",
@@ -4535,11 +4535,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "friedrich-hayek",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
-          "id": "shawn-wang",
+          "id": "andy-matuschak",
           "relation": "同题共鸣"
         },
         {
@@ -4925,7 +4925,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "derek-sivers",
+          "id": "alan-kay",
           "relation": "同题共鸣"
         },
         {
@@ -6148,11 +6148,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "charlie-munger",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         },
         {
-          "id": "naval-ravikant",
+          "id": "charlie-munger",
           "relation": "视角对照"
         }
       ],
@@ -6832,7 +6832,7 @@
       "name_en": "Alan Kay",
       "kind": "person",
       "article_count": 3,
-      "avatar": null,
+      "avatar": "/avatars/alan-kay-ink.png",
       "mark": {
         "glyph": "凯",
         "kind": "person",
@@ -7254,7 +7254,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "simon-willison",
+          "id": "andy-matuschak",
           "relation": "同题共鸣"
         },
         {
@@ -7480,7 +7480,7 @@
       "name_en": "Eliezer Yudkowsky",
       "kind": "person",
       "article_count": 3,
-      "avatar": null,
+      "avatar": "/avatars/eliezer-yudkowsky-ink.png",
       "mark": {
         "glyph": "EY",
         "kind": "person",
@@ -7523,15 +7523,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "视角对照"
+        },
+        {
           "id": "herbert-simon",
           "relation": "视角对照"
         },
         {
           "id": "jeff-bezos",
-          "relation": "视角对照"
-        },
-        {
-          "id": "naval-ravikant",
           "relation": "视角对照"
         }
       ],
@@ -7699,11 +7699,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "michael-simmons",
+          "id": "andy-matuschak",
           "relation": "同题共鸣"
         },
         {
-          "id": "andy-matuschak",
+          "id": "michael-simmons",
           "relation": "同题共鸣"
         },
         {
@@ -7715,7 +7715,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "joan-didion",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         }
       ],
@@ -7901,15 +7901,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "视角对照"
+        },
+        {
           "id": "patrick-collison",
           "relation": "视角对照"
         },
         {
           "id": "naval-ravikant",
-          "relation": "视角对照"
-        },
-        {
-          "id": "tim-urban",
           "relation": "视角对照"
         }
       ],
@@ -8606,15 +8606,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "视角对照"
+        },
+        {
           "id": "naval-ravikant",
           "relation": "视角对照"
         },
         {
           "id": "tim-urban",
-          "relation": "视角对照"
-        },
-        {
-          "id": "alex-danco",
           "relation": "视角对照"
         }
       ],
@@ -9338,7 +9338,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "brene-brown",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
@@ -9488,15 +9488,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "方法互补"
+        },
+        {
           "id": "ben-thompson",
           "relation": "方法互补"
         },
         {
           "id": "herbert-simon",
-          "relation": "方法互补"
-        },
-        {
-          "id": "paul-graham",
           "relation": "方法互补"
         }
       ],
@@ -9786,15 +9786,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "视角对照"
+        },
+        {
           "id": "jeff-bezos",
           "relation": "视角对照"
         },
         {
           "id": "herbert-simon",
-          "relation": "视角对照"
-        },
-        {
-          "id": "patrick-collison",
           "relation": "视角对照"
         }
       ],
@@ -9938,12 +9938,12 @@
           "relation": "视角对照"
         },
         {
-          "id": "simon-willison",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         },
         {
-          "id": "bertrand-russell",
-          "relation": "视角对照"
+          "id": "simon-willison",
+          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -10038,7 +10038,7 @@
       "name_en": "Atul Gawande",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/atul-gawande-ink.png",
       "mark": {
         "glyph": "AG",
         "kind": "person",
@@ -10082,15 +10082,15 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "bertrand-russell",
-          "relation": "视角对照"
-        },
-        {
-          "id": "brene-brown",
-          "relation": "视角对照"
-        },
-        {
           "id": "andy-matuschak",
+          "relation": "视角对照"
+        },
+        {
+          "id": "ethan-mollick",
+          "relation": "视角对照"
+        },
+        {
+          "id": "bertrand-russell",
           "relation": "视角对照"
         }
       ],
@@ -10297,7 +10297,7 @@
       "name_en": "Brandon Chu",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/brandon-chu-ink.png",
       "mark": {
         "glyph": "BC",
         "kind": "person",
@@ -10628,15 +10628,15 @@
       "featured": false,
       "related": [
         {
+          "id": "maggie-appleton",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "russell-ackoff",
           "relation": "同题共鸣"
         },
         {
           "id": "paul-graham",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "santiago-ramon-y-cajal",
           "relation": "同题共鸣"
         },
         {
@@ -10702,7 +10702,7 @@
       "name_en": "C. S. Lewis",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/c-s-lewis-ink.png",
       "mark": {
         "glyph": "CL",
         "kind": "person",
@@ -10883,15 +10883,15 @@
       "featured": false,
       "related": [
         {
-          "id": "ronald-coase",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "atul-gawande",
           "relation": "同题共鸣"
         },
         {
-          "id": "alexander-rose",
+          "id": "ronald-coase",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "clay-shirky",
           "relation": "同题共鸣"
         },
         {
@@ -10999,7 +10999,7 @@
       "name_en": "Clay Shirky",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/clay-shirky-ink.png",
       "mark": {
         "glyph": "CS",
         "kind": "person",
@@ -11031,15 +11031,15 @@
       "featured": false,
       "related": [
         {
+          "id": "brandon-chu",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "atul-gawande",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "daniel-ek",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "donald-l-wass",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "tobi-lutke",
           "relation": "同题共鸣"
         },
         {
@@ -11327,15 +11327,15 @@
       "featured": false,
       "related": [
         {
+          "id": "david-perell",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "chris-anderson",
           "relation": "同题共鸣"
         },
         {
-          "id": "dwarkesh-patel",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "david-brooks",
+          "id": "atul-gawande",
           "relation": "同题共鸣"
         },
         {
@@ -11632,11 +11632,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "tyler-cowen",
+          "id": "david-perell",
           "relation": "同题共鸣"
         },
         {
-          "id": "johnny-uzan",
+          "id": "tyler-cowen",
           "relation": "同题共鸣"
         },
         {
@@ -11648,7 +11648,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         }
       ],
@@ -11742,7 +11742,7 @@
       "name_en": "David Graeber",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/david-graeber-ink.png",
       "mark": {
         "glyph": "格",
         "kind": "person",
@@ -11905,7 +11905,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "naval-ravikant",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         }
       ],
@@ -12640,7 +12640,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "dan-silvestre",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         }
       ],
@@ -12738,15 +12738,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "视角对照"
+        },
+        {
           "id": "patrick-collison",
           "relation": "视角对照"
         },
         {
           "id": "naval-ravikant",
-          "relation": "视角对照"
-        },
-        {
-          "id": "charlie-munger",
           "relation": "视角对照"
         }
       ],
@@ -12890,11 +12890,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         },
         {
-          "id": "dan-silvestre",
+          "id": "daniel-jeffries",
           "relation": "方法互补"
         }
       ],
@@ -13026,11 +13026,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "j-robert-oppenheimer",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
-          "id": "taylor-pearson",
+          "id": "j-robert-oppenheimer",
           "relation": "同题共鸣"
         },
         {
@@ -13038,11 +13038,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "venkatesh-rao",
+          "id": "maggie-appleton",
           "relation": "方法互补"
         },
         {
-          "id": "james-clear",
+          "id": "venkatesh-rao",
           "relation": "方法互补"
         }
       ],
@@ -13133,11 +13133,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "haseeb-qureshi",
+          "id": "david-perell",
           "relation": "同题共鸣"
         },
         {
-          "id": "claude-shannon",
+          "id": "haseeb-qureshi",
           "relation": "同题共鸣"
         },
         {
@@ -13145,11 +13145,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "taylor-pearson",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         },
         {
-          "id": "simon-willison",
+          "id": "taylor-pearson",
           "relation": "方法互补"
         }
       ],
@@ -13294,15 +13294,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "maggie-appleton",
+          "relation": "方法互补"
+        },
+        {
           "id": "andrew-huberman",
           "relation": "方法互补"
         },
         {
           "id": "taylor-pearson",
-          "relation": "方法互补"
-        },
-        {
-          "id": "paul-graham",
           "relation": "方法互补"
         }
       ],
@@ -13436,7 +13436,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "tyler-cowen",
+          "id": "atul-gawande",
           "relation": "同题共鸣"
         },
         {
@@ -13551,7 +13551,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "maggie-appleton",
           "relation": "方法互补"
         }
       ],
@@ -13693,11 +13693,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "alan-watts",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         },
         {
-          "id": "jeff-bezos",
+          "id": "alan-watts",
           "relation": "视角对照"
         }
       ],
@@ -14632,12 +14632,12 @@
           "relation": "方法互补"
         },
         {
-          "id": "charlie-munger",
+          "id": "maggie-appleton",
           "relation": "方法互补"
         },
         {
-          "id": "bertrand-russell",
-          "relation": "视角对照"
+          "id": "charlie-munger",
+          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -14774,15 +14774,15 @@
       "featured": false,
       "related": [
         {
+          "id": "ethan-mollick",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "jeff-bezos",
           "relation": "同题共鸣"
         },
         {
           "id": "tim-urban",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "mark-zuckerberg",
           "relation": "同题共鸣"
         },
         {
@@ -15226,7 +15226,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jason-pargin",
+          "id": "atul-gawande",
           "relation": "同题共鸣"
         },
         {
@@ -15234,12 +15234,12 @@
           "relation": "方法互补"
         },
         {
-          "id": "alan-watts",
-          "relation": "视角对照"
+          "id": "andy-matuschak",
+          "relation": "方法互补"
         },
         {
-          "id": "kevin-kelly",
-          "relation": "方法互补"
+          "id": "alan-watts",
+          "relation": "视角对照"
         }
       ],
       "articles": [
@@ -15527,15 +15527,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "视角对照"
+        },
+        {
           "id": "james-clear",
           "relation": "视角对照"
         },
         {
           "id": "paul-graham",
-          "relation": "视角对照"
-        },
-        {
-          "id": "herbert-simon",
           "relation": "视角对照"
         }
       ],
@@ -15962,11 +15962,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "taylor-pearson",
+          "id": "maggie-appleton",
           "relation": "同题共鸣"
         },
         {
-          "id": "paul-graham",
+          "id": "david-perell",
           "relation": "同题共鸣"
         },
         {
@@ -15978,7 +15978,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "charlie-munger",
+          "id": "taylor-pearson",
           "relation": "方法互补"
         }
       ],
@@ -16104,15 +16104,15 @@
       "featured": false,
       "related": [
         {
+          "id": "andy-matuschak",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "david-perell",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "venkatesh-rao",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "ted-chiang",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "simon-willison",
           "relation": "同题共鸣"
         },
         {
@@ -16124,7 +16124,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "ben-thompson",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         }
       ],
@@ -16416,7 +16416,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "kaj-sotala",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
@@ -16567,11 +16567,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "herbert-simon",
+          "id": "maggie-appleton",
           "relation": "方法互补"
         },
         {
-          "id": "taylor-pearson",
+          "id": "herbert-simon",
           "relation": "方法互补"
         }
       ],
@@ -16697,15 +16697,15 @@
       "featured": false,
       "related": [
         {
+          "id": "ethan-mollick",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "brene-brown",
           "relation": "同题共鸣"
         },
         {
           "id": "simon-sinek",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "bill-george",
           "relation": "同题共鸣"
         },
         {
@@ -16861,11 +16861,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "patrick-collison",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         },
         {
-          "id": "andrew-huberman",
+          "id": "patrick-collison",
           "relation": "视角对照"
         }
       ],
@@ -17304,11 +17304,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "dan-silvestre",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         },
         {
-          "id": "taylor-pearson",
+          "id": "dan-silvestre",
           "relation": "方法互补"
         }
       ],
@@ -17401,8 +17401,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "rob-goodman",
+          "id": "atul-gawande",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "andy-matuschak",
+          "relation": "方法互补"
         },
         {
           "id": "patrick-collison",
@@ -17410,10 +17414,6 @@
         },
         {
           "id": "herbert-simon",
-          "relation": "方法互补"
-        },
-        {
-          "id": "simon-willison",
           "relation": "方法互补"
         }
       ],
@@ -17519,7 +17519,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "jeff-bezos",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         }
       ],
@@ -17737,7 +17737,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrew-huberman",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         }
       ],
@@ -18163,11 +18163,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "herbert-simon",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         },
         {
-          "id": "venkatesh-rao",
+          "id": "herbert-simon",
           "relation": "视角对照"
         }
       ],
@@ -18268,11 +18268,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "brene-brown",
+          "id": "maggie-appleton",
           "relation": "方法互补"
         },
         {
-          "id": "charlie-munger",
+          "id": "brene-brown",
           "relation": "方法互补"
         }
       ],
@@ -18584,11 +18584,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "zhang-kaifu",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
-          "id": "neil-kakkar",
+          "id": "zhang-kaifu",
           "relation": "同题共鸣"
         },
         {
@@ -18596,11 +18596,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "venkatesh-rao",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         },
         {
-          "id": "ben-thompson",
+          "id": "venkatesh-rao",
           "relation": "方法互补"
         }
       ],
@@ -18818,7 +18818,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "richard-dawkins",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         }
       ],
@@ -18873,7 +18873,7 @@
       "name_en": "Andy Matuschak",
       "kind": "person",
       "article_count": 11,
-      "avatar": null,
+      "avatar": "/avatars/andy-matuschak-ink.png",
       "mark": {
         "glyph": "AM",
         "kind": "person",
@@ -19430,11 +19430,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "jeff-bezos",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         },
         {
-          "id": "patrick-collison",
+          "id": "jeff-bezos",
           "relation": "视角对照"
         }
       ],
@@ -19537,15 +19537,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "视角对照"
+        },
+        {
           "id": "bertrand-russell",
           "relation": "视角对照"
         },
         {
           "id": "herbert-simon",
-          "relation": "视角对照"
-        },
-        {
-          "id": "daniel-jeffries",
           "relation": "视角对照"
         }
       ],
@@ -19969,19 +19969,19 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "mark-leary",
+          "id": "henrik-karlsson",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "maggie-appleton",
+          "relation": "视角对照"
         },
         {
           "id": "paul-graham",
           "relation": "视角对照"
         },
         {
-          "id": "charlie-munger",
-          "relation": "视角对照"
-        },
-        {
-          "id": "richard-dawkins",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         }
       ],
@@ -20527,7 +20527,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "tim-urban",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         }
       ],
@@ -20627,7 +20627,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alex-mccann",
+          "id": "ethan-mollick",
           "relation": "同题共鸣"
         },
         {
@@ -20741,12 +20741,12 @@
           "relation": "方法互补"
         },
         {
-          "id": "alex-danco",
-          "relation": "视角对照"
+          "id": "maggie-appleton",
+          "relation": "方法互补"
         },
         {
-          "id": "herbert-simon",
-          "relation": "方法互补"
+          "id": "alex-danco",
+          "relation": "视角对照"
         }
       ],
       "articles": [
@@ -20844,11 +20844,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "james-clear",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         },
         {
-          "id": "jeff-bezos",
+          "id": "james-clear",
           "relation": "方法互补"
         }
       ],
@@ -21174,7 +21174,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "paul-graham",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         }
       ],
@@ -21272,15 +21272,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "maggie-appleton",
+          "relation": "方法互补"
+        },
+        {
           "id": "herbert-simon",
           "relation": "方法互补"
         },
         {
           "id": "paul-graham",
-          "relation": "方法互补"
-        },
-        {
-          "id": "taylor-pearson",
           "relation": "方法互补"
         }
       ],
@@ -22112,11 +22112,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "herbert-simon",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "herbert-simon",
           "relation": "方法互补"
         }
       ],
@@ -22207,15 +22207,15 @@
       "featured": false,
       "related": [
         {
+          "id": "ethan-mollick",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "packy-mccormick",
           "relation": "同题共鸣"
         },
         {
           "id": "marc-andreessen",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "haseeb-qureshi",
           "relation": "同题共鸣"
         },
         {
@@ -22508,15 +22508,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "视角对照"
+        },
+        {
           "id": "herbert-simon",
           "relation": "视角对照"
         },
         {
-          "id": "simon-willison",
-          "relation": "视角对照"
-        },
-        {
-          "id": "venkatesh-rao",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         }
       ],
@@ -22720,15 +22720,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "视角对照"
+        },
+        {
           "id": "daniel-jeffries",
           "relation": "视角对照"
         },
         {
           "id": "charlie-munger",
-          "relation": "视角对照"
-        },
-        {
-          "id": "brene-brown",
           "relation": "视角对照"
         }
       ],
@@ -22827,7 +22827,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "yi-fu-tuan",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
@@ -22941,11 +22941,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrew-huberman",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         },
         {
-          "id": "alan-watts",
+          "id": "andrew-huberman",
           "relation": "视角对照"
         }
       ],
@@ -23413,8 +23413,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "herbert-simon",
+          "id": "henrik-karlsson",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "ethan-mollick",
+          "relation": "方法互补"
         },
         {
           "id": "paul-graham",
@@ -23423,10 +23427,6 @@
         {
           "id": "charlie-munger",
           "relation": "方法互补"
-        },
-        {
-          "id": "patrick-collison",
-          "relation": "视角对照"
         }
       ],
       "articles": [
@@ -23718,7 +23718,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         }
       ],
@@ -23813,8 +23813,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "tony-schwartz",
+          "id": "clay-shirky",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "ethan-mollick",
+          "relation": "方法互补"
         },
         {
           "id": "alan-watts",
@@ -23823,10 +23827,6 @@
         {
           "id": "bertrand-russell",
           "relation": "视角对照"
-        },
-        {
-          "id": "andrew-huberman",
-          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -23924,8 +23924,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "michael-nielsen",
+          "id": "david-perell",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "andy-matuschak",
+          "relation": "视角对照"
         },
         {
           "id": "paul-graham",
@@ -23933,10 +23937,6 @@
         },
         {
           "id": "james-clear",
-          "relation": "视角对照"
-        },
-        {
-          "id": "richard-dawkins",
           "relation": "视角对照"
         }
       ],
@@ -24034,15 +24034,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "视角对照"
+        },
+        {
           "id": "jeff-bezos",
           "relation": "视角对照"
         },
         {
           "id": "brene-brown",
-          "relation": "视角对照"
-        },
-        {
-          "id": "patrick-collison",
           "relation": "视角对照"
         }
       ],
@@ -24153,7 +24153,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "tim-urban",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         }
       ],
@@ -24244,15 +24244,15 @@
       "featured": false,
       "related": [
         {
+          "id": "kevin-simler",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "ben-thompson",
           "relation": "同题共鸣"
         },
         {
           "id": "dai-jinhua",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "kevin-kelly",
           "relation": "同题共鸣"
         },
         {
@@ -24358,7 +24358,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "charlie-munger",
+          "id": "henrik-karlsson",
           "relation": "同题共鸣"
         },
         {
@@ -24563,11 +24563,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "j-robert-oppenheimer",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
-          "id": "mark-monmonier",
+          "id": "j-robert-oppenheimer",
           "relation": "同题共鸣"
         },
         {
@@ -24665,6 +24665,10 @@
       "featured": false,
       "related": [
         {
+          "id": "atul-gawande",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "john-s-hammond",
           "relation": "同题共鸣"
         },
@@ -24673,19 +24677,15 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "j-robert-oppenheimer",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "jeff-bezos",
           "relation": "方法互补"
         },
         {
-          "id": "venkatesh-rao",
+          "id": "maggie-appleton",
           "relation": "方法互补"
         },
         {
-          "id": "paul-graham",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         }
       ],
@@ -25003,12 +25003,12 @@
           "relation": "方法互补"
         },
         {
-          "id": "jeff-bezos",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         },
         {
-          "id": "patrick-collison",
-          "relation": "视角对照"
+          "id": "jeff-bezos",
+          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -25105,15 +25105,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "视角对照"
+        },
+        {
           "id": "venkatesh-rao",
           "relation": "视角对照"
         },
         {
           "id": "herbert-simon",
-          "relation": "视角对照"
-        },
-        {
-          "id": "patrick-collison",
           "relation": "视角对照"
         }
       ],
@@ -25950,11 +25950,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alex-danco",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
-          "id": "richard-lewis",
+          "id": "alex-danco",
           "relation": "同题共鸣"
         },
         {
@@ -26064,15 +26064,15 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-kelly",
+          "id": "maggie-appleton",
           "relation": "方法互补"
         },
         {
-          "id": "bertrand-russell",
-          "relation": "视角对照"
+          "id": "andy-matuschak",
+          "relation": "方法互补"
         },
         {
-          "id": "charlie-munger",
+          "id": "kevin-kelly",
           "relation": "方法互补"
         }
       ],
@@ -26166,11 +26166,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "joshua-wolf-shenk",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
-          "id": "yi-fu-tuan",
+          "id": "joshua-wolf-shenk",
           "relation": "同题共鸣"
         },
         {
@@ -26374,15 +26374,15 @@
       "featured": false,
       "related": [
         {
+          "id": "kevin-simler",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "zhang-kaifu",
           "relation": "同题共鸣"
         },
         {
           "id": "j-robert-oppenheimer",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "ted-chiang",
           "relation": "同题共鸣"
         },
         {
@@ -26593,7 +26593,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "marshall-mcluhan",
+          "id": "atul-gawande",
           "relation": "同题共鸣"
         },
         {
@@ -26917,11 +26917,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "herbert-simon",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         },
         {
-          "id": "jeff-bezos",
+          "id": "herbert-simon",
           "relation": "视角对照"
         }
       ],
@@ -27240,7 +27240,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "taylor-pearson",
+          "id": "maggie-appleton",
           "relation": "方法互补"
         }
       ],
@@ -27447,11 +27447,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "kevin-kelly",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         },
         {
-          "id": "herbert-simon",
+          "id": "kevin-kelly",
           "relation": "视角对照"
         }
       ],
@@ -27558,11 +27558,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "paul-graham",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         },
         {
-          "id": "venkatesh-rao",
+          "id": "paul-graham",
           "relation": "方法互补"
         }
       ],
@@ -27660,15 +27660,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "方法互补"
+        },
+        {
           "id": "patrick-collison",
           "relation": "视角对照"
         },
         {
           "id": "venkatesh-rao",
-          "relation": "方法互补"
-        },
-        {
-          "id": "herbert-simon",
           "relation": "方法互补"
         }
       ],
@@ -27863,12 +27863,16 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "tyler-cowen",
           "relation": "同题共鸣"
         },
         {
-          "id": "kaj-sotala",
-          "relation": "同题共鸣"
+          "id": "maggie-appleton",
+          "relation": "方法互补"
         },
         {
           "id": "daniel-jeffries",
@@ -27877,10 +27881,6 @@
         {
           "id": "herbert-simon",
           "relation": "方法互补"
-        },
-        {
-          "id": "alan-watts",
-          "relation": "视角对照"
         }
       ],
       "articles": [
@@ -28092,11 +28092,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "taylor-pearson",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "maggie-appleton",
           "relation": "方法互补"
         }
       ],
@@ -28195,15 +28195,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "maggie-appleton",
+          "relation": "方法互补"
+        },
+        {
+          "id": "andy-matuschak",
+          "relation": "方法互补"
+        },
+        {
           "id": "jeff-bezos",
-          "relation": "方法互补"
-        },
-        {
-          "id": "taylor-pearson",
-          "relation": "方法互补"
-        },
-        {
-          "id": "simon-willison",
           "relation": "方法互补"
         }
       ],
@@ -28302,15 +28302,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "视角对照"
+        },
+        {
           "id": "brene-brown",
           "relation": "视角对照"
         },
         {
           "id": "venkatesh-rao",
-          "relation": "视角对照"
-        },
-        {
-          "id": "herbert-simon",
           "relation": "视角对照"
         }
       ],
@@ -28621,15 +28621,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "maggie-appleton",
+          "relation": "方法互补"
+        },
+        {
           "id": "charlie-munger",
           "relation": "方法互补"
         },
         {
           "id": "paul-graham",
-          "relation": "方法互补"
-        },
-        {
-          "id": "jeff-bezos",
           "relation": "方法互补"
         }
       ],
@@ -28838,15 +28838,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "视角对照"
+        },
+        {
           "id": "brene-brown",
           "relation": "视角对照"
         },
         {
           "id": "herbert-simon",
-          "relation": "视角对照"
-        },
-        {
-          "id": "alex-danco",
           "relation": "视角对照"
         }
       ],
@@ -29038,15 +29038,15 @@
       "featured": false,
       "related": [
         {
+          "id": "david-graeber",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "alex-mccann",
           "relation": "同题共鸣"
         },
         {
           "id": "anne-marie-slaughter",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "michael-j-prietula",
           "relation": "同题共鸣"
         },
         {
@@ -29164,7 +29164,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         }
       ],
@@ -29270,8 +29270,8 @@
           "relation": "方法互补"
         },
         {
-          "id": "alan-watts",
-          "relation": "视角对照"
+          "id": "ethan-mollick",
+          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -29374,7 +29374,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "herbert-simon",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         }
       ],
@@ -29459,11 +29459,11 @@
       "featured": false,
       "related": [
         {
-          "id": "dai-jinhua",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-simler",
+          "id": "dai-jinhua",
           "relation": "同题共鸣"
         },
         {
@@ -29999,15 +29999,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "maggie-appleton",
+          "relation": "方法互补"
+        },
+        {
+          "id": "andy-matuschak",
+          "relation": "方法互补"
+        },
+        {
           "id": "dan-silvestre",
-          "relation": "方法互补"
-        },
-        {
-          "id": "paul-graham",
-          "relation": "方法互补"
-        },
-        {
-          "id": "jeff-bezos",
           "relation": "方法互补"
         }
       ],
@@ -30524,15 +30524,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "方法互补"
+        },
+        {
           "id": "bertrand-russell",
           "relation": "视角对照"
         },
         {
           "id": "kevin-kelly",
-          "relation": "方法互补"
-        },
-        {
-          "id": "brene-brown",
           "relation": "方法互补"
         }
       ],
@@ -30627,11 +30627,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jason-pargin",
+          "id": "david-perell",
           "relation": "同题共鸣"
         },
         {
-          "id": "cate-hall",
+          "id": "jason-pargin",
           "relation": "同题共鸣"
         },
         {
@@ -30746,7 +30746,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "jeff-bezos",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         }
       ],
@@ -30955,15 +30955,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "方法互补"
+        },
+        {
           "id": "dan-silvestre",
           "relation": "方法互补"
         },
         {
           "id": "daniel-jeffries",
-          "relation": "方法互补"
-        },
-        {
-          "id": "tim-urban",
           "relation": "方法互补"
         }
       ],
@@ -31152,15 +31152,15 @@
       "featured": false,
       "related": [
         {
+          "id": "kevin-simler",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "j-robert-oppenheimer",
           "relation": "同题共鸣"
         },
         {
           "id": "zhang-kaifu",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
@@ -31273,12 +31273,12 @@
           "relation": "方法互补"
         },
         {
-          "id": "alan-watts",
-          "relation": "视角对照"
+          "id": "ethan-mollick",
+          "relation": "方法互补"
         },
         {
-          "id": "naval-ravikant",
-          "relation": "方法互补"
+          "id": "alan-watts",
+          "relation": "视角对照"
         }
       ],
       "articles": [
@@ -31371,7 +31371,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "bill-george",
+          "id": "ethan-mollick",
           "relation": "同题共鸣"
         },
         {
@@ -31486,15 +31486,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "方法互补"
+        },
+        {
           "id": "herbert-simon",
           "relation": "方法互补"
         },
         {
           "id": "jeff-bezos",
-          "relation": "方法互补"
-        },
-        {
-          "id": "ben-thompson",
           "relation": "方法互补"
         }
       ],
@@ -31587,8 +31587,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "sarah-perry",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "maggie-appleton",
+          "relation": "方法互补"
         },
         {
           "id": "herbert-simon",
@@ -31596,10 +31600,6 @@
         },
         {
           "id": "kevin-kelly",
-          "relation": "方法互补"
-        },
-        {
-          "id": "charlie-munger",
           "relation": "方法互补"
         }
       ],
@@ -31795,11 +31795,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "rosie-spinks",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
-          "id": "yi-fu-tuan",
+          "id": "rosie-spinks",
           "relation": "同题共鸣"
         },
         {
@@ -31906,7 +31906,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "mihir-a-desai",
+          "id": "alan-kay",
           "relation": "同题共鸣"
         },
         {
@@ -32020,11 +32020,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "patrick-collison",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         },
         {
-          "id": "brene-brown",
+          "id": "patrick-collison",
           "relation": "视角对照"
         }
       ],
@@ -32120,7 +32120,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "ivaylo-durmonski",
+          "id": "david-perell",
           "relation": "同题共鸣"
         },
         {
@@ -32132,7 +32132,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "simon-willison",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         }
       ],
@@ -32238,8 +32238,8 @@
           "relation": "方法互补"
         },
         {
-          "id": "patrick-collison",
-          "relation": "视角对照"
+          "id": "ethan-mollick",
+          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -32350,8 +32350,8 @@
           "relation": "方法互补"
         },
         {
-          "id": "alan-watts",
-          "relation": "视角对照"
+          "id": "ethan-mollick",
+          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -32448,15 +32448,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "方法互补"
+        },
+        {
           "id": "daniel-jeffries",
           "relation": "方法互补"
         },
         {
           "id": "bertrand-russell",
-          "relation": "视角对照"
-        },
-        {
-          "id": "alan-watts",
           "relation": "视角对照"
         }
       ],
@@ -32772,11 +32772,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "herbert-simon",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         },
         {
-          "id": "brene-brown",
+          "id": "herbert-simon",
           "relation": "方法互补"
         }
       ],
@@ -32873,15 +32873,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "maggie-appleton",
+          "relation": "视角对照"
+        },
+        {
           "id": "simon-willison",
           "relation": "视角对照"
         },
         {
           "id": "andrew-huberman",
-          "relation": "视角对照"
-        },
-        {
-          "id": "paul-graham",
           "relation": "视角对照"
         }
       ],
@@ -32984,11 +32984,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "alex-danco",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         },
         {
-          "id": "jeff-bezos",
+          "id": "alex-danco",
           "relation": "视角对照"
         }
       ],
@@ -33202,11 +33202,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "herbert-simon",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         },
         {
-          "id": "patrick-collison",
+          "id": "herbert-simon",
           "relation": "视角对照"
         }
       ],
@@ -33313,7 +33313,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "paul-graham",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         }
       ],
@@ -33526,11 +33526,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "james-clear",
+          "id": "maggie-appleton",
           "relation": "视角对照"
         },
         {
-          "id": "jeff-bezos",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         }
       ],
@@ -33632,11 +33632,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "herbert-simon",
+          "id": "maggie-appleton",
           "relation": "方法互补"
         },
         {
-          "id": "paul-graham",
+          "id": "herbert-simon",
           "relation": "方法互补"
         }
       ],
@@ -33735,7 +33735,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "james-clear",
+          "id": "brandon-chu",
           "relation": "同题共鸣"
         },
         {
@@ -33849,15 +33849,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "方法互补"
+        },
+        {
           "id": "patrick-collison",
           "relation": "视角对照"
         },
         {
-          "id": "alan-watts",
-          "relation": "视角对照"
-        },
-        {
-          "id": "herbert-simon",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         }
       ],
@@ -33956,15 +33956,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "视角对照"
+        },
+        {
           "id": "brene-brown",
           "relation": "视角对照"
         },
         {
           "id": "patrick-collison",
-          "relation": "视角对照"
-        },
-        {
-          "id": "alan-watts",
           "relation": "视角对照"
         }
       ],
@@ -34066,11 +34066,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "dan-silvestre",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         },
         {
-          "id": "brene-brown",
+          "id": "dan-silvestre",
           "relation": "方法互补"
         }
       ],
@@ -34181,7 +34181,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "patrick-collison",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         }
       ],
@@ -34278,15 +34278,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "方法互补"
+        },
+        {
           "id": "brene-brown",
           "relation": "方法互补"
         },
         {
           "id": "andrew-huberman",
-          "relation": "方法互补"
-        },
-        {
-          "id": "dan-silvestre",
           "relation": "方法互补"
         }
       ],
@@ -34377,15 +34377,15 @@
       "featured": false,
       "related": [
         {
+          "id": "atul-gawande",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "david-perell",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "tim-cahill",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "tyler-cowen",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "richard-feynman",
           "relation": "同题共鸣"
         },
         {
@@ -34914,11 +34914,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "ephrat-livni",
+          "id": "david-perell",
           "relation": "同题共鸣"
         },
         {
-          "id": "richard-feynman",
+          "id": "ephrat-livni",
           "relation": "同题共鸣"
         },
         {
@@ -35032,11 +35032,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "tim-urban",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         },
         {
-          "id": "bertrand-russell",
+          "id": "tim-urban",
           "relation": "视角对照"
         }
       ],
@@ -35138,11 +35138,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "kevin-kelly",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         },
         {
-          "id": "herbert-simon",
+          "id": "kevin-kelly",
           "relation": "方法互补"
         }
       ],
@@ -35555,15 +35555,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "maggie-appleton",
+          "relation": "方法互补"
+        },
+        {
           "id": "bertrand-russell",
           "relation": "视角对照"
         },
         {
           "id": "venkatesh-rao",
-          "relation": "方法互补"
-        },
-        {
-          "id": "paul-graham",
           "relation": "方法互补"
         }
       ],
@@ -35670,7 +35670,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "brene-brown",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         }
       ],
@@ -35991,11 +35991,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "herbert-simon",
+          "id": "ethan-mollick",
           "relation": "视角对照"
         },
         {
-          "id": "brene-brown",
+          "id": "herbert-simon",
           "relation": "视角对照"
         }
       ],
@@ -36087,7 +36087,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alexander-rose",
+          "id": "clay-shirky",
           "relation": "同题共鸣"
         },
         {
@@ -36197,15 +36197,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "方法互补"
+        },
+        {
           "id": "kevin-kelly",
           "relation": "方法互补"
         },
         {
           "id": "taylor-pearson",
-          "relation": "方法互补"
-        },
-        {
-          "id": "ben-thompson",
           "relation": "方法互补"
         }
       ],
@@ -36419,15 +36419,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "方法互补"
+        },
+        {
           "id": "naval-ravikant",
           "relation": "方法互补"
         },
         {
           "id": "herbert-simon",
-          "relation": "方法互补"
-        },
-        {
-          "id": "ben-thompson",
           "relation": "方法互补"
         }
       ],
@@ -36728,15 +36728,15 @@
       "featured": false,
       "related": [
         {
+          "id": "maggie-appleton",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "alison-gopnik",
           "relation": "同题共鸣"
         },
         {
           "id": "isaac-asimov",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "marc-randolph",
           "relation": "同题共鸣"
         },
         {
@@ -36748,7 +36748,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrew-huberman",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         }
       ],
@@ -37174,15 +37174,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "方法互补"
+        },
+        {
           "id": "jeff-bezos",
           "relation": "方法互补"
         },
         {
           "id": "venkatesh-rao",
-          "relation": "方法互补"
-        },
-        {
-          "id": "brene-brown",
           "relation": "方法互补"
         }
       ],
@@ -37281,15 +37281,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "maggie-appleton",
+          "relation": "方法互补"
+        },
+        {
           "id": "brene-brown",
           "relation": "方法互补"
         },
         {
           "id": "ben-thompson",
-          "relation": "方法互补"
-        },
-        {
-          "id": "taylor-pearson",
           "relation": "方法互补"
         }
       ],
@@ -37379,11 +37379,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alex-danco",
+          "id": "henrik-karlsson",
           "relation": "同题共鸣"
         },
         {
-          "id": "henrik-karlsson",
+          "id": "alex-danco",
           "relation": "同题共鸣"
         },
         {
@@ -37820,7 +37820,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "paul-graham",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         }
       ],
@@ -38562,15 +38562,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "方法互补"
+        },
+        {
           "id": "ben-thompson",
           "relation": "方法互补"
         },
         {
           "id": "brene-brown",
-          "relation": "方法互补"
-        },
-        {
-          "id": "kevin-kelly",
           "relation": "方法互补"
         }
       ],
@@ -38673,11 +38673,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "ben-thompson",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         },
         {
-          "id": "kevin-kelly",
+          "id": "ben-thompson",
           "relation": "方法互补"
         }
       ],
@@ -38989,7 +38989,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "mike-cannon-brookes",
+          "id": "atul-gawande",
           "relation": "同题共鸣"
         },
         {
@@ -38997,12 +38997,12 @@
           "relation": "视角对照"
         },
         {
-          "id": "kevin-kelly",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         },
         {
-          "id": "bertrand-russell",
-          "relation": "视角对照"
+          "id": "kevin-kelly",
+          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -39432,15 +39432,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "方法互补"
+        },
+        {
           "id": "venkatesh-rao",
           "relation": "方法互补"
         },
         {
           "id": "ben-thompson",
-          "relation": "方法互补"
-        },
-        {
-          "id": "kevin-kelly",
           "relation": "方法互补"
         }
       ],
@@ -39642,15 +39642,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "ethan-mollick",
+          "relation": "视角对照"
+        },
+        {
           "id": "bertrand-russell",
           "relation": "视角对照"
         },
         {
           "id": "tim-urban",
-          "relation": "视角对照"
-        },
-        {
-          "id": "richard-dawkins",
           "relation": "视角对照"
         }
       ],
@@ -39846,6 +39846,10 @@
       "featured": false,
       "related": [
         {
+          "id": "david-perell",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "jason-pargin",
           "relation": "同题共鸣"
         },
@@ -39854,19 +39858,15 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "georges-perec",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "paul-graham",
           "relation": "视角对照"
         },
         {
-          "id": "richard-dawkins",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         },
         {
-          "id": "patrick-collison",
+          "id": "richard-dawkins",
           "relation": "视角对照"
         }
       ],
@@ -39957,7 +39957,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "michael-simmons",
+          "id": "henrik-karlsson",
           "relation": "同题共鸣"
         },
         {
@@ -40285,7 +40285,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "charlie-munger",
+          "id": "maggie-appleton",
           "relation": "视角对照"
         }
       ],
@@ -40410,6 +40410,10 @@
       "featured": false,
       "related": [
         {
+          "id": "kevin-simler",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "j-robert-oppenheimer",
           "relation": "同题共鸣"
         },
@@ -40418,19 +40422,15 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "zhang-kaifu",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "charlie-munger",
           "relation": "方法互补"
         },
         {
-          "id": "kevin-kelly",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         },
         {
-          "id": "taylor-pearson",
+          "id": "kevin-kelly",
           "relation": "方法互补"
         }
       ],
@@ -40536,7 +40536,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "kevin-kelly",
+          "id": "maggie-appleton",
           "relation": "视角对照"
         }
       ],
@@ -40647,8 +40647,8 @@
           "relation": "方法互补"
         },
         {
-          "id": "alan-watts",
-          "relation": "视角对照"
+          "id": "maggie-appleton",
+          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -40754,11 +40754,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "naval-ravikant",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         },
         {
-          "id": "charlie-munger",
+          "id": "naval-ravikant",
           "relation": "视角对照"
         }
       ],
@@ -40953,16 +40953,20 @@
       "featured": false,
       "related": [
         {
-          "id": "tyler-cowen",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "david-perell",
           "relation": "同题共鸣"
         },
         {
-          "id": "ephrat-livni",
+          "id": "tyler-cowen",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "atul-gawande",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "andy-matuschak",
+          "relation": "方法互补"
         },
         {
           "id": "simon-willison",
@@ -40970,10 +40974,6 @@
         },
         {
           "id": "kevin-kelly",
-          "relation": "方法互补"
-        },
-        {
-          "id": "herbert-simon",
           "relation": "方法互补"
         }
       ],
@@ -41062,11 +41062,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jason-pargin",
+          "id": "david-perell",
           "relation": "同题共鸣"
         },
         {
-          "id": "tim-cahill",
+          "id": "jason-pargin",
           "relation": "同题共鸣"
         },
         {
@@ -41179,11 +41179,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "alan-watts",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         },
         {
-          "id": "james-clear",
+          "id": "alan-watts",
           "relation": "视角对照"
         }
       ],
@@ -41603,11 +41603,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "brene-brown",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "brene-brown",
           "relation": "方法互补"
         }
       ],
@@ -42030,11 +42030,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "paul-graham",
+          "id": "maggie-appleton",
           "relation": "方法互补"
         },
         {
-          "id": "ben-thompson",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         }
       ],
@@ -42870,6 +42870,10 @@
       "featured": false,
       "related": [
         {
+          "id": "david-perell",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "jason-pargin",
           "relation": "同题共鸣"
         },
@@ -42878,19 +42882,15 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "david-perell",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "paul-graham",
           "relation": "视角对照"
         },
         {
-          "id": "james-clear",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         },
         {
-          "id": "simon-willison",
+          "id": "james-clear",
           "relation": "视角对照"
         }
       ],
@@ -43096,11 +43096,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "ben-thompson",
+          "id": "andy-matuschak",
           "relation": "方法互补"
         },
         {
-          "id": "kevin-kelly",
+          "id": "ben-thompson",
           "relation": "方法互补"
         }
       ],
@@ -43523,15 +43523,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "视角对照"
+        },
+        {
           "id": "paul-graham",
           "relation": "视角对照"
         },
         {
           "id": "james-clear",
-          "relation": "视角对照"
-        },
-        {
-          "id": "jeff-bezos",
           "relation": "视角对照"
         }
       ],
@@ -43839,11 +43839,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "tiago-forte",
+          "id": "c-s-lewis",
           "relation": "同题共鸣"
         },
         {
-          "id": "ephrat-livni",
+          "id": "tiago-forte",
           "relation": "同题共鸣"
         },
         {
@@ -43941,15 +43941,15 @@
       "featured": false,
       "related": [
         {
+          "id": "kevin-simler",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "j-robert-oppenheimer",
           "relation": "同题共鸣"
         },
         {
           "id": "clay-christensen",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "ben-thompson",
           "relation": "同题共鸣"
         },
         {
@@ -44170,15 +44170,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "maggie-appleton",
+          "relation": "方法互补"
+        },
+        {
           "id": "taylor-pearson",
           "relation": "方法互补"
         },
         {
-          "id": "simon-willison",
-          "relation": "方法互补"
-        },
-        {
-          "id": "paul-graham",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         }
       ],
@@ -44376,7 +44376,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "michael-nielsen",
+          "id": "david-perell",
           "relation": "同题共鸣"
         },
         {
@@ -44485,15 +44485,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "方法互补"
+        },
+        {
           "id": "james-clear",
           "relation": "方法互补"
         },
         {
           "id": "andrew-huberman",
-          "relation": "方法互补"
-        },
-        {
-          "id": "herbert-simon",
           "relation": "方法互补"
         }
       ],
@@ -44809,11 +44809,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "richard-dawkins",
+          "id": "maggie-appleton",
           "relation": "视角对照"
         },
         {
-          "id": "simon-willison",
+          "id": "richard-dawkins",
           "relation": "视角对照"
         }
       ],
@@ -45018,16 +45018,16 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "maggie-appleton",
+          "relation": "方法互补"
+        },
+        {
           "id": "ben-thompson",
           "relation": "方法互补"
         },
         {
           "id": "patrick-collison",
           "relation": "视角对照"
-        },
-        {
-          "id": "kevin-kelly",
-          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -45220,11 +45220,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jason-pargin",
+          "id": "henrik-karlsson",
           "relation": "同题共鸣"
         },
         {
-          "id": "jeremy-bernstein",
+          "id": "jason-pargin",
           "relation": "同题共鸣"
         },
         {
@@ -45232,11 +45232,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "patrick-collison",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         },
         {
-          "id": "simon-willison",
+          "id": "patrick-collison",
           "relation": "视角对照"
         }
       ],
@@ -45591,12 +45591,12 @@
           "relation": "方法互补"
         },
         {
-          "id": "richard-dawkins",
-          "relation": "视角对照"
+          "id": "maggie-appleton",
+          "relation": "方法互补"
         },
         {
-          "id": "daniel-jeffries",
-          "relation": "方法互补"
+          "id": "richard-dawkins",
+          "relation": "视角对照"
         }
       ],
       "articles": [
@@ -45693,16 +45693,16 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "方法互补"
+        },
+        {
           "id": "kevin-kelly",
           "relation": "方法互补"
         },
         {
           "id": "patrick-collison",
           "relation": "视角对照"
-        },
-        {
-          "id": "herbert-simon",
-          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -46542,11 +46542,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "charlie-munger",
+          "id": "maggie-appleton",
           "relation": "视角对照"
         },
         {
-          "id": "paul-graham",
+          "id": "charlie-munger",
           "relation": "视角对照"
         }
       ],
@@ -46644,16 +46644,16 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "maggie-appleton",
+          "relation": "方法互补"
+        },
+        {
           "id": "alex-danco",
           "relation": "视角对照"
         },
         {
           "id": "simon-willison",
           "relation": "方法互补"
-        },
-        {
-          "id": "richard-dawkins",
-          "relation": "视角对照"
         }
       ],
       "articles": [
@@ -46856,15 +46856,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "andy-matuschak",
+          "relation": "方法互补"
+        },
+        {
           "id": "venkatesh-rao",
           "relation": "方法互补"
         },
         {
           "id": "brene-brown",
-          "relation": "方法互补"
-        },
-        {
-          "id": "taylor-pearson",
           "relation": "方法互补"
         }
       ],
@@ -47167,7 +47167,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "ted-chiang",
+          "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
@@ -48025,11 +48025,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "charlie-munger",
+          "id": "maggie-appleton",
           "relation": "视角对照"
         },
         {
-          "id": "paul-graham",
+          "id": "charlie-munger",
           "relation": "视角对照"
         }
       ],
@@ -48836,7 +48836,7 @@
       "name_en": "Ethan Mollick",
       "kind": "person",
       "article_count": 3,
-      "avatar": null,
+      "avatar": "/avatars/ethan-mollick-ink.png",
       "mark": {
         "glyph": "EM",
         "kind": "person",
@@ -49054,15 +49054,15 @@
       "featured": true,
       "related": [
         {
+          "id": "andy-matuschak",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "luis-von-ahn",
           "relation": "同题共鸣"
         },
         {
           "id": "samuel-h-scudder",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "andy-matuschak",
           "relation": "同题共鸣"
         },
         {
@@ -49252,15 +49252,15 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "maggie-appleton",
+          "relation": "方法互补"
+        },
+        {
+          "id": "andy-matuschak",
+          "relation": "方法互补"
+        },
+        {
           "id": "ben-thompson",
-          "relation": "方法互补"
-        },
-        {
-          "id": "naval-ravikant",
-          "relation": "方法互补"
-        },
-        {
-          "id": "kevin-kelly",
           "relation": "方法互补"
         }
       ],
@@ -49394,7 +49394,7 @@
       "name_en": "Maggie Appleton",
       "kind": "person",
       "article_count": 3,
-      "avatar": null,
+      "avatar": "/avatars/maggie-appleton-ink.png",
       "mark": {
         "glyph": "MA",
         "kind": "person",
@@ -49434,7 +49434,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "lawrence-yeo",
+          "id": "andy-matuschak",
           "relation": "同题共鸣"
         },
         {
@@ -49799,15 +49799,15 @@
       "featured": false,
       "related": [
         {
+          "id": "andy-matuschak",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "j-robert-oppenheimer",
           "relation": "同题共鸣"
         },
         {
           "id": "naval-ravikant",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "andy-matuschak",
           "relation": "同题共鸣"
         },
         {

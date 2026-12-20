@@ -28,16 +28,14 @@ export function HomeGalleryTabs({
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-border pb-4">
         <div>
           <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
-            03 / SELECTED THINKERS
+            04 / SELECTED THINKERS
           </p>
-          <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text sm:text-3xl">
-            {tab === "featured" ? "精选人物卷宗" : "一文封神的宝藏委员"}
+          <h2 className="mt-1 inline-flex items-baseline gap-2.5 text-2xl font-semibold tracking-tight text-text sm:text-3xl">
+            <span>{tab === "featured" ? "精选人物" : "一文封神"}</span>
+            <span className="font-mono-num rounded-[2px] bg-surface-2 px-2 py-0.5 text-xs font-normal text-text-3">
+              {tab === "featured" ? featured.length : `${oneEssayCount} · ${pct}%`}
+            </span>
           </h2>
-          <p className="mt-1 text-sm text-text-2">
-            {tab === "featured"
-              ? "横跨职场、复杂决策、AI 时代转型与心智训练的代表思想者，点击直达人物卷宗。"
-              : `全库 ${totalAuthors} 位委员中有 ${oneEssayCount} 位（约 ${pct}%）仅凭一篇高半衰期代表作入选，篇篇值得反复重读。`}
-          </p>
         </div>
 
         <div

@@ -3,9 +3,10 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
+import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { ReadToggle } from "@/components/ReadToggle";
 import { formatArticleDate, helpLabel, readingMinutes } from "@/lib/format";
-import { useSavedStore } from "@/lib/saved-storage";
+import { toggleWantToRead, useUserCache } from "@/lib/user-cache";
 import type { ArticleTimelineItem, DilemmaGroup, TagDef } from "@/lib/types";
 
 type Props = {
@@ -64,13 +65,15 @@ function ArticlesTimelineInner({
   initialDilemma,
   initialHelp,
 }: InnerProps) {
-  const saved = useSavedStore();
+  const cache = useUserCache();
 
   const [query, setQuery] = useState(initialQuery);
   const [dilemmaId, setDilemmaId] = useState(initialDilemma);
   const [helpType, setHelpType] = useState(initialHelp);
   const [tagId, setTagId] = useState(initialTag);
-  const [readFilter, setReadFilter] = useState<"all" | "unread" | "read">("all");
+  const [readFilter, setReadFilter] = useState<
+    "all" | "unread" | "want" | "read"
+  >("all");
   const [showAllTags, setShowAllTags] = useState(initialTag !== "all");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
@@ -80,8 +83,12 @@ function ArticlesTimelineInner({
   );
 
   const readSet = useMemo(
-    () => new Set(saved.readArticles),
-    [saved.readArticles],
+    () => new Set(cache.data.readArticles),
+    [cache.data.readArticles],
+  );
+  const wantSet = useMemo(
+    () => new Set(cache.data.wantToReadArticles),
+    [cache.data.wantToReadArticles],
   );
 
   const dilemmaCount = useMemo(
@@ -106,6 +113,9 @@ function ArticlesTimelineInner({
         return false;
       }
       if (readFilter === "unread" && readSet.has(art.id)) {
+        return false;
+      }
+      if (readFilter === "want" && !wantSet.has(art.id)) {
         return false;
       }
       if (!needle) return true;
@@ -136,6 +146,7 @@ function ArticlesTimelineInner({
     readSet,
     tagId,
     tagMap,
+    wantSet,
   ]);
 
   const visible = filtered.slice(0, visibleCount);
@@ -171,14 +182,9 @@ function ArticlesTimelineInner({
           ARTICLES TIMELINE · REVERSE CHRONOLOGICAL
         </p>
         <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <h1 className="text-3xl font-semibold tracking-tight text-text sm:text-4xl">
-              文章时间线
-            </h1>
-            <p className="prose-copy mt-2 text-sm text-text-2">
-              全库共 {articles.length} 篇高半衰期长文，严格按发布/更新日期从最新到最旧排列；源站未标注日期的经典篇目诚实置底。
-            </p>
-          </div>
+          <h1 className="font-serif-display text-3xl font-bold tracking-tight text-text sm:text-4xl">
+            文章时间线
+          </h1>
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <span className="font-mono-num rounded-[3px] border border-read/30 bg-[var(--read-soft)] px-2.5 py-1 text-read-soft-text">
               已读 {totalReadInArchive} / {articles.length} 篇
@@ -328,6 +334,7 @@ function ArticlesTimelineInner({
                 [
                   { id: "all", label: "全部" },
                   { id: "unread", label: "未读" },
+                  { id: "want", label: `待读队列 (${cache.data.wantToReadArticles.length})` },
                   { id: "read", label: "已读" },
                 ] as const
               ).map((opt) => (
@@ -432,13 +439,13 @@ function ArticlesTimelineInner({
 
                     <div className="flex flex-wrap items-center gap-x-2 gap-y-1 pt-0.5 text-xs">
                       {art.author_ids.map((aid) => (
-                        <Link
+                        <PreviewTrigger
                           key={aid}
-                          href={`/members/${aid}/`}
-                          className="font-medium text-text-2 no-underline hover:text-accent hover:underline"
+                          target={{ kind: "author", id: aid }}
+                          className="font-medium text-text-2"
                         >
-                          {authorNames[aid] || aid} →
-                        </Link>
+                          {authorNames[aid] || aid}
+                        </PreviewTrigger>
                       ))}
                     </div>
                   </div>
@@ -447,32 +454,45 @@ function ArticlesTimelineInner({
                   <div className="flex min-w-0 flex-col gap-3 md:col-span-9">
                     <div className="flex flex-wrap items-start justify-between gap-3">
                       <h2 className="min-w-0 flex-1 text-lg font-semibold leading-snug text-text">
+                        <PreviewTrigger
+                          target={{ kind: "article", id: art.id }}
+                          className="font-serif-display text-lg font-bold text-text"
+                        >
+                          {art.title}
+                        </PreviewTrigger>
                         {art.url ? (
                           <a
                             href={art.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="group underline decoration-border underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+                            className="ml-2 inline-flex items-center rounded-[2px] border border-border bg-bg px-2 py-0.5 align-middle text-xs font-normal text-text-2 no-underline transition-colors hover:border-accent hover:text-accent"
                           >
-                            <span>{art.title}</span>
-                            <span
-                              aria-hidden="true"
-                              className="ml-1.5 inline-block text-xs text-text-3 group-hover:text-accent"
-                            >
+                            <span>原文</span>
+                            <span aria-hidden="true" className="ml-1">
                               ↗
                             </span>
                             <span className="sr-only">（外部链接）</span>
                           </a>
-                        ) : (
-                          <span>{art.title}</span>
-                        )}
+                        ) : null}
                       </h2>
-                      <div className="flex shrink-0 items-center gap-2">
+                      <div className="flex shrink-0 flex-wrap items-center gap-1.5">
                         {hLabel ? (
                           <span className="rounded-[2px] bg-surface-2 px-2 py-1 text-xs text-text-2">
                             {hLabel}
                           </span>
                         ) : null}
+                        <button
+                          type="button"
+                          onClick={() => toggleWantToRead(art.id, art.title)}
+                          aria-pressed={wantSet.has(art.id)}
+                          className={`inline-flex min-h-8 items-center rounded-[3px] border px-2 text-xs transition-colors ${
+                            wantSet.has(art.id)
+                              ? "border-accent bg-[var(--accent-soft)] font-medium text-accent-soft-text"
+                              : "border-border bg-bg text-text-2 hover:border-control hover:text-text"
+                          }`}
+                        >
+                          {wantSet.has(art.id) ? "★ 待读" : "+ 待读"}
+                        </button>
                         <ReadToggle articleId={art.id} title={art.title} />
                       </div>
                     </div>
@@ -490,17 +510,17 @@ function ArticlesTimelineInner({
                           思维模型：
                         </span>
                         {art.mental_models.map((m) => (
-                          <button
+                          <PreviewTrigger
                             key={m}
-                            type="button"
-                            onClick={() => {
-                              setQuery(m);
-                              setVisibleCount(PAGE_SIZE);
+                            target={{
+                              kind: "model",
+                              id: m,
+                              sourceArticleId: art.id,
                             }}
-                            className="rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-xs text-text transition-colors hover:border-control"
+                            asChip
                           >
                             {m}
-                          </button>
+                          </PreviewTrigger>
                         ))}
                       </div>
                     ) : null}

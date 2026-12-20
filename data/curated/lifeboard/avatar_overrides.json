@@ -61,6 +61,46 @@
     "ray-dalio": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Web_Summit_2018_-_Forum_-_Day_2%2C_November_7_HM1_7481_%28cropped%29.jpg",
       "note": "curated direct"
+    },
+    "andy-matuschak": {
+      "url": "https://yt3.googleusercontent.com/ytc/AIdro_ntQDpSGwULcxe9RL9IAYEBmMgnu93OWm5t65G_loShwWc=s900-c-k-c0x00ffffff-no-rj",
+      "note": "YouTube channel portrait"
+    },
+    "ethan-mollick": {
+      "url": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2015/09/Ethan_Mollick_3760_1204-crop.jpg",
+      "note": "Wharton official faculty headshot"
+    },
+    "maggie-appleton": {
+      "url": "https://beyondtellerrand.com/media/pages/photos/portraits-dusseldorf-2024/3a2d170ca7-1761776131/maggie-appleton.jpg",
+      "note": "beyond tellerrand speaker portrait"
+    },
+    "alan-kay": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan_Kay_(3097597186)_(cropped).jpg?width=500",
+      "note": "Wikimedia Commons"
+    },
+    "ted-chiang": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiang,_Ted_(Portrait_by_Arturo_Villarrubia).jpg?width=500",
+      "note": "Wikimedia Commons"
+    },
+    "eliezer-yudkowsky": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eliezer_Yudkowsky,_Stanford_2006_(square_crop).jpg?width=500",
+      "note": "Wikimedia Commons"
+    },
+    "michael-nielsen": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Nielsen_at_Science_Online_London_2010.jpg?width=500",
+      "note": "Wikimedia Commons"
+    },
+    "henrik-karlsson": {
+      "url": "https://substackcdn.com/image/fetch/$s_!2luH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b6389ea-5a21-4e94-afec-3499b3e30390_1180x1180.jpeg",
+      "note": "Escaping Flatland Substack avatar"
+    },
+    "kevin-simler": {
+      "url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/authors/1631175835i/14932232._UX200_CR0,0,200,200_.jpg",
+      "note": "Goodreads author photo"
+    },
+    "adam-mastroianni": {
+      "url": "https://images.squarespace-cdn.com/content/v1/53b44b72e4b056a5b67a4fa1/434997cb-1dba-4be1-9fb2-1fdf42952714/mastroianni_headshot.JPG",
+      "note": "Experimental History author headshot"
     }
   }
 }

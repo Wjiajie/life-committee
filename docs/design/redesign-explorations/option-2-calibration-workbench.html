@@ -1,0 +1,3727 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231D4ED8' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 6v6l4 2'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      var KEY = 'lc.proto.opt2.theme.v1';
+      var theme = null;
+      try { theme = localStorage.getItem(KEY); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+      }
+      var meta = document.querySelector('meta[name="color-scheme"]');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? 'dark' : 'light');
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <title>决策分诊台与思维推演室 · 人生董事会方案二</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+      --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+
+      --bg: #F4F5F7;
+      --surface: #FFFFFF;
+      --surface-2: #EAECEF;
+      --surface-3: #DFE3EA;
+      --border: #D2D7E0;
+      --control: #7D8796;
+      --text: #14181F;
+      --text-2: #3F4959;
+      --text-3: #5D6778;
+
+      --accent: #1D4ED8;
+      --accent-fg: #FFFFFF;
+      --accent-soft: rgba(29, 78, 216, 0.09);
+      --accent-border: rgba(29, 78, 216, 0.35);
+
+      --warn: #C2410C;
+      --warn-fg: #FFFFFF;
+      --warn-soft: rgba(194, 65, 12, 0.09);
+      --warn-border: rgba(194, 65, 12, 0.38);
+
+      --ok: #15803D;
+      --ok-soft: rgba(21, 128, 61, 0.10);
+      --ok-border: rgba(21, 128, 61, 0.36);
+
+      --grid-dot: rgba(20, 24, 31, 0.07);
+      --backdrop: rgba(15, 20, 30, 0.55);
+      --radius: 4px;
+      --radius-sm: 2px;
+      --radius-lg: 6px;
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0B0F17;
+      --surface: #131A26;
+      --surface-2: #1A2333;
+      --surface-3: #222D40;
+      --border: #283448;
+      --control: #60728E;
+      --text: #ECF1F8;
+      --text-2: #B8C4D6;
+      --text-3: #8A99B0;
+
+      --accent: #38BDF8;
+      --accent-fg: #06131E;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --accent-border: rgba(56, 189, 248, 0.40);
+
+      --warn: #FB923C;
+      --warn-fg: #1F0E03;
+      --warn-soft: rgba(251, 146, 60, 0.13);
+      --warn-border: rgba(251, 146, 60, 0.42);
+
+      --ok: #4ADE80;
+      --ok-soft: rgba(74, 222, 128, 0.12);
+      --ok-border: rgba(74, 222, 128, 0.38);
+
+      --grid-dot: rgba(236, 241, 248, 0.07);
+      --backdrop: rgba(3, 6, 12, 0.72);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg);
+      background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
+      background-size: 20px 20px;
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: 8px;
+      left: 8px;
+      z-index: 200;
+      padding: 8px 14px;
+      background: var(--accent);
+      color: var(--accent-fg);
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+    }
+
+    :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    @media (forced-colors: active) {
+      :where(a, button, input, select, textarea):focus-visible {
+        outline: 2px solid Highlight;
+      }
+      .tab-btn[aria-selected="true"]::after {
+        border-block-end: 3px solid Highlight;
+      }
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      background: none;
+      border: 1px solid transparent;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* Top Instrument Status Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 16px;
+      min-height: 54px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-title-wrap {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .brand-code {
+      font-size: 10px;
+      font-weight: 600;
+      padding: 1px 5px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-3);
+      border-radius: var(--radius-sm);
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-3);
+      white-space: nowrap;
+    }
+
+    /* Mode Tabs */
+    .mode-tablist {
+      display: flex;
+      align-items: stretch;
+      gap: 2px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      max-width: 100%;
+    }
+
+    .mode-tablist::-webkit-scrollbar { display: none; }
+
+    .tab-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0 12px;
+      min-height: 44px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-2);
+      white-space: nowrap;
+      flex: none;
+      border: 0;
+      border-radius: var(--radius-sm);
+      transition: color 120ms ease, background-color 120ms ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--text);
+      background: var(--surface-2);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      color: var(--accent);
+      font-weight: 600;
+      background: var(--accent-soft);
+    }
+
+    .tab-btn[aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 8px 0;
+      border-block-end: 3px solid var(--accent);
+    }
+
+    .tab-count {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 11px;
+      padding: 1px 5px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text-2);
+    }
+
+    .tab-btn[aria-selected="true"] .tab-count {
+      border-color: var(--accent-border);
+      color: var(--accent);
+      background: var(--surface);
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 34px;
+      min-width: 34px;
+      padding: 0 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: var(--radius);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-2);
+      transition: border-color 120ms ease, color 120ms ease, background-color 120ms ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--control);
+      color: var(--text);
+      background: var(--surface-2);
+    }
+
+    .kbd-hint {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      padding: 1px 4px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      border-radius: var(--radius-sm);
+      color: var(--text-3);
+    }
+
+    .seat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 34px;
+      padding: 0 10px;
+      border-radius: var(--radius);
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Main Shell */
+    .shell {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    /* Share Import Banner */
+    .share-banner {
+      margin-bottom: 14px;
+      padding: 12px 14px;
+      background: var(--surface);
+      border: 1px solid var(--accent-border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .share-banner[hidden] { display: none; }
+
+    .share-banner-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .share-banner-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .share-banner-sub {
+      font-size: 12px;
+      color: var(--text-2);
+    }
+
+    .share-banner-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    /* Shared Buttons & Badges */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 32px;
+      padding: 5px 11px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+    }
+
+    .btn:hover {
+      border-color: var(--control);
+      background: var(--surface-2);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-fg);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .btn-warn {
+      background: var(--warn-soft);
+      border-color: var(--warn-border);
+      color: var(--warn);
+    }
+
+    .btn-ok {
+      background: var(--ok-soft);
+      border-color: var(--ok-border);
+      color: var(--ok);
+    }
+
+    .btn-sm {
+      min-height: 28px;
+      padding: 3px 8px;
+      font-size: 11px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 6px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-2);
+      font-size: 11px;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    .badge-accent {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .badge-warn {
+      background: var(--warn-soft);
+      border-color: var(--warn-border);
+      color: var(--warn);
+    }
+
+    .badge-ok {
+      background: var(--ok-soft);
+      border-color: var(--ok-border);
+      color: var(--ok);
+    }
+
+    .badge-undated {
+      background: transparent;
+      border: 1px dashed var(--control);
+      color: var(--text-3);
+    }
+
+    /* Tab Panels */
+    .mode-panel[hidden] {
+      display: none;
+    }
+
+    /* Mode 1: Reactive Workbench Split */
+    .workbench-grid {
+      display: grid;
+      grid-template-columns: minmax(330px, 390px) minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    .calibrator-pane {
+      position: sticky;
+      top: 68px;
+      max-height: calc(100vh - 84px);
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .pane-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 11px 14px;
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pane-title {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .channel-tag {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 5px;
+      border-radius: var(--radius-sm);
+      background: var(--accent);
+      color: var(--accent-fg);
+    }
+
+    .mobile-cal-toggle {
+      display: none;
+      width: 100%;
+      padding: 11px 14px;
+      background: var(--surface-2);
+      border: 0;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    .cal-section {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cal-section:last-child {
+      border-bottom: 0;
+    }
+
+    .cal-label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .cal-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .cal-step-num {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 0 4px;
+      border-radius: var(--radius-sm);
+    }
+
+    .cal-hint {
+      font-size: 11px;
+      color: var(--text-3);
+    }
+
+    /* Dilemma Groups inside Calibrator */
+    .dil-group {
+      margin-bottom: 8px;
+    }
+
+    .dil-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .dil-group-title {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-3);
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .dil-chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .dil-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      min-height: 28px;
+      padding: 3px 8px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-2);
+      font-size: 12px;
+      font-weight: 500;
+      transition: all 100ms ease;
+    }
+
+    .dil-chip:hover {
+      border-color: var(--control);
+      color: var(--text);
+    }
+
+    .dil-chip[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-fg);
+      font-weight: 600;
+    }
+
+    .dil-chip-hot {
+      border-style: dashed;
+      border-color: var(--accent-border);
+    }
+
+    .dil-example-box {
+      margin-top: 8px;
+      padding: 7px 9px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-2);
+      border-left: 2px solid var(--accent);
+      font-size: 11px;
+      color: var(--text-2);
+      line-height: 1.45;
+    }
+
+    /* Help Sliders */
+    .slider-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .slider-row {
+      display: grid;
+      grid-template-columns: 78px minmax(0, 1fr) 34px;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .slider-name {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-2);
+    }
+
+    .slider-val {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 11px;
+      font-weight: 600;
+      text-align: right;
+      color: var(--accent);
+    }
+
+    /* Modern Accessible Range Slider */
+    input[type="range"].cal-slider {
+      --slider-track-size: 6px;
+      --slider-thumb-size: 16px;
+      --slider-track-color: var(--surface-3);
+      --slider-fill-color: var(--accent);
+      --slider-thumb-color: var(--surface);
+      --slider-progress: 50%;
+      appearance: none;
+      width: 100%;
+      height: 28px;
+      margin: 0;
+      padding: 0;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    input[type="range"].cal-slider::-webkit-slider-runnable-track {
+      height: var(--slider-track-size);
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: linear-gradient(
+        to right,
+        var(--slider-fill-color) var(--slider-progress),
+        var(--slider-track-color) var(--slider-progress)
+      );
+    }
+
+    input[type="range"].cal-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: var(--slider-thumb-size);
+      height: var(--slider-thumb-size);
+      margin-top: calc((var(--slider-track-size) - var(--slider-thumb-size)) / 2 - 1px);
+      border-radius: 2px;
+      border: 2px solid var(--accent);
+      background: var(--slider-thumb-color);
+    }
+
+    input[type="range"].cal-slider::-moz-range-track {
+      height: var(--slider-track-size);
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--slider-track-color);
+    }
+
+    input[type="range"].cal-slider::-moz-range-progress {
+      height: var(--slider-track-size);
+      border-radius: 999px;
+      background: var(--slider-fill-color);
+    }
+
+    input[type="range"].cal-slider::-moz-range-thumb {
+      width: var(--slider-thumb-size);
+      height: var(--slider-thumb-size);
+      border-radius: 2px;
+      border: 2px solid var(--accent);
+      background: var(--slider-thumb-color);
+    }
+
+    /* Segmented Instrument Controls */
+    .seg-group {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      padding: 3px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .seg-group.two-col {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .seg-btn {
+      min-height: 30px;
+      padding: 4px 6px;
+      border-radius: var(--radius-sm);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-2);
+      border: 1px solid transparent;
+      text-align: center;
+      line-height: 1.25;
+    }
+
+    .seg-btn[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--accent);
+      border-color: var(--accent-border);
+    }
+
+    .era-ruler {
+      margin-top: 7px;
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--text-3);
+      padding-top: 4px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .field-textarea {
+      width: 100%;
+      min-height: 62px;
+      padding: 8px 10px;
+      border-radius: var(--radius);
+      border: 1px solid var(--control);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13px;
+      line-height: 1.45;
+      resize: vertical;
+    }
+
+    .field-input {
+      width: 100%;
+      min-height: 36px;
+      padding: 6px 10px;
+      border-radius: var(--radius);
+      border: 1px solid var(--control);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13px;
+    }
+
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 7px;
+    }
+
+    .preset-chip {
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: var(--radius-sm);
+      border: 1px dashed var(--control);
+      color: var(--text-2);
+      background: var(--surface-2);
+    }
+
+    .preset-chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Right Canvas */
+    .canvas-pane {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .telemetry-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .telemetry-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .metric-block {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .metric-label {
+      font-size: 10px;
+      font-family: var(--font-mono);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-3);
+    }
+
+    .metric-val {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .diagnosis-callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 11px 14px;
+      font-size: 13px;
+      color: var(--text-2);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Seat Recommendation Cards */
+    .seat-deck {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 14px;
+    }
+
+    .seat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .seat-card.counterbalance-card {
+      grid-column: 1 / -1;
+      border-color: var(--warn-border);
+      border-left: 4px solid var(--warn);
+    }
+
+    .seat-card-head {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .counterbalance-banner {
+      padding: 8px 14px;
+      background: var(--warn-soft);
+      border-bottom: 1px solid var(--warn-border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--warn);
+      font-weight: 600;
+    }
+
+    .thinker-id-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .thinker-title-meta {
+      min-width: 0;
+    }
+
+    .thinker-name {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .thinker-name-en {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-3);
+    }
+
+    .thinker-role {
+      font-size: 12px;
+      color: var(--text-2);
+      margin-top: 2px;
+    }
+
+    .score-meter {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .score-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .score-bar {
+      width: 64px;
+      height: 5px;
+      border-radius: 99px;
+      background: var(--surface-3);
+      overflow: hidden;
+    }
+
+    .score-bar-fill {
+      height: 100%;
+      background: var(--accent);
+    }
+
+    .seat-body {
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .consult-box {
+      padding: 8px 10px;
+      background: var(--surface-2);
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      color: var(--text-2);
+    }
+
+    .consult-box strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .lens-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    /* Recommended Article Tray inside Seat Card */
+    .essay-tray {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .essay-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .essay-link {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 4px;
+    }
+
+    .essay-link:hover {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .essay-summary {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--text-2);
+      line-height: 1.5;
+    }
+
+    .scenario-box {
+      font-size: 12px;
+      color: var(--text-2);
+      padding-left: 8px;
+      border-left: 2px solid var(--control);
+    }
+
+    .triage-mini {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding-top: 6px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .triage-btn-group {
+      display: inline-flex;
+      gap: 4px;
+    }
+
+    .triage-pill {
+      min-height: 26px;
+      padding: 2px 7px;
+      font-size: 11px;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-2);
+    }
+
+    .triage-pill[aria-pressed="true"][data-state="reading"] {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .triage-pill[aria-pressed="true"][data-state="internalized"] {
+      background: var(--ok-soft);
+      border-color: var(--ok-border);
+      color: var(--ok);
+    }
+
+    .triage-pill[aria-pressed="true"][data-state="skipped"] {
+      background: var(--surface-3);
+      border-color: var(--control);
+      color: var(--text);
+    }
+
+    /* Socratic Oblique Fuse Card */
+    .fuse-card {
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius);
+      background: var(--surface-2);
+      overflow: hidden;
+    }
+
+    .counterbalance-card .fuse-card {
+      border-color: var(--warn-border);
+    }
+
+    .fuse-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 10px;
+      background: var(--accent-soft);
+      border-bottom: 1px solid var(--accent-border);
+    }
+
+    .counterbalance-card .fuse-head {
+      background: var(--warn-soft);
+      border-bottom-color: var(--warn-border);
+    }
+
+    .fuse-title {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.03em;
+    }
+
+    .counterbalance-card .fuse-title {
+      color: var(--warn);
+    }
+
+    .fuse-face {
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .fuse-face[hidden] {
+      display: none;
+    }
+
+    .model-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .model-chip {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .quote-anchor {
+      margin: 0;
+      font-size: 12px;
+      color: var(--text-2);
+      line-height: 1.5;
+    }
+
+    .socratic-question {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .reflect-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .reflect-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--text-3);
+    }
+
+    .reflect-saved-flag {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ok);
+    }
+
+    .seat-footer {
+      padding: 10px 14px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Mode 2: Model Matrix */
+    .matrix-layout {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .matrix-header-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .matrix-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .tag-matrix-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+
+    .tag-cat-col {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg);
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .tag-cat-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text);
+      padding-bottom: 5px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .tag-matrix-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .tag-btn {
+      font-size: 11px;
+      padding: 3px 7px;
+      min-height: 26px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-2);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .tag-btn:hover {
+      border-color: var(--control);
+      color: var(--text);
+    }
+
+    .tag-btn[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-fg);
+      font-weight: 600;
+    }
+
+    .article-matrix-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 12px;
+    }
+
+    .matrix-article-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 13px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    /* Mode 3: Readwise Triage */
+    .triage-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 11px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .kpi-num {
+      font-family: var(--font-mono);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .triage-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .triage-row {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 13px 14px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(260px, 0.9fr);
+      gap: 14px;
+      align-items: start;
+    }
+
+    /* Mode 4: Board Prescription */
+    .prescription-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    .panel-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .seated-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .seated-item {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .code-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      word-break: break-word;
+      margin: 0;
+      max-height: 280px;
+      overflow-y: auto;
+      user-select: all;
+    }
+
+    .copy-fallback-box {
+      padding: 8px;
+      border: 1px dashed var(--warn);
+      background: var(--warn-soft);
+      border-radius: var(--radius-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .copy-fallback-box[hidden] { display: none; }
+
+    /* Native Dialogs */
+    dialog {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+      color: var(--text);
+      padding: 0;
+      width: min(94vw, 640px);
+      max-height: 84vh;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    dialog:modal {
+      overscroll-behavior: contain;
+    }
+
+    dialog::backdrop {
+      background: var(--backdrop);
+      backdrop-filter: blur(3px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+
+    .dialog-head {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dialog-title {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .dialog-body {
+      padding: 14px;
+      overflow-y: auto;
+      max-height: calc(84vh - 60px);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .search-result-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .search-hit {
+      width: 100%;
+      text-align: left;
+      padding: 9px 11px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .search-hit:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    /* Toast Notification */
+    .toast-region {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      z-index: 120;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: min(92vw, 380px);
+    }
+
+    .toast {
+      padding: 10px 14px;
+      border-radius: var(--radius);
+      border: 1px solid var(--accent-border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 12.5px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+    }
+
+    .toast.toast-warn {
+      border-color: var(--warn);
+      border-left: 4px solid var(--warn);
+    }
+
+    .toast.toast-ok {
+      border-color: var(--ok);
+      border-left: 4px solid var(--ok);
+    }
+
+    /* Responsive Breakpoints (< 768px & 390px) */
+    @media (max-width: 980px) {
+      .workbench-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .calibrator-pane {
+        position: static;
+        max-height: none;
+      }
+      .triage-row {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .prescription-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 767px) {
+      .topbar-inner {
+        flex-wrap: wrap;
+        padding: 6px 12px;
+        gap: 6px;
+      }
+      .brand-sub { display: none; }
+      .kbd-hint { display: none; }
+      .mode-tablist {
+        order: 3;
+        width: 100%;
+        border-top: 1px solid var(--border);
+        padding-top: 4px;
+      }
+      .tab-btn {
+        min-height: 38px;
+        padding: 0 7px;
+        font-size: 12px;
+        gap: 4px;
+      }
+      .tab-count {
+        font-size: 10px;
+        padding: 0 4px;
+      }
+      .shell {
+        padding: 10px;
+      }
+      .mobile-cal-toggle {
+        display: flex;
+      }
+      #mobile-cal-arrow {
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .calibrator-pane .pane-header {
+        display: none;
+      }
+      .calibrator-body[data-collapsed="true"] {
+        display: none;
+      }
+      .seat-deck,
+      .article-matrix-grid,
+      .tag-matrix-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .slider-row {
+        grid-template-columns: 72px minmax(0, 1fr) 32px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-workbench" class="skip-link visually-hidden">跳至推演工作台</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="9" stroke-dasharray="42 14"></circle>
+            <path d="M12 6v6l4 2"></path>
+          </svg>
+        </div>
+        <div class="brand-title-wrap">
+          <div class="brand-name">
+            人生董事会
+            <span class="brand-code mono">CALIBRATION LAB · 02</span>
+          </div>
+          <div class="brand-sub">决策分诊台与思维推演室 · 382 位委员 / 589 篇长文样本集</div>
+        </div>
+      </div>
+
+      <nav class="mode-tablist" role="tablist" aria-label="工作台模式切换">
+        <button type="button" class="tab-btn" id="tab-workbench" role="tab" aria-selected="true" data-mode="workbench">
+          分诊推演
+        </button>
+        <button type="button" class="tab-btn" id="tab-matrix" role="tab" aria-selected="false" data-mode="matrix">
+          模型矩阵 <span class="tab-count" id="count-matrix">30</span>
+        </button>
+        <button type="button" class="tab-btn" id="tab-triage" role="tab" aria-selected="false" data-mode="triage">
+          待读分诊 <span class="tab-count" id="count-triage">0</span>
+        </button>
+        <button type="button" class="tab-btn" id="tab-prescription" role="tab" aria-selected="false" data-mode="prescription">
+          董事会处方 <span class="tab-count" id="count-seated">0/7</span>
+        </button>
+      </nav>
+
+      <div class="top-actions">
+        <button type="button" class="icon-btn" id="open-cmd-btn" aria-label="全局检索">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <span>检索</span>
+          <span class="kbd-hint">⌘K</span>
+        </button>
+        <button type="button" class="icon-btn" id="theme-toggle-btn" aria-label="切换昼夜主题">
+          <span id="theme-icon" aria-hidden="true"></span>
+          <span id="theme-label">昼</span>
+        </button>
+        <button type="button" class="seat-pill" id="jump-board-btn" aria-label="查看已入席董事会">
+          <span>席位</span>
+          <span class="mono" id="top-seat-count">0/7</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-workbench" class="shell" tabindex="-1">
+    <!-- #v2. Share Import Banner -->
+    <section id="share-banner" class="share-banner" aria-label="分享席位导入提示" hidden>
+      <div class="share-banner-info">
+        <div class="share-banner-title">
+          <span class="badge badge-accent mono">SHARE LINK DETECTED</span>
+          <span id="share-banner-heading">检测到他人分享的董事会席位链接</span>
+        </div>
+        <div class="share-banner-sub" id="share-banner-desc"></div>
+      </div>
+      <div class="share-banner-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="share-merge-btn">合并入席</button>
+        <button type="button" class="btn btn-sm" id="share-replace-btn">替换当前</button>
+        <button type="button" class="btn btn-sm" id="share-preview-btn">仅预览</button>
+        <button type="button" class="btn btn-sm" id="share-dismiss-btn">关闭</button>
+      </div>
+    </section>
+
+    <!-- MODE 1: Reactive Triage Workbench -->
+    <section id="panel-workbench" class="mode-panel" role="tabpanel" aria-labelledby="tab-workbench">
+      <div class="workbench-grid">
+        <!-- Left Calibrator -->
+        <aside class="calibrator-pane" aria-label="当下处境校准器">
+          <div class="pane-header">
+            <h1 class="pane-title">
+              <span class="channel-tag">CAL-01</span>
+              当下处境校准器
+            </h1>
+            <button type="button" class="btn btn-sm" id="reset-cal-btn">重置</button>
+          </div>
+          <button type="button" class="mobile-cal-toggle" id="mobile-cal-toggle" aria-expanded="false" aria-controls="calibrator-body">
+            <span>
+              <span class="channel-tag">CAL-01</span>
+              <span id="mobile-cal-summary">展开校准参数 · 已选 2 项困境</span>
+            </span>
+            <span class="mono" id="mobile-cal-arrow">展开 ▾</span>
+          </button>
+
+          <div id="calibrator-body" class="calibrator-body" data-collapsed="true">
+            <!-- Step 1: 15 Dilemmas -->
+            <div class="cal-section">
+              <div class="cal-label-row">
+                <span class="cal-label"><span class="cal-step-num">01</span> 选择当前困境（可多选）</span>
+                <span class="cal-hint mono" id="dil-selected-count">2 / 15</span>
+              </div>
+              <div id="dilemma-groups-wrap"></div>
+              <div id="dilemma-example-box" class="dil-example-box"></div>
+            </div>
+
+            <!-- Step 2: Help Weights -->
+            <div class="cal-section">
+              <div class="cal-label-row">
+                <span class="cal-label"><span class="cal-step-num">02</span> 调节所需助益权重</span>
+                <div style="display:flex;gap:4px;">
+                  <button type="button" class="preset-chip" data-help-preset="method">偏方法</button>
+                  <button type="button" class="preset-chip" data-help-preset="perspective">偏视角</button>
+                  <button type="button" class="preset-chip" data-help-preset="balanced">均衡</button>
+                </div>
+              </div>
+              <div class="slider-list">
+                <div class="slider-row">
+                  <label class="slider-name" for="slider-method">方法框架</label>
+                  <input type="range" id="slider-method" class="cal-slider" min="0" max="100" step="5" value="80">
+                  <span class="slider-val" id="val-method">80</span>
+                </div>
+                <div class="slider-row">
+                  <label class="slider-name" for="slider-perspective">换坐标系</label>
+                  <input type="range" id="slider-perspective" class="cal-slider" min="0" max="100" step="5" value="85">
+                  <span class="slider-val" id="val-perspective">85</span>
+                </div>
+                <div class="slider-row">
+                  <label class="slider-name" for="slider-solace">安顿止损</label>
+                  <input type="range" id="slider-solace" class="cal-slider" min="0" max="100" step="5" value="45">
+                  <span class="slider-val" id="val-solace">45</span>
+                </div>
+                <div class="slider-row">
+                  <label class="slider-name" for="slider-exemplar">实证典范</label>
+                  <input type="range" id="slider-exemplar" class="cal-slider" min="0" max="100" step="5" value="60">
+                  <span class="slider-val" id="val-exemplar">60</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Era Coordinate -->
+            <div class="cal-section">
+              <div class="cal-label-row">
+                <span class="cal-label"><span class="cal-step-num">03</span> 时空坐标权重</span>
+                <span class="cal-hint">经典半衰期 × AI 前沿</span>
+              </div>
+              <div class="seg-group" role="group" aria-label="时空坐标选择">
+                <button type="button" class="seg-btn" data-era="classic" aria-pressed="false">古典常青<br><span class="mono">1959–2022</span></button>
+                <button type="button" class="seg-btn" data-era="balanced" aria-pressed="true">均衡对照<br><span class="mono">双时空并置</span></button>
+                <button type="button" class="seg-btn" data-era="ai" aria-pressed="false">AI 前沿<br><span class="mono">2025–2026</span></button>
+              </div>
+              <div class="era-ruler" aria-hidden="true">
+                <span>1959 罗素</span>
+                <span>1986 汉明</span>
+                <span>2009 德鲁克/Rao</span>
+                <span>2026 Mollick/Willison</span>
+              </div>
+            </div>
+
+            <!-- Step 4: Reading Pace & Personal Question -->
+            <div class="cal-section">
+              <div class="cal-label-row">
+                <span class="cal-label"><span class="cal-step-num">04</span> 篇幅耐力与当下纠结</span>
+              </div>
+              <div class="seg-group two-col" role="group" aria-label="篇幅耐力选择" style="margin-bottom:10px;">
+                <button type="button" class="seg-btn" data-pace="fast" aria-pressed="false">快读聚焦 ≤15m</button>
+                <button type="button" class="seg-btn" data-pace="all" aria-pressed="true">深读不限时长</button>
+              </div>
+              <label for="user-question" class="cal-hint" style="display:block;margin-bottom:5px;">
+                一句话描述此刻最纠结的选择（实时注入反问卡与圆桌 Prompt）：
+              </label>
+              <textarea id="user-question" class="field-textarea" placeholder="例：面对 AI 编程与写作效率暴涨，我该继续深耕原有执行手艺，还是转型做产品定义与判断？"></textarea>
+              <div class="preset-row">
+                <span class="cal-hint">快速代入：</span>
+                <button type="button" class="preset-chip" data-scenario="ai">AI 护城河焦虑</button>
+                <button type="button" class="preset-chip" data-scenario="venture">辞职单干权衡</button>
+                <button type="button" class="preset-chip" data-scenario="plateau">信息过载卡顿</button>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Right Reactive Canvas -->
+        <section class="canvas-pane" aria-label="实时响应式席位与反方制衡画布">
+          <div class="telemetry-bar">
+            <div class="telemetry-metrics" id="telemetry-metrics"></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-sm" id="seat-all-recommended-btn">批量邀请推荐席位</button>
+              <button type="button" class="btn btn-primary btn-sm" id="goto-prescription-btn">生成带笔记处方 →</button>
+            </div>
+          </div>
+
+          <div class="diagnosis-callout" id="diagnosis-callout"></div>
+
+          <div class="seat-deck" id="seat-deck" aria-live="polite"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- MODE 2: Mental Model & Tag Matrix -->
+    <section id="panel-matrix" class="mode-panel" role="tabpanel" aria-labelledby="tab-matrix" hidden>
+      <div class="matrix-layout">
+        <div class="matrix-header-card">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+            <div>
+              <h2 class="pane-title" style="font-size:15px;">
+                <span class="channel-tag">MTX-30</span>
+                6 大类受控标签 × 思维模型速查矩阵
+              </h2>
+              <div class="cal-hint" style="margin-top:3px;">
+                点击受控标签或搜索心智模型关键词，直接在站内预判适用决策场景并收入待读队列（外链均带诚实日期标识）。
+              </div>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              <label for="matrix-search" class="visually-hidden">搜索思维模型或文章</label>
+              <input type="text" id="matrix-search" class="field-input" style="width:230px;" placeholder="过滤思维模型 / 标题 / 作者..." autocomplete="off">
+              <select id="matrix-help-filter" class="field-input" style="width:auto;" aria-label="按助益类型筛选">
+                <option value="all">全部助益类型</option>
+                <option value="method">方法框架 (method)</option>
+                <option value="perspective">换视角 (perspective)</option>
+                <option value="solace">安顿止损 (solace)</option>
+                <option value="exemplar">实证典范 (exemplar)</option>
+              </select>
+              <button type="button" class="btn btn-sm" id="matrix-clear-btn">清空筛选</button>
+            </div>
+          </div>
+
+          <div class="tag-matrix-grid" id="tag-matrix-grid"></div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <div class="mono" style="font-size:12px;color:var(--text-2);" id="matrix-result-summary"></div>
+          <div id="matrix-active-filters" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+        </div>
+
+        <div class="article-matrix-grid" id="article-matrix-grid"></div>
+      </div>
+    </section>
+
+    <!-- MODE 3: Readwise 3-State Triage Queue -->
+    <section id="panel-triage" class="mode-panel" role="tabpanel" aria-labelledby="tab-triage" hidden>
+      <div class="triage-kpi-grid" id="triage-kpi-grid"></div>
+
+      <div class="panel-box" style="margin-bottom:14px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+          <div style="display:flex;flex-wrap:wrap;gap:6px;" role="group" aria-label="分诊状态筛选" id="triage-filter-group">
+            <button type="button" class="btn btn-sm" data-triage-filter="all" aria-pressed="true">全部队列</button>
+            <button type="button" class="btn btn-sm" data-triage-filter="reading" aria-pressed="false">待深读</button>
+            <button type="button" class="btn btn-sm" data-triage-filter="internalized" aria-pressed="false">已内化</button>
+            <button type="button" class="btn btn-sm" data-triage-filter="skipped" aria-pressed="false">暂跳过</button>
+            <button type="button" class="btn btn-sm" data-triage-filter="untriaged" aria-pressed="false">未分诊</button>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" id="triage-import-rec-btn">将当前推荐文章加入「待深读」</button>
+        </div>
+      </div>
+
+      <div class="triage-list" id="triage-list"></div>
+    </section>
+
+    <!-- MODE 4: Board Prescription & Skill Export -->
+    <section id="panel-prescription" class="mode-panel" role="tabpanel" aria-labelledby="tab-prescription" hidden>
+      <div class="prescription-grid">
+        <!-- Left: Seated Board + User Reflections -->
+        <div class="panel-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+            <div>
+              <h2 class="pane-title" style="font-size:15px;">
+                <span class="channel-tag">BOARD · MAX 7</span>
+                已入席私人董事会与判断笔记
+              </h2>
+              <div class="cal-hint" style="margin-top:3px;">
+                私人董事会最多保留 7 席。你的反问随想与分诊注记仅保存在本地，绝不写入分享链接。
+              </div>
+            </div>
+            <div style="display:flex;gap:6px;align-items:center;">
+              <span class="badge badge-accent mono" id="board-capacity-badge">0 / 7 席</span>
+              <button type="button" class="btn btn-sm" id="clear-board-btn">清空席位</button>
+            </div>
+          </div>
+
+          <div class="seated-list" id="seated-list"></div>
+
+          <div style="border-top:1px solid var(--border);padding-top:12px;display:flex;flex-direction:column;gap:8px;">
+            <div style="font-size:12.5px;font-weight:700;">#v2. 纯前端席位分享链接（仅编码委员 ID）</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <input type="text" id="share-url-input" class="field-input mono" readonly aria-label="分享链接" style="flex:1;min-width:200px;font-size:11.5px;">
+              <button type="button" class="btn btn-primary btn-sm" id="copy-share-url-btn">复制分享链接</button>
+              <button type="button" class="btn btn-sm" id="demo-share-import-btn">演示导入 8 席链接</button>
+            </div>
+            <div class="copy-fallback-box" id="copy-fallback-share" hidden>
+              <span class="cal-hint" style="color:var(--warn);">当前环境禁止自动写入剪贴板，请手动全选复制：</span>
+              <textarea class="field-textarea mono" rows="2" readonly></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Structured Prompt & Skill Export -->
+        <div class="panel-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+            <div>
+              <h2 class="pane-title" style="font-size:15px;">
+                <span class="channel-tag">SKILL · EXPORT</span>
+                带个人判断上下文的圆桌处方
+              </h2>
+              <div class="cal-hint" style="margin-top:3px;">
+                自动嵌入你所选的困境参数、已入席委员与反问随想笔记，让 AI 直接挑刺而非输出通用鸡汤。
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" id="copy-prompt-btn">一键复制圆桌 Prompt</button>
+          </div>
+
+          <pre class="code-box" id="prompt-preview-box"></pre>
+          <div class="copy-fallback-box" id="copy-fallback-prompt" hidden>
+            <span class="cal-hint" style="color:var(--warn);">当前环境禁止自动写入剪贴板，请手动全选复制下方 Prompt：</span>
+            <textarea class="field-textarea mono" rows="4" readonly></textarea>
+          </div>
+
+          <div style="border-top:1px solid var(--border);padding-top:12px;display:flex;flex-direction:column;gap:8px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+              <span style="font-size:12.5px;font-weight:700;">Agent Skill 安装与等价检索命令</span>
+              <button type="button" class="btn btn-sm" id="copy-skill-btn">复制命令</button>
+            </div>
+            <pre class="code-box" id="skill-cmd-box"></pre>
+            <div class="copy-fallback-box" id="copy-fallback-skill" hidden>
+              <span class="cal-hint" style="color:var(--warn);">请手动全选复制命令：</span>
+              <textarea class="field-textarea mono" rows="2" readonly></textarea>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Command Search Dialog (Native <dialog>) -->
+  <dialog id="cmd-dialog" closedby="any" aria-labelledby="cmd-dialog-title">
+    <div class="dialog-head">
+      <h1 id="cmd-dialog-title" class="dialog-title mono">CMD+K // 全域检索（委员 · 思维模型 · 困境 · 标签）</h1>
+      <button type="button" class="btn btn-sm" id="cmd-close-btn" aria-label="关闭检索框">Esc 关闭</button>
+    </div>
+    <div class="dialog-body">
+      <label for="cmd-search-input" class="visually-hidden">输入关键词检索委员、文章、困境或标签</label>
+      <input type="text" id="cmd-search-input" class="field-input" placeholder="搜索委员（如 芒格、Willison）、思维模型（如 凸性、热尔韦）、困境或标签..." autocomplete="off" autofocus>
+      <div class="cal-hint" id="cmd-status-hint">支持中文与英文实时匹配 · 点击条目直接跳转并校准</div>
+      <div class="search-result-list" id="cmd-result-list"></div>
+    </div>
+  </dialog>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script>
+    const CORPUS = {"dilemmaGroups":[{"id":"self","name":"关于自己与人生定位","dilemmas":[{"id":"lost","name":"迷失方向","example":"找不到长期坐标，不知道该往哪里去、怕虚度"},{"id":"anxious","name":"焦虑内耗","example":"反复自我怀疑、被比较裹挟，停不下来地内耗"},{"id":"overwhelmed","name":"忙乱拖延","example":"事情做不完，被琐事推着走，越忙越失控"},{"id":"money","name":"钱的不安","example":"对财务安全与财富自由没有底气，不知如何配置"}]},{"id":"work","name":"关于工作与组织","dilemmas":[{"id":"burnout","name":"工作倦怠","example":"日复一日感到耗竭和无意义，不知该坚持还是离开"},{"id":"office","name":"看不懂职场","example":"组织里的潜规则、权力分配、晋升逻辑让人困惑"},{"id":"leading","name":"带人之难","example":"刚开始带团队或协作不顺，难在信任与效率间平衡"},{"id":"venture","name":"想自己干","example":"考虑独立创业、做产品或一人公司，不知如何验证可行性"}]},{"id":"mind","name":"关于头脑与思维训练","dilemmas":[{"id":"muddled","name":"想不清楚","example":"容易被直觉偏见、情绪或二手叙事带偏，缺乏判断框架"},{"id":"deciding","name":"难以抉择","example":"面对多目标冲突或重大人生取舍，迟迟下不了决心"},{"id":"plateau","name":"学而不进","example":"信息看了很多却没有长进，在信息过载中失去独立思考"},{"id":"blocked","name":"创作卡壳","example":"想写作、做作品或表达观点，却总是下不了笔"}]},{"id":"world","name":"关于世界、关系与 AI 时代","dilemmas":[{"id":"people","name":"关系困扰","example":"亲密关系、友谊、深度沟通与孤独感里的摩擦"},{"id":"world","name":"看不懂世界","example":"宏观周期、社会规则与技术浪潮剧变，需要底层坐标系"},{"id":"ai-shift","name":"AI 时代重构","example":"面对大模型与智能体冲击，不知如何重塑人机协作与个人护城河"}]}],"tags":[{"id":"first-principles","name":"第一性原理","category":"思维模型","description":"剥离行业惯例与类比假设，从最基本的事实与物理/人性约束出发推演问题。","dilemma_ids":["muddled","deciding","venture"],"article_count":71,"author_count":64},{"id":"systems-thinking","name":"系统思维","category":"思维模型","description":"识别复杂系统中的反馈回路、延迟效应与高杠杆干预点，警惕治标引发的逆向反噬。","dilemma_ids":["world","leading","muddled"],"article_count":132,"author_count":110},{"id":"inversion","name":"逆向思维","category":"思维模型","description":"先追问怎样做一定会失败或彻底搞砸，通过避开愚蠢和致命陷阱来提高胜率。","dilemma_ids":["muddled","deciding","money"],"article_count":18,"author_count":18},{"id":"probabilistic-thinking","name":"概率与期望","category":"思维模型","description":"用概率分布、赔率思维与置信度校准替代非黑即白的确定性幻觉。","dilemma_ids":["deciding","muddled","money"],"article_count":26,"author_count":24},{"id":"second-order-effects","name":"二阶效应","category":"思维模型","description":"推演短期行动引发的连锁后果与边际妥协代价，看清长期隐性账单。","dilemma_ids":["deciding","lost","leading"],"article_count":22,"author_count":19},{"id":"mental-calibration","name":"认知校准","category":"思维模型","description":"识别过度自信、幸存者偏差与事后诸葛亮叙事，在争议和迷雾中保持智力诚实。","dilemma_ids":["muddled","plateau","anxious"],"article_count":158,"author_count":124},{"id":"reversible-decisions","name":"可逆与不可逆决策","category":"决策框架","description":"区分可快速试错回退的双向门与不可逆的单向门，避免在低风险选择上过度犹豫。","dilemma_ids":["deciding","venture","overwhelmed"],"article_count":25,"author_count":22},{"id":"opportunity-cost","name":"机会成本与取舍","category":"决策框架","description":"明确说“不”的边界，懂得放弃次优选项才能把有限精力集中到真正重要的事。","dilemma_ids":["overwhelmed","deciding","burnout"],"article_count":59,"author_count":53},{"id":"asymmetric-bets","name":"非对称下注","category":"决策框架","description":"寻找下行风险封顶、上行收益开放且随时间产生复利的职业或人生布局。","dilemma_ids":["venture","money","deciding"],"article_count":31,"author_count":23},{"id":"long-term-compass","name":"长期坐标系","category":"决策框架","description":"以十年或一生的尺度重新衡量当下得失，摆脱短期外部评价标准的裹挟。","dilemma_ids":["lost","burnout","deciding"],"article_count":127,"author_count":108},{"id":"action-over-analysis","name":"行动产生信息","category":"决策框架","description":"在推演无法穷尽的不确定地带，用小步真实行动换取一手反馈来修正认知。","dilemma_ids":["deciding","anxious","blocked"],"article_count":70,"author_count":58},{"id":"career-positioning","name":"职业定位与护城河","category":"职业定位","description":"识别自身独特优势与时代交汇点，在非共识赛道建立难以被复制的个人位置。","dilemma_ids":["lost","burnout","ai-shift"],"article_count":50,"author_count":38},{"id":"craft-and-taste","name":"审美、品味与手艺","category":"职业定位","description":"在工具日益平权的时代，凭借高标准、细节判断力与作品质感构筑差异化。","dilemma_ids":["blocked","venture","ai-shift"],"article_count":72,"author_count":59},{"id":"solo-business","name":"一人公司与独立创业","category":"职业定位","description":"探索不依赖庞大组织和融资的独立盈利模式，用小规模高利润换取自主生活。","dilemma_ids":["venture","money","lost"],"article_count":15,"author_count":12},{"id":"product-strategy","name":"产品战略与 PMF","category":"职业定位","description":"分辨真实用户痛点与伪需求，围绕核心优势打造清晰不可替代的产品切口。","dilemma_ids":["venture","leading","deciding"],"article_count":64,"author_count":52},{"id":"agency-and-initiative","name":"高度能动性","category":"职业定位","description":"跳出被动等待许可和抱怨环境的脚本，主动定义问题并推动现实改变。","dilemma_ids":["lost","anxious","office"],"article_count":64,"author_count":57},{"id":"human-ai-workflow","name":"人机协作工作流","category":"AI 时代能力","description":"将大模型与智能体融入研究、编码与创作工作流，人类专注拆解、审校与把关。","dilemma_ids":["ai-shift","overwhelmed","blocked"],"article_count":18,"author_count":15},{"id":"ai-verifiability","name":"可验证性与 AI 护城河","category":"AI 时代能力","description":"理解任务可验证性如何决定 AI 自动化速度，找到人类判断力和责任的不可替代边界。","dilemma_ids":["ai-shift","world","lost"],"article_count":13,"author_count":13},{"id":"ai-capability-shift","name":"AI 能力演进与范式","category":"AI 时代能力","description":"跟踪大模型推理、智能体扩散与技术曲线拐点，预判工作与行业结构的长期重写。","dilemma_ids":["ai-shift","world","venture"],"article_count":29,"author_count":26},{"id":"protecting-human-agency","name":"守住人类主体性","category":"AI 时代能力","description":"警惕把思考完全外包给对话式 AI，刻意保留亲自推演、试错与价值判断的自主权。","dilemma_ids":["ai-shift","plateau","muddled"],"article_count":41,"author_count":33},{"id":"tacit-knowledge","name":"隐性知识与品味","category":"AI 时代能力","description":"沉淀无法写进 SOP 和提示词的现场体感、经验直觉与组织默会智慧。","dilemma_ids":["ai-shift","plateau","leading"],"article_count":37,"author_count":37},{"id":"organizational-politics","name":"组织规则与显隐权力","category":"组织博弈","description":"看懂组织层级、话语体系与真实晋升逻辑，看清制度背后人的博弈而不天真。","dilemma_ids":["office","leading","world"],"article_count":44,"author_count":40},{"id":"leadership-and-trust","name":"领导力与团队信任","category":"组织博弈","description":"从管事转向营造信任与清晰约定，解决团队扩张期协作失灵与信息失真难题。","dilemma_ids":["leading","office","venture"],"article_count":78,"author_count":77},{"id":"communication-craft","name":"深度沟通与写作","category":"组织博弈","description":"通过清晰写作、真诚对话与结构化表达澄清思考、消除内耗并建立有效连接。","dilemma_ids":["blocked","people","leading"],"article_count":66,"author_count":61},{"id":"incentives-and-games","name":"激励结构与博弈","category":"组织博弈","description":"顺着激励机制而非表面口号分析人性的真实反应，看懂社会与组织系统为何如此运转。","dilemma_ids":["world","office","muddled"],"article_count":56,"author_count":47},{"id":"relationships-and-empathy","name":"亲密关系与依恋","category":"组织博弈","description":"在友谊、伴侣与家庭中理解安全依恋、退出伦理与边界感，减少关系消耗。","dilemma_ids":["people","anxious","lost"],"article_count":53,"author_count":53},{"id":"information-diet","name":"信息甄别与降噪","category":"个人系统与认知独立","description":"过滤短时效资讯、焦虑营销与失真评估指标，保留长半衰期的一手信息源。","dilemma_ids":["plateau","muddled","anxious"],"article_count":64,"author_count":55},{"id":"deep-learning","name":"深度习得与提问","category":"个人系统与认知独立","description":"围绕真实问题与自建项目设计学习反馈回路，把被动输入转化为可迁移能力。","dilemma_ids":["plateau","blocked","lost"],"article_count":105,"author_count":82},{"id":"attention-and-energy","name":"注意力与精力保护","category":"个人系统与认知独立","description":"识别倦怠与伪工作对精力的侵蚀，重夺整块专注时间与内在自我契约。","dilemma_ids":["burnout","overwhelmed","anxious"],"article_count":108,"author_count":99},{"id":"wealth-and-freedom","name":"财富心理与自由度","category":"个人系统与认知独立","description":"梳理金钱观念、消费欲望与资产杠杆，用财务缓冲换取人生选择权而非虚荣炫耀。","dilemma_ids":["money","lost","deciding"],"article_count":36,"author_count":32}],"authors":[{"id":"venkatesh-rao","no":"001","name":"Venkatesh Rao","name_en":"Venkatesh Rao","kind":"person","article_count":22,"mark":{"glyph":"VR","kind":"person","size":"l","gap_deg":135.88235294117646,"start_deg":186.3529411764706,"stroke_scale":0.858235294117647,"rotate_deg":0.07843137254901933},"role":"组织理论作家 / Ribbonfarm 创始人","bio":"独立技术与文化评论人，博客 Ribbonfarm 创始人，以极富辨识度的冷峻反讽笔法解剖现代组织与社会潜规则。从美剧《办公室》提炼职场权力结构，到提出精致的平庸与文本即玩具，他总能用惊艳隐喻刺穿习以为常的假象。","lens":["组织权力解剖","文化隐喻发明","反常视角破局"],"when_to_consult":"当你看不透职场潜规则、厌倦成功学鸡汤、或想用全新隐喻理解世界剧变时。","quote_hook":"看懂世界荒诞底层的结构，人才能既不天真陪跑也不必愤世嫉俗","primary_dilemmas":["office","world","ai-shift"],"primary_site":{"url":"https://www.ribbonfarm.com","label":"ribbonfarm.com"},"signature_article_id":"vol0043-c04"},{"id":"paul-graham","no":"002","name":"保罗·格雷厄姆","name_en":"Paul Graham","kind":"person","article_count":18,"mark":{"glyph":"格","kind":"person","size":"l","gap_deg":115.64705882352942,"start_deg":319.05882352941177,"stroke_scale":1.0605882352941176,"rotate_deg":3.2784313725490195},"role":"Y Combinator联合创始人与程序员随笔家","bio":"知名创业孵化器 Y Combinator 联合创始人，也是《黑客与画家》等随笔的作者。他的文字横跨创业增长、创造者时间管理、独立思考与写作训练，善于从黑客与创办人的第一线经验出发，用直白精准的语言拆解财富杠杆、审美品味以及大环境对个人雄心的隐秘塑造。","lens":["创业增长","独立思考","创造者哲学"],"when_to_consult":"当你想自己做产品、苦于时间被会议切碎、或想练就更锐利的判断力时","quote_hook":"找一个自己真正遇到的小问题动手做出来，别等万事俱备才开始","primary_dilemmas":["venture","muddled","blocked"],"primary_site":{"url":"https://paulgraham.com","label":"paulgraham.com"},"signature_article_id":"vol0003-c06"},{"id":"naval-ravikant","no":"005","name":"纳瓦尔","name_en":"Naval Ravikant","kind":"person","article_count":9,"mark":{"glyph":"纳","kind":"person","size":"l","gap_deg":107.64705882352942,"start_deg":199.05882352941177,"stroke_scale":1.0970588235294116,"rotate_deg":-1.3019607843137253},"role":"AngelList 创始人与天使投资人","bio":"AngelList 联合创始人及硅谷天使投资人，曾投资 Uber、Twitter 等公司。融合商业杠杆、独立判断与幸福哲学思考。","lens":["商业杠杆","专长判断","内在平静"],"when_to_consult":"想摆脱单纯出卖时间换钱、规划个人杠杆路径或重新对齐财富与幸福时","quote_hook":"用专长、责任与无许可杠杆创造睡后财富，但最终要换回身心的平静","primary_dilemmas":["money","deciding","ai-shift"],"primary_site":{"url":"https://nav.al","label":"nav.al"},"signature_article_id":"sup-naval-ravikant-2"},{"id":"charlie-munger","no":"010","name":"查理·芒格","name_en":"Charlie Munger","kind":"person","article_count":5,"mark":{"glyph":"芒","kind":"person","size":"l","gap_deg":141.05882352941177,"start_deg":136.94117647058823,"stroke_scale":1.025294117647059,"rotate_deg":-2.5882352941176467},"role":"投资人 / 多元思维模型倡导者","bio":"伯克希尔与每日期刊公司长期掌舵者，擅长把数学、心理学、微观经济学等基础学科融合成实用判断框架。他一方面系统拆解人类常见的认知误判与自我服务偏见，另一方面倡导用逆向思考、克制欲望和耐心等待少数大机会来度过清醒一生。","lens":["多元思维格栅","人类误判心理","逆向与低预期"],"when_to_consult":"当你面临重大人生或财务抉择，担心被盲区、狂热情绪或短期诱惑误导时。","quote_hook":"集齐基础学科的几把硬核尺子，专门用来避开愚蠢和低胜率诱惑","primary_dilemmas":["deciding","muddled","money"],"primary_site":{"url":"https://mungerarchive.com/","label":"mungerarchive.com"},"signature_article_id":"vol0005-c03"},{"id":"tiago-forte","no":"014","name":"Tiago Forte","name_en":"Tiago Forte","kind":"person","article_count":5,"mark":{"glyph":"TF","kind":"person","size":"l","gap_deg":62.94117647058824,"start_deg":69.1764705882353,"stroke_scale":1.0547058823529412,"rotate_deg":-3.0274509803921568},"role":"生产力方法专家 / Forte Labs 创始人","bio":"个人知识管理与效率体系研究者，Forte Labs 创始人。他不满足于泛泛而谈的自控力建议，擅长把制造业的约束理论（TOC）和科学实验方法引入个人学习、习惯养成与团队知识流，把自我提升改造成可观测、可调优的日常实验。","lens":["约束理论迁移","自我实验框架","知识工作流"],"when_to_consult":"当你收藏了一堆资料却没改变行为、或团队天天加班却依然积压严重不见产出时。","quote_hook":"别再盲目堆积信息和鸡汤，把习惯和工作流当成找瓶颈、验假设的实验室","primary_dilemmas":["overwhelmed","plateau","office"],"primary_site":{"url":"https://fortelabs.com/","label":"fortelabs.com"},"signature_article_id":"vol0008-c05"},{"id":"bertrand-russell","no":"016","name":"伯特兰·罗素","name_en":"Bertrand Russell","kind":"person","article_count":4,"mark":{"glyph":"罗","kind":"person","size":"m","gap_deg":104.82352941176471,"start_deg":189.1764705882353,"stroke_scale":0.8723529411764706,"rotate_deg":-0.7372549019607844},"role":"英国哲学家 / 数学家与社会思想家","bio":"二十世纪英国哲学家、数学家与诺贝尔文学奖得主。他兼具逻辑分析的清澈与人文关怀的幽默，既能用理性拆解人类欲望与政治冲突的心理根源，也反思工业社会把过度劳作奉为美德的偏见，主张为心灵留出闲暇与耐受单调的定力。","lens":["理性与宽容","闲暇价值重估","欲望心理剖析"],"when_to_consult":"当你陷入盲目忙碌与工作内疚、对人性欲望与时代纷争感到困惑时。","quote_hook":"智慧需要只看事实的清醒，善意需要放下仇恨的胸怀，而创造诞生于闲暇","primary_dilemmas":["world","burnout","lost"],"primary_site":{"url":"https://plato.stanford.edu/entries/russell/","label":"plato.stanford.edu"},"signature_article_id":"vol0004-c05"},{"id":"dan-luu","no":"140","name":"Dan Luu","name_en":"Dan Luu","kind":"person","article_count":3,"mark":{"glyph":"DL","kind":"person","size":"m","gap_deg":109.52941176470588,"start_deg":45.17647058823529,"stroke_scale":1.101764705882353,"rotate_deg":3.874509803921568},"role":"独立博主 / 认知与成长观察者","bio":"个人博客 danluu.com 作者，擅长从真实面试与工作观察中提炼反直觉的成长策略。他拆解聪明人常掉进的面子陷阱，论证宁愿显得愚蠢、敢于直面笨问题与早期失败，反而能换来更快的纠错速度与被主流忽视的高回报洞见。","lens":["放下体面包袱","笨问题驱动洞察","反直觉实证思维"],"when_to_consult":"当你因为害怕丢脸而不敢提问、或担心想法不够成熟而迟迟不敢动手时。","quote_hook":"宁愿当场显得愚蠢而追问到底，也别为了保住聪明人的体面错失真相","primary_dilemmas":["plateau","ai-shift","muddled"],"primary_site":{"url":"https://danluu.com/","label":"danluu.com"},"signature_article_id":"sup-dan-luu-1"},{"id":"derek-sivers","no":"381","name":"Derek Sivers","name_en":"Derek Sivers","kind":"person","article_count":3,"mark":{"glyph":"DS","kind":"person","size":"m","gap_deg":147.1764705882353,"start_deg":297.88235294117646,"stroke_scale":0.9629411764705882,"rotate_deg":-3.1215686274509804},"role":"独立创始人 / 极简人生随笔家","bio":"CD Baby 创始人与极简生活哲学践行者，擅长用寥寥数百字写透人生取舍与独立思考的本质。他以「要么极度兴奋，要么干脆拒绝」的筛选原则、对自身常识盲区的提醒以及构建非相关视角组合的主张，帮助人在喧嚣选择中做减法、找回自主性。","lens":["极端减法取舍","非相关视角组合","独立价值创造"],"when_to_consult":"当你被过多选项消耗精力、或者因为觉得自己所知太普通而迟迟不敢动手创造时。","quote_hook":"凡不是让你由衷说太棒了的机会，都应该果断拒绝，把空间留给真正重要的少数","primary_dilemmas":["deciding","overwhelmed","venture"],"primary_site":{"url":"https://sive.rs","label":"sive.rs"},"signature_article_id":"sup-derek-sivers-1"},{"id":"ethan-mollick","no":"377","name":"Ethan Mollick","name_en":"Ethan Mollick","kind":"person","article_count":3,"mark":{"glyph":"EM","kind":"person","size":"m","gap_deg":46.94117647058823,"start_deg":62.11764705882353,"stroke_scale":1.1405882352941177,"rotate_deg":0.6745098039215689},"role":"沃顿商学院教授 / AI 组织变革学者","bio":"宾夕法尼亚大学沃顿商学院教授，《Co-Intelligence》作者，也是全球最早系统追踪生成式 AI 进入真实职场与组织的研究者之一。他持续通过实证观察揭示人机协作、智能体普及与组织流程重构之间的张力，提醒人在 AI 加速时代守住自身能动性。","lens":["人机协作边界","组织 AI 鸿沟","人类主体性"],"when_to_consult":"当你想看清 AI 如何改写团队流程与分工，并重新确立个人不可替代的主动权时。","quote_hook":"技术从不会自动重塑工作，真正决定差距的是你是否还保留按下方向键的能动性","primary_dilemmas":["ai-shift","leading","lost"],"primary_site":{"url":"https://www.oneusefulthing.org","label":"oneusefulthing.org"},"signature_article_id":"sup-ethan-mollick-1"},{"id":"morgan-housel","no":"026","name":"Morgan Housel","name_en":"Morgan Housel","kind":"person","article_count":3,"mark":{"glyph":"MH","kind":"person","size":"m","gap_deg":86.47058823529412,"start_deg":345.88235294117646,"stroke_scale":0.998235294117647,"rotate_deg":-3.843137254901961},"role":"《金钱心理学》作者与投资撰稿人","bio":"协同基金合伙人，《金钱心理学》作者。擅长用浅白故事讲透金钱背后的人性欲望、风险规律与跨学科常识，少谈公式而重心理定力。","lens":["金钱心理","跨界常识","结果超然"],"when_to_consult":"纠结怎么花钱才值、被市场波动搅乱心态，或想看透人性弱点时","quote_hook":"花钱是自我认知的镜子，而长期胜算来自对短期起伏保持不在乎的定力","primary_dilemmas":["money","anxious","world"],"primary_site":{"url":"https://collabfund.com/blog/authors/morgan/","label":"collabfund.com"},"signature_article_id":"vol0032-c06"},{"id":"simon-willison","no":"378","name":"Simon Willison","name_en":"Simon Willison","kind":"person","article_count":3,"mark":{"glyph":"SW","kind":"person","size":"m","gap_deg":102.94117647058823,"start_deg":307.7647058823529,"stroke_scale":1.0158823529411765,"rotate_deg":-2.368627450980392},"role":"独立软件工程师 / Datasette 创造者","bio":"Django 联合创始人及开源项目 Datasette 作者，也是大模型工程实践领域最具长期口碑的一线记录者。他不谈空洞概念，而是通过每日亲手验证大量模型与编程工作流，提炼出如何在编码成本骤降后重新定义工程判断力与人机协作节奏的方法论。","lens":["人机编码工作流","能力拐点实测","工程判断力"],"when_to_consult":"当编码与产出变得越来越快，你想建立扎实的 LLM 协作习惯与工程质量把关标准时。","quote_hook":"写代码越快，越要靠清醒的规格拆解、测试边界与人机审校守住工程质量","primary_dilemmas":["ai-shift","plateau","overwhelmed"],"primary_site":{"url":"https://simonwillison.net","label":"simonwillison.net"},"signature_article_id":"sup-simon-willison-1"},{"id":"craig-mod","no":"137","name":"Craig Mod","name_en":"Craig Mod","kind":"person","article_count":2,"mark":{"glyph":"CM","kind":"person","size":"m","gap_deg":125.52941176470587,"start_deg":259.7647058823529,"stroke_scale":1.0688235294117647,"rotate_deg":-2.1176470588235294},"role":"作家与深度观察实践者","bio":"关注行走、出版与注意力的作家，著有《Things Become Other Things》，擅长以放慢节奏和持续记录的方式训练细致观察力，从日常琐碎中提炼创作养分。","lens":["深度观察","慢节奏","日常感知"],"when_to_consult":"被信息流冲刷得麻木疲惫、觉得生活乏味或创作找不到切入点时。","quote_hook":"观察不是被动接收信息，而是主动放慢去发现被忽略的细节。","primary_dilemmas":["plateau","overwhelmed","blocked"],"primary_site":{"url":"https://craigmod.com","label":"craigmod.com"},"signature_article_id":"vol0058-c06"},{"id":"dan-wang","no":"047","name":"Dan Wang","name_en":"Dan Wang","kind":"person","article_count":2,"mark":{"glyph":"DW","kind":"person","size":"m","gap_deg":90.70588235294117,"start_deg":310.5882352941177,"stroke_scale":0.9347058823529412,"rotate_deg":-2.2745098039215685},"role":"技术研究者 / 产业与社会写作者","bio":"长期撰写年度长信与产业观察的技术研究者，著有《Breakneck》。他既能用勒内·吉拉尔的模仿欲望理论剖开校园和职场里无休止的同辈内卷，也能从工具、说明书与隐性过程知识的三层结构，解释产业链集群与个人核心壁垒从何而来。","lens":["过程隐性知识","模仿欲望冲突","产业能力演进"],"when_to_consult":"当你困惑为何身处同质化环境总被卷进比较，或想看清不可替代的职场壁垒在哪时。","quote_hook":"真正带得走也最难复制的壁垒，往往藏在具体工作流的过程知识里","primary_dilemmas":["world","office","plateau"],"primary_site":{"url":"https://danwang.co/","label":"danwang.co"},"signature_article_id":"vol0061-c04"},{"id":"peter-drucker","no":"071","name":"彼得·德鲁克","name_en":"Peter Drucker","kind":"person","article_count":2,"mark":{"glyph":"德","kind":"person","size":"m","gap_deg":70.94117647058823,"start_deg":331.7647058823529,"stroke_scale":0.8876470588235293,"rotate_deg":2.870588235294117},"role":"现代管理学之父 / 思想家","bio":"被誉为现代管理学之父的学者与作家，著有《后资本主义社会》与《管理自己》等经典作品。他既预见知识社会到来后组织必须超越命令与控制、改用信任与信息共享带队，也提醒每个知识工作者必须亲自担任自己人生的首席执行官。","lens":["做人生的 CEO","回馈分析法","超越命令控制"],"when_to_consult":"当你在职业规划上依赖外部安排感到被动、或管理知识型团队发现传统权威失灵时。","quote_hook":"没有哪家公司能替你对整个人生负责，知识工作者必须亲手接过自我管理的方向盘","primary_dilemmas":["lost","leading","deciding"],"primary_site":{"url":"https://drucker.institute/about-peter-drucker/","label":"drucker.institute"},"signature_article_id":"vol0008-c07"},{"id":"richard-hamming","no":"075","name":"理查德·汉明","name_en":"Richard Hamming","kind":"person","article_count":2,"mark":{"glyph":"汉","kind":"person","size":"m","gap_deg":126.94117647058823,"start_deg":159.52941176470588,"stroke_scale":1.101764705882353,"rotate_deg":-2.1176470588235294},"role":"数学家与计算机科学家 / 科研方法导师","bio":"曾在洛斯阿拉莫斯与贝尔实验室工作的著名数学家和计算机科学家，著有《The Art of Doing Science and Engineering》。他以直率甚至尖锐的追问闻名：督促人挑真正重要且可解的问题去干，并像打磨手艺一样建立属于自己的持续学习风格。","lens":["一流问题筛选","学会学习的方法","工作方式重于蛮干"],"when_to_consult":"当你每天忙忙碌碌却总在琐碎问题里打转、渴望做出真正拿得出手的一流成果时。","quote_hook":"别用战术上的拼命掩盖选题的平庸，先找值得做且能解决的真问题再全力投入","primary_dilemmas":["lost","plateau","deciding"],"primary_site":{"url":"https://savage.nps.edu/hamming/HammingLearningToLearnRecovered/","label":"savage.nps.edu"},"signature_article_id":"vol0001-c04"},{"id":"nassim-taleb","no":"299","name":"纳西姆·塔勒布","name_en":"Nassim Nicholas Taleb","kind":"person","article_count":1,"mark":{"glyph":"塔","kind":"person","size":"s","gap_deg":127.41176470588235,"start_deg":327.52941176470586,"stroke_scale":0.9676470588235294,"rotate_deg":-2.7450980392156863},"role":"风险学者 / 《反脆弱》作者","bio":"以黑天鹅与反脆弱理论闻名世界的风险学者与随笔作家。他长期批判过度迷信事后解释与宏大蓝图的学术幻觉，指出科学与商业突破的真正引擎不是完全想明白再行动，而是通过低成本反复试错去捕捉收益远大于损失的不对称回报。","lens":["凸性与反脆弱","不对称回报","低成本试错"],"when_to_consult":"当你因为害怕没想透彻就不敢动手尝试，或想设计一种输得起但赢面巨大的探索策略时。","quote_hook":"别等把原理全部理解透再出发，关键是把单次试错成本压到最低并站在回报不对称的这一边","primary_dilemmas":["deciding","venture","blocked"],"primary_site":{"url":"https://edge.org","label":"edge.org"},"signature_article_id":"vol0074-c06"},{"id":"alan-watts","no":"015","name":"Alan Watts","name_en":"Alan Watts","kind":"person","article_count":4,"mark":{"glyph":"AW","kind":"person","size":"m","gap_deg":61.05882352941177,"start_deg":343.05882352941177,"stroke_scale":1.1476470588235295,"rotate_deg":0.9882352941176471},"role":"东方哲学阐释者 / 《不安的智慧》作者","bio":"二十世纪著名东方哲学与宗教比较阐释者，著有《不安的智慧》等作品。他借宫廷弄臣、音乐舞蹈与波峰波谷的隐喻，提醒人看穿社会制度的严肃假面，把生命当作投入而不执念的游戏，在焦虑的颤抖里听见笑声的另一面。","lens":["生命游戏观","消解过度严肃","存在波谷接纳"],"when_to_consult":"当你把生活和规则看得过于死板沉重、因未知空白而陷入存在焦虑时。","quote_hook":"把世界当作值得全力投入的游戏，焦虑的颤抖就会转成会心的笑声","primary_dilemmas":["anxious","lost","burnout"],"primary_site":{"url":"https://organism.earth","label":"organism.earth"},"signature_article_id":"vol0114-c02"},{"id":"brene-brown","no":"041","name":"布琳·布朗","name_en":"Brené Brown","kind":"person","article_count":2,"mark":{"glyph":"布","kind":"person","size":"m","gap_deg":109.52941176470588,"start_deg":166.58823529411765,"stroke_scale":0.878235294117647,"rotate_deg":-1.1137254901960785},"role":"社会工作学者 / 脆弱与信任研究者","bio":"长期研究羞耻感、脆弱、勇气与信任的学者和演讲者，曾以《脆弱的力量》登上 TED 经典演讲舞台。她用“弹珠罐”比喻与 BRAVING 框架说明，亲密联结和彼此信任并非靠宏大誓言，而是靠一次次敢于坦诚与日常兑现攒出来的。","lens":["接纳脆弱建立联结","日常弹珠罐信任","BRAVING信任解剖"],"when_to_consult":"当你习惯戴着情绪面具硬扛、害怕暴露弱点，或在亲密与合作关系里失去信任时。","quote_hook":"筑起高墙屏蔽痛苦的同时，也会把喜悦与真正被看见的亲密关在门外","primary_dilemmas":["people","anxious","leading"],"primary_site":{"url":"https://brenebrown.com/","label":"brenebrown.com"},"signature_article_id":"vol0010-c07"}],"articles":[{"id":"sup-ethan-mollick-1","title":"The Organizational AI Gap","author_ids":["ethan-mollick"],"year":"2026","published_at":"2026-11-30","date_precision":"day","date_status":"verified","date_note":"HTTP 200 源站核验 (json_ld.datePublished)","est_minutes":14,"url":"https://www.oneusefulthing.org/p/the-organizational-ai-gap","summary":"剖析个人使用 AI 提效快而组织级改造慢的结构性鸿沟，指出制度流程与激励机制才是技术落地真正的瓶颈。","help":"perspective","mental_models":["组织 AI 鸿沟","激励相容","系统惯性"],"decision_scenarios":["团队引入 AI 却收效甚微时定位症结","评估大组织与小团队 AI 转型节奏差"],"tags":["ai-capability-shift","organizational-politics","systems-thinking"],"dilemmas":[{"id":"ai-shift","weight":"primary","reason":"解释个人用上 AI 很快但组织迟迟不动的真实原因，帮你找准推进切口"},{"id":"leading","weight":"secondary","reason":"带团队落地 AI 时，先改工作流与评价机制而非只发工具账号"}]},{"id":"sup-simon-willison-2","title":"Lenny’s Podcast: Coding is solved—now what do we do?","author_ids":["simon-willison"],"year":"2026","published_at":"2026-11-29","date_precision":"day","date_status":"verified","date_note":"HTTP 200 源站核验 (url_path)","est_minutes":3,"url":"https://simonwillison.net/2026/Nov/29/lennys-podcast/","summary":"直面「编码成本趋近于零」后的工程师转型焦虑，指出价值正从打字实现迁移向产品定义、系统权衡与品味把关。","help":"perspective","mental_models":["价值链上移","规格定义力","工程品味"],"decision_scenarios":["软件工程师在 AI 辅助编码普及后重新校准职业角色","团队重新分配开发与产品探索精力"],"tags":["career-positioning","ai-verifiability","craft-and-taste"],"dilemmas":[{"id":"ai-shift","weight":"primary","reason":"直接回答代码变便宜后程序员该往哪里站，帮你把重心转向问题定义与判断"},{"id":"lost","weight":"secondary","reason":"在技术栈剧变中帮你看清长期不变的核心工程竞争力"}]},{"id":"sup-simon-willison-3","title":"Three LLM inflection points in twelve months","author_ids":["simon-willison"],"year":"2026","published_at":"2026-11-24","date_precision":"day","date_status":"verified","date_note":"HTTP 200 源站核验 (url_path)","est_minutes":6,"url":"https://simonwillison.net/2026/Nov/24/llm-inflection-points/","summary":"复盘十二个月内推理模型、智能体工具链与上下文能力的三个拐点，示范如何用一线实测替代跟风焦虑。","help":"method","mental_models":["技术拐点追踪","一手实测验证","能力边界测绘"],"decision_scenarios":["分辨 AI 领域哪些新能力是真拐点而非营销噪声","规划季度级别的工具链与工作方法升级"],"tags":["ai-capability-shift","information-diet","mental-calibration"],"dilemmas":[{"id":"ai-shift","weight":"primary","reason":"示范如何透过密集发布看清真正改写能力上限的关键拐点"},{"id":"overwhelmed","weight":"secondary","reason":"帮你建立去噪的一手测试习惯，不被每天更新的 AI 资讯牵着跑"}]},{"id":"sup-naval-ravikant-2","title":"Waste Tokens, Save Time","author_ids":["naval-ravikant"],"year":"2026","published_at":"2026-05-27","date_precision":"day","date_status":"verified","date_note":"HTTP 200 源站核验 (json_ld.datePublished)","est_minutes":10,"url":"https://nav.al/tokens","summary":"阐明 AI 时代全新的资源置换公式：用廉价可再生的算力 Token 换取极度稀缺的人类时间与注意力，做时间杠杆赢家。","help":"method","mental_models":["算力换时间杠杆","稀缺资源重估","个人杠杆率"],"decision_scenarios":["纠结花钱订阅模型或并发跑多路方案值不值得","重构 AI 时代个人时间分配与试错成本观"],"tags":["human-ai-workflow","wealth-and-freedom","opportunity-cost"],"dilemmas":[{"id":"ai-shift","weight":"primary","reason":"重构你的成本直觉：省钱省 Token 却浪费自己宝贵的小时数才是最贵亏损"},{"id":"overwhelmed","weight":"secondary","reason":"把大量初级草拟与信息整理转交给并发算力，释放时间用于高判断力决策"}]},{"id":"vol0032-c06","title":"世界运转的小方式","author_ids":["morgan-housel"],"year":"2022","published_at":"2022-07-20","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":11,"url":"https://collabfund.com/blog/little-ways-the-world-works/","summary":"从冷水金鱼生长慢却寿命长的实验讲起，梳理那些横跨生物、商业与生活的共通规律，提醒警惕“来得太快”背后的脆弱性。","help":"perspective","mental_models":["跨学科共通底律","速成与脆弱正相关","冷水慢长法则"],"decision_scenarios":["看到同行一夜爆红或暴富而焦虑急躁想走捷径时","用跨学科常识审视自己业务增长是否稳固健康时"],"tags":["systems-thinking","second-order-effects","long-term-compass"],"dilemmas":[{"id":"world","weight":"primary","reason":"提炼跨学科通行的底层法则，看清事物速成与速朽的代价"},{"id":"muddled","weight":"secondary","reason":"示范如何用不同领域的简单案例互相印证，避免狭隘归因"}]},{"id":"vol0058-c06","title":"仔细观察就是一切","author_ids":["craig-mod"],"year":"2021","published_at":"2021","date_precision":"year","date_status":"year_only","date_note":"源站静态页未标精确日期，沿用原档案年份","est_minutes":19,"url":"https://craigmod.com/roden/052/","summary":"将观察力视为可借冥想、写作与阅读主动锻炼的技能，帮助人在快节奏麻木中重新捕捉日常细节与线索。","help":"method","mental_models":["主动观察肌肉","放慢采样频率","日常微线索捕捉"],"decision_scenarios":["每天机械打卡赶进度、对身边变化彻底麻木时","写作或做用户调研找不到独特切入视角时"],"tags":["attention-and-energy","tacit-knowledge","craft-and-taste"],"dilemmas":[{"id":"plateau","weight":"primary","reason":"教你用「嗯」式观察，从日常细节里重新学会看见"},{"id":"overwhelmed","weight":"secondary","reason":"慢下来观察，对抗信息爆炸里的麻木"}]},{"id":"vol0003-c06","title":"保罗·格雷厄姆：如何独立思考","author_ids":["paul-graham"],"year":"2020","published_at":"2020-11","date_precision":"month","date_status":"verified","date_note":"取自作者静态页署名日期","est_minutes":18,"url":"http://paulgraham.com/think.html","summary":"归纳独立思考者的三项特质——挑剔真相、拒受摆布与旺盛好奇心，并给出筛选信息圈子与对抗从众心理的实用练习。","help":"method","mental_models":["真相挑剔度","拒受摆布能力","圈层回声室过滤"],"decision_scenarios":["发现自己总随大流附和行业主流共识时","搭建日常阅读信源与挑剔性社交讨论圈时"],"tags":["first-principles","information-diet","mental-calibration"],"dilemmas":[{"id":"muddled","weight":"primary","reason":"教你建起质疑过滤网并亲近异见者，摆脱人云亦云的从众思维"},{"id":"plateau","weight":"secondary","reason":"把座右铭从喜欢换成好奇，借挑剔求真的习惯持续发现新想法"}]},{"id":"vol0005-c03","title":"查理·芒格的人生操作系统","author_ids":["charlie-munger"],"year":"2020","published_at":"2020-11-18","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":24,"url":"https://jamesclear.com/great-speeches/2007-usc-law-school-commencement-address-by-charlie-munger","summary":"汇集跨学科学习、逆向思维、远离恶劣激励与避免自怜等十五条处事原则，勾勒一套可终身迭代的做人与思考框架。","help":"method","mental_models":["多元思维格栅","警惕恶劣激励偏颇","逆向思考处事原则"],"decision_scenarios":["面对复杂局势不知依循什么底层准则时","需要梳理一套经得起时间检验的工作底座时","因自我服务偏见陷入盲目自信需要校准时"],"tags":["inversion","incentives-and-games","mental-calibration"],"dilemmas":[{"id":"deciding","weight":"primary","reason":"面对复杂局势不知依循什么准则行动时，提供逆向思考与警惕激励偏颇的实操原则"},{"id":"lost","weight":"secondary","reason":"希望梳理一套经得起时间检验的价值观与工作底座时，可直接对照这十五条清单"},{"id":"muddled","weight":"secondary","reason":"容易陷入自我服务偏见或极端立场时，提醒你靠公正习惯与多学科视角校准认知"}]},{"id":"vol0061-c04","title":"暴力与神圣：学院是吉拉尔式恐怖的温床","author_ids":["dan-wang"],"year":"2017","published_at":"2017-06-25","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":20,"url":"https://danwang.co/college-girardian-terror/","summary":"借勒内·吉拉尔的模仿欲望理论剖析校园与职场中的剧烈竞争，指出人们往往不是因为差异、而是因为太过相似才彼此敌对。","help":"perspective","mental_models":["吉拉尔模仿欲望理论","相似性引发零和冲突","退出同质化内卷"],"decision_scenarios":["身处高度同质化却互相紧盯升迁的职场时","总是忍不住顺着同辈标准焦虑攀比时","不解为何越接近的圈子越容易内部敌对时"],"tags":["incentives-and-games","organizational-politics","mental-calibration"],"dilemmas":[{"id":"office","weight":"primary","reason":"身处高度同质化却人人紧盯彼此升迁的内卷环境时，揭开内部摩擦不断的深层诱因"},{"id":"anxious","weight":"secondary","reason":"总忍不住顺着同辈和同事的标准焦虑攀比时，帮你看穿欲望是如何被环境模仿传染的"},{"id":"people","weight":"secondary","reason":"不解为何越接近的圈子越容易因细小分歧起冲突时，提供模仿欲望视角的剖析"}]},{"id":"vol0043-c04","title":"热尔韦原则","author_ids":["venkatesh-rao"],"year":"2009","published_at":"2009-10-07","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":25,"url":"https://www.ribbonfarm.com/2009/10/07/the-gervais-principle-or-the-office-according-to-the-office/","summary":"借美剧《办公室》提炼热尔韦原则，辛辣剖析组织里的高管、中层与基层角色，揭开反直觉的晋升与留存逻辑。","help":"perspective","mental_models":["热尔韦三层角色","无能者晋升悖论","组织理性背离"],"decision_scenarios":["困惑于为什么踏实骨干难升迁而平庸者上位时","评估自己在当前公司处于哪一层博弈位置时"],"tags":["organizational-politics","incentives-and-games"],"dilemmas":[{"id":"office","weight":"primary","reason":"当你困惑为何拼命干活却升不上去、懒散的人反而混得好时，给你一套清醒解剖图"},{"id":"muddled","weight":"secondary","reason":"帮你抛开官方企业文化宣讲的滤镜，看清组织内部真实流动的激励与博弈结构"}]},{"id":"sup-derek-sivers-1","title":"No “yes.” Either “HELL YEAH!” or “no.”","author_ids":["derek-sivers"],"year":"2009","published_at":"2009-08-26","date_precision":"day","date_status":"verified","date_note":"HTTP 200 源站核验 (time_tag)","est_minutes":3,"url":"https://sive.rs/hellyeah","summary":"提出极简却锋利的「要么极度兴奋，要么干脆拒绝」筛选原则，帮你砍掉消耗精力的温吞承诺，重夺时间主导权。","help":"method","mental_models":["二元极简过滤","机会成本原则","说不的纪律"],"decision_scenarios":["日程排满却觉得没在做重要事情时清理承诺","面对食之无味弃之可惜的机会做减法"],"tags":["opportunity-cost","reversible-decisions","attention-and-energy"],"dilemmas":[{"id":"deciding","weight":"primary","reason":"给你一把极简决策剪刀：把所有「还行吧」的选项剪掉，空间自然留给真正想做的事"},{"id":"overwhelmed","weight":"secondary","reason":"从源头减少低热情承诺，解决事情做不完的根本病因"}]},{"id":"vol0008-c07","title":"德鲁克：做自己人生的CEO","author_ids":["peter-drucker"],"year":"2005","published_at":"2005-01-01","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":36,"url":"https://hbr.org/2005/01/managing-oneself","summary":"阐述知识工作者如何像经营企业一样管理自己，借助回馈分析法看清自身优势、工作习惯与价值观，在漫长职业生涯中主动掌舵。","help":"method","mental_models":["回馈分析法盘点优势","阅读型与倾听型适配","个人价值观对齐"],"decision_scenarios":["指望公司安排前途却对职业走向越来越迷茫时","面临岗位转型不知自己到底擅长什么时","用回馈分析法记录预期与结果校准判断时"],"tags":["career-positioning","long-term-compass","mental-calibration"],"dilemmas":[{"id":"lost","weight":"primary","reason":"指望公司安排前途却越来越迷茫时，教你盘点自身优势与价值观成为自己人生的掌舵人"},{"id":"deciding","weight":"secondary","reason":"面临岗位选择或职业下半场转型时，提供用回馈分析法校准判断的实操工具"}]},{"id":"vol0001-c04","title":"如何在有限的生命里，做真正重要的事","author_ids":["richard-hamming"],"year":"1986","published_at":"1986-03-07","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":45,"url":"https://www.cs.virginia.edu/~robins/YouAndYourResearch.html","summary":"汉明1986年贝尔实验室经典演讲，直面科研与人生中的平庸陷阱，追问如何选出真正重要且能解决的大问题并做出一流工作。","help":"method","mental_models":["重要且有解筛选法","伟大问题自检清单","容忍模糊啃硬骨头"],"decision_scenarios":["每天很忙却感觉在重复平庸任务时用汉明提问法筛选核心课题","决定未来几年把主精力投向哪项研究、产品或职业方向时"],"tags":["long-term-compass","agency-and-initiative","deep-learning"],"dilemmas":[{"id":"lost","weight":"primary","reason":"当你想在有限生命里做出拿得出手的作品，帮你校准选方向和选课题的标准"},{"id":"deciding","weight":"secondary","reason":"教你区分「单纯很难的事」和「重要且有解的事」，把精力押在真正有价值的战场上"},{"id":"plateau","weight":"secondary","reason":"点出杰出者与普通人拉开差距的关键习惯：容忍模糊、勇于直面核心难题"}]},{"id":"vol0004-c05","title":"罗素：对“千年后人类”的2条建议","author_ids":["bertrand-russell"],"year":"1959","published_at":"1959-03-04","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":17,"url":"https://www.bbc.co.uk/programmes/p04qgxlv","summary":"1959年BBC访谈精华，87岁的罗素留给千年后人类的两条核心叮嘱：智识上只问事实本身，道德上明白爱比恨更明智。","help":"exemplar","mental_models":["只问事实智识诚实","爱比恨更明智原则","千年尺度善意坐标"],"decision_scenarios":["在群体极化和信息战里站队前先用只看事实本身的标准过滤自身偏见","面对长期矛盾或仇恨循环时评估报复与宽容哪一方带来更健康的长期解"],"tags":["mental-calibration","long-term-compass","relationships-and-empathy"],"dilemmas":[{"id":"world","weight":"primary","reason":"在观点撕裂的时代，提供跨越千年的理性与善意坐标，提醒人类勿因疯狂自毁"},{"id":"muddled","weight":"secondary","reason":"教你用只问事实而非立场偏好的智识诚实，摆脱偏见与宣传的裹挟"}]},{"id":"vol0074-c06","title":"理解是反脆弱性的不良替代品","author_ids":["nassim-taleb"],"year":null,"published_at":null,"date_precision":"unknown","date_status":"undated","date_note":"源站静态页未标注发表日期且原档案无年份","est_minutes":12,"url":"https://www.edge.org/conversation/nassim_nicholas_taleb-understanding-is-a-poor-substitute-for-convexity-antifragility","summary":"反驳进步全靠精准规划的迷思，用“凸性”概念说明科学发现往往源于低成本试错与收益不对称，倡导在可控损失下大胆摸索。","help":"method","mental_models":["凸性收益不对称","试错优于纯推理","下行封顶上行开放"],"decision_scenarios":["还没把全部逻辑想透就不敢上线产品时先做亏得起的小规模实测","对比两种职业路径时优先选择失败成本可控但上限无限的方向"],"tags":["asymmetric-bets","action-over-analysis","probabilistic-thinking"],"dilemmas":[{"id":"venture","weight":"primary","reason":"教你设计亏得起、赢了赚翻的试错结构，用行动探索代替漫长的纸上推演"},{"id":"deciding","weight":"secondary","reason":"摆脱必须先把所有因果搞懂才拍板的完美主义束缚，转向更有韧性的选择策略"},{"id":"blocked","weight":"secondary","reason":"鼓励通过低代价的密集动手试验打破卡顿，而不是空等灵光乍现"}]},{"id":"sup-dan-luu-1","title":"There's no point at which turning your brain off will work","author_ids":["dan-luu"],"year":null,"published_at":null,"date_precision":"unknown","date_status":"undated","date_note":"源站静态文章页未标注明确发表日期","est_minutes":13,"url":"https://danluu.com/brain-off/","summary":"结合工程实践警示：无论工具或大模型多强，一旦开发者停下主动思考与验证，复杂系统很快就会把账连本带利讨回来。","help":"perspective","mental_models":["不可省略的思考税","自动化自满陷阱","一线校验纪律"],"decision_scenarios":["在使用 AI 生成方案或代码时决定自己必须把守的环节","警惕依赖成熟框架后丧失底层排障能力"],"tags":["protecting-human-agency","ai-verifiability","mental-calibration"],"dilemmas":[{"id":"ai-shift","weight":"primary","reason":"泼下一盆清醒的冷水：AI 可以加速产出，但永远替你省不掉动脑验证这一步"},{"id":"muddled","weight":"secondary","reason":"提醒在任何复杂系统中放弃独立判断最终都要付出高昂代价"}]},{"id":"vol0008-c05","title":"学习的吞吐量（The Throughput of Learning）","author_ids":["tiago-forte"],"year":null,"published_at":null,"date_precision":"unknown","date_status":"undated","date_note":"源站返回 HTTP 403 拦截且原档案无年份","est_minutes":15,"url":"https://fortelabs.com/blog/the-throughput-of-learning/","summary":"颠覆“学习就是多囤知识”的传统观念，提出21世纪学习的核心吞吐量在于加速提出并验证个人假设，用行动检验认知。","help":"perspective","mental_models":["假设验证吞吐量","反知识囤积症","行动检验认知"],"decision_scenarios":["收藏夹塞满几千篇文章却没改变任何能力时停止收藏立刻选一条去实操验证","评估自己最近学习是否有效时只看提出了多少真假设并拿到多少现实反馈"],"tags":["deep-learning","information-diet","action-over-analysis"],"dilemmas":[{"id":"plateau","weight":"primary","reason":"治好“看了很多文章依然没长进”的囤积症，把重心从输入量转向假设验证"},{"id":"overwhelmed","weight":"secondary","reason":"在信息爆炸下帮人断舍离，不再为追不完的资料清单感到焦虑内疚"}]},{"id":"vol0098-c02","title":"要提高效率，请降低标准","author_ids":["venkatesh-rao"],"year":"2021","published_at":"2021-09-20","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":13,"url":"https://www.ribbonfarm.com/2021/09/20/mediocratopia-11/","summary":"逆着鸡汤成功学提出反常识主张：当高压逼近倦怠极限时，主动、聪明地降低标准往往比死磕到底更明智、更高效。","help":"solace","mental_models":["策略性降标","完美主义边际损耗","精力防线止损"],"decision_scenarios":["任务堆积且身心接近崩溃边缘、仍强求满分时","区分必须死磕的核心项与只需及格的次要项时"],"tags":["attention-and-energy","opportunity-cost","inversion"],"dilemmas":[{"id":"burnout","weight":"primary","reason":"当你被完美主义和高标准压得喘不过气时，为你松绑内疚感，允许自己先保住状态"},{"id":"overwhelmed","weight":"secondary","reason":"帮你识别哪些事根本不值得满分交付，把有限精力从无效死磕里解放出来"}]},{"id":"vol0108-c05","title":"文本即玩具","author_ids":["venkatesh-rao"],"year":"2025","published_at":"2025-07-28","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":39,"url":"https://contraptions.venkateshrao.com/p/texts-as-toys","summary":"提出文本即玩具的心智模型，反对把大模型读写简化为冰冷工具，重新找回与文字、机器共玩共创的游戏感。","help":"perspective","mental_models":["文本即玩具","游戏式人机共创","非功利探索"],"decision_scenarios":["用大模型辅助写作却觉得产出千篇一律干瘪时","重新设计自己与AI对话、激发创意的日常方式"],"tags":["human-ai-workflow","protecting-human-agency","communication-craft","craft-and-taste"],"dilemmas":[{"id":"ai-shift","weight":"primary","reason":"跳出把大模型当冰冷代写机器的功利思维，以「文本即玩具」重构鲜活的人机共创关系"},{"id":"blocked","weight":"secondary","reason":"当你借助新工具写作却越写越干瘪时，教你用造玩具和玩玩具的心态破局"},{"id":"plateau","weight":"secondary","reason":"打破纯粹功利主义的使用习惯，借游戏式的反复试错探索出更鲜活的共创可能"}]},{"id":"vol0110-c02","title":"欢迎来到吵架之网","author_ids":["venkatesh-rao"],"year":"2020","published_at":"2020-01-16","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":23,"url":"https://www.ribbonfarm.com/2020/01/16/the-internet-of-beefs/","summary":"借仅崩溃编程发明仅争吵思维概念，犀利剖析网络公共空间为何滑向一言不合就拼尊严的永久对立态。","help":"perspective","mental_models":["仅争吵思维","算法极化激励","尊严防御零和博弈"],"decision_scenarios":["被社交媒体评论区的戾气与站队卷入情绪内耗时","判断一场网络或工作争论是否还有沟通价值时"],"tags":["information-diet","incentives-and-games","communication-craft"],"dilemmas":[{"id":"world","weight":"primary","reason":"当你被网上动辄上纲上线的戾气耗尽耐心时，看清算法与文化冲突背后的结构病灶"},{"id":"people","weight":"secondary","reason":"帮你识别身边或网上只许绝对赞同的对话陷阱，该抽身时及时止损不陪跑内耗"}]},{"id":"vol0053-c03","title":"摩根·豪泽尔：花钱的艺术与科学","author_ids":["morgan-housel"],"year":"2023","published_at":"2023-01-12","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":22,"url":"https://collabfund.com/blog/the-art-and-science-of-spending-money/","summary":"用 13 个真实金钱故事打破单一节俭或奢靡教条，指出花钱方式折射人的成长印记与内心匮乏，帮你辨别买东西究竟图什么。","help":"perspective","mental_models":["消费心理镜像","尊重与炫耀错位","个人财务自洽度"],"decision_scenarios":["大额消费纠结是为了自己开心还是买给别人看时","伴侣或家人因为花钱习惯截然不同产生争执时"],"tags":["wealth-and-freedom","mental-calibration","relationships-and-empathy"],"dilemmas":[{"id":"money","weight":"primary","reason":"花钱方式是镜子：你真正要的往往是尊重而非豪车"}]},{"id":"vol0076-c04","title":"不在乎的力量","author_ids":["morgan-housel"],"year":"2019","published_at":"2019-02-28","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":6,"url":"https://collabfund.com/blog/not-caring-a-unique-and-powerful-skill/","summary":"从克里希那穆提名言切入，探讨为什么投资与思考需要“不在乎短期结果”的松弛感，敢于在看准时忍受一时显得愚蠢。","help":"perspective","mental_models":["短期波动钝感力","忍受一时显蠢","独立判断松弛感"],"decision_scenarios":["投资或长期项目短期浮亏被周围嘲笑想中途割肉时","因过于紧盯每一次即时反馈而动作变形焦虑时"],"tags":["wealth-and-freedom","asymmetric-bets","mental-calibration"],"dilemmas":[{"id":"anxious","weight":"primary","reason":"教你从对结果的过度执念中松绑，稳住面对波动的情绪"},{"id":"money","weight":"secondary","reason":"解释为什么高智商未必赚到钱，投资更考验承受浮亏的心态"}]},{"id":"vol0069-c03","title":"Part1：财富是你睡觉时还在帮你赚钱的资产","author_ids":["naval-ravikant"],"year":"2019","published_at":"2019-12-28","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":33,"url":"https://nav.al/rich","summary":"厘清财富、金钱与社会地位的根本差异，阐明真正的财务自由靠拥有睡后仍能生息的资产，而非单纯靠出卖工时赚取高薪。","help":"perspective","mental_models":["财富金钱地位三分","睡后资产所有权","时间出卖上限"],"decision_scenarios":["只靠拼命加班换高薪却依然觉得没有财务底气时","规划如何从纯体力脑力打工转向积累股权或资产时"],"tags":["wealth-and-freedom","asymmetric-bets","career-positioning"],"dilemmas":[{"id":"money","weight":"primary","reason":"重塑赚钱底层观念，区分消费用的钱与能产生被动收益的资产"},{"id":"lost","weight":"secondary","reason":"提醒别陷入拼虚名、比地位的零和游戏，把精力转向创造价值"}]},{"id":"vol0069-c06","title":"Part4：承担起责任，才能发挥影响力","author_ids":["naval-ravikant"],"year":"2019","published_at":"2019-12-28","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":36,"url":"https://nav.al/rich","summary":"阐述以个人名义承担商业风险为何是撬动资本、团队、代码与媒体等杠杆的前提，担责越明确，社会回馈的信用与股权越高。","help":"perspective","mental_models":["无许可杠杆分类","实名担责与信用","代码媒体复利"],"decision_scenarios":["希望在职场或创业中获得更大话语权与股权回报时","纠结要不要用个人声誉公开背书并启动个人项目时"],"tags":["asymmetric-bets","solo-business","agency-and-initiative"],"dilemmas":[{"id":"money","weight":"primary","reason":"揭示从打工人跃迁为杠杆拥有者的关键：敢于用信誉担责"},{"id":"office","weight":"secondary","reason":"鼓励在职场和业务中主动揽下明确责任，而非躲在集体背后"}]},{"id":"vol0069-c08","title":"Part6：一颗平静的心，一个健康的身体，一个充满爱的家庭","author_ids":["naval-ravikant"],"year":"2019","published_at":"2019-05-21","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":44,"url":"https://nav.al/finally-wealthy","summary":"反思暴富之后常见的人生失衡：金钱能买到经济安全却买不来健康体魄、和睦家庭与内心宁静，提醒别拿幸福透支去换身外物。","help":"solace","mental_models":["金钱边界与幸福基石","内在平静止欲","健康关系不可置换"],"decision_scenarios":["为了追求更高收入不断透支睡眠和家人陪伴时","财务状况已稳定却依然感到莫名焦虑和不满足时"],"tags":["wealth-and-freedom","long-term-compass","relationships-and-empathy"],"dilemmas":[{"id":"lost","weight":"primary","reason":"在狂热追逐财富的路上按下暂停键，校准人生真正想要的东西"},{"id":"money","weight":"secondary","reason":"划清金钱的能力边界：它解决财务困窘，但解决不了情绪内耗"}]},{"id":"sup-paul-graham-1","title":"How to Do Great Work","author_ids":["paul-graham"],"year":"2023","published_at":"2023-07","date_precision":"month","date_status":"verified","date_note":"取自作者静态页署名日期","est_minutes":49,"url":"https://paulgraham.com/greatwork.html","summary":"系统拆解做出卓越工作的完整路径：从好奇心出发选择领域、靠做出真东西积累直觉，并在漫长打磨中保持品位与诚实。","help":"method","mental_models":["好奇心驱动选题","作品反馈回路","高品味标准"],"decision_scenarios":["重新规划长期职业方向与个人代表作项目","判断当前工作是否具备持续复利潜力"],"tags":["long-term-compass","career-positioning","craft-and-taste"],"dilemmas":[{"id":"lost","weight":"primary","reason":"一份穿越周期的人生选路指南，帮你从好奇心与真实兴趣锚定长期值得投入的事业"},{"id":"venture","weight":"secondary","reason":"阐明为什么好项目往往是从边缘小处顺着好奇心长出来的"}]},{"id":"vol0108-c04","title":"能写与不能写","author_ids":["paul-graham"],"year":"2024","published_at":"2024-10-01","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":3,"url":"https://www.paulgraham.com/writes.html","summary":"预测人工智能将大幅消解职场强制写作的压力，揭示写作之所以困难源于思考本身，未来社会将分化为能写与不能写两群人。","help":"perspective","mental_models":["思考与写作同构","AI代写能力分化","主动保留思考主权"],"decision_scenarios":["习惯让大模型代写一切报告邮件而担心思维退化","思考在AI普及后人类为什么还要坚持亲自写作"],"tags":["protecting-human-agency","ai-capability-shift","communication-craft","deep-learning"],"dilemmas":[{"id":"ai-shift","weight":"primary","reason":"点出AI代写普及后人类思考能力分化的远景，警醒你别把写作与思考一并外包"},{"id":"world","weight":"secondary","reason":"预判职场强制写作消退后，社会将分化为「能写」与「不能写」两类人的结构变化"},{"id":"blocked","weight":"secondary","reason":"直言写不出来的根源往往是没想清楚，把写作卡顿归因于必须亲历的思维训练"}]},{"id":"vol0034-c04","title":"硅谷创业教父Paul Graham：如何想出好的创业点子？","author_ids":["paul-graham"],"year":"2012","published_at":"2012-11","date_precision":"month","date_status":"verified","date_note":"取自作者静态页署名日期","est_minutes":35,"url":"http://paulgraham.com/startupideas.html","summary":"反对凭空头脑风暴找点子，主张从自己亲身遇到且能亲手解决的真实痛点出发，在少有人注意的角落寻找创业契机。","help":"method","mental_models":["有机需求生长","活在未来观察法","井口大小评估"],"decision_scenarios":["靠列清单头脑风暴找创业点子却越找越虚时","验证一个刚冒头的项目想法是否属于真痛点时"],"tags":["product-strategy","first-principles","solo-business"],"dilemmas":[{"id":"venture","weight":"primary","reason":"给想创业却没方向的人指路：先找自己迫切想用且能做出来的东西"},{"id":"deciding","weight":"secondary","reason":"提供检验创业点子真伪的三条标尺，避免一头扎进伪需求"}]},{"id":"vol0026-c07","title":"德鲁克：必须学会在没有指挥权和控制权的环境中进行管理","author_ids":["peter-drucker"],"year":"1993","published_at":"1993","date_precision":"year","date_status":"year_only","date_note":"源站静态页未标精确日期，沿用原档案年份","est_minutes":27,"url":"https://pubmed.ncbi.nlm.nih.gov/10126150","summary":"预见知识社会对传统科层制的瓦解，阐明现代管理者无法再单纯依赖命令与控制，必须学会用信任、任务导向和透明信息凝聚团队。","help":"perspective","mental_models":["后科层制协同管理","任务导向与信息透明","无授权下建立影响力"],"decision_scenarios":["带领专业能力比自己还强的知识型下属时","跨部门推进复杂项目却没有直接指挥权时","从发号施令转向靠信任和清晰目标凝聚团队时"],"tags":["leadership-and-trust","organizational-politics","communication-craft"],"dilemmas":[{"id":"leading","weight":"primary","reason":"面对专业能力比自己强的下属不知如何带队时，帮你完成从命令控制到协同引导的转型"},{"id":"office","weight":"secondary","reason":"在跨部门或扁平化组织中需要推动事情落地时，教你如何在没有绝对权力下建立影响力"}]},{"id":"vol0114-c02","title":"世界不是任务，而是一场游戏","author_ids":["alan-watts"],"year":null,"published_at":null,"date_precision":"unknown","date_status":"undated","date_note":"源站静态页未标注发表日期且原档案无年份","est_minutes":15,"url":"https://www.organism.earth/library/document/the-joker#part-1","summary":"区分把事做好的投入与死板较真，借戏谑者视角指出自然万物与社会角色皆如音乐舞蹈，为过程本身而非终点而存在。","help":"perspective","mental_models":["任务感与游戏感二分","百搭牌角色切换","过程即目的节奏"],"decision_scenarios":["把生活和工作每一步都当作苦差事熬着过时重塑当下的投入质感","被单一职业或家庭头衔捆死时练习在严肃责任与轻盈体验间切换"],"tags":["attention-and-energy","long-term-compass","agency-and-initiative"],"dilemmas":[{"id":"burnout","weight":"primary","reason":"当你把人生每件事都变成必须达标的苦差事，教你用游戏感松绑紧绷神经"},{"id":"lost","weight":"secondary","reason":"帮你跳出单一固定的社会身份剧本，重拾像百搭牌一样切换角色的自由"}]},{"id":"vol0010-c07","title":"布琳·布朗：脆弱的力量","author_ids":["brene-brown"],"year":"2010","published_at":"2010-12-23","date_precision":"day","date_status":"verified","date_note":null,"est_minutes":12,"url":"https://www.ted.com/talks/brene_brown_the_power_of_vulnerability","summary":"基于多年人际关系研究指出，刻意麻痹痛苦会连带切断快乐，唯有放下完美防备允许自己被看见，才能建立真实联结。","help":"solace","mental_models":["选择性麻痹的代价","脆弱即真实联结起点","羞耻感与完美主义解耦"],"decision_scenarios":["在亲密关系里习惯筑起高墙伪装坚强时","因怕被看穿不够好而逃避真实沟通时","陷入自我批判且难以感受日常快乐时"],"tags":["relationships-and-empathy","communication-craft","mental-calibration"],"dilemmas":[{"id":"people","weight":"primary","reason":"在关系里习惯伪装强硬时，帮你理解适度袒露脆弱才是让彼此走近的起点"},{"id":"anxious","weight":"secondary","reason":"总为不够完美而自我攻击时，学会把脆弱当成正常人性而非个人缺陷"}]}]};
+
+    const STORAGE_STATE_KEY = 'lc.proto.opt2.state.v1';
+    const STORAGE_THEME_KEY = 'lc.proto.opt2.theme.v1';
+    const MAX_SEATS = 7;
+
+    const HELP_LABELS = {
+      method: '方法框架',
+      perspective: '换视角',
+      solace: '安顿止损',
+      exemplar: '实证典范'
+    };
+
+    const ALL_DILEMMAS = CORPUS.dilemmaGroups.flatMap(g =>
+      g.dilemmas.map(d => ({ ...d, groupId: g.id, groupName: g.name }))
+    );
+
+    const AUTHOR_BY_ID = Object.fromEntries(CORPUS.authors.map(a => [a.id, a]));
+    const ARTICLE_BY_ID = Object.fromEntries(CORPUS.articles.map(a => [a.id, a]));
+    const DILEMMA_BY_ID = Object.fromEntries(ALL_DILEMMAS.map(d => [d.id, d]));
+    const TAG_BY_ID = Object.fromEntries(CORPUS.tags.map(t => [t.id, t]));
+
+    const DEFAULT_STATE = {
+      version: 1,
+      mode: 'workbench',
+      selectedDilemmas: ['ai-shift', 'deciding'],
+      helpWeights: { method: 80, perspective: 85, solace: 45, exemplar: 60 },
+      era: 'balanced',
+      pace: 'all',
+      question: '',
+      seatedIds: ['ethan-mollick', 'charlie-munger', 'venkatesh-rao'],
+      triage: {
+        'sup-ethan-mollick-1': 'reading',
+        'vol0005-c03': 'internalized'
+      },
+      reflections: {},
+      articleNotes: {},
+      flippedCards: {},
+      matrixTag: null,
+      matrixCategory: 'all',
+      matrixHelp: 'all',
+      matrixQuery: '',
+      triageFilter: 'all'
+    };
+
+    let state = loadState();
+    let pendingShareIds = null;
+    let mobileCalOpen = false;
+    let currentMatches = [];
+    let currentCounterbalance = null;
+
+    function cloneDefaultState() {
+      return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    }
+
+    function isPlainObject(v) {
+      return Boolean(v) && typeof v === 'object' && !Array.isArray(v);
+    }
+
+    function safeStr(v, fallback = '') {
+      return typeof v === 'string' ? v : fallback;
+    }
+
+    function safeTrim(v) {
+      return (typeof v === 'string' ? v : '').trim();
+    }
+
+    function sanitizeStringDict(raw, allowedMap) {
+      const out = {};
+      if (!isPlainObject(raw)) return out;
+      for (const [k, v] of Object.entries(raw)) {
+        if (k === '__proto__' || k === 'constructor' || k === 'prototype') continue;
+        if (allowedMap && !Object.prototype.hasOwnProperty.call(allowedMap, k)) continue;
+        if (typeof v === 'string') out[k] = v;
+      }
+      return out;
+    }
+
+    function sanitizeBoolDict(raw, allowedMap) {
+      const out = {};
+      if (!isPlainObject(raw)) return out;
+      for (const [k, v] of Object.entries(raw)) {
+        if (k === '__proto__' || k === 'constructor' || k === 'prototype') continue;
+        if (allowedMap && !Object.prototype.hasOwnProperty.call(allowedMap, k)) continue;
+        if (typeof v === 'boolean') out[k] = v;
+      }
+      return out;
+    }
+
+    function sanitizeTriage(raw, defTriage) {
+      if (!isPlainObject(raw)) return { ...defTriage };
+      const validStates = new Set(['reading', 'internalized', 'skipped']);
+      const out = {};
+      for (const [k, v] of Object.entries(raw)) {
+        if (k === '__proto__' || k === 'constructor' || k === 'prototype') continue;
+        if (!Object.prototype.hasOwnProperty.call(ARTICLE_BY_ID, k)) continue;
+        if (typeof v === 'string' && validStates.has(v)) out[k] = v;
+      }
+      return out;
+    }
+
+    function sanitizeHelpWeights(raw, defWeights) {
+      const out = { ...defWeights };
+      if (!isPlainObject(raw)) return out;
+      for (const k of ['method', 'perspective', 'solace', 'exemplar']) {
+        const val = raw[k];
+        if (typeof val === 'number' && Number.isFinite(val)) {
+          out[k] = Math.max(0, Math.min(100, Math.round(val)));
+        }
+      }
+      return out;
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_STATE_KEY);
+        if (!raw) return cloneDefaultState();
+        const parsed = JSON.parse(raw);
+        if (!isPlainObject(parsed)) return cloneDefaultState();
+        const def = cloneDefaultState();
+
+        const validModes = new Set(['workbench', 'matrix', 'triage', 'prescription']);
+        const validEras = new Set(['classic', 'balanced', 'ai']);
+        const validPaces = new Set(['fast', 'all']);
+        const validHelps = new Set(['all', 'method', 'perspective', 'solace', 'exemplar']);
+        const validTriageFilters = new Set(['all', 'reading', 'internalized', 'skipped', 'untriaged']);
+
+        const rawDilemmas = Array.isArray(parsed.selectedDilemmas) ? parsed.selectedDilemmas : null;
+        const cleanDilemmas = rawDilemmas
+          ? Array.from(new Set(rawDilemmas.filter(id => typeof id === 'string' && Object.prototype.hasOwnProperty.call(DILEMMA_BY_ID, id))))
+          : [];
+
+        const rawSeated = Array.isArray(parsed.seatedIds) ? parsed.seatedIds : null;
+        const cleanSeated = rawSeated
+          ? Array.from(new Set(rawSeated.filter(id => typeof id === 'string' && Object.prototype.hasOwnProperty.call(AUTHOR_BY_ID, id)))).slice(0, MAX_SEATS)
+          : def.seatedIds;
+
+        return {
+          version: 1,
+          mode: typeof parsed.mode === 'string' && validModes.has(parsed.mode) ? parsed.mode : def.mode,
+          selectedDilemmas: cleanDilemmas.length ? cleanDilemmas : def.selectedDilemmas,
+          helpWeights: sanitizeHelpWeights(parsed.helpWeights, def.helpWeights),
+          era: typeof parsed.era === 'string' && validEras.has(parsed.era) ? parsed.era : def.era,
+          pace: typeof parsed.pace === 'string' && validPaces.has(parsed.pace) ? parsed.pace : def.pace,
+          question: safeStr(parsed.question, def.question),
+          seatedIds: cleanSeated,
+          triage: sanitizeTriage(parsed.triage, def.triage),
+          reflections: sanitizeStringDict(parsed.reflections, AUTHOR_BY_ID),
+          articleNotes: sanitizeStringDict(parsed.articleNotes, ARTICLE_BY_ID),
+          flippedCards: sanitizeBoolDict(parsed.flippedCards, AUTHOR_BY_ID),
+          matrixTag: typeof parsed.matrixTag === 'string' && Object.prototype.hasOwnProperty.call(TAG_BY_ID, parsed.matrixTag) ? parsed.matrixTag : null,
+          matrixCategory: typeof parsed.matrixCategory === 'string' ? parsed.matrixCategory : def.matrixCategory,
+          matrixHelp: typeof parsed.matrixHelp === 'string' && validHelps.has(parsed.matrixHelp) ? parsed.matrixHelp : def.matrixHelp,
+          matrixQuery: safeStr(parsed.matrixQuery, def.matrixQuery),
+          triageFilter: typeof parsed.triageFilter === 'string' && validTriageFilters.has(parsed.triageFilter) ? parsed.triageFilter : def.triageFilter
+        };
+      } catch (e) {
+        return cloneDefaultState();
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_STATE_KEY, JSON.stringify(state));
+      } catch (e) {
+        // Ignore storage write errors in restricted contexts
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showToast(msg, kind = 'info') {
+      const region = document.getElementById('toast-region');
+      while (region.children.length >= 2) {
+        region.firstElementChild.remove();
+      }
+      const el = document.createElement('div');
+      el.className = 'toast' + (kind === 'warn' ? ' toast-warn' : kind === 'ok' ? ' toast-ok' : '');
+      el.textContent = msg;
+      region.appendChild(el);
+      setTimeout(() => {
+        el.remove();
+      }, 3600);
+    }
+
+    // Safe Clipboard with execCommand & Selectable Fallback
+    async function safeCopy(text, fallbackBoxId, successMsg) {
+      const fallbackBox = fallbackBoxId ? document.getElementById(fallbackBoxId) : null;
+      if (fallbackBox) fallbackBox.hidden = true;
+
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast(successMsg || '已复制到剪贴板', 'ok');
+          return true;
+        } catch (err) {
+          // Continue to legacy fallback
+        }
+      }
+
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        ta.style.top = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        const ok = document.execCommand('copy');
+        ta.remove();
+        if (ok) {
+          showToast(successMsg || '已复制到剪贴板', 'ok');
+          return true;
+        }
+      } catch (err2) {
+        // Continue to visible fallback
+      }
+
+      if (fallbackBox) {
+        const area = fallbackBox.querySelector('textarea');
+        if (area) {
+          area.value = text;
+          fallbackBox.hidden = false;
+          area.focus();
+          area.select();
+        }
+      }
+      showToast('自动复制受限，已展开可选中文本框', 'warn');
+      return false;
+    }
+
+    // Deterministic SVG Mark matching authors.json mark parameters
+    function renderMarkSvg(author, size = 38) {
+      const m = author.mark || { glyph: author.name.slice(0, 1), kind: 'person', gap_deg: 90, start_deg: 0, stroke_scale: 1, rotate_deg: 0 };
+      const r = 16;
+      const circ = 2 * Math.PI * r;
+      const gap = Math.max(20, Math.min(180, m.gap_deg || 90));
+      const dashLen = ((360 - gap) / 360) * circ;
+      const strokeW = (1.6 * (m.stroke_scale || 1)).toFixed(2);
+      const startDeg = (m.start_deg || 0).toFixed(1);
+      const fontSize = (m.glyph && m.glyph.length > 1) ? '10.5' : '13';
+      return `
+        <svg width="${size}" height="${size}" viewBox="0 0 40 40" role="img" aria-label="${escapeHtml(author.name)} 印记" style="flex-shrink:0;">
+          <rect x="1" y="1" width="38" height="38" rx="4" fill="var(--surface-2)" stroke="var(--border)" stroke-width="1"></rect>
+          <circle cx="20" cy="20" r="${r}" fill="none" stroke="var(--accent)" stroke-width="${strokeW}"
+            stroke-dasharray="${dashLen.toFixed(1)} ${circ.toFixed(1)}"
+            transform="rotate(${startDeg} 20 20)"></circle>
+          <text x="20" y="21" text-anchor="middle" dominant-baseline="central"
+            fill="var(--text)" font-size="${fontSize}" font-weight="700" font-family="var(--font-sans)">${escapeHtml(m.glyph)}</text>
+        </svg>
+      `;
+    }
+
+    function formatDateBadge(article) {
+      if (article.date_status === 'undated' || !article.published_at) {
+        return '<span class="badge badge-undated mono">源站未标日期</span>';
+      }
+      if (article.date_status === 'year_only') {
+        return `<span class="badge mono" title="源站仅标年份">${escapeHtml(article.published_at)} (仅年份)</span>`;
+      }
+      return `<span class="badge mono">${escapeHtml(article.published_at)}</span>`;
+    }
+
+    // Matching & Calibration Scoring Engine
+    function getAuthorArticles(authorId) {
+      return CORPUS.articles.filter(a => a.author_ids.includes(authorId));
+    }
+
+    function scoreArticleForContext(article) {
+      let score = 0;
+      const dilSet = new Set(state.selectedDilemmas);
+      for (const d of (article.dilemmas || [])) {
+        if (dilSet.has(d.id)) {
+          score += d.weight === 'primary' ? 36 : 20;
+        }
+      }
+      const hw = state.helpWeights[article.help] ?? 50;
+      score += hw * 0.28;
+
+      const yr = article.year ? parseInt(article.year, 10) : null;
+      if (state.era === 'ai') {
+        if (yr && yr >= 2025) score += 26;
+        else if (yr && yr >= 2023) score += 12;
+        else if (article.dilemmas.some(d => d.id === 'ai-shift')) score += 18;
+      } else if (state.era === 'classic') {
+        if (yr && yr <= 2022) score += 26;
+        else if (!yr) score += 10;
+      } else {
+        score += 10;
+      }
+
+      if (state.pace === 'fast') {
+        if (article.est_minutes <= 15) score += 22;
+        else if (article.est_minutes <= 22) score += 6;
+        else score -= 18;
+      }
+
+      const q = safeTrim(state.question).toLowerCase();
+      if (q) {
+        const hay = [article.title, article.summary, ...(article.mental_models || []), ...(article.decision_scenarios || [])].join(' ').toLowerCase();
+        const terms = q.split(/[\s,，。？！、/|]+/).filter(t => t.length >= 2);
+        for (const t of terms) {
+          if (hay.includes(t)) score += 14;
+        }
+      }
+      return score;
+    }
+
+    function computeRecommendations() {
+      const dilSet = new Set(state.selectedDilemmas);
+      const q = safeTrim(state.question).toLowerCase();
+
+      const scored = CORPUS.authors.map(author => {
+        const arts = getAuthorArticles(author.id);
+        let bestArt = arts[0] || null;
+        let bestArtScore = -999;
+        for (const a of arts) {
+          const s = scoreArticleForContext(a);
+          if (s > bestArtScore) {
+            bestArtScore = s;
+            bestArt = a;
+          }
+        }
+
+        let score = 20;
+        let matchedDilemmas = [];
+        for (const d of author.primary_dilemmas) {
+          if (dilSet.has(d)) {
+            score += 26;
+            matchedDilemmas.push(d);
+          }
+        }
+        if (bestArt) {
+          score += bestArtScore * 0.65;
+          for (const d of bestArt.dilemmas) {
+            if (dilSet.has(d.id) && !matchedDilemmas.includes(d.id)) {
+              matchedDilemmas.push(d.id);
+            }
+          }
+        }
+
+        if (q) {
+          const hay = [author.name, author.name_en, author.role, author.when_to_consult, ...(author.lens || [])].join(' ').toLowerCase();
+          const terms = q.split(/[\s,，。？！、/|]+/).filter(t => t.length >= 2);
+          for (const t of terms) {
+            if (hay.includes(t)) score += 12;
+          }
+        }
+
+        const yr = bestArt && bestArt.year ? parseInt(bestArt.year, 10) : null;
+        const isAiEra = author.primary_dilemmas.includes('ai-shift') || (yr && yr >= 2025);
+        return { author, bestArt, score, matchedDilemmas, isAiEra };
+      });
+
+      scored.sort((a, b) => b.score - a.score);
+
+      // Select top 4 while ensuring classic + AI diversity when balanced
+      let selected = [];
+      if (state.era === 'balanced') {
+        const aiPick = scored.find(x => x.isAiEra);
+        const classicPick = scored.find(x => !x.isAiEra);
+        if (aiPick) selected.push(aiPick);
+        if (classicPick && classicPick.author.id !== aiPick?.author.id) selected.push(classicPick);
+        for (const item of scored) {
+          if (selected.length >= 4) break;
+          if (!selected.some(s => s.author.id === item.author.id)) selected.push(item);
+        }
+        selected.sort((a, b) => b.score - a.score);
+      } else {
+        selected = scored.slice(0, 4);
+      }
+
+      // Normalize display match percentages 74–98%
+      const maxRaw = Math.max(...selected.map(s => s.score), 1);
+      selected = selected.map((s, idx) => ({
+        ...s,
+        pct: Math.max(72, Math.min(98, Math.round(96 - idx * 4 - ((maxRaw - s.score) / maxRaw) * 10)))
+      }));
+
+      // Mandatory Counterbalance Blind-Spot Alert
+      const selectedIds = new Set(selected.map(s => s.author.id));
+      const counterbalance = pickCounterbalance(selected, selectedIds);
+      return { matches: selected, counterbalance };
+    }
+
+    function pickCounterbalance(selected, selectedIds) {
+      const hasOffensive = selected.some(s => ['naval-ravikant', 'paul-graham', 'nassim-taleb', 'derek-sivers'].includes(s.author.id));
+      const hasAiFast = selected.some(s => ['ethan-mollick', 'simon-willison'].includes(s.author.id));
+      const hasCynical = selected.some(s => ['venkatesh-rao', 'dan-wang'].includes(s.author.id));
+
+      const rules = [
+        {
+          when: () => hasAiFast && !selectedIds.has('dan-luu'),
+          id: 'dan-luu',
+          biasType: '警惕自动化自满与二手外包幻觉',
+          reason: '当组合偏重 AI 前沿提效与工具拐点时，强制引入 Dan Luu 的「不可省略的思考税」：再强的模型也替你省不掉一线校验与独立排障的责任。'
+        },
+        {
+          when: () => hasOffensive && !selectedIds.has('charlie-munger'),
+          id: 'charlie-munger',
+          biasType: '防过度乐观与幸存者偏差',
+          reason: '当推荐席位偏重杠杆扩张与非对称进攻时，强制引入查理·芒格进行逆向制衡：先追问怎样做一定会彻底搞砸，并用低预期避开致命愚蠢。'
+        },
+        {
+          when: () => hasOffensive && !selectedIds.has('morgan-housel'),
+          id: 'morgan-housel',
+          biasType: '警惕速成诱惑与脆性扩张',
+          reason: '当席位鼓吹高杠杆和果断出击时，由 Morgan Housel 提醒「冷水慢长法则」：来得太快的红利往往伴随着同等隐蔽的脆弱性。'
+        },
+        {
+          when: () => hasCynical && !selectedIds.has('brene-brown'),
+          id: 'brene-brown',
+          biasType: '防过度解构滑向冷漠与防御性犬儒',
+          reason: '当组织权力解剖视角占主导时，容易让人把所有协作都看成零和博弈。布琳·布朗提供反方锚点：过度筑墙屏蔽风险，也会把真实信任关在门外。'
+        },
+        {
+          when: () => !selectedIds.has('bertrand-russell'),
+          id: 'bertrand-russell',
+          biasType: '跳出短期效率狂热，校准千年尺度',
+          reason: '无论当前偏向进攻或防御，伯特兰·罗素提醒我们警惕「把盲目忙碌当美德」的时代偏见：只问事实本身，并保留诞生洞见的闲暇空间。'
+        },
+        {
+          when: () => !selectedIds.has('peter-drucker'),
+          id: 'peter-drucker',
+          biasType: '从空谈理念拉回「优势与回馈验证」',
+          reason: '彼得·德鲁克作为制衡锚点，要求你用「回馈分析法」对照真实产出记录，避免停留在抽象自我叙事里。'
+        }
+      ];
+
+      let chosen = rules.find(r => r.when() && AUTHOR_BY_ID[r.id]);
+      if (!chosen) {
+        const fallbackAuthor = CORPUS.authors.find(a => !selectedIds.has(a.id)) || CORPUS.authors[0];
+        chosen = {
+          id: fallbackAuthor.id,
+          biasType: '跨维度盲区制衡视角',
+          reason: '主动引入未进入主匹配序列的独立坐标，防止在单一困境语境里形成回声室确认偏误。'
+        };
+      }
+      const author = AUTHOR_BY_ID[chosen.id];
+      const arts = getAuthorArticles(author.id);
+      let bestArt = arts[0];
+      let bestS = -999;
+      for (const a of arts) {
+        const s = scoreArticleForContext(a);
+        if (s > bestS) { bestS = s; bestArt = a; }
+      }
+      return {
+        author,
+        bestArt,
+        biasType: chosen.biasType,
+        reason: chosen.reason,
+        pct: 84
+      };
+    }
+
+    function buildSocraticPromptForAuthor(author, article, isCounterbalance) {
+      const models = (article?.mental_models || author.lens || []).slice(0, 2).join('」与「');
+      const dNames = state.selectedDilemmas.map(id => DILEMMA_BY_ID[id]?.name).filter(Boolean).join(' / ') || '当下抉择';
+      const qSnippet = safeTrim(state.question);
+      const targetContext = qSnippet ? `围绕你写的「${qSnippet.slice(0, 48)}${qSnippet.length > 48 ? '…' : ''}」` : `针对你勾选的「${dNames}」处境`;
+
+      if (isCounterbalance) {
+        return `【反方自检】${targetContext}，若按「${models}」来做最坏情况推演：你当前最依赖的假设里，哪一个如果错了会让你付出不可逆代价？`;
+      }
+      const map = {
+        'ethan-mollick': `${targetContext}，如果把日常工作拆成「可完全外包给智能体验证」与「必须由你亲自按下方向键」，你准备把哪 20% 核心判断权死死留在手里？`,
+        'simon-willison': `${targetContext}，如果执行与产出成本趋近于零，你本周打算用哪一个真实小实验（而非空想）来检验自己的规格定义与品味边界？`,
+        'naval-ravikant': `${targetContext}，哪些事务正在用你的稀缺小时数硬扛，而本可以用无许可杠杆或算力并行替换？同时你想换回什么样的生活主权？`,
+        'charlie-munger': `${targetContext}，如果先做一次逆向推演——假设三年后这件事彻底搞砸了，最可能源于你此刻忽视的哪一种恶劣激励或盲区？`,
+        'venkatesh-rao': `${targetContext}，剥开表面好听的组织/行业叙事，你所处系统里真正奖励什么行为、惩罚什么行为？你是在扮演实干者还是在误解规则？`,
+        'paul-graham': `${targetContext}，你现在坚持的想法里，有多少是为了迎合圈层体面而保留的从众共识，又有哪一处是你敢违背主流且能亲自验证的真问题？`,
+        'richard-hamming': `${targetContext}，如果十年后回头看今天，你目前投入 80% 精力的事情属于「重要且有解的一流问题」，还是「忙得充实却无足轻重的平庸问题」？`,
+        'peter-drucker': `${targetContext}，回顾过去 12 个月你做过并记录预期的决定，现实反馈究竟证明你真正擅长什么、又在哪个环节高估了自己？`,
+        'nassim-taleb': `${targetContext}，别等全部想透才出发：你能否把这件事改造成「单次试错亏得起、一旦跑通上行无上限」的非对称小实验？`,
+        'dan-luu': `${targetContext}，如果放下「看起来聪明体面」的包袱，你现在最不敢当众追问或最懒得亲自去核查的一手事实是什么？`,
+        'derek-sivers': `${targetContext}，把现有待办和选项按「要么极度兴奋，要么干脆拒绝」过一遍筛子，有哪两件温吞鸡肋的事你今天就能果断砍掉？`,
+        'bertrand-russell': `${targetContext}，假如剥离同行比较和紧迫感焦虑，只看事实本身：你是在追求真正滋养创造力的闲暇，还是在用忙碌逃避选择？`,
+        'morgan-housel': `${targetContext}，你羡慕的同辈路径或行业红利里，有多少是只看到了表面增速却忽略了背后的隐性风险与不可持续代价？`,
+        'tiago-forte': `${targetContext}，停止继续囤积文章与工具清单：本周你打算针对哪个卡点提出一个可被现实打脸的具体假设？`,
+        'craig-mod': `${targetContext}，最近一次你完全不带功利目的地放慢速度、仔细观察手头细节是什么时候？被你习惯性跳过的微小信号是什么？`,
+        'dan-wang': `${targetContext}，你的焦虑有多少来自「太相似的同辈竞争」引发的模仿欲望？你真正握在手里的不可复制过程知识又是什么？`,
+        'alan-watts': `${targetContext}，如果你不再把这次选择当成一场「输了就万劫不复」的考试，而是当成一次探索边界的游戏，你的动作会有什么不同？`,
+        'brene-brown': `${targetContext}，在当前关系或协作困局中，你是不是正用「看似理性的冷漠或控制」来掩饰害怕暴露弱点、害怕被拒绝的真实需求？`
+      };
+      return map[author.id] || `${targetContext}，借「${models}」审视你当下的处境：你最需要亲自验证的一个反常识假设是什么？`;
+    }
+
+    // Seat Management (Max 7 Enforcement)
+    function toggleSeat(authorId) {
+      const idx = state.seatedIds.indexOf(authorId);
+      if (idx >= 0) {
+        state.seatedIds.splice(idx, 1);
+        saveState();
+        showToast(`已将 ${AUTHOR_BY_ID[authorId]?.name || authorId} 移出董事会`, 'info');
+      } else {
+        if (state.seatedIds.length >= MAX_SEATS) {
+          showToast('私人董事会最多保留 7 个席位，请先移出一位', 'warn');
+          return;
+        }
+        state.seatedIds.push(authorId);
+        saveState();
+        showToast(`已邀请 ${AUTHOR_BY_ID[authorId]?.name || authorId} 入席（${state.seatedIds.length}/${MAX_SEATS}）`, 'ok');
+      }
+      syncAllUI();
+    }
+
+    function setTriageStatus(articleId, status) {
+      if (state.triage[articleId] === status) {
+        delete state.triage[articleId];
+        showToast('已移出分诊状态', 'info');
+      } else {
+        state.triage[articleId] = status;
+        const label = status === 'reading' ? '待深读' : status === 'internalized' ? '已内化' : '暂跳过';
+        showToast(`已标记为「${label}」`, 'ok');
+      }
+      saveState();
+      syncCounts();
+      if (state.mode === 'workbench') renderCanvas();
+      if (state.mode === 'matrix') renderMatrixArticles();
+      if (state.mode === 'triage') renderTriageView();
+      if (state.mode === 'prescription') renderPrescriptionView();
+    }
+
+    // Share Link Encoding/Decoding (#v2. & #v1. compatible)
+    function encodeShareUrl(ids) {
+      const clean = Array.from(new Set(ids.filter(id => AUTHOR_BY_ID[id])));
+      const base = window.location.href.split('#')[0];
+      return clean.length ? `${base}#v2.${clean.join(',')}` : base;
+    }
+
+    function decodeShareHash(hashStr) {
+      let trimmed = (hashStr || '').replace(/^#/, '').trim();
+      if (!trimmed) return null;
+      try { trimmed = decodeURIComponent(trimmed); } catch (e) {}
+      if (trimmed.startsWith('v2.')) {
+        const ids = trimmed.slice(3).split(',').map(s => s.trim()).filter(s => AUTHOR_BY_ID[s]);
+        return ids.length ? Array.from(new Set(ids)) : null;
+      }
+      if (trimmed.startsWith('v1.')) {
+        const parts = trimmed.split('.');
+        const ids = (parts[2] || '').split(',').map(s => s.trim()).filter(s => AUTHOR_BY_ID[s]);
+        return ids.length ? Array.from(new Set(ids)) : null;
+      }
+      return null;
+    }
+
+    function showShareBanner(ids) {
+      pendingShareIds = ids;
+      const banner = document.getElementById('share-banner');
+      const heading = document.getElementById('share-banner-heading');
+      const desc = document.getElementById('share-banner-desc');
+      const names = ids.map(id => AUTHOR_BY_ID[id]?.name || id).join('、');
+      heading.textContent = `检测到分享席位链接（包含 ${ids.length} 位委员）`;
+      desc.textContent = `待导入名单：${names}` + (ids.length > MAX_SEATS ? `（注：超过 ${MAX_SEATS} 席上限，合并/替换时将按序截断至前 ${MAX_SEATS} 席）` : '');
+      banner.hidden = false;
+    }
+
+    // Theme Management
+    function applyTheme(nextTheme) {
+      document.documentElement.dataset.theme = nextTheme;
+      const meta = document.querySelector('meta[name="color-scheme"]');
+      if (meta) meta.setAttribute('content', nextTheme === 'dark' ? 'dark' : 'light');
+      try { localStorage.setItem(STORAGE_THEME_KEY, nextTheme); } catch (e) {}
+      updateThemeButton();
+    }
+
+    function updateThemeButton() {
+      const current = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+      const label = document.getElementById('theme-label');
+      const icon = document.getElementById('theme-icon');
+      if (current === 'dark') {
+        label.textContent = '夜';
+        icon.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>';
+      } else {
+        label.textContent = '昼';
+        icon.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>';
+      }
+    }
+
+    // Render Calibrator Left Controls
+    function renderCalibrator() {
+      const wrap = document.getElementById('dilemma-groups-wrap');
+      const hotIds = new Set(['ai-shift', 'deciding', 'venture', 'lost']);
+      wrap.innerHTML = CORPUS.dilemmaGroups.map(g => `
+        <div class="dil-group">
+          <div class="dil-group-title">
+            <span>${escapeHtml(g.name)}</span>
+          </div>
+          <div class="dil-chip-grid">
+            ${g.dilemmas.map(d => {
+              const pressed = state.selectedDilemmas.includes(d.id);
+              return `<button type="button" class="dil-chip ${hotIds.has(d.id) ? 'dil-chip-hot' : ''}" data-dil-id="${d.id}" aria-pressed="${pressed}">${escapeHtml(d.name)}</button>`;
+            }).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('dil-selected-count').textContent = `${state.selectedDilemmas.length} / 15`;
+
+      const exampleBox = document.getElementById('dilemma-example-box');
+      const activeExamples = state.selectedDilemmas
+        .map(id => DILEMMA_BY_ID[id])
+        .filter(Boolean)
+        .slice(0, 2)
+        .map(d => `<strong>${escapeHtml(d.name)}</strong>：${escapeHtml(d.example)}`);
+      exampleBox.innerHTML = activeExamples.length
+        ? activeExamples.join('<br>')
+        : '请至少勾选 1 项当前困境以触发精准校准。';
+
+      // Sync sliders
+      for (const key of ['method', 'perspective', 'solace', 'exemplar']) {
+        const slider = document.getElementById('slider-' + key);
+        const valEl = document.getElementById('val-' + key);
+        const v = state.helpWeights[key] ?? 50;
+        slider.value = v;
+        slider.style.setProperty('--slider-progress', v + '%');
+        valEl.textContent = v;
+      }
+
+      // Sync era & pace
+      document.querySelectorAll('[data-era]').forEach(btn => {
+        btn.setAttribute('aria-pressed', btn.dataset.era === state.era ? 'true' : 'false');
+      });
+      document.querySelectorAll('[data-pace]').forEach(btn => {
+        btn.setAttribute('aria-pressed', btn.dataset.pace === state.pace ? 'true' : 'false');
+      });
+
+      const qEl = document.getElementById('user-question');
+      const safeQ = safeStr(state.question, '');
+      if (qEl.value !== safeQ) {
+        qEl.value = safeQ;
+      }
+
+      // Mobile summary
+      const mSum = document.getElementById('mobile-cal-summary');
+      const dNames = state.selectedDilemmas.slice(0, 2).map(id => DILEMMA_BY_ID[id]?.name).filter(Boolean).join('+');
+      const eraLabel = state.era === 'ai' ? 'AI前沿' : state.era === 'classic' ? '古典常青' : '均衡对照';
+      mSum.textContent = `校准参数：${dNames || '未选'} · ${eraLabel}`;
+    }
+
+    function renderArticleCardInner(article, author, showAuthorHeader = false) {
+      const tState = state.triage[article.id] || '';
+      return `
+        <div class="essay-tray" data-article-id="${article.id}">
+          <div class="essay-meta-row">
+            <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
+              ${formatDateBadge(article)}
+              <span class="badge mono">约 ${article.est_minutes} 分钟</span>
+              <span class="badge badge-accent">${escapeHtml(HELP_LABELS[article.help] || article.help)}</span>
+            </div>
+            ${showAuthorHeader ? `<span class="mono" style="font-size:11px;color:var(--text-3);">${escapeHtml(author.name)}</span>` : ''}
+          </div>
+          <a class="essay-link" href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer">
+            <span>${escapeHtml(article.title)}</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <p class="essay-summary">${escapeHtml(article.summary)}</p>
+          <div class="scenario-box">
+            <strong>适用决策场景：</strong>${escapeHtml((article.decision_scenarios || []).slice(0, 2).join('；'))}
+          </div>
+          <div class="triage-mini">
+            <span class="cal-hint mono">READWISE 分诊</span>
+            <div class="triage-btn-group" role="group" aria-label="文章分诊状态">
+              <button type="button" class="triage-pill" data-triage-art="${article.id}" data-state="reading" aria-pressed="${tState === 'reading'}">待深读</button>
+              <button type="button" class="triage-pill" data-triage-art="${article.id}" data-state="internalized" aria-pressed="${tState === 'internalized'}">已内化</button>
+              <button type="button" class="triage-pill" data-triage-art="${article.id}" data-state="skipped" aria-pressed="${tState === 'skipped'}">暂跳过</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSeatCardHtml(item, isCounterbalance = false) {
+      const { author, bestArt, pct, biasType, reason } = item;
+      const isSeated = state.seatedIds.includes(author.id);
+      const isFlipped = Boolean(state.flippedCards[author.id]);
+      const reflection = safeStr(state.reflections[author.id], '');
+      const socraticQ = buildSocraticPromptForAuthor(author, bestArt, isCounterbalance);
+      const models = (bestArt?.mental_models || author.lens || []).slice(0, 3);
+
+      return `
+        <article class="seat-card ${isCounterbalance ? 'counterbalance-card' : ''}" data-author-card="${author.id}">
+          ${isCounterbalance ? `
+            <div class="counterbalance-banner">
+              <span>⚠ BIAS-GUARD // 反方制衡盲区提醒：${escapeHtml(biasType)}</span>
+              <span class="badge badge-warn mono">防确认偏误强制配对</span>
+            </div>
+          ` : ''}
+          <div class="seat-card-head">
+            <div class="thinker-id-row">
+              ${renderMarkSvg(author, 42)}
+              <div class="thinker-title-meta">
+                <h2 class="thinker-name">
+                  <span>${escapeHtml(author.name)}</span>
+                  <span class="thinker-name-en mono">NO.${escapeHtml(author.no)}</span>
+                </h2>
+                <div class="thinker-role">${escapeHtml(author.role)}</div>
+              </div>
+            </div>
+            <div class="score-meter" aria-label="匹配度 ${pct}%">
+              <span class="score-num">${pct}% 匹配</span>
+              <div class="score-bar" aria-hidden="true">
+                <div class="score-bar-fill" style="width:${pct}%;${isCounterbalance ? 'background:var(--warn);' : ''}"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="seat-body">
+            <div class="consult-box">
+              <strong>${isCounterbalance ? '为何需要 TA 制衡：' : '为何此刻请教 TA：'}</strong>
+              ${escapeHtml(isCounterbalance ? reason : author.when_to_consult)}
+            </div>
+
+            <div class="lens-row">
+              ${(author.lens || []).map(l => `<span class="badge">${escapeHtml(l)}</span>`).join('')}
+            </div>
+
+            ${bestArt ? renderArticleCardInner(bestArt, author, false) : ''}
+
+            <!-- Socratic Oblique Fuse Card -->
+            <div class="fuse-card">
+              <div class="fuse-head">
+                <span class="fuse-title">${isCounterbalance ? 'COUNTER-FUSE // 反方自检引信卡' : 'OBLIQUE FUSE // 思维引信卡'}</span>
+                <button type="button" class="btn btn-sm" data-flip-author="${author.id}" aria-expanded="${isFlipped}">
+                  ${isFlipped ? '返回模型与警句 ↺' : '翻转：反问推演 ↻'}
+                </button>
+              </div>
+
+              <div class="fuse-face" data-face="front" ${isFlipped ? 'hidden' : ''}>
+                <div class="model-chips">
+                  ${models.map(m => `<span class="model-chip">◆ ${escapeHtml(m)}</span>`).join('')}
+                </div>
+                <p class="quote-anchor">
+                  <strong>核心坐标：</strong>${escapeHtml(author.quote_hook)}
+                </p>
+              </div>
+
+              <div class="fuse-face" data-face="back" ${isFlipped ? '' : 'hidden'}>
+                <p class="socratic-question">${escapeHtml(socraticQ)}</p>
+                <div class="reflect-wrap">
+                  <div class="reflect-label-row">
+                    <label for="reflect-${author.id}">写下 1 句你自己的判断（自动注入 Prompt）：</label>
+                    <span class="reflect-saved-flag" id="reflect-flag-${author.id}">${reflection ? '已存本地' : ''}</span>
+                  </div>
+                  <textarea id="reflect-${author.id}" class="field-textarea" style="min-height:54px;"
+                    data-reflect-author="${author.id}"
+                    placeholder="先写下你的反驳、真实顾虑或本周验证动作...">${escapeHtml(reflection)}</textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="seat-footer">
+            <span class="cal-hint mono">收录 ${author.article_count} 篇 · ${escapeHtml(author.primary_site?.label || '')}</span>
+            <button type="button" class="btn btn-sm ${isSeated ? 'btn-ok' : 'btn-primary'}" data-seat-toggle="${author.id}">
+              ${isSeated ? '已入席 ✓（移出）' : '+ 邀请入席'}
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderCanvas() {
+      const { matches, counterbalance } = computeRecommendations();
+      currentMatches = matches;
+      currentCounterbalance = counterbalance;
+
+      const dNames = state.selectedDilemmas.map(id => DILEMMA_BY_ID[id]?.name).filter(Boolean).join(' + ') || '未选择';
+      const eraText = state.era === 'ai' ? 'AI 前沿优先' : state.era === 'classic' ? '古典常青优先' : '经典 × AI 双时空均衡';
+      const paceText = state.pace === 'fast' ? '快读 ≤15m' : '深读不限';
+      const allCards = [...matches, counterbalance];
+      const totalMins = allCards.reduce((acc, x) => acc + (x.bestArt?.est_minutes || 0), 0);
+
+      document.getElementById('telemetry-metrics').innerHTML = `
+        <div class="metric-block">
+          <span class="metric-label">ACTIVE DILEMMAS</span>
+          <span class="metric-val">${escapeHtml(dNames)}</span>
+        </div>
+        <div class="metric-block">
+          <span class="metric-label">TIME COORDINATE</span>
+          <span class="metric-val">${eraText}</span>
+        </div>
+        <div class="metric-block">
+          <span class="metric-label">PACE / EST. READ</span>
+          <span class="metric-val mono">${paceText} · 共约 ${totalMins}m</span>
+        </div>
+        <div class="metric-block">
+          <span class="metric-label">DELIBERATION DECK</span>
+          <span class="metric-val mono">${matches.length} 主席 + 1 反方制衡</span>
+        </div>
+      `;
+
+      const qText = safeTrim(state.question);
+      const topModelNames = matches.slice(0, 2).flatMap(m => m.bestArt?.mental_models || []).slice(0, 3).join(' · ');
+      document.getElementById('diagnosis-callout').innerHTML = `
+        <div>
+          <strong>定位校准摘要：</strong>
+          ${qText
+            ? `围绕「${escapeHtml(qText.slice(0, 60))}${qText.length > 60 ? '…' : ''}」，系统已抽取 <strong>${escapeHtml(topModelNames)}</strong> 构建主推理席位，并强制配对 <strong>${escapeHtml(counterbalance.author.name)}</strong> 防止确认偏误。`
+            : `已按「${escapeHtml(dNames)}」实时匹配 ${matches.length} 位高契合席位，并强制附带 1 个反方制衡提醒。点击任一思维引信卡的「翻转：反问推演」写下 1 句自己的判断。`}
+        </div>
+        <span class="badge badge-accent mono">LIVE REACTIVE</span>
+      `;
+
+      const deck = document.getElementById('seat-deck');
+      deck.innerHTML = matches.map(m => renderSeatCardHtml(m, false)).join('') + renderSeatCardHtml(counterbalance, true);
+    }
+
+    // Mode 2: Mental Model & Tag Matrix
+    function renderMatrixTags() {
+      const grid = document.getElementById('tag-matrix-grid');
+      const categories = [];
+      const byCat = {};
+      for (const t of CORPUS.tags) {
+        if (!byCat[t.category]) {
+          byCat[t.category] = [];
+          categories.push(t.category);
+        }
+        byCat[t.category].push(t);
+      }
+
+      grid.innerHTML = categories.map(cat => `
+        <div class="tag-cat-col">
+          <div class="tag-cat-title">
+            <span>${escapeHtml(cat)}</span>
+            <span class="mono cal-hint">${byCat[cat].length}</span>
+          </div>
+          <div class="tag-matrix-list">
+            ${byCat[cat].map(t => {
+              const cnt = CORPUS.articles.filter(a => a.tags.includes(t.id)).length;
+              return `
+                <button type="button" class="tag-btn" data-matrix-tag="${t.id}" aria-pressed="${state.matrixTag === t.id}" title="${escapeHtml(t.description)}">
+                  <span>${escapeHtml(t.name)}</span>
+                  <span class="mono" style="opacity:0.7;">${cnt}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderMatrixArticles() {
+      const q = safeTrim(state.matrixQuery).toLowerCase();
+      const filtered = CORPUS.articles.filter(art => {
+        if (state.matrixTag && !art.tags.includes(state.matrixTag)) return false;
+        if (state.matrixHelp !== 'all' && art.help !== state.matrixHelp) return false;
+        if (q) {
+          const auth = AUTHOR_BY_ID[art.author_ids[0]];
+          const hay = [art.title, art.summary, ...(art.mental_models || []), ...(art.decision_scenarios || []), auth?.name || '', auth?.name_en || ''].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById('matrix-result-summary').textContent = `MATCHED ARTICLES: ${filtered.length} / ${CORPUS.articles.length} 篇（按精确日期倒序 + 未标日期置底）`;
+
+      const activeBadges = [];
+      if (state.matrixTag && TAG_BY_ID[state.matrixTag]) {
+        activeBadges.push(`<span class="badge badge-accent">标签：${escapeHtml(TAG_BY_ID[state.matrixTag].name)}</span>`);
+      }
+      if (state.matrixHelp !== 'all') {
+        activeBadges.push(`<span class="badge badge-accent">助益：${escapeHtml(HELP_LABELS[state.matrixHelp])}</span>`);
+      }
+      if (q) {
+        activeBadges.push(`<span class="badge">关键词：${escapeHtml(q)}</span>`);
+      }
+      document.getElementById('matrix-active-filters').innerHTML = activeBadges.join('');
+
+      const sorted = [...filtered].sort((a, b) => {
+        if (a.date_status === 'undated' && b.date_status !== 'undated') return 1;
+        if (b.date_status === 'undated' && a.date_status !== 'undated') return -1;
+        return String(b.published_at || '').localeCompare(String(a.published_at || ''));
+      });
+
+      const grid = document.getElementById('article-matrix-grid');
+      if (!sorted.length) {
+        grid.innerHTML = '<div class="panel-box">没有匹配当前标签或关键词的文章，请尝试清空筛选条件。</div>';
+        return;
+      }
+
+      grid.innerHTML = sorted.map(art => {
+        const auth = AUTHOR_BY_ID[art.author_ids[0]];
+        const isSeated = auth && state.seatedIds.includes(auth.id);
+        return `
+          <article class="matrix-article-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+              <div style="display:flex;align-items:center;gap:8px;min-width:0;">
+                ${auth ? renderMarkSvg(auth, 32) : ''}
+                <div style="min-width:0;">
+                  <div style="font-size:12.5px;font-weight:700;">${escapeHtml(auth?.name || '')} <span class="mono cal-hint">NO.${auth?.no || ''}</span></div>
+                  <div class="cal-hint" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(auth?.role || '')}</div>
+                </div>
+              </div>
+              ${auth ? `<button type="button" class="btn btn-sm ${isSeated ? 'btn-ok' : ''}" data-seat-toggle="${auth.id}">${isSeated ? '已入席 ✓' : '+ 入席'}</button>` : ''}
+            </div>
+
+            ${renderArticleCardInner(art, auth, false)}
+
+            <div class="model-chips">
+              ${(art.mental_models || []).map(m => `<button type="button" class="model-chip" data-matrix-kw="${escapeHtml(m)}">◆ ${escapeHtml(m)}</button>`).join('')}
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:4px;">
+              ${(art.tags || []).map(tid => `<span class="badge mono" style="font-size:10px;">${escapeHtml(TAG_BY_ID[tid]?.name || tid)}</span>`).join('')}
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Mode 3: Readwise 3-State Triage
+    function renderTriageView() {
+      const counts = { reading: 0, internalized: 0, skipped: 0, untriaged: 0 };
+      let readingMins = 0;
+      for (const art of CORPUS.articles) {
+        const st = state.triage[art.id];
+        if (st === 'reading') { counts.reading++; readingMins += art.est_minutes || 0; }
+        else if (st === 'internalized') counts.internalized++;
+        else if (st === 'skipped') counts.skipped++;
+        else counts.untriaged++;
+      }
+
+      document.getElementById('triage-kpi-grid').innerHTML = `
+        <div class="kpi-card">
+          <span class="metric-label">TO READ // 待深读</span>
+          <span class="kpi-num" style="color:var(--accent);">${counts.reading}</span>
+          <span class="cal-hint mono">预计耗时约 ${readingMins} 分钟</span>
+        </div>
+        <div class="kpi-card">
+          <span class="metric-label">INTERNALIZED // 已内化</span>
+          <span class="kpi-num" style="color:var(--ok);">${counts.internalized}</span>
+          <span class="cal-hint">已沉淀行动或思维模型</span>
+        </div>
+        <div class="kpi-card">
+          <span class="metric-label">SKIPPED // 暂跳过</span>
+          <span class="kpi-num">${counts.skipped}</span>
+          <span class="cal-hint">当前周期主动断舍离</span>
+        </div>
+        <div class="kpi-card">
+          <span class="metric-label">UNTRIAGED // 待分流</span>
+          <span class="kpi-num">${counts.untriaged}</span>
+          <span class="cal-hint">样本库共 ${CORPUS.articles.length} 篇</span>
+        </div>
+      `;
+
+      document.querySelectorAll('[data-triage-filter]').forEach(btn => {
+        const active = btn.dataset.triageFilter === state.triageFilter;
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        btn.classList.toggle('btn-primary', active);
+      });
+
+      const list = document.getElementById('triage-list');
+      const items = CORPUS.articles.filter(art => {
+        const st = state.triage[art.id] || 'untriaged';
+        if (state.triageFilter === 'all') return true;
+        return st === state.triageFilter;
+      });
+
+      // Put reading first, then internalized, then untriaged, then skipped
+      const rank = { reading: 0, internalized: 1, untriaged: 2, skipped: 3 };
+      items.sort((a, b) => rank[state.triage[a.id] || 'untriaged'] - rank[state.triage[b.id] || 'untriaged']);
+
+      if (!items.length) {
+        list.innerHTML = '<div class="panel-box">当前分诊队列为空。可在「分诊推演」或「模型矩阵」中将文章标为待深读 / 已内化 / 暂跳过。</div>';
+        return;
+      }
+
+      list.innerHTML = items.map(art => {
+        const auth = AUTHOR_BY_ID[art.author_ids[0]];
+        const st = state.triage[art.id] || '';
+        const note = safeStr(state.articleNotes[art.id], '');
+        return `
+          <article class="triage-row">
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;">
+                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                  ${formatDateBadge(art)}
+                  <span class="badge mono">约 ${art.est_minutes}m</span>
+                  <span class="badge">${escapeHtml(auth?.name || '')}</span>
+                  ${st ? `<span class="badge ${st === 'reading' ? 'badge-accent' : st === 'internalized' ? 'badge-ok' : ''}">${st === 'reading' ? '待深读' : st === 'internalized' ? '已内化' : '暂跳过'}</span>` : '<span class="badge">未分诊</span>'}
+                </div>
+              </div>
+              <a class="essay-link" href="${escapeHtml(art.url)}" target="_blank" rel="noopener noreferrer">
+                <span>${escapeHtml(art.title)}</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <p class="essay-summary">${escapeHtml(art.summary)}</p>
+              <div class="model-chips">
+                ${(art.mental_models || []).map(m => `<span class="model-chip">◆ ${escapeHtml(m)}</span>`).join('')}
+              </div>
+              <div class="scenario-box">
+                <strong>适用场景：</strong>${escapeHtml((art.decision_scenarios || []).join('；'))}
+              </div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div class="triage-btn-group" role="group" aria-label="切换 ${escapeHtml(art.title)} 分诊状态">
+                <button type="button" class="triage-pill" data-triage-art="${art.id}" data-state="reading" aria-pressed="${st === 'reading'}">待深读</button>
+                <button type="button" class="triage-pill" data-triage-art="${art.id}" data-state="internalized" aria-pressed="${st === 'internalized'}">已内化</button>
+                <button type="button" class="triage-pill" data-triage-art="${art.id}" data-state="skipped" aria-pressed="${st === 'skipped'}">暂跳过</button>
+              </div>
+              <div class="reflect-wrap">
+                <div class="reflect-label-row">
+                  <label for="art-note-${art.id}">个人行动注记 / 7 日验证微动作：</label>
+                  <span class="reflect-saved-flag" id="art-flag-${art.id}">${note ? '已存本地' : ''}</span>
+                </div>
+                <textarea id="art-note-${art.id}" class="field-textarea" style="min-height:66px;"
+                  data-article-note="${art.id}"
+                  placeholder="例：本周用这篇文章的模型检验当前手头项目...">${escapeHtml(note)}</textarea>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Mode 4: Board Prescription & Skill Export
+    function buildStructuredPrompt() {
+      const seated = state.seatedIds.map(id => AUTHOR_BY_ID[id]).filter(Boolean);
+      const dNames = state.selectedDilemmas.map(id => DILEMMA_BY_ID[id]?.name).filter(Boolean).join('、') || '未指定';
+      const eraLabel = state.era === 'ai' ? 'AI 前沿优先 (2025–2026)' : state.era === 'classic' ? '古典常青优先 (1959–2022)' : '经典半衰期 × AI 前沿均衡对照';
+      const helpSummary = `方法 ${state.helpWeights.method} / 视角 ${state.helpWeights.perspective} / 安顿 ${state.helpWeights.solace} / 典范 ${state.helpWeights.exemplar}`;
+      const q = safeTrim(state.question) || '（尚未填写具体一句话纠结，请先结合我勾选的困境帮我定位张力）';
+
+      const memberLines = seated.length
+        ? seated.map((a, i) => {
+            const refl = safeTrim(state.reflections[a.id]);
+            return `${i + 1}. ${a.name}（${a.name_en}｜${a.role}）\n   - 透镜：${a.lens.join(' · ')}\n   - 切入视角：${a.when_to_consult}${refl ? `\n   - 【我的反问自答笔记】：${refl}` : ''}`;
+          }).join('\n')
+        : '（当前尚未邀请委员入席，请先帮我推荐 3–5 位视角互补的委员）';
+
+      const seatedSet = new Set(seated.map(a => a.id));
+      const extraReflLines = Object.entries(state.reflections || {})
+        .filter(([id, txt]) => !seatedSet.has(id) && safeTrim(txt) && AUTHOR_BY_ID[id])
+        .map(([id, txt]) => `- 对 ${AUTHOR_BY_ID[id].name} 反问的自答：${safeTrim(txt)}`)
+        .join('\n');
+
+      const readingArts = CORPUS.articles.filter(a => state.triage[a.id] === 'reading');
+      const readingText = readingArts.length
+        ? readingArts.map(a => {
+            const n = safeTrim(state.articleNotes[a.id]);
+            return `- 《${a.title}》(${a.published_at || '源站未标日期'})：${a.mental_models.join('、')}${n ? `｜注记：${n}` : ''}`;
+          }).join('\n')
+        : '（暂无待深读条目）';
+
+      return `请你作为「人生董事会（Life Committee）」冷静、克制、不迎合的决策教练，基于以下校准参数与我亲自写下的思考笔记进行对抗推演：
+
+【一、当下处境校准参数】
+- 核心困境：${dNames}
+- 时空偏好：${eraLabel}
+- 助益权重：${helpSummary}
+- 我此刻最纠结的选择：${q}
+
+【二、已召集的私人董事会（${seated.length}/${MAX_SEATS} 席）与我的自答笔记】
+${memberLines}${extraReflLines ? '\n\n【补充推演自答（尚未入席但已作答）】\n' + extraReflLines : ''}
+
+【三、我已加入「待深读」的锚点长文】
+${readingText}
+
+【四、推演要求（严禁空洞鸡汤）】
+1. 先用 1–2 句话刺穿我「自答笔记」或问题描述里的定位偏差与盲区（不要顺着我说）。
+2. 让上述委员从各自思维模型出发直接交锋，重点补充至少 1 个与我直觉相反的反方约束（推演时须明确注明：以下基于该委员公开思想框架的推演，并非本人原话）。
+3. 给出 1–3 个未来 7 天内可验证的极小行动，并追问我 1 个必须自己作答的锋利问题。`;
+    }
+
+    function buildSkillCommands() {
+      const dParam = state.selectedDilemmas.join(',') || 'ai-shift';
+      const sortParam = state.era === 'ai' ? ' --sort latest' : '';
+      const tagPool = new Set();
+      for (const d of state.selectedDilemmas) {
+        for (const t of CORPUS.tags) {
+          if (t.dilemma_ids.includes(d)) tagPool.add(t.id);
+          if (tagPool.size >= 3) break;
+        }
+      }
+      const tagParam = Array.from(tagPool).slice(0, 3).join(',');
+      const idsParam = state.seatedIds.join(',');
+      return `# 1. 免克隆安装 Life Committee Agent Skill
+npx skills add Wjiajie/life-committee --skill life-committee -y
+
+# 2. 按当前分诊校准参数检索 382 位委员与 589 篇长文
+python scripts/lookup.py --dilemma ${dParam}${tagParam ? ' --tag ' + tagParam : ''}${sortParam} --limit 12${idsParam ? '\n\n# 3. 精确拉取当前已入席委员全部按时间倒序文章\npython scripts/lookup.py --id ' + idsParam : ''}`;
+    }
+
+    function renderPrescriptionView() {
+      document.getElementById('board-capacity-badge').textContent = `${state.seatedIds.length} / ${MAX_SEATS} 席`;
+      const list = document.getElementById('seated-list');
+      if (!state.seatedIds.length) {
+        list.innerHTML = '<div class="consult-box">尚未邀请任何委员入席。请前往「分诊推演」或「模型矩阵」点击「+ 邀请入席」（最多 7 席）。</div>';
+      } else {
+        list.innerHTML = state.seatedIds.map(id => {
+          const a = AUTHOR_BY_ID[id];
+          if (!a) return '';
+          const refl = safeTrim(state.reflections[a.id]);
+          return `
+            <div class="seated-item">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+                <div style="display:flex;align-items:center;gap:9px;min-width:0;">
+                  ${renderMarkSvg(a, 34)}
+                  <div style="min-width:0;">
+                    <div style="font-size:13.5px;font-weight:700;">${escapeHtml(a.name)} <span class="mono cal-hint">NO.${a.no}</span></div>
+                    <div class="cal-hint">${escapeHtml(a.role)}</div>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-sm" data-seat-toggle="${a.id}">移出</button>
+              </div>
+              <div style="font-size:12px;color:var(--text-2);">${escapeHtml(a.when_to_consult)}</div>
+              ${refl ? `<div class="dil-example-box" style="margin-top:2px;"><strong>我的自答笔记：</strong>${escapeHtml(refl)}</div>` : '<div class="cal-hint">尚未在思维引信卡填写自答笔记</div>'}
+            </div>
+          `;
+        }).join('');
+      }
+
+      document.getElementById('share-url-input').value = encodeShareUrl(state.seatedIds);
+      document.getElementById('prompt-preview-box').textContent = buildStructuredPrompt();
+      document.getElementById('skill-cmd-box').textContent = buildSkillCommands();
+    }
+
+    // Mode Switching (Accessible Tabs)
+    function switchMode(mode) {
+      if (!['workbench', 'matrix', 'triage', 'prescription'].includes(mode)) mode = 'workbench';
+      state.mode = mode;
+      saveState();
+
+      document.querySelectorAll('.tab-btn[data-mode]').forEach(btn => {
+        const selected = btn.dataset.mode === mode;
+        btn.setAttribute('aria-selected', selected ? 'true' : 'false');
+      });
+
+      document.querySelectorAll('.mode-panel').forEach(panel => {
+        const id = panel.id.replace('panel-', '');
+        panel.hidden = id !== mode;
+      });
+
+      if (mode === 'workbench') {
+        renderCalibrator();
+        renderCanvas();
+      } else if (mode === 'matrix') {
+        renderMatrixTags();
+        renderMatrixArticles();
+      } else if (mode === 'triage') {
+        renderTriageView();
+      } else if (mode === 'prescription') {
+        renderPrescriptionView();
+      }
+    }
+
+    function syncCounts() {
+      const triageActiveCount = Object.values(state.triage).filter(v => v === 'reading' || v === 'internalized').length;
+      document.getElementById('count-triage').textContent = String(triageActiveCount);
+      document.getElementById('count-seated').textContent = `${state.seatedIds.length}/${MAX_SEATS}`;
+      document.getElementById('top-seat-count').textContent = `${state.seatedIds.length}/${MAX_SEATS}`;
+    }
+
+    function syncAllUI() {
+      syncCounts();
+      switchMode(state.mode);
+    }
+
+    // Command Search Dialog Logic
+    function renderCmdResults(query) {
+      const q = (query || '').trim().toLowerCase();
+      const hits = [];
+
+      for (const d of ALL_DILEMMAS) {
+        if (!q || d.name.toLowerCase().includes(q) || d.example.toLowerCase().includes(q) || d.id.includes(q)) {
+          hits.push({
+            kind: '困境',
+            title: d.name,
+            sub: d.example,
+            action: () => {
+              if (!state.selectedDilemmas.includes(d.id)) state.selectedDilemmas.push(d.id);
+              saveState();
+              switchMode('workbench');
+              showToast(`已叠加困境「${d.name}」并实时重算`, 'ok');
+            }
+          });
+        }
+      }
+
+      for (const a of CORPUS.authors) {
+        const hay = [a.name, a.name_en, a.role, ...(a.lens || []), a.when_to_consult].join(' ').toLowerCase();
+        if (!q || hay.includes(q)) {
+          hits.push({
+            kind: '委员',
+            title: `${a.name} (${a.name_en})`,
+            sub: a.role + ' · ' + a.lens.join(' / '),
+            action: () => {
+              toggleSeat(a.id);
+            },
+            btnText: state.seatedIds.includes(a.id) ? '已入席 ✓' : '+ 入席'
+          });
+        }
+      }
+
+      for (const art of CORPUS.articles) {
+        const hay = [art.title, art.summary, ...(art.mental_models || []), ...(art.decision_scenarios || [])].join(' ').toLowerCase();
+        if (!q || hay.includes(q)) {
+          hits.push({
+            kind: '文章/模型',
+            title: art.title,
+            sub: (art.mental_models || []).join(' · ') + ' — ' + art.summary,
+            action: () => {
+              state.matrixQuery = art.title;
+              saveState();
+              document.getElementById('matrix-search').value = art.title;
+              switchMode('matrix');
+            }
+          });
+        }
+      }
+
+      for (const t of CORPUS.tags) {
+        const hay = [t.name, t.category, t.description, t.id].join(' ').toLowerCase();
+        if (!q || hay.includes(q)) {
+          hits.push({
+            kind: '受控标签',
+            title: `${t.name} (${t.category})`,
+            sub: t.description,
+            action: () => {
+              state.matrixTag = t.id;
+              saveState();
+              switchMode('matrix');
+            }
+          });
+        }
+      }
+
+      const slice = hits.slice(0, 14);
+      document.getElementById('cmd-status-hint').textContent = `匹配 ${hits.length} 条结果（展示前 ${slice.length} 条）`;
+      const container = document.getElementById('cmd-result-list');
+      if (!slice.length) {
+        container.innerHTML = '<div class="cal-hint">未找到匹配条目，试试「AI」「芒格」「凸性」「护城河」等词。</div>';
+        return;
+      }
+
+      container.innerHTML = slice.map((h, i) => `
+        <button type="button" class="search-hit" data-cmd-idx="${i}">
+          <div style="min-width:0;">
+            <div style="font-size:13px;font-weight:700;display:flex;align-items:center;gap:6px;">
+              <span class="badge badge-accent mono">${escapeHtml(h.kind)}</span>
+              <span>${escapeHtml(h.title)}</span>
+            </div>
+            <div class="cal-hint" style="margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(h.sub)}</div>
+          </div>
+          <span class="badge mono">${escapeHtml(h.btnText || '跳转 →')}</span>
+        </button>
+      `).join('');
+
+      container._hits = slice;
+    }
+
+    function openCmdDialog() {
+      const dlg = document.getElementById('cmd-dialog');
+      if (!dlg.open) {
+        renderCmdResults(document.getElementById('cmd-search-input').value);
+        dlg.showModal();
+        document.getElementById('cmd-search-input').focus();
+      }
+    }
+
+    // Event Wiring
+    document.addEventListener('DOMContentLoaded', () => {
+      updateThemeButton();
+
+      // Polyfill light-dismiss for <dialog closedby="any"> when unsupported (e.g. Safari)
+      const cmdDialog = document.getElementById('cmd-dialog');
+      if (!('closedBy' in HTMLDialogElement.prototype)) {
+        const outside = (e, dialog) => {
+          const r = dialog.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        let pressedOutside = false;
+        cmdDialog.addEventListener('pointerdown', e => { pressedOutside = outside(e, cmdDialog); });
+        cmdDialog.addEventListener('pointerup', e => { if (pressedOutside && outside(e, cmdDialog)) cmdDialog.close(); });
+      }
+
+      // Check initial URL hash for #v2. / #v1.
+      const decodedHash = decodeShareHash(window.location.hash);
+      if (decodedHash) showShareBanner(decodedHash);
+
+      window.addEventListener('hashchange', () => {
+        const ids = decodeShareHash(window.location.hash);
+        if (ids) showShareBanner(ids);
+      });
+
+      // Theme Toggle
+      document.getElementById('theme-toggle-btn').addEventListener('click', () => {
+        const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+      });
+
+      // Mode Tabs + Keyboard Arrow Support
+      const tabButtons = Array.from(document.querySelectorAll('.tab-btn[data-mode]'));
+      tabButtons.forEach((btn, idx) => {
+        btn.addEventListener('click', () => switchMode(btn.dataset.mode));
+        btn.addEventListener('keydown', e => {
+          if (e.key === 'ArrowRight') {
+            const next = tabButtons[(idx + 1) % tabButtons.length];
+            next.focus();
+            switchMode(next.dataset.mode);
+          } else if (e.key === 'ArrowLeft') {
+            const prev = tabButtons[(idx - 1 + tabButtons.length) % tabButtons.length];
+            prev.focus();
+            switchMode(prev.dataset.mode);
+          }
+        });
+      });
+
+      document.getElementById('jump-board-btn').addEventListener('click', () => switchMode('prescription'));
+      document.getElementById('goto-prescription-btn').addEventListener('click', () => switchMode('prescription'));
+
+      // Mobile Calibrator Accordion Toggle
+      const mobBtn = document.getElementById('mobile-cal-toggle');
+      const calBody = document.getElementById('calibrator-body');
+      mobBtn.addEventListener('click', () => {
+        mobileCalOpen = !mobileCalOpen;
+        mobBtn.setAttribute('aria-expanded', mobileCalOpen ? 'true' : 'false');
+        calBody.setAttribute('data-collapsed', mobileCalOpen ? 'false' : 'true');
+        document.getElementById('mobile-cal-arrow').textContent = mobileCalOpen ? '收起 ▴' : '展开 ▾';
+      });
+
+      // Left Calibrator Delegated Clicks
+      document.getElementById('dilemma-groups-wrap').addEventListener('click', e => {
+        const btn = e.target.closest('[data-dil-id]');
+        if (!btn) return;
+        const id = btn.dataset.dilId;
+        const i = state.selectedDilemmas.indexOf(id);
+        if (i >= 0) {
+          if (state.selectedDilemmas.length === 1) {
+            showToast('至少保留 1 项困境以保持校准坐标', 'warn');
+            return;
+          }
+          state.selectedDilemmas.splice(i, 1);
+        } else {
+          state.selectedDilemmas.push(id);
+        }
+        saveState();
+        renderCalibrator();
+        renderCanvas();
+      });
+
+      // Help Sliders
+      for (const key of ['method', 'perspective', 'solace', 'exemplar']) {
+        const slider = document.getElementById('slider-' + key);
+        slider.addEventListener('input', () => {
+          const val = parseInt(slider.value, 10);
+          state.helpWeights[key] = val;
+          slider.style.setProperty('--slider-progress', val + '%');
+          document.getElementById('val-' + key).textContent = val;
+          saveState();
+          renderCanvas();
+        });
+      }
+
+      document.querySelectorAll('[data-help-preset]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const p = btn.dataset.helpPreset;
+          if (p === 'method') state.helpWeights = { method: 95, perspective: 50, solace: 30, exemplar: 60 };
+          else if (p === 'perspective') state.helpWeights = { method: 45, perspective: 95, solace: 40, exemplar: 65 };
+          else state.helpWeights = { method: 75, perspective: 75, solace: 65, exemplar: 65 };
+          saveState();
+          renderCalibrator();
+          renderCanvas();
+        });
+      });
+
+      document.querySelectorAll('[data-era]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.era = btn.dataset.era;
+          saveState();
+          renderCalibrator();
+          renderCanvas();
+        });
+      });
+
+      document.querySelectorAll('[data-pace]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.pace = btn.dataset.pace;
+          saveState();
+          renderCalibrator();
+          renderCanvas();
+        });
+      });
+
+      // Live question input (do NOT re-render calibrator so focus & IME stay intact!)
+      document.getElementById('user-question').addEventListener('input', e => {
+        state.question = e.target.value;
+        saveState();
+        renderCanvas();
+      });
+
+      document.querySelectorAll('[data-scenario]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const s = btn.dataset.scenario;
+          if (s === 'ai') {
+            state.selectedDilemmas = ['ai-shift', 'lost'];
+            state.era = 'ai';
+            state.question = 'AI 编码和生成能力越来越强，我该如何从容易被替代的执行工作转向不可替代的问题定义与品味？';
+          } else if (s === 'venture') {
+            state.selectedDilemmas = ['venture', 'deciding'];
+            state.era = 'balanced';
+            state.question = '想离开稳定岗位尝试一人公司或独立产品，如何设计亏得起的小步验证？';
+          } else {
+            state.selectedDilemmas = ['plateau', 'overwhelmed'];
+            state.era = 'classic';
+            state.question = '收藏了很多长文和工具却总觉得在原地打转，怎样建立真正有用的思考输入输出习惯？';
+          }
+          saveState();
+          renderCalibrator();
+          renderCanvas();
+        });
+      });
+
+      document.getElementById('reset-cal-btn').addEventListener('click', () => {
+        state.selectedDilemmas = [...DEFAULT_STATE.selectedDilemmas];
+        state.helpWeights = { ...DEFAULT_STATE.helpWeights };
+        state.era = DEFAULT_STATE.era;
+        state.pace = DEFAULT_STATE.pace;
+        state.question = '';
+        saveState();
+        renderCalibrator();
+        renderCanvas();
+        showToast('已重置校准器参数', 'info');
+      });
+
+      // Right Canvas Delegated Interactions (Seat, Triage, Flip, Reflection)
+      document.getElementById('seat-deck').addEventListener('click', e => {
+        const seatBtn = e.target.closest('[data-seat-toggle]');
+        if (seatBtn) {
+          toggleSeat(seatBtn.dataset.seatToggle);
+          return;
+        }
+        const triageBtn = e.target.closest('[data-triage-art]');
+        if (triageBtn) {
+          setTriageStatus(triageBtn.dataset.triageArt, triageBtn.dataset.state);
+          return;
+        }
+        const flipBtn = e.target.closest('[data-flip-author]');
+        if (flipBtn) {
+          const id = flipBtn.dataset.flipAuthor;
+          state.flippedCards[id] = !state.flippedCards[id];
+          saveState();
+          const card = flipBtn.closest('.fuse-card');
+          const front = card.querySelector('[data-face="front"]');
+          const back = card.querySelector('[data-face="back"]');
+          const flipped = Boolean(state.flippedCards[id]);
+          front.hidden = flipped;
+          back.hidden = !flipped;
+          flipBtn.setAttribute('aria-expanded', flipped ? 'true' : 'false');
+          flipBtn.textContent = flipped ? '返回模型与警句 ↺' : '翻转：反问推演 ↻';
+          if (flipped) {
+            const ta = back.querySelector('textarea');
+            if (ta) ta.focus();
+          }
+        }
+      });
+
+      document.getElementById('seat-deck').addEventListener('input', e => {
+        const ta = e.target.closest('[data-reflect-author]');
+        if (!ta) return;
+        const id = ta.dataset.reflectAuthor;
+        state.reflections[id] = ta.value;
+        saveState();
+        const flag = document.getElementById('reflect-flag-' + id);
+        if (flag) flag.textContent = ta.value.trim() ? '已自动保存' : '';
+      });
+
+      document.getElementById('seat-all-recommended-btn').addEventListener('click', () => {
+        let added = 0;
+        let blocked = false;
+        const candidates = [...currentMatches, currentCounterbalance].filter(Boolean);
+        for (const item of candidates) {
+          if (state.seatedIds.includes(item.author.id)) continue;
+          if (state.seatedIds.length >= MAX_SEATS) {
+            blocked = true;
+            break;
+          }
+          state.seatedIds.push(item.author.id);
+          added++;
+        }
+        saveState();
+        syncCounts();
+        renderCanvas();
+        if (blocked) {
+          showToast(`已邀请 ${added} 位；私人董事会最多保留 7 席，已截断剩余候选`, 'warn');
+        } else if (added > 0) {
+          showToast(`已批量邀请 ${added} 位推荐委员入席（${state.seatedIds.length}/${MAX_SEATS}）`, 'ok');
+        } else {
+          showToast('当前推荐席位均已在董事会中', 'info');
+        }
+      });
+
+      // Mode 2 Events
+      document.getElementById('tag-matrix-grid').addEventListener('click', e => {
+        const btn = e.target.closest('[data-matrix-tag]');
+        if (!btn) return;
+        const id = btn.dataset.matrixTag;
+        state.matrixTag = state.matrixTag === id ? null : id;
+        saveState();
+        renderMatrixTags();
+        renderMatrixArticles();
+      });
+
+      document.getElementById('matrix-search').addEventListener('input', e => {
+        state.matrixQuery = e.target.value;
+        saveState();
+        renderMatrixArticles();
+      });
+
+      document.getElementById('matrix-help-filter').addEventListener('change', e => {
+        state.matrixHelp = e.target.value;
+        saveState();
+        renderMatrixArticles();
+      });
+
+      document.getElementById('matrix-clear-btn').addEventListener('click', () => {
+        state.matrixTag = null;
+        state.matrixHelp = 'all';
+        state.matrixQuery = '';
+        document.getElementById('matrix-search').value = '';
+        document.getElementById('matrix-help-filter').value = 'all';
+        saveState();
+        renderMatrixTags();
+        renderMatrixArticles();
+      });
+
+      document.getElementById('article-matrix-grid').addEventListener('click', e => {
+        const seatBtn = e.target.closest('[data-seat-toggle]');
+        if (seatBtn) { toggleSeat(seatBtn.dataset.seatToggle); return; }
+        const triageBtn = e.target.closest('[data-triage-art]');
+        if (triageBtn) { setTriageStatus(triageBtn.dataset.triageArt, triageBtn.dataset.state); return; }
+        const kwBtn = e.target.closest('[data-matrix-kw]');
+        if (kwBtn) {
+          state.matrixQuery = kwBtn.dataset.matrixKw;
+          document.getElementById('matrix-search').value = state.matrixQuery;
+          saveState();
+          renderMatrixArticles();
+        }
+      });
+
+      // Mode 3 Events
+      document.getElementById('triage-filter-group').addEventListener('click', e => {
+        const btn = e.target.closest('[data-triage-filter]');
+        if (!btn) return;
+        state.triageFilter = btn.dataset.triageFilter;
+        saveState();
+        renderTriageView();
+      });
+
+      document.getElementById('triage-import-rec-btn').addEventListener('click', () => {
+        const { matches, counterbalance } = computeRecommendations();
+        let added = 0;
+        for (const item of [...matches, counterbalance]) {
+          if (item?.bestArt && !state.triage[item.bestArt.id]) {
+            state.triage[item.bestArt.id] = 'reading';
+            added++;
+          }
+        }
+        saveState();
+        syncCounts();
+        renderTriageView();
+        showToast(added ? `已将 ${added} 篇当前推荐长文加入「待深读」` : '当前推荐文章均已在分诊队列中', 'ok');
+      });
+
+      document.getElementById('triage-list').addEventListener('click', e => {
+        const triageBtn = e.target.closest('[data-triage-art]');
+        if (triageBtn) setTriageStatus(triageBtn.dataset.triageArt, triageBtn.dataset.state);
+      });
+
+      document.getElementById('triage-list').addEventListener('input', e => {
+        const ta = e.target.closest('[data-article-note]');
+        if (!ta) return;
+        const id = ta.dataset.articleNote;
+        state.articleNotes[id] = ta.value;
+        saveState();
+        const flag = document.getElementById('art-flag-' + id);
+        if (flag) flag.textContent = ta.value.trim() ? '已自动保存' : '';
+      });
+
+      // Mode 4 Events
+      document.getElementById('seated-list').addEventListener('click', e => {
+        const btn = e.target.closest('[data-seat-toggle]');
+        if (btn) toggleSeat(btn.dataset.seatToggle);
+      });
+
+      document.getElementById('clear-board-btn').addEventListener('click', () => {
+        state.seatedIds = [];
+        saveState();
+        syncAllUI();
+        showToast('已清空董事会席位', 'info');
+      });
+
+      document.getElementById('copy-share-url-btn').addEventListener('click', () => {
+        const url = document.getElementById('share-url-input').value;
+        safeCopy(url, 'copy-fallback-share', '已复制 #v2. 分享链接（不含私人笔记）');
+      });
+
+      document.getElementById('copy-prompt-btn').addEventListener('click', () => {
+        safeCopy(buildStructuredPrompt(), 'copy-fallback-prompt', '已复制带个人判断上下文的圆桌 Prompt');
+      });
+
+      document.getElementById('copy-skill-btn').addEventListener('click', () => {
+        safeCopy(buildSkillCommands(), 'copy-fallback-skill', '已复制 Agent Skill 安装与检索命令');
+      });
+
+      document.getElementById('demo-share-import-btn').addEventListener('click', () => {
+        const demoHash = '#v2.ethan-mollick,simon-willison,naval-ravikant,charlie-munger,venkatesh-rao,nassim-taleb,richard-hamming,peter-drucker';
+        window.location.hash = demoHash;
+        const ids = decodeShareHash(demoHash);
+        if (ids) showShareBanner(ids);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Share Banner Actions (7-Seat Deterministic Truncation)
+      document.getElementById('share-merge-btn').addEventListener('click', () => {
+        if (!pendingShareIds) return;
+        const combined = [...state.seatedIds];
+        for (const id of pendingShareIds) {
+          if (!combined.includes(id)) combined.push(id);
+        }
+        const truncatedCount = Math.max(0, combined.length - MAX_SEATS);
+        state.seatedIds = combined.slice(0, MAX_SEATS);
+        saveState();
+        document.getElementById('share-banner').hidden = true;
+        pendingShareIds = null;
+        syncAllUI();
+        if (truncatedCount > 0) {
+          showToast(`已合并并保留前 ${MAX_SEATS} 席，其余 ${truncatedCount} 位已按上限截断`, 'warn');
+        } else {
+          showToast(`已合并入席，当前共 ${state.seatedIds.length} 席`, 'ok');
+        }
+      });
+
+      document.getElementById('share-replace-btn').addEventListener('click', () => {
+        if (!pendingShareIds) return;
+        const truncatedCount = Math.max(0, pendingShareIds.length - MAX_SEATS);
+        state.seatedIds = pendingShareIds.slice(0, MAX_SEATS);
+        saveState();
+        document.getElementById('share-banner').hidden = true;
+        pendingShareIds = null;
+        syncAllUI();
+        if (truncatedCount > 0) {
+          showToast(`已替换并保留前 ${MAX_SEATS} 席，其余 ${truncatedCount} 位已按上限截断`, 'warn');
+        } else {
+          showToast(`已替换为分享席位，当前共 ${state.seatedIds.length} 席`, 'ok');
+        }
+      });
+
+      document.getElementById('share-preview-btn').addEventListener('click', () => {
+        if (!pendingShareIds) return;
+        const names = pendingShareIds.map(id => AUTHOR_BY_ID[id]?.name || id).join('、');
+        showToast(`仅预览分享名单：${names}`, 'info');
+      });
+
+      document.getElementById('share-dismiss-btn').addEventListener('click', () => {
+        document.getElementById('share-banner').hidden = true;
+        pendingShareIds = null;
+      });
+
+      // Global Command Search Events
+      document.getElementById('open-cmd-btn').addEventListener('click', openCmdDialog);
+      document.getElementById('cmd-close-btn').addEventListener('click', () => cmdDialog.close());
+
+      const cmdInput = document.getElementById('cmd-search-input');
+      cmdInput.addEventListener('input', e => renderCmdResults(e.target.value));
+      cmdInput.addEventListener('keydown', e => {
+        if (e.key === 'Enter') {
+          if (e.isComposing || e.keyCode === 229) return;
+          const first = document.querySelector('#cmd-result-list .search-hit');
+          if (first) {
+            e.preventDefault();
+            first.click();
+          }
+        }
+      });
+
+      document.getElementById('cmd-result-list').addEventListener('click', e => {
+        const hitBtn = e.target.closest('.search-hit');
+        if (!hitBtn) return;
+        const idx = parseInt(hitBtn.dataset.cmdIdx, 10);
+        const list = document.getElementById('cmd-result-list')._hits || [];
+        if (list[idx]) {
+          cmdDialog.close();
+          list[idx].action();
+        }
+      });
+
+      // Keyboard Shortcuts: Cmd+K / Ctrl+K (ignored when input/textarea/contentEditable focused) & Esc layering
+      document.addEventListener('keydown', e => {
+        const active = document.activeElement;
+        const isTyping = active && (
+          active.tagName === 'INPUT' ||
+          active.tagName === 'TEXTAREA' ||
+          active.tagName === 'SELECT' ||
+          active.isContentEditable
+        );
+
+        if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) {
+          if (isTyping && active.id !== 'cmd-search-input') return;
+          e.preventDefault();
+          if (cmdDialog.open) cmdDialog.close();
+          else openCmdDialog();
+          return;
+        }
+
+        if (e.key === 'Escape') {
+          if (cmdDialog.open) {
+            // Native <dialog> handles Esc, ensure clean state
+            return;
+          }
+          if (mobileCalOpen && window.innerWidth < 768) {
+            mobileCalOpen = false;
+            mobBtn.setAttribute('aria-expanded', 'false');
+            calBody.setAttribute('data-collapsed', 'true');
+            document.getElementById('mobile-cal-arrow').textContent = '展开 ▾';
+          }
+        }
+      });
+
+      // Initial render
+      syncAllUI();
+    });
+  </script>
+</body>
+</html>

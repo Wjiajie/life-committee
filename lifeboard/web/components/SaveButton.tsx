@@ -1,6 +1,7 @@
 "use client";
 
-import { toggleMemberSaved, useSavedStore } from "@/lib/saved-storage";
+import { useSavedStore } from "@/lib/saved-storage";
+import { toggleSavedMemberEntry } from "@/lib/user-cache";
 
 type Props = {
   authorId: string;
@@ -22,7 +23,7 @@ export function SaveButton({
     return (
       <button
         type="button"
-        onClick={() => toggleMemberSaved(authorId)}
+        onClick={() => toggleSavedMemberEntry(authorId, authorName)}
         aria-pressed={isSaved}
         aria-label={isSaved ? `取消收藏 ${authorName}` : `收藏 ${authorName}`}
         title={isSaved ? "已收藏（点击移出）" : "收入我的收藏"}
@@ -46,7 +47,7 @@ export function SaveButton({
   return (
     <button
       type="button"
-      onClick={() => toggleMemberSaved(authorId)}
+      onClick={() => toggleSavedMemberEntry(authorId, authorName)}
       aria-pressed={isSaved}
       className={`${
         isSaved

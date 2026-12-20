@@ -224,63 +224,141 @@ def save_portrait(author_id: str, raw: bytes, box: tuple[int, int, int, int]) ->
     return f"/avatars/{author_id}-ink.png"
 
 
+def _wikidata_image(query: str) -> dict[str, Any] | None:
+    """从 Wikidata 检索同名人物并读取 P18（肖像图），再映射到 Commons 缩略图。"""
+    params = urllib.parse.urlencode(
+        {
+            "action": "wbsearchentities",
+            "search": query,
+            "language": "en",
+            "limit": 5,
+            "format": "json",
+            "type": "item",
+        }
+    )
+    data = _http_json(f"https://www.wikidata.org/w/api.php?{params}")
+    results = (data or {}).get("search") or []
+    for item in results:
+        label = item.get("label") or ""
+        desc = item.get("description") or ""
+        if not _tokens_match(query, label):
+            continue
+        if BAD_DESC.search(desc) and not GOOD_DESC.search(desc):
+            continue
+        if not GOOD_DESC.search(desc):
+            continue
+        qid = item.get("id")
+        if not qid:
+            continue
+        ent_params = urllib.parse.urlencode(
+            {
+                "action": "wbgetentities",
+                "ids": qid,
+                "props": "claims",
+                "format": "json",
+            }
+        )
+        ent = _http_json(f"https://www.wikidata.org/w/api.php?{ent_params}")
+        claims = (((ent or {}).get("entities") or {}).get(qid) or {}).get("claims") or {}
+        p18 = claims.get("P18") or []
+        if not p18:
+            continue
+        filename = (((p18[0].get("mainsnak") or {}).get("datavalue") or {}).get("value")) or ""
+        if not filename:
+            continue
+        enc_fn = urllib.parse.quote(filename.replace(" ", "_"), safe="")
+        thumb_url = f"https://commons.wikimedia.org/wiki/Special:FilePath/{enc_fn}?width=500"
+        return {
+            "provider": "wikidata",
+            "title": label,
+            "description": desc,
+            "qid": qid,
+            "thumb_url": thumb_url,
+            "page_url": f"https://www.wikidata.org/wiki/{qid}",
+        }
+    return None
+
+
 def _site_image_candidates(author: dict[str, Any]) -> list[str]:
-    """个人站候选（仍须过人脸检测，Logo 会被拒）。"""
+    """个人站首页及 /about 页候选（仍须过 OpenCV 严格人脸检测，Logo 会被拒）。"""
     from html.parser import HTMLParser
 
-    class Og(HTMLParser):
+    portrait_hint = re.compile(r"portrait|avatar|headshot|profile|author|photo|face|bio|me\b", re.I)
+    bad_img = re.compile(r"logo|icon|sprite|banner|wordmark|favicon|placeholder|svg|badge", re.I)
+
+    class PageImgParser(HTMLParser):
         def __init__(self) -> None:
             super().__init__()
-            self.image: str | None = None
+            self.og_images: list[str] = []
+            self.portrait_imgs: list[str] = []
 
         def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
             a = {k: (v or "") for k, v in attrs}
             if tag == "meta":
                 prop = (a.get("property") or a.get("name") or "").lower()
                 if prop in {"og:image", "twitter:image", "twitter:image:src"} and a.get("content"):
-                    if not self.image:
-                        self.image = a["content"]
+                    self.og_images.append(a["content"])
+            elif tag == "img":
+                src = a.get("src") or a.get("data-src") or ""
+                meta_blob = f"{src} {a.get('alt','')} {a.get('class','')} {a.get('id','')}"
+                if src and not src.startswith("data:") and portrait_hint.search(meta_blob) and not bad_img.search(src):
+                    self.portrait_imgs.append(src)
 
-    urls: list[str] = []
+    base_urls: list[str] = []
     for src in author.get("sources") or []:
-        if (src.get("type") or "") != "website":
+        u = src.get("url") or ""
+        site = src.get("site") or ""
+        if (src.get("type") or "") == "website" and u.startswith("http"):
+            base_urls.append(u)
+        if site and not any(x in site for x in ("wikipedia.org", "notion.so", "amazon.", "goodreads", "twitter.com", "x.com", "youtube.com")):
+            root_u = f"https://{site.removeprefix('www.')}/"
+            base_urls.append(root_u)
+            base_urls.append(f"{root_u}about/")
+
+    # 从高频文章域名补充 /about 页面候选
+    host_counts: dict[str, int] = {}
+    for src in author.get("sources") or []:
+        u = src.get("url") or ""
+        if not u.startswith("http"):
             continue
-        u = src.get("url")
-        if u and u.startswith("http"):
-            urls.append(u)
-        site = src.get("site")
-        if site and not any(x in site for x in ("wikipedia.org", "notion.so", "amazon.", "goodreads")):
-            urls.append(f"https://{site.removeprefix('www.')}/")
-    seen: set[str] = set()
+        host = urllib.parse.urlsplit(u).netloc.lower().removeprefix("www.")
+        if not host or any(x in host for x in ("wikipedia.org", "notion.so", "amazon.", "youtu", "twitter.com", "x.com", "medium.com", "substack.com")):
+            continue
+        host_counts[host] = host_counts.get(host, 0) + 1
+    for host, _ in sorted(host_counts.items(), key=lambda x: -x[1])[:1]:
+        base_urls.append(f"https://{host}/about/")
+        base_urls.append(f"https://{host}/")
+
+    seen_pages: set[str] = set()
     out: list[str] = []
-    for page in urls[:4]:
-        if page in seen:
+    seen_imgs: set[str] = set()
+    for page in base_urls[:5]:
+        if page in seen_pages:
             continue
-        seen.add(page)
+        seen_pages.add(page)
         req = urllib.request.Request(page, headers={"User-Agent": UA, "Accept": "text/html"})
         try:
             with urllib.request.urlopen(req, timeout=12) as resp:
-                html = resp.read(160_000).decode("utf-8", errors="ignore")
+                html = resp.read(200_000).decode("utf-8", errors="ignore")
         except Exception:
             continue
-        p = Og()
+        p = PageImgParser()
         try:
             p.feed(html)
         except Exception:
             continue
-        if not p.image:
-            continue
-        img = urllib.parse.urljoin(page, p.image)
-        if img.startswith("//"):
-            img = "https:" + img
-        if img.startswith("http"):
-            out.append(img)
+        for raw_img in [*p.portrait_imgs[:4], *p.og_images[:2]]:
+            img = urllib.parse.urljoin(page, raw_img)
+            if img.startswith("//"):
+                img = "https:" + img
+            if img.startswith("http") and img not in seen_imgs:
+                seen_imgs.add(img)
+                out.append(img)
     return out
 
 
 def process_author(author: dict[str, Any], overrides: dict[str, Any]) -> dict[str, Any]:
     aid = author["id"]
-    # overrides first
     ov = overrides.get(aid) or {}
     urls: list[tuple[str, dict[str, Any]]] = []
     if ov.get("url"):
@@ -288,6 +366,10 @@ def process_author(author: dict[str, Any], overrides: dict[str, Any]) -> dict[st
     hit = resolve_wikipedia(author)
     if hit:
         urls.append((hit["thumb_url"], {"provider": "wikipedia", **hit}))
+    elif author.get("name_en"):
+        wd = _wikidata_image(author["name_en"])
+        if wd:
+            urls.append((wd["thumb_url"], wd))
     for img in _site_image_candidates(author):
         urls.append((img, {"provider": "website", "page_image": img}))
 
@@ -340,12 +422,16 @@ def process_author(author: dict[str, Any], overrides: dict[str, Any]) -> dict[st
     }
 
 
-def run(*, limit: int | None = None, workers: int = 6, clear: bool = False) -> dict[str, Any]:
+def run(
+    *,
+    limit: int | None = None,
+    workers: int = 6,
+    clear: bool = False,
+    missing_only: bool = False,
+) -> dict[str, Any]:
     authors = inclusion.filter_site_authors(catalog_data.load_authors())
     authors = [a for a in authors if (a.get("kind") or "person") == "person"]
     authors.sort(key=lambda a: (-(a.get("article_count") or 0), a["id"]))
-    if limit is not None:
-        authors = authors[:limit]
 
     overrides = {}
     if OVERRIDES_PATH.exists():
@@ -361,12 +447,26 @@ def run(*, limit: int | None = None, workers: int = 6, clear: bool = False) -> d
             f.unlink(missing_ok=True)
         prev = {}
 
-    avatars: dict[str, Any] = {}
-    stats = {"ok": 0, "not_found": 0, "checked": 0, "kept": 0}
+    avatars: dict[str, Any] = dict(prev) if missing_only else {}
+    target_authors = authors
+    if missing_only:
+        target_authors = []
+        for a in authors:
+            old = prev.get(a["id"]) or {}
+            old_path = old.get("path") or ""
+            disk = OUT_DIR / Path(str(old_path).lstrip("/")).name if old_path else None
+            if old.get("status") == "ok" and disk and disk.exists():
+                continue
+            target_authors.append(a)
 
-    workers = max(1, min(workers, 3))
+    if limit is not None:
+        target_authors = target_authors[:limit]
+
+    stats = {"ok": 0, "not_found": 0, "checked": 0, "kept": 0, "newly_found": 0}
+
+    workers = max(1, min(workers, 4))
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        futs = {pool.submit(process_author, a, overrides): a["id"] for a in authors}
+        futs = {pool.submit(process_author, a, overrides): a["id"] for a in target_authors}
         for fut in as_completed(futs):
             stats["checked"] += 1
             aid = futs[fut]
@@ -378,7 +478,6 @@ def run(*, limit: int | None = None, workers: int = 6, clear: bool = False) -> d
                     "entry": {"status": "error", "error": str(exc), "path": None},
                 }
             entry = result["entry"]
-            # 限流/临时失败时保留已有合格肖像，避免整表被刷成字标
             if entry.get("status") != "ok":
                 old = prev.get(aid) or {}
                 old_path = old.get("path") or ""
@@ -386,20 +485,20 @@ def run(*, limit: int | None = None, workers: int = 6, clear: bool = False) -> d
                 if old.get("status") == "ok" and disk and disk.exists():
                     entry = old
                     stats["kept"] += 1
-            avatars[aid] = entry
-            if entry.get("status") == "ok":
-                stats["ok"] += 1
             else:
-                stats["not_found"] += 1
+                stats["newly_found"] += 1
+            avatars[aid] = entry
             if stats["checked"] % 20 == 0:
                 _save(avatars)
                 print(
-                    f"progress {stats['checked']}/{len(authors)} ok={stats['ok']} kept={stats['kept']}",
+                    f"progress {stats['checked']}/{len(target_authors)} newly_found={stats['newly_found']}",
                     flush=True,
                 )
-            time.sleep(0.15)
+            time.sleep(0.08)
 
     _save(avatars)
+    stats["ok"] = sum(1 for v in avatars.values() if v.get("status") == "ok")
+    stats["not_found"] = sum(1 for v in avatars.values() if v.get("status") != "ok")
     stats["ok_total"] = stats["ok"]
     return stats
 

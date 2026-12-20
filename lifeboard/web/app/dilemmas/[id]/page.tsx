@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Mark } from "@/components/Mark";
-import { SaveButton } from "@/components/SaveButton";
+import { PreviewTrigger } from "@/components/PreviewTrigger";
+import { RoundtableSeatButton } from "@/components/RoundtableSeatButton";
 import { loadDilemmaMap, loadDilemmaMembers, loadDilemmas } from "@/lib/data";
 import { formatArticleDate, helpLabel, readingMinutes } from "@/lib/format";
 
@@ -96,13 +97,16 @@ export default async function DilemmaDetailPage({ params }: Props) {
           </div>
           <div className="flex flex-wrap items-center gap-2.5">
             <Link
-              href={`/articles/?dilemma=${encodeURIComponent(id)}`}
+              href={`/atlas/?zone=${encodeURIComponent(id)}`}
               className="btn-primary"
             >
-              在时间线浏览此困境文章 →
+              ◈ 在思想星图交战区点亮 →
             </Link>
-            <Link href="/skill/" className="btn-ghost">
-              用 AI Skill 诊断 →
+            <Link
+              href={`/articles/?dilemma=${encodeURIComponent(id)}`}
+              className="btn-ghost"
+            >
+              浏览此困境文章时间线
             </Link>
           </div>
         </div>
@@ -114,17 +118,18 @@ export default async function DilemmaDetailPage({ params }: Props) {
               CORE MENTAL MODELS · 高频思维模型：
             </span>
             {topMentalModels.map((item, idx) => (
-              <Link
+              <PreviewTrigger
                 key={item.model}
-                href={`/articles/?q=${encodeURIComponent(item.model)}`}
-                className={`rounded-[2px] px-2.5 py-1 text-xs no-underline transition-colors ${
+                target={{ kind: "model", id: item.model }}
+                asChip
+                className={
                   idx === 0
-                    ? "bg-[var(--accent-soft)] font-medium text-accent-soft-text hover:opacity-85"
-                    : "border border-border bg-surface-2 text-text-2 hover:border-control hover:text-text"
-                }`}
+                    ? "!border-accent/50 !bg-[var(--accent-soft)] !font-medium !text-accent-soft-text"
+                    : ""
+                }
               >
                 {item.model}
-              </Link>
+              </PreviewTrigger>
             ))}
           </div>
         ) : null}
@@ -133,11 +138,8 @@ export default async function DilemmaDetailPage({ params }: Props) {
       {/* 主命中委员 */}
       <section className="py-10">
         <h2 className="text-2xl font-semibold tracking-tight text-text">
-          优先推荐阅读（{primary.length} 位）
+          主攻委员（{primary.length}）
         </h2>
-        <p className="mt-1 text-sm text-text-2">
-          以下委员的代表长文直接切入「{current.name}」的核心问题与校准视角。
-        </p>
 
         <ul className="mt-6 space-y-4">
           {primary.map((item) => {
@@ -164,12 +166,12 @@ export default async function DilemmaDetailPage({ params }: Props) {
                     </Link>
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-baseline gap-2">
-                        <Link
-                          href={`/members/${item.author.id}/`}
-                          className="text-lg font-semibold text-text no-underline hover:underline"
+                        <PreviewTrigger
+                          target={{ kind: "author", id: item.author.id }}
+                          className="font-serif-display text-lg font-bold text-text"
                         >
                           {item.author.name}
-                        </Link>
+                        </PreviewTrigger>
                         {item.author.name_en &&
                         item.author.name_en !== item.author.name ? (
                           <span className="text-xs text-text-3" lang="en">
@@ -189,7 +191,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
                   </div>
 
                   <div className="flex shrink-0 items-center gap-2">
-                    <SaveButton
+                    <RoundtableSeatButton
                       authorId={item.author.id}
                       authorName={item.author.name}
                       compact
@@ -211,20 +213,28 @@ export default async function DilemmaDetailPage({ params }: Props) {
                 {item.articleTitle ? (
                   <div className="mt-4 rounded-[3px] border border-border bg-bg p-4">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
-                      <div className="text-sm font-medium text-text">
+                      <div className="flex flex-wrap items-baseline gap-2 text-sm font-medium text-text">
                         <span className="text-text-3">从这篇读起：</span>
+                        {item.articleId ? (
+                          <PreviewTrigger
+                            target={{ kind: "article", id: item.articleId }}
+                            className="font-serif-display font-bold text-text"
+                          >
+                            《{item.articleTitle}》
+                          </PreviewTrigger>
+                        ) : (
+                          <span>《{item.articleTitle}》</span>
+                        )}
                         {item.articleUrl ? (
                           <a
                             href={item.articleUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="underline decoration-border underline-offset-4 hover:text-accent hover:decoration-accent"
+                            className="rounded-[2px] border border-border bg-surface px-1.5 py-0.5 text-xs font-normal text-text-2 no-underline hover:border-accent hover:text-accent"
                           >
-                            《{item.articleTitle}》 ↗
+                            原文 ↗
                           </a>
-                        ) : (
-                          <span>《{item.articleTitle}》</span>
-                        )}
+                        ) : null}
                       </div>
                       <span className="font-mono-num text-xs text-text-3">
                         {dateInfo.text} ·{" "}
@@ -235,13 +245,17 @@ export default async function DilemmaDetailPage({ params }: Props) {
                     {item.mentalModels.length ? (
                       <div className="mt-2.5 flex flex-wrap gap-1.5">
                         {item.mentalModels.map((m) => (
-                          <Link
+                          <PreviewTrigger
                             key={m}
-                            href={`/articles/?q=${encodeURIComponent(m)}`}
-                            className="rounded-[2px] border border-border bg-surface px-2 py-0.5 text-xs text-text-2 no-underline hover:border-control hover:text-text"
+                            target={{
+                              kind: "model",
+                              id: m,
+                              sourceArticleId: item.articleId ?? undefined,
+                            }}
+                            asChip
                           >
                             {m}
-                          </Link>
+                          </PreviewTrigger>
                         ))}
                       </div>
                     ) : null}
@@ -273,12 +287,12 @@ export default async function DilemmaDetailPage({ params }: Props) {
                 className="flex items-start justify-between gap-3 rounded-[3px] border border-border bg-surface p-4"
               >
                 <div className="min-w-0">
-                  <Link
-                    href={`/members/${item.author.id}/`}
-                    className="text-sm font-semibold text-text no-underline hover:underline"
+                  <PreviewTrigger
+                    target={{ kind: "author", id: item.author.id }}
+                    className="font-serif-display text-sm font-bold text-text"
                   >
                     {item.author.name}
-                  </Link>
+                  </PreviewTrigger>
                   <p className="mt-0.5 line-clamp-1 text-xs text-text-3">
                     {item.author.role}
                   </p>
@@ -286,7 +300,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
                     {item.reason}
                   </p>
                 </div>
-                <SaveButton
+                <RoundtableSeatButton
                   authorId={item.author.id}
                   authorName={item.author.name}
                   compact

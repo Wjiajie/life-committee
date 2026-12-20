@@ -1,7 +1,7 @@
 {
-  "version": 4,
-  "note": "synced from ink files after killing zombie rebuilds",
-  "updated": "2026-11-28T02:38:49.239918+00:00",
+  "version": 2,
+  "note": "仅保留人脸检测通过的肖像；website og:image 已废弃。无肖像则前端用字标。",
+  "updated": "2026-12-20T12:39:25Z",
   "avatars": {
     "venkatesh-rao": {
       "status": "ok",
@@ -22,18 +22,25 @@
       }
     },
     "kevin-simler": {
-      "status": "not_found",
+      "status": "ok",
       "name": "Kevin Simler",
       "name_en": "Kevin Simler",
-      "path": null,
-      "source": null
+      "path": "/avatars/kevin-simler-ink.png",
+      "source": {
+        "provider": "override",
+        "url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/authors/1631175835i/14932232._UX200_CR0,0,200,200_.jpg",
+        "note": "Goodreads author photo",
+        "thumb_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/authors/1631175835i/14932232._UX200_CR0,0,200,200_.jpg",
+        "face_check": "ok"
+      }
     },
     "scott-alexander": {
       "status": "not_found",
       "name": "Scott Alexander",
       "name_en": "Scott Alexander",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "naval-ravikant": {
       "status": "ok",
@@ -49,21 +56,28 @@
       "name": "Packy McCormick",
       "name_en": "Packy McCormick",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "david-perell": {
-      "status": "not_found",
+      "status": "ok",
       "name": "David Perell",
       "name_en": "David Perell",
-      "path": null,
-      "source": null
+      "path": "/avatars/david-perell-ink.png",
+      "source": {
+        "provider": "website",
+        "page_image": "https://perell.com/wp-content/uploads/2020/12/Website-Home.png",
+        "thumb_url": "https://perell.com/wp-content/uploads/2020/12/Website-Home.png",
+        "face_check": "ok"
+      }
     },
     "lawrence-yeo": {
       "status": "not_found",
       "name": "Lawrence Yeo",
       "name_en": "Lawrence Yeo",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "tim-urban": {
       "status": "ok",
@@ -84,11 +98,17 @@
       }
     },
     "henrik-karlsson": {
-      "status": "not_found",
+      "status": "ok",
       "name": "Henrik Karlsson",
       "name_en": "Henrik Karlsson",
-      "path": null,
-      "source": null
+      "path": "/avatars/henrik-karlsson-ink.png",
+      "source": {
+        "provider": "override",
+        "url": "https://substackcdn.com/image/fetch/$s_!2luH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b6389ea-5a21-4e94-afec-3499b3e30390_1180x1180.jpeg",
+        "note": "Escaping Flatland Substack avatar",
+        "thumb_url": "https://substackcdn.com/image/fetch/$s_!2luH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b6389ea-5a21-4e94-afec-3499b3e30390_1180x1180.jpeg",
+        "face_check": "ok"
+      }
     },
     "james-clear": {
       "status": "ok",
@@ -104,14 +124,16 @@
       "name": "Sarah Perry",
       "name_en": "Sarah Perry",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "tiago-forte": {
       "status": "not_found",
       "name": "Tiago Forte",
       "name_en": "Tiago Forte",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "官网自动抓取为非本人照片，已人工剔除并回退字标"
     },
     "alan-watts": {
       "status": "ok",
@@ -154,14 +176,21 @@
       "name": "Adam Mastroianni",
       "name_en": "Adam Mastroianni",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "alan-kay": {
-      "status": "not_found",
+      "status": "ok",
       "name": "艾伦·凯",
       "name_en": "Alan Kay",
-      "path": null,
-      "source": null
+      "path": "/avatars/alan-kay-ink.png",
+      "source": {
+        "provider": "override",
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan_Kay_(3097597186)_(cropped).jpg?width=500",
+        "note": "Wikimedia Commons",
+        "thumb_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan_Kay_(3097597186)_(cropped).jpg?width=500",
+        "face_check": "ok"
+      }
     },
     "andrew-huberman": {
       "status": "ok",
@@ -177,14 +206,21 @@
       "name": "Cedric Chin",
       "name_en": "Cedric Chin",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "eliezer-yudkowsky": {
-      "status": "not_found",
+      "status": "ok",
       "name": "Eliezer Yudkowsky",
       "name_en": "Eliezer Yudkowsky",
-      "path": null,
-      "source": null
+      "path": "/avatars/eliezer-yudkowsky-ink.png",
+      "source": {
+        "provider": "override",
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eliezer_Yudkowsky,_Stanford_2006_(square_crop).jpg?width=500",
+        "note": "Wikimedia Commons",
+        "thumb_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eliezer_Yudkowsky,_Stanford_2006_(square_crop).jpg?width=500",
+        "face_check": "ok"
+      }
     },
     "herbert-simon": {
       "status": "ok",
@@ -200,14 +236,16 @@
       "name": "Jerry Neumann",
       "name_en": "Jerry Neumann",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "morgan-housel": {
       "status": "not_found",
       "name": "Morgan Housel",
       "name_en": "Morgan Housel",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "patrick-collison": {
       "status": "ok",
@@ -241,28 +279,32 @@
       "name": "Ted Chiang",
       "name_en": "Ted Chiang",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "xiang-biao": {
       "status": "not_found",
       "name": "项飙",
       "name_en": "Xiang Biao",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "zhang-yiming": {
       "status": "not_found",
       "name": "张一鸣",
       "name_en": "Zhang Yiming",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "agnes-callard": {
       "status": "not_found",
       "name": "Agnes Callard",
       "name_en": "Agnes Callard",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "alex-danco": {
       "status": "ok",
@@ -278,28 +320,37 @@
       "name": "Alex Soojung-Kim Pang",
       "name_en": "Alex Soojung-Kim Pang",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "allen-zhang": {
-      "status": "not_found",
-      "name": "张小龙",
-      "name_en": "Allen Zhang",
-      "path": null,
-      "source": null
+      "status": "error",
+      "error": "netloc '第一财经（来源：腾讯月刊，2013-04-07）' contains invalid characters under NFKC normalization",
+      "path": null
     },
     "andrew-abbott": {
       "status": "not_found",
       "name": "安德鲁·阿伯特",
       "name_en": "Andrew Abbott",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "atul-gawande": {
-      "status": "not_found",
+      "status": "ok",
       "name": "Atul Gawande",
       "name_en": "Atul Gawande",
-      "path": null,
-      "source": null
+      "path": "/avatars/atul-gawande-ink.png",
+      "source": {
+        "provider": "wikipedia",
+        "title": "Atul Gawande",
+        "page_url": "https://en.wikipedia.org/wiki/Atul_Gawande",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Atul_Gawande%2C_USAID_Assistant_Administrator.jpg/330px-Atul_Gawande%2C_USAID_Assistant_Administrator.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "lang": "en",
+        "description": "American surgeon (born 1965)",
+        "extract": "Atul Atmaram Gawande is an American surgeon, writer, and public health researcher. He practices general and endocrine surgery at Brigham and Women's Hospital in Boston, Massachusetts. He is a professor in the Department of Health Policy and Management at the Harvard T.H. Chan School of Public Health",
+        "face_check": "ok"
+      }
     },
     "ben-thompson": {
       "status": "ok",
@@ -311,11 +362,16 @@
       }
     },
     "brandon-chu": {
-      "status": "not_found",
+      "status": "ok",
       "name": "Brandon Chu",
       "name_en": "Brandon Chu",
-      "path": null,
-      "source": null
+      "path": "/avatars/brandon-chu-ink.png",
+      "source": {
+        "provider": "website",
+        "page_image": "https://brandonmchu.com/photos/headshot.webp",
+        "thumb_url": "https://brandonmchu.com/photos/headshot.webp",
+        "face_check": "ok"
+      }
     },
     "brene-brown": {
       "status": "ok",
@@ -331,28 +387,44 @@
       "name": "Brian Eno",
       "name_en": "Brian Eno",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "c-s-lewis": {
-      "status": "not_found",
+      "status": "ok",
       "name": "C. S. Lewis",
       "name_en": "C. S. Lewis",
-      "path": null,
-      "source": null
+      "path": "/avatars/c-s-lewis-ink.png",
+      "source": {
+        "provider": "website",
+        "page_image": "https://www.lewissociety.org/wp-content/uploads/2016/08/Time.jpg",
+        "thumb_url": "https://www.lewissociety.org/wp-content/uploads/2016/08/Time.jpg",
+        "face_check": "ok"
+      }
     },
     "christopher-alexander": {
       "status": "not_found",
       "name": "克里斯托弗·亚历山大",
       "name_en": "Christopher Alexander",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "clay-shirky": {
-      "status": "not_found",
+      "status": "ok",
       "name": "Clay Shirky",
       "name_en": "Clay Shirky",
-      "path": null,
-      "source": null
+      "path": "/avatars/clay-shirky-ink.png",
+      "source": {
+        "provider": "wikipedia",
+        "title": "Clay Shirky",
+        "page_url": "https://en.wikipedia.org/wiki/Clay_Shirky",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Etech05_Clay2_%28cropped%29.jpg/330px-Etech05_Clay2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "lang": "en",
+        "description": "American technology writer (born 1964)",
+        "extract": "Clay Shirky is an American pundit, writer, and consultant on the social and economic effects of Internet technologies and journalism.",
+        "face_check": "ok"
+      }
     },
     "dan-silvestre": {
       "status": "ok",
@@ -368,7 +440,8 @@
       "name": "Dan Wang",
       "name_en": "Dan Wang",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "daniel-jeffries": {
       "status": "ok",
@@ -384,14 +457,20 @@
       "name": "David Brooks",
       "name_en": "David Brooks",
       "path": null,
-      "source": null
+      "source": null,
+      "note": "无合格单人人脸肖像；界面回退字标印记"
     },
     "david-graeber": {
-      "status": "not_found",
+      "status": "ok",
       "name": "大卫·格雷伯",
       "name_en": "David Graeber",
-      "path": null,
-      "source": null
+      "path": "/avatars/david-graeber-ink.png",
+      "source": {
+        "provider": "website",
+        "page_image": "https://davidgraeber.org/wp-content/uploads/2021/03/Photo-on-17-08-2015-at-07.18-pm.jpg",
+        "thumb_url": "https://davidgraeber.org/wp-content/uploads/2021/03/Photo-on-17-08-2015-at-07.18-pm.jpg",
+        "face_check": "ok"
+      }
     },
     "donella-meadows": {
       "status": "not_found",
@@ -820,11 +899,16 @@
       "source": null
     },
     "andy-matuschak": {
-      "status": "not_found",
+      "status": "ok",
       "name": "Andy Matuschak",
       "name_en": "Andy Matuschak",
-      "path": null,
-      "source": null
+      "path": "/avatars/andy-matuschak-ink.png",
+      "source": {
+        "provider": "override",
+        "url": "https://yt3.googleusercontent.com/ytc/AIdro_ntQDpSGwULcxe9RL9IAYEBmMgnu93OWm5t65G_loShwWc=s900-c-k-c0x00ffffff-no-rj",
+        "note": "YouTube channel portrait",
+        "face_check": "ok"
+      }
     },
     "andy-weir": {
       "status": "not_found",
@@ -3277,11 +3361,16 @@
       }
     },
     "ethan-mollick": {
-      "status": "not_found",
-      "name": "Ethan Mollick",
-      "name_en": "Ethan Mollick",
-      "path": null,
-      "source": null
+      "status": "ok",
+      "name": "ethan-mollick",
+      "name_en": null,
+      "path": "/avatars/ethan-mollick-ink.png",
+      "source": {
+        "provider": "override",
+        "url": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2015/09/Ethan_Mollick_3760_1204-crop.jpg",
+        "note": "Wharton official faculty headshot",
+        "face_check": "ok"
+      }
     },
     "simon-willison": {
       "status": "ok",
@@ -3306,11 +3395,16 @@
       }
     },
     "maggie-appleton": {
-      "status": "not_found",
-      "name": "Maggie Appleton",
-      "name_en": "Maggie Appleton",
-      "path": null,
-      "source": null
+      "status": "ok",
+      "name": "maggie-appleton",
+      "name_en": null,
+      "path": "/avatars/maggie-appleton-ink.png",
+      "source": {
+        "provider": "override",
+        "url": "https://beyondtellerrand.com/media/pages/photos/portraits-dusseldorf-2024/3a2d170ca7-1761776131/maggie-appleton.jpg",
+        "note": "beyond tellerrand speaker portrait",
+        "face_check": "ok"
+      }
     },
     "derek-sivers": {
       "status": "ok",

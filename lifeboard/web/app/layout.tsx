@@ -1,7 +1,11 @@
 import type { Metadata, Viewport } from "next";
+import { BackupCenterDialog } from "@/components/BackupCenterDialog";
 import { CommandSearch } from "@/components/CommandSearch";
+import { RecursivePreviewProvider } from "@/components/RecursivePreviewProvider";
+import { RoundtableDeskTray } from "@/components/RoundtableDeskTray";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { ToastHost } from "@/components/ToastHost";
 import {
   loadArticles,
   loadAuthors,
@@ -28,7 +32,7 @@ export async function generateMetadata(): Promise<Metadata> {
       default: "人生董事会 · Life Committee",
       template: "%s · 人生董事会",
     },
-    description: `收录 ${authors.length} 位高半衰期思想者与 ${articles.length} 篇深度长文，覆盖 ${dilemmaCount} 项人生与 AI 时代核心困境。昼为策展画廊，夜为思想沙龙；支持纯本地收藏与远程直连 AI Skill。`,
+    description: `收录 ${authors.length} 位高半衰期思想者与 ${articles.length} 篇深度长文，覆盖 ${dilemmaCount} 项人生与 AI 时代核心交战区困境。集成科幻思想星图（星域/交战区）、7 席圆桌辩论 Prompt 生成、两层递归预览与纯本地数据备份。`,
   };
 }
 
@@ -57,17 +61,22 @@ export default async function RootLayout({
         >
           跳到主要内容
         </a>
-        <SiteHeader authorCount={authors.length} />
-        <CommandSearch
-          memberCount={authors.length}
-          articleCount={articles.length}
-          dilemmaCount={dilemmaCount}
-          tagCount={tags.length}
-        />
-        <main id="main-content" className="flex-1">
-          {children}
-        </main>
-        <SiteFooter />
+        <RecursivePreviewProvider>
+          <SiteHeader authorCount={authors.length} />
+          <CommandSearch
+            memberCount={authors.length}
+            articleCount={articles.length}
+            dilemmaCount={dilemmaCount}
+            tagCount={tags.length}
+          />
+          <BackupCenterDialog />
+          <main id="main-content" className="flex-1">
+            {children}
+          </main>
+          <SiteFooter />
+          <RoundtableDeskTray />
+          <ToastHost />
+        </RecursivePreviewProvider>
       </body>
     </html>
   );

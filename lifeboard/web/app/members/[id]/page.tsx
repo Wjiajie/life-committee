@@ -3,7 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Mark } from "@/components/Mark";
 import { MemberCard } from "@/components/MemberCard";
+import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { ReadToggle } from "@/components/ReadToggle";
+import { RoundtableSeatButton } from "@/components/RoundtableSeatButton";
 import { SaveButton } from "@/components/SaveButton";
 import {
   getAuthor,
@@ -137,7 +139,8 @@ export default async function MemberPage({ params }: Props) {
           ) : null}
 
           <div className="mt-6 flex flex-wrap items-center gap-3">
-            <SaveButton authorId={author.id} authorName={author.name} />
+            <RoundtableSeatButton authorId={author.id} authorName={author.name} />
+            <SaveButton authorId={author.id} authorName={author.name} compact />
             {author.primary_site ? (
               <a
                 href={author.primary_site.url}
@@ -223,7 +226,7 @@ export default async function MemberPage({ params }: Props) {
             </h2>
           </div>
           <span className="font-mono-num text-xs text-text-3">
-            严格按发布/更新日期由新到旧排列
+            严格按发布/更新日期倒序 · 悬停或点击标题/模型可原地递归预览，辅助判断是否值得学习
           </span>
         </div>
 
@@ -291,26 +294,27 @@ export default async function MemberPage({ params }: Props) {
                     <ReadToggle articleId={art.id} title={art.title} />
                   </div>
 
-                  <h3 className="mt-3 text-[1.08rem] font-semibold leading-snug text-text">
+                  <h3 className="mt-3 flex flex-wrap items-baseline gap-2 text-[1.08rem] font-semibold leading-snug text-text">
+                    <PreviewTrigger
+                      target={{ kind: "article", id: art.id }}
+                      className="font-serif-display text-[1.12rem] font-bold text-text"
+                    >
+                      {art.title}
+                    </PreviewTrigger>
                     {art.url ? (
                       <a
                         href={art.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group underline decoration-border underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+                        className="inline-flex items-center rounded-[2px] border border-border bg-bg px-2 py-0.5 text-xs font-normal text-text-2 no-underline transition-colors hover:border-accent hover:text-accent"
                       >
-                        <span>{art.title}</span>
-                        <span
-                          aria-hidden="true"
-                          className="ml-1.5 inline-block text-xs text-text-3 group-hover:text-accent"
-                        >
+                        <span>前往原文</span>
+                        <span aria-hidden="true" className="ml-1">
                           ↗
                         </span>
                         <span className="sr-only">（外部链接）</span>
                       </a>
-                    ) : (
-                      <span>{art.title}</span>
-                    )}
+                    ) : null}
                   </h3>
 
                   {art.summary ? (
@@ -326,13 +330,17 @@ export default async function MemberPage({ params }: Props) {
                         思维模型：
                       </span>
                       {art.mental_models.map((m) => (
-                        <Link
+                        <PreviewTrigger
                           key={m}
-                          href={`/articles/?q=${encodeURIComponent(m)}`}
-                          className="rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-xs text-text no-underline transition-colors hover:border-control"
+                          target={{
+                            kind: "model",
+                            id: m,
+                            sourceArticleId: art.id,
+                          }}
+                          asChip
                         >
                           {m}
-                        </Link>
+                        </PreviewTrigger>
                       ))}
                     </div>
                   ) : null}
@@ -349,13 +357,14 @@ export default async function MemberPage({ params }: Props) {
                   {art.tags?.length || art.dilemmas.length ? (
                     <div className="mt-3 flex flex-wrap items-center gap-1.5">
                       {art.tags?.map((tid) => (
-                        <Link
+                        <PreviewTrigger
                           key={`${art.id}-tag-${tid}`}
-                          href={`/articles/?tag=${encodeURIComponent(tid)}`}
-                          className="font-mono-num rounded-[2px] border border-border px-2 py-0.5 text-xs text-text-3 no-underline hover:border-control hover:text-text"
+                          target={{ kind: "tag", id: tid }}
+                          asChip
+                          className="font-mono-num"
                         >
                           #{tagMap[tid]?.name || tid}
-                        </Link>
+                        </PreviewTrigger>
                       ))}
                       {art.dilemmas.map((d) => (
                         <Link

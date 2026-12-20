@@ -10,6 +10,7 @@ import numpy as np
 from PIL import Image, ImageEnhance, ImageFilter, ImageOps
 
 _CASCADE = None
+_CASCADE_ALT2 = None
 
 
 def _cascade():
@@ -18,6 +19,14 @@ def _cascade():
         path = cv2.data.haarcascades + "haarcascade_frontalface_default.xml"
         _CASCADE = cv2.CascadeClassifier(path)
     return _CASCADE
+
+
+def _cascade_alt2():
+    global _CASCADE_ALT2
+    if _CASCADE_ALT2 is None:
+        path = cv2.data.haarcascades + "haarcascade_frontalface_alt2.xml"
+        _CASCADE_ALT2 = cv2.CascadeClassifier(path)
+    return _CASCADE_ALT2
 
 
 def load_bgr_bytes(raw: bytes):
@@ -36,6 +45,14 @@ def face_boxes(bgr, *, strict: bool = False) -> list[tuple[int, int, int, int]]:
         minNeighbors=7 if strict else 5,
         minSize=(72, 72) if strict else (48, 48),
     )
+    if len(faces) == 0:
+        # 回退 alt2 检测器以覆盖三分之四侧脸与软光肖像
+        faces = _cascade_alt2().detectMultiScale(
+            gray,
+            scaleFactor=1.08,
+            minNeighbors=6 if strict else 4,
+            minSize=(64, 64) if strict else (44, 44),
+        )
     return [(int(x), int(y), int(w), int(h)) for x, y, w, h in faces]
 
 
@@ -51,7 +68,7 @@ def is_portrait_bytes(
     h, w = bgr.shape[:2]
     if min(h, w) < 80:
         return False, "too_small_dim", None
-    if max(h, w) / min(h, w) > 1.6:
+    if max(h, w) / min(h, w) > 2.4:
         return False, "bad_aspect", None
     faces = face_boxes(bgr, strict=strict)
     if not faces:
@@ -59,12 +76,14 @@ def is_portrait_bytes(
     faces.sort(key=lambda f: f[2] * f[3], reverse=True)
     x, y, fw, fh = faces[0]
     area_ratio = (fw * fh) / float(h * w)
-    min_area = 0.08 if strict else 0.04
+    min_area = 0.05 if strict else 0.03
     if area_ratio < min_area:
         return False, "face_too_small", None
-    # 脸应大致居中，排除边角误检 / 装饰图案
+    # 脸应大致居中（非严格来源允许三分法偏构图），排除边角误检
     cx, cy = x + fw / 2, y + fh / 2
-    if abs(cx - w / 2) > w * 0.28 or abs(cy - h / 2) > h * 0.32:
+    tol_x = 0.30 if strict else 0.38
+    tol_y = 0.34 if strict else 0.38
+    if abs(cx - w / 2) > w * tol_x or abs(cy - h / 2) > h * tol_y:
         return False, "face_off_center", None
     if len(faces) >= 3:
         return False, "crowd", None

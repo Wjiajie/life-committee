@@ -139,6 +139,46 @@ export function Mark({
         </div>
       ) : (
         <div className="relative flex h-full w-full flex-col items-center justify-center bg-surface-2 p-5">
+          {/* 极简几何轨道底纹，提升无肖像字标展板视觉质感 */}
+          <svg
+            viewBox="0 0 120 150"
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 h-full w-full opacity-35"
+          >
+            <circle
+              cx="60"
+              cy="75"
+              r="38"
+              fill="none"
+              stroke="var(--border)"
+              strokeWidth="0.9"
+            />
+            <circle
+              cx="60"
+              cy="75"
+              r="50"
+              fill="none"
+              stroke="var(--border)"
+              strokeWidth="0.7"
+              strokeDasharray="3 4"
+            />
+            <line
+              x1="14"
+              y1="75"
+              x2="106"
+              y2="75"
+              stroke="var(--border)"
+              strokeWidth="0.6"
+            />
+            <line
+              x1="60"
+              y1="18"
+              x2="60"
+              y2="132"
+              stroke="var(--border)"
+              strokeWidth="0.6"
+            />
+          </svg>
           {noLabel ? (
             <span className="font-mono-num pointer-events-none absolute left-3.5 top-3 text-xs tracking-[0.06em] text-text-3">
               {noLabel}
@@ -147,15 +187,17 @@ export function Mark({
 
           <span
             aria-hidden="true"
-            className="pointer-events-none mb-4 h-px w-8 bg-border"
+            className="pointer-events-none relative mb-3 h-px w-8 bg-control/60"
             style={{
               transform: `rotate(${(mark.rotate_deg * 1.4).toFixed(1)}deg)`,
             }}
           />
-          <MonogramGlyph mark={mark} />
+          <span className="relative flex h-20 w-20 items-center justify-center rounded-full border border-border/90 bg-surface/85 shadow-2xs">
+            <MonogramGlyph mark={mark} />
+          </span>
           <span
             aria-hidden="true"
-            className="pointer-events-none mt-4 h-1 w-1 rounded-full bg-accent/70"
+            className="pointer-events-none relative mt-3 h-1.5 w-1.5 rounded-full bg-accent/75"
           />
 
           {typeof articleCount === "number" ? (

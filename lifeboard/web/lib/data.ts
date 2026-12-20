@@ -3,6 +3,7 @@ import path from "path";
 import type {
   ArticleRow,
   ArticleTimelineItem,
+  AtlasMemberNode,
   Author,
   DateStatus,
   Dilemma,
@@ -165,9 +166,54 @@ export async function loadArticleTimelineItems(): Promise<ArticleTimelineItem[]>
   });
 }
 
+export function toAtlasMemberNode(a: Author): AtlasMemberNode {
+  const sig =
+    a.articles.find((x) => x.id === a.signature_article_id) ??
+    a.articles[0] ??
+    null;
+
+  const tagSet = new Set<string>();
+  const allDilemmaSet = new Set<string>(a.primary_dilemmas);
+  for (const art of a.articles) {
+    for (const tid of art.tags || []) tagSet.add(tid);
+    for (const d of art.dilemmas || []) allDilemmaSet.add(d.id);
+  }
+
+  return {
+    id: a.id,
+    catalog_no: a.catalog_no,
+    name: a.name,
+    name_en: a.name_en,
+    role: a.role,
+    mark: a.mark,
+    avatar: a.avatar ?? null,
+    featured: a.featured,
+    article_count: a.article_count,
+    primary_dilemmas: a.primary_dilemmas,
+    all_dilemmas: Array.from(allDilemmaSet),
+    tags: Array.from(tagSet),
+    lens: a.lens,
+    when_to_consult: a.when_to_consult,
+    quote_hook: a.quote_hook,
+    sig_id: sig?.id ?? null,
+    sig_title: sig?.title ?? null,
+    sig_url: sig?.url ?? null,
+    sig_date: sig?.published_at ?? null,
+    sig_status: sig?.date_status ?? "undated",
+    sig_minutes: sig?.est_minutes ?? null,
+    sig_models: (sig?.mental_models || []).slice(0, 3),
+  };
+}
+
+export async function loadAtlasMembers(): Promise<AtlasMemberNode[]> {
+  const authors = await loadAuthors();
+  return authors.map(toAtlasMemberNode);
+}
+
 export type DilemmaMemberEntry = {
   author: MemberCardItem;
   reason: string;
+  articleId: string | null;
   articleTitle: string;
   articleUrl: string | null;
   publishedAt: string | null;
@@ -204,6 +250,7 @@ export async function loadDilemmaMembers(dilemmaId: string): Promise<{
 
       const payload: Omit<DilemmaMemberEntry, "author"> = {
         reason: matched.reason || art.summary,
+        articleId: art.id,
         articleTitle: art.title,
         articleUrl: art.url,
         publishedAt: art.published_at,
@@ -230,6 +277,7 @@ export async function loadDilemmaMembers(dilemmaId: string): Promise<{
       secondary.push({
         author: toMemberCard(a),
         reason: bestSecondary?.reason || a.when_to_consult,
+        articleId: bestSecondary?.articleId ?? fallbackArt?.id ?? null,
         articleTitle: bestSecondary?.articleTitle || fallbackArt?.title || "",
         articleUrl: bestSecondary?.articleUrl ?? fallbackArt?.url ?? null,
         publishedAt: bestSecondary?.publishedAt ?? fallbackArt?.published_at ?? null,

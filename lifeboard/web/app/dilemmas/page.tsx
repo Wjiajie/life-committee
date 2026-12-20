@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { IconDilemmaGroup } from "@/components/Icons";
 import { Mark } from "@/components/Mark";
 import { loadAuthors, loadDilemmas } from "@/lib/data";
 import { padIndex } from "@/lib/format";
@@ -22,23 +23,24 @@ export default async function DilemmasPage() {
 
   return (
     <div className="mx-auto max-w-6xl px-5 pb-16 pt-10">
-      <header className="border-b border-border pb-6">
+      <header className="border-b border-border pb-5">
         <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
-          EXHIBITION HALLS · {dilemmaTotal} 座困境专题馆
+          CONTESTED ZONES · {dilemmaTotal}
         </p>
-        <h1 className="mt-2 text-3xl font-semibold tracking-tight text-text sm:text-4xl">
-          从你此刻的困惑出发
+        <h1 className="font-serif-display mt-1.5 text-3xl font-bold tracking-tight text-text sm:text-4xl">
+          交战区
         </h1>
-        <p className="prose-copy mt-2 text-sm text-text-2">
-          不必先记住 {authors.length}{" "}
-          位思想者的名字。选一件最近卡住你的事，直接进入对应的专题馆，看看认真想过它的人留下了哪些思维模型与首读长文。
-        </p>
       </header>
 
       <div className="mt-12 space-y-14">
         {groups.map((group, gIdx) => (
           <section key={group.id}>
-            <div className="mb-5 flex items-center gap-3">
+            <div className="mb-5 flex items-center gap-2.5">
+              <IconDilemmaGroup
+                groupId={group.id}
+                size={16}
+                className="text-accent"
+              />
               <span className="font-mono-num text-xs text-text-3">
                 {padIndex(gIdx + 1)}
               </span>

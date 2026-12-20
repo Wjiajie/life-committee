@@ -25,6 +25,7 @@ def main() -> None:
     rebuild_p.add_argument("--limit", type=int, default=None)
     rebuild_p.add_argument("--workers", type=int, default=6)
     rebuild_p.add_argument("--no-clear", action="store_true")
+    rebuild_p.add_argument("--missing-only", action="store_true")
 
     args = parser.parse_args()
     if args.command == "export":
@@ -59,7 +60,8 @@ def main() -> None:
         stats = run(
             limit=args.limit,
             workers=args.workers,
-            clear=not args.no_clear,
+            clear=not args.no_clear and not args.missing_only,
+            missing_only=args.missing_only,
         )
         print(json.dumps(stats, ensure_ascii=False, indent=2))
         return

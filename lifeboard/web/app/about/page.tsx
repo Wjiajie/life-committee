@@ -63,9 +63,9 @@ export default async function AboutPage() {
             href="/board/"
             className="text-text underline underline-offset-4 hover:text-accent"
           >
-            我的收藏
+            董事会圆桌
           </Link>{" "}
-          中保存的委员、已读记录、私密备忘以及昼/夜主题偏好，均仅保存在你当前设备的浏览器本地。
+          中保存的圆桌席位（上限 7 席）、候补收藏、已读/待读记录、讨论议题、私密备忘以及主题与交互偏好，均仅存储在当前设备的浏览器本地缓存中，并支持随时导出标准 JSON 备份文件至本地设备或从备份文件离线恢复。
         </p>
       </div>
     </article>

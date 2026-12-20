@@ -1,0 +1,3030 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23FAF8F5' stroke='%23B43E2F' stroke-width='2.5'/%3E%3C/svg%3E">
+<title>人生董事会 · 博雅沙龙 — 递归预览与圆桌书阁</title>
+<style>
+  :root {
+    --font-serif: Georgia, "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* 昼 · 和纸画廊 */
+    --bg: #FAF8F5;
+    --surface: #F3EFE8;
+    --elevated: #FFFFFF;
+    --ink: #1C1B18;
+    --ink-2: #4A473F;
+    --ink-3: #706B60;
+    --accent: #B43E2F;
+    --accent-fg: #FFFFFF;
+    --accent-soft: rgba(180, 62, 47, 0.08);
+    --sage: #3D6B52;
+    --sage-soft: rgba(61, 107, 82, 0.10);
+    --hairline: rgba(28, 27, 24, 0.11);
+    --hairline-strong: rgba(28, 27, 24, 0.24);
+    --shadow-popover: 0 18px 46px -12px rgba(28, 27, 24, 0.18), 0 2px 10px rgba(28, 27, 24, 0.06);
+    --backdrop: rgba(28, 27, 24, 0.34);
+    --selection-bg: rgba(180, 62, 47, 0.14);
+    color-scheme: light;
+  }
+
+  html[data-theme="dark"] {
+    /* 夜 · 思想沙龙 */
+    --bg: #111113;
+    --surface: #18181B;
+    --elevated: #1E1E22;
+    --ink: #ECEAE4;
+    --ink-2: #B6B2A8;
+    --ink-3: #868278;
+    --accent: #D4A574;
+    --accent-fg: #111113;
+    --accent-soft: rgba(212, 165, 116, 0.12);
+    --sage: #7FB095;
+    --sage-soft: rgba(127, 176, 149, 0.14);
+    --hairline: rgba(236, 234, 228, 0.12);
+    --hairline-strong: rgba(236, 234, 228, 0.28);
+    --shadow-popover: 0 22px 54px -10px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(236, 234, 228, 0.08);
+    --backdrop: rgba(0, 0, 0, 0.66);
+    --selection-bg: rgba(212, 165, 116, 0.22);
+    color-scheme: dark;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--ink);
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+  ::selection { background: var(--selection-bg); }
+
+  button, input, textarea {
+    font: inherit;
+    color: inherit;
+  }
+  button {
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  :where(a, button, input, textarea, [tabindex]):focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .visually-hidden:where(:not(:focus-within, :active)) {
+    position: absolute !important;
+    clip-path: inset(50%) !important;
+    overflow: hidden !important;
+    width: 1px !important;
+    height: 1px !important;
+    margin: -1px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    white-space: nowrap !important;
+  }
+  .skip-link:focus {
+    position: fixed;
+    top: 10px;
+    left: 12px;
+    z-index: 200;
+    background: var(--elevated);
+    color: var(--ink);
+    border: 1px solid var(--accent);
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .serif { font-family: var(--font-serif); }
+  .mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  /* ── 分享导入横幅 ── */
+  .import-banner {
+    background: var(--surface);
+    border-bottom: 1px solid var(--accent);
+    padding: 12px 0;
+    font-size: 13.5px;
+  }
+  .import-banner[hidden] { display: none; }
+  .import-banner-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .import-banner-text {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    color: var(--ink);
+  }
+  .import-banner-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* ── 顶栏（极简 4 入口）── */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 60px;
+  }
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-shrink: 0;
+    text-align: left;
+  }
+  .brand-title {
+    font-family: var(--font-serif);
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+  }
+  .brand-sub {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--ink-3);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .primary-nav {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+  .nav-tab {
+    position: relative;
+    padding: 8px 13px;
+    font-size: 14px;
+    color: var(--ink-2);
+    border-radius: 2px;
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.16s ease, background-color 0.16s ease;
+    white-space: nowrap;
+  }
+  .nav-tab:hover { color: var(--ink); background: var(--surface); }
+  .nav-tab[aria-current="page"] {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .nav-tab[aria-current="page"]::after {
+    content: "";
+    position: absolute;
+    left: 13px;
+    right: 13px;
+    bottom: 2px;
+    height: 1.5px;
+    background: var(--accent);
+  }
+  .nav-count {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .header-tools {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .tool-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 11px;
+    min-height: 34px;
+    border: 1px solid var(--hairline);
+    border-radius: 2px;
+    font-size: 12.5px;
+    color: var(--ink-2);
+    background: var(--elevated);
+    transition: border-color 0.16s ease, color 0.16s ease;
+  }
+  .tool-btn:hover {
+    border-color: var(--hairline-strong);
+    color: var(--ink);
+  }
+  .kbd {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--ink-3);
+    border: 1px solid var(--hairline);
+    padding: 0 5px;
+    border-radius: 2px;
+    line-height: 1.4;
+  }
+
+  /* ── 通用排版与按钮原语 ── */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 34px;
+    padding: 6px 14px;
+    font-size: 13px;
+    border-radius: 2px;
+    border: 1px solid var(--hairline-strong);
+    color: var(--ink);
+    background: transparent;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    white-space: nowrap;
+  }
+  .btn:hover { background: var(--surface); border-color: var(--ink-2); }
+  .btn-primary {
+    background: var(--accent);
+    color: var(--accent-fg);
+    border-color: var(--accent);
+    font-weight: 500;
+  }
+  .btn-primary:hover {
+    opacity: 0.92;
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+  .btn-sage {
+    background: var(--sage-soft);
+    color: var(--sage);
+    border-color: color-mix(in srgb, var(--sage) 40%, transparent);
+    font-weight: 500;
+  }
+  .btn-sm {
+    min-height: 28px;
+    padding: 3px 10px;
+    font-size: 12px;
+  }
+
+  .section-rule {
+    border: 0;
+    border-top: 1px solid var(--hairline);
+    margin: 0;
+  }
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+  }
+
+  /* ── Hero 区域 ── */
+  .hero {
+    padding: 46px 0 34px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr);
+    gap: 40px;
+    align-items: end;
+  }
+  .hero h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(28px, 3.6vw, 42px);
+    line-height: 1.24;
+    font-weight: 700;
+    margin: 10px 0 14px;
+    letter-spacing: -0.01em;
+  }
+  .hero-lead {
+    font-size: 15.5px;
+    color: var(--ink-2);
+    max-width: 60ch;
+    margin: 0 0 22px;
+  }
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-top: 1px solid var(--hairline);
+    border-left: 1px solid var(--hairline);
+  }
+  .stat-cell {
+    padding: 14px 16px;
+    border-right: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .stat-num {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--ink);
+  }
+  .stat-label {
+    font-size: 12px;
+    color: var(--ink-3);
+    margin-top: 3px;
+  }
+
+  /* ── 当下困惑快速定焦胶囊 ── */
+  .focus-bar {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--hairline);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+  }
+  .focus-pills {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    min-height: 32px;
+    border: 1px solid var(--hairline);
+    border-radius: 999px;
+    font-size: 13px;
+    color: var(--ink-2);
+    background: transparent;
+    transition: all 0.15s ease;
+  }
+  .pill:hover {
+    border-color: var(--hairline-strong);
+    color: var(--ink);
+  }
+  .pill[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--bg);
+    border-color: var(--ink);
+  }
+  .pill-accent[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--accent-fg);
+    border-color: var(--accent);
+  }
+
+  /* ── 经典 × AI 双时空 3 人圆桌对撞 ── */
+  .roundtable-sec {
+    padding: 34px 0 38px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .sec-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .sec-title {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    margin: 4px 0 0;
+  }
+  .topic-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .topic-tab {
+    padding: 5px 12px;
+    min-height: 32px;
+    font-size: 13px;
+    border: 1px solid var(--hairline);
+    color: var(--ink-2);
+    border-radius: 2px;
+    transition: all 0.15s ease;
+  }
+  .topic-tab[aria-selected="true"] {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-soft);
+    font-weight: 600;
+  }
+  .roundtable-prompt-note {
+    font-size: 14px;
+    color: var(--ink-2);
+    padding: 10px 14px;
+    border-left: 2px solid var(--accent);
+    background: var(--surface);
+    margin-bottom: 22px;
+  }
+  .roundtable-cols {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .seat-col {
+    padding: 22px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-right: 1px solid var(--hairline);
+  }
+  .seat-col:last-child { border-right: 0; }
+  .seat-era {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    color: var(--ink-3);
+  }
+  .seat-era-badge {
+    padding: 1px 6px;
+    border: 1px solid var(--hairline);
+    border-radius: 2px;
+  }
+  .seat-era-badge.ai {
+    border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+    color: var(--accent);
+  }
+  .seat-author-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .seat-author-name {
+    font-family: var(--font-serif);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .seat-author-role {
+    font-size: 12.5px;
+    color: var(--ink-3);
+    margin-top: 2px;
+  }
+  .lens-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .lens-chip {
+    font-size: 12px;
+    padding: 2px 8px;
+    background: var(--surface);
+    color: var(--ink-2);
+    border-radius: 2px;
+  }
+  .seat-when {
+    font-size: 13.5px;
+    color: var(--ink-2);
+    margin: 0;
+    flex: 1;
+  }
+  .seat-quote {
+    font-family: var(--font-serif);
+    font-size: 13px;
+    color: var(--ink-3);
+    font-style: italic;
+    border-left: 1px solid var(--hairline-strong);
+    padding-left: 10px;
+    margin: 0;
+  }
+  .seat-footer {
+    padding-top: 10px;
+    border-top: 1px dashed var(--hairline);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  /* ── 开放式花园文章列表（去方框化细线编排）── */
+  .garden-sec {
+    padding: 36px 0 64px;
+  }
+  .garden-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .help-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .article-stream {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .article-row {
+    display: grid;
+    grid-template-columns: 118px minmax(0, 1fr) auto;
+    gap: 20px;
+    padding: 22px 6px;
+    border-bottom: 1px solid var(--hairline);
+    align-items: start;
+    transition: background-color 0.15s ease;
+  }
+  .article-row:hover {
+    background: color-mix(in srgb, var(--surface) 48%, transparent);
+  }
+  .article-date-col {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 3px;
+  }
+  .date-badge {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--ink-2);
+    letter-spacing: 0.02em;
+  }
+  .date-badge.undated {
+    display: inline-block;
+    width: fit-content;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    color: var(--ink-3);
+    border: 1px dashed var(--hairline-strong);
+    padding: 1px 6px;
+    border-radius: 2px;
+  }
+  .help-badge {
+    display: inline-block;
+    width: fit-content;
+    font-size: 11px;
+    padding: 1px 7px;
+    border-radius: 2px;
+    background: var(--surface);
+    color: var(--ink-2);
+  }
+  .help-badge.method { color: var(--sage); background: var(--sage-soft); }
+  .help-badge.perspective { color: var(--accent); background: var(--accent-soft); }
+  .help-badge.exemplar { border: 1px solid var(--hairline-strong); }
+
+  .article-main { min-width: 0; }
+  .article-title-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px 12px;
+    margin-bottom: 6px;
+  }
+  .gwern-link {
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-decoration-color: var(--hairline-strong);
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1.5px;
+    transition: text-decoration-color 0.15s ease, color 0.15s ease;
+  }
+  .gwern-link:hover, .gwern-link:focus-visible {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+    text-decoration-style: solid;
+  }
+  .article-title-btn {
+    font-family: var(--font-serif);
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.38;
+    text-align: left;
+  }
+  .article-summary {
+    font-size: 14.5px;
+    color: var(--ink-2);
+    margin: 0 0 10px;
+    max-width: 68ch;
+  }
+  .article-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    font-size: 12.5px;
+    color: var(--ink-3);
+  }
+  .author-inline-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .model-chip-inline {
+    font-size: 12px;
+    padding: 2px 8px;
+    border: 1px solid var(--hairline);
+    border-radius: 2px;
+    color: var(--ink-2);
+    background: var(--elevated);
+  }
+  .model-chip-inline:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .article-side-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+    padding-top: 2px;
+  }
+  .read-pill {
+    font-size: 12px;
+    padding: 4px 10px;
+    min-height: 28px;
+    border-radius: 999px;
+    border: 1px solid var(--hairline);
+    color: var(--ink-3);
+  }
+  .read-pill[aria-pressed="true"] {
+    background: var(--sage-soft);
+    color: var(--sage);
+    border-color: color-mix(in srgb, var(--sage) 45%, transparent);
+    font-weight: 600;
+  }
+
+  /* ── 困境专题视图 ── */
+  .dilemma-groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    margin: 28px 0 36px;
+  }
+  .dilemma-group-block {
+    border-top: 2px solid var(--ink);
+    padding-top: 14px;
+  }
+  .dilemma-group-title {
+    font-family: var(--font-serif);
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 12px;
+  }
+  .dilemma-item-btn {
+    width: 100%;
+    text-align: left;
+    padding: 12px 10px;
+    border-bottom: 1px solid var(--hairline);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    transition: background-color 0.15s ease;
+  }
+  .dilemma-item-btn:hover { background: var(--surface); }
+  .dilemma-item-btn[aria-selected="true"] {
+    background: var(--accent-soft);
+    border-left: 2px solid var(--accent);
+  }
+  .dilemma-item-name {
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--ink);
+  }
+  .dilemma-item-ex {
+    font-size: 13px;
+    color: var(--ink-3);
+    margin-top: 2px;
+  }
+  .dilemma-item-stat {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--ink-3);
+    white-space: nowrap;
+    padding-top: 2px;
+  }
+
+  .ladder-panel {
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    padding: 26px 28px;
+    margin-bottom: 56px;
+  }
+  .ladder-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+  .ladder-step {
+    background: var(--elevated);
+    border: 1px solid var(--hairline);
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .step-tag {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+  }
+
+  /* ── 委员名录视图 ── */
+  .members-filter-bar {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--hairline);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .members-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-left: 1px solid var(--hairline);
+    margin: 24px 0 60px;
+  }
+  .member-cell {
+    padding: 22px 22px;
+    border-right: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+    border-top: 1px solid var(--hairline);
+    margin-top: -1px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .member-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .member-identity {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+  }
+  .member-no {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--ink-3);
+  }
+  .member-name {
+    font-family: var(--font-serif);
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .member-role {
+    font-size: 12.5px;
+    color: var(--ink-3);
+  }
+
+  /* ── 我的席位视图 ── */
+  .board-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 32px;
+    padding: 32px 0 64px;
+    align-items: start;
+  }
+  .board-panel {
+    border: 1px solid var(--hairline);
+    background: var(--elevated);
+    padding: 24px;
+  }
+  .seat-slots-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .seat-slot-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    border: 1px solid var(--hairline);
+    background: var(--bg);
+  }
+  .seat-slot-empty {
+    padding: 14px;
+    border: 1px dashed var(--hairline);
+    color: var(--ink-3);
+    font-size: 13px;
+    text-align: center;
+  }
+  .field-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .text-input, .text-area {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--hairline-strong);
+    border-radius: 2px;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+  }
+  .text-area { min-height: 88px; resize: vertical; }
+  .prompt-preview {
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    padding: 14px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    word-break: break-word;
+    max-height: 260px;
+    overflow-y: auto;
+    margin: 10px 0 12px;
+  }
+  .copy-fallback-box {
+    margin-top: 10px;
+    padding: 10px;
+    background: var(--surface);
+    border: 1px dashed var(--accent);
+  }
+
+  /* ── Gwern 式两层递归预览浮层 ── */
+  .popover-layer {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 90;
+  }
+  .gwern-card {
+    position: fixed;
+    pointer-events: auto;
+    width: min(440px, calc(100vw - 24px));
+    max-height: min(76vh, 620px);
+    overflow-y: auto;
+    background: var(--elevated);
+    border: 1px solid var(--hairline-strong);
+    box-shadow: var(--shadow-popover);
+    border-radius: 3px;
+    padding: 18px 20px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    overscroll-behavior: contain;
+  }
+  .gwern-card.layer-2 {
+    width: min(400px, calc(100vw - 24px));
+    z-index: 95;
+    border-color: var(--accent);
+  }
+  .gwern-card[hidden] { display: none; }
+  .gwern-card-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .gwern-card-title {
+    font-family: var(--font-serif);
+    font-size: 17.5px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 4px 0 0;
+  }
+  .gwern-pin-badge {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    padding: 2px 6px;
+    border: 1px solid var(--hairline);
+    color: var(--ink-3);
+    border-radius: 2px;
+  }
+  .gwern-pin-badge.pinned {
+    color: var(--accent);
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  .gwern-block-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--ink-3);
+    letter-spacing: 0.06em;
+    margin-bottom: 4px;
+  }
+  .gwern-scenarios {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 13.5px;
+    color: var(--ink-2);
+  }
+  .gwern-card-foot {
+    padding-top: 10px;
+    border-top: 1px solid var(--hairline);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  /* ── 原生模态框 (⌘K 检索 & Skill/分享面板) ── */
+  dialog.salon-dialog {
+    margin: auto;
+    padding: 0;
+    border: 1px solid var(--hairline-strong);
+    border-radius: 3px;
+    background: var(--elevated);
+    color: var(--ink);
+    width: min(680px, calc(100vw - 24px));
+    max-height: min(82vh, 720px);
+    box-shadow: var(--shadow-popover);
+    overflow: hidden;
+  }
+  dialog.salon-dialog[open] {
+    display: flex;
+    flex-direction: column;
+  }
+  dialog.salon-dialog:modal {
+    overscroll-behavior: contain;
+  }
+  dialog.salon-dialog::backdrop {
+    background: var(--backdrop);
+    backdrop-filter: blur(2px);
+    overflow: hidden;
+    overscroll-behavior: contain;
+  }
+  .dialog-head {
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--hairline);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .dialog-body {
+    padding: 16px 18px;
+    overflow-y: auto;
+    flex: 1;
+  }
+  .search-input-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+  }
+  .search-input {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    font-size: 15.5px;
+    color: var(--ink);
+    outline: none;
+  }
+  .search-result-item {
+    width: 100%;
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--hairline);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .search-result-item:hover { background: var(--surface); }
+
+  /* ── Toast 通知 ── */
+  .toast-region {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 160;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    pointer-events: none;
+    width: min(460px, calc(100vw - 24px));
+  }
+  .toast-item {
+    pointer-events: auto;
+    background: var(--ink);
+    color: var(--bg);
+    padding: 10px 16px;
+    border-radius: 2px;
+    font-size: 13.5px;
+    box-shadow: var(--shadow-popover);
+    text-align: center;
+  }
+
+  /* ── 页脚 ── */
+  .site-footer {
+    border-top: 1px solid var(--hairline);
+    padding: 28px 0 40px;
+    color: var(--ink-3);
+    font-size: 13px;
+  }
+  .footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  /* ── 响应式断点 (< 768px 移动端完美堆叠与零溢出) ── */
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 24px; }
+    .roundtable-cols { grid-template-columns: 1fr; }
+    .seat-col { border-right: 0; border-bottom: 1px solid var(--hairline); padding: 18px 4px; }
+    .seat-col:last-child { border-bottom: 0; }
+    .ladder-steps { grid-template-columns: 1fr; }
+    .board-layout { grid-template-columns: 1fr; }
+    .members-grid { grid-template-columns: 1fr; border-left: 0; }
+    .member-cell { border-right: 0; padding: 18px 4px; }
+    .dilemma-groups { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 767px) {
+    .container { padding: 0 16px; }
+    .header-inner {
+      flex-wrap: wrap;
+      padding: 10px 0;
+      gap: 8px;
+    }
+    .primary-nav {
+      order: 3;
+      width: 100%;
+      justify-content: space-between;
+      border-top: 1px solid var(--hairline);
+      padding-top: 6px;
+      gap: 2px;
+    }
+    .nav-tab {
+      padding: 6px 8px;
+      font-size: 13px;
+    }
+    .nav-tab[aria-current="page"]::after {
+      left: 8px;
+      right: 8px;
+    }
+    .brand-sub { display: none; }
+    .kbd { display: none; }
+    .article-row {
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding: 18px 0;
+    }
+    .article-date-col {
+      flex-direction: row;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .article-side-actions {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+    }
+    /* 移动端两层预览卡：垂直堆叠容器，绝不横向溢出 */
+    .popover-layer.has-mobile-open {
+      pointer-events: auto;
+      background: var(--backdrop);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 12px;
+      gap: 10px;
+      overflow-y: auto;
+    }
+    .gwern-card {
+      position: static !important;
+      width: 100% !important;
+      max-height: 78vh;
+    }
+    .gwern-card.layer-2 {
+      max-height: 62vh;
+    }
+  }
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link visually-hidden">跳至正文内容</a>
+
+<!-- 分享链接导入横幅 -->
+<div id="import-banner" class="import-banner" hidden role="region" aria-label="分享席位导入">
+  <div class="container import-banner-inner">
+    <div class="import-banner-text">
+      <strong class="serif">收到一份分享席位清单</strong>
+      <span id="import-banner-desc" class="mono"></span>
+    </div>
+    <div class="import-banner-actions">
+      <button type="button" class="btn btn-primary btn-sm" id="btn-import-merge">合并入席</button>
+      <button type="button" class="btn btn-sm" id="btn-import-replace">替换当前</button>
+      <button type="button" class="btn btn-sm" id="btn-import-preview">仅预览</button>
+      <button type="button" class="btn btn-sm" id="btn-import-dismiss" aria-label="关闭导入横幅">忽略</button>
+    </div>
+  </div>
+</div>
+
+<!-- 顶栏（4 入口极简导航） -->
+<header class="site-header">
+  <div class="container header-inner">
+    <button type="button" class="brand" data-nav="salon" aria-label="回到沙龙花园首页">
+      <span class="brand-title">人生董事会</span>
+      <span class="brand-sub">Life Committee · 博雅沙龙</span>
+    </button>
+
+    <nav class="primary-nav" aria-label="主导航">
+      <button type="button" class="nav-tab" data-nav="salon" aria-current="page">沙龙花园</button>
+      <button type="button" class="nav-tab" data-nav="dilemmas">困境专题</button>
+      <button type="button" class="nav-tab" data-nav="members">委员名录</button>
+      <button type="button" class="nav-tab" data-nav="board">
+        我的席位
+        <span class="nav-count" id="nav-board-count">0</span>
+      </button>
+    </nav>
+
+    <div class="header-tools">
+      <button type="button" class="tool-btn" id="btn-open-search" aria-label="打开全局检索">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="11" cy="11" r="7.5"/>
+          <path d="M20 20l-3.8-3.8"/>
+        </svg>
+        <span>检索</span>
+        <span class="kbd">⌘K</span>
+      </button>
+      <button type="button" class="tool-btn" id="btn-theme-toggle" aria-label="切换昼夜主题">
+        <span id="theme-icon" aria-hidden="true">☀</span>
+        <span id="theme-label">昼·和纸</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main-content" tabindex="-1">
+  <!-- 视图 1：沙龙花园 -->
+  <section id="view-salon" class="view-pane">
+    <div class="container">
+      <div class="hero">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">ISSUE 01 · 博雅沙龙与递归书阁</div>
+            <h1>当你拿不准下一步怎么走，<br>让跨时代的头脑先替你争辩一轮。</h1>
+            <p class="hero-lead">
+              不靠算法喂养即时情绪，不搬运原文充数。这里以高半衰期长文与一线 AI 拐点实证为底，
+              先用<strong>原地双层预览</strong>帮你 15 秒判断「值不值得去读原文」，再邀最多 7 位思想委员入席，形成你的私人董事会。
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+              <button type="button" class="btn btn-primary" id="btn-hero-skill">召唤 AI 董事会 / 导出 Prompt</button>
+              <button type="button" class="btn" id="btn-simulate-share">模拟打开他人 #v2. 分享链接</button>
+            </div>
+          </div>
+          <div class="hero-stats" aria-label="馆藏体量">
+            <div class="stat-cell">
+              <div class="stat-num mono">382</div>
+              <div class="stat-label">位思想委员（本览精选 16 位）</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-num mono">589</div>
+              <div class="stat-label">篇高半衰期长文与 AI 前沿实证</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-num mono">15</div>
+              <div class="stat-label">项核心人生与职业困境</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-num mono">30</div>
+              <div class="stat-label">个受控思维与决策标签</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 当下困惑快速定焦 -->
+      <div class="focus-bar" aria-label="当下困惑快速定焦">
+        <div class="focus-pills" id="salon-dilemma-pills"></div>
+        <button type="button" class="btn btn-sm" id="btn-shuffle-roundtable">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>
+          </svg>
+          换一组圆桌对撞
+        </button>
+      </div>
+
+      <!-- 经典 × AI 双时空 3 人圆桌对撞 -->
+      <section class="roundtable-sec" aria-labelledby="roundtable-heading">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow">CROSS-ERA COLLISION · 经典 × AI 双时空圆桌对撞</div>
+            <h2 id="roundtable-heading" class="sec-title">同一道难题，横跨数十年的三张不同棱镜</h2>
+          </div>
+        </div>
+        <div class="topic-tabs" id="roundtable-topic-tabs" role="tablist" aria-label="圆桌议题"></div>
+        <div class="roundtable-prompt-note" id="roundtable-tension-note"></div>
+        <div class="roundtable-cols" id="roundtable-cols"></div>
+      </section>
+
+      <!-- 开放式花园列表 + Gwern 两层预览 -->
+      <section class="garden-sec" aria-labelledby="garden-heading">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow">OPEN GARDEN INDEX · 悬停或轻触标题，原地两层穿透预览</div>
+            <h2 id="garden-heading" class="sec-title">策展长文花园（<span id="garden-count" class="mono">17</span> 篇精选样本）</h2>
+          </div>
+          <div style="font-size:12.5px; color:var(--ink-3);">
+            桌面端悬停 <span class="mono">210ms</span> 预展 / 点击钉住；移动端轻触即固定
+          </div>
+        </div>
+
+        <div class="garden-controls">
+          <div class="help-tabs" id="help-filter-tabs" role="group" aria-label="按助益类型筛选">
+            <button type="button" class="pill pill-accent" data-help="all" aria-pressed="true">全部体裁</button>
+            <button type="button" class="pill pill-accent" data-help="method" aria-pressed="false">方法论 method</button>
+            <button type="button" class="pill pill-accent" data-help="perspective" aria-pressed="false">换视角 perspective</button>
+            <button type="button" class="pill pill-accent" data-help="exemplar" aria-pressed="false">典范坐标 exemplar</button>
+            <button type="button" class="pill pill-accent" data-help="solace" aria-pressed="false">安顿 solace</button>
+          </div>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <button type="button" class="pill" id="btn-filter-unread" aria-pressed="false">仅看未读</button>
+            <button type="button" class="pill" id="btn-reset-filters">重置筛选</button>
+          </div>
+        </div>
+
+        <ul class="article-stream" id="article-stream"></ul>
+      </section>
+    </div>
+  </section>
+
+  <!-- 视图 2：困境专题 -->
+  <section id="view-dilemmas" class="view-pane" hidden>
+    <div class="container">
+      <div style="padding:36px 0 18px; border-bottom:1px solid var(--hairline);">
+        <div class="eyebrow">DILEMMA ATLAS · 4 大领域 · 15 项真实困境</div>
+        <h2 class="serif" style="font-size:28px; margin:8px 0 8px;">先认清自己卡在哪一处，再按阶梯走出迷雾</h2>
+        <p style="margin:0; color:var(--ink-2); font-size:14.5px;">
+          括号内统计为全库实测口径（主困境命中委员数 / 全量关联文章数）。任选一项困境，立即展开对应的 <strong>3 步阶梯阅读路径</strong>。
+        </p>
+      </div>
+
+      <div class="dilemma-groups" id="dilemma-groups-grid"></div>
+      <div class="ladder-panel" id="dilemma-ladder-panel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- 视图 3：委员名录 -->
+  <section id="view-members" class="view-pane" hidden>
+    <div class="container">
+      <div style="padding:36px 0 18px; border-bottom:1px solid var(--hairline);">
+        <div class="eyebrow">BOARD DIRECTORY · 382 位思想委员 · 16 位精选样本</div>
+        <h2 class="serif" style="font-size:28px; margin:8px 0 8px;">每位委员自带三把思想棱镜与确定性印记</h2>
+        <p style="margin:0; color:var(--ink-2); font-size:14.5px;">
+          无虚假头像，只以姓名首字与弧环缺口生成专属 SVG 印记。点击委员姓名或卡片展开人物志，或直接邀入「我的席位」（上限 7 席）。
+        </p>
+      </div>
+
+      <div class="members-filter-bar">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+          <span class="eyebrow" style="margin-right:4px;">按 6 大标签域</span>
+          <div id="member-category-pills" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+          <span class="eyebrow" style="margin-right:4px;">或按主要困境</span>
+          <div id="member-dilemma-pills" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
+        </div>
+      </div>
+
+      <div class="members-grid" id="members-grid"></div>
+    </div>
+  </section>
+
+  <!-- 视图 4：我的席位 -->
+  <section id="view-board" class="view-pane" hidden>
+    <div class="container">
+      <div style="padding:36px 0 18px; border-bottom:1px solid var(--hairline); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:12px;">
+        <div>
+          <div class="eyebrow">PRIVATE BOARD · 纯本地零追踪 · 上限 7 席</div>
+          <h2 class="serif" style="font-size:28px; margin:8px 0 6px;">我的私人董事会（<span id="board-count-heading" class="mono">0</span> / 7）</h2>
+          <p style="margin:0; color:var(--ink-2); font-size:14.5px;">
+            已保存至本地 <code class="mono">lc.proto.opt1.state.v1</code>。分享链接仅编码席位 ID（<code class="mono">#v2.&lt;ids&gt;</code>），个人思考笔记永不外泄。
+          </p>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-sm" id="btn-board-simulate-share">模拟他人 #v2. 链接</button>
+          <button type="button" class="btn btn-sm" id="btn-board-clear">清空席位</button>
+        </div>
+      </div>
+
+      <div class="board-layout">
+        <div class="board-panel">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
+            <h3 class="serif" style="margin:0; font-size:19px;">圆桌席位清单</h3>
+            <span class="mono" style="font-size:12px; color:var(--ink-3);" id="board-hash-preview">#v2.</span>
+          </div>
+          <div class="seat-slots-grid" id="board-slots-list"></div>
+
+          <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--hairline); display:flex; flex-wrap:wrap; gap:8px;">
+            <button type="button" class="btn btn-primary btn-sm" id="btn-copy-share-link">复制 #v2. 分享链接</button>
+            <button type="button" class="btn btn-sm" id="btn-preset-classic-ai">载入默认「经典×AI」5 席</button>
+          </div>
+          <div id="share-copy-fallback" class="copy-fallback-box" hidden>
+            <div style="font-size:12px; color:var(--ink-2); margin-bottom:6px;">当前环境限制自动剪贴板，请手动全选复制：</div>
+            <input type="text" readonly class="text-input mono" id="share-fallback-input" aria-label="可手动复制的分享链接">
+          </div>
+
+          <div style="margin-top:24px; padding-top:18px; border-top:1px solid var(--hairline);">
+            <label for="personal-notes-input" class="field-label">私人思考备忘录（仅存本地，绝不写入分享 URL）</label>
+            <textarea id="personal-notes-input" class="text-area" placeholder="记下你当下最想被反问的一句话、读某篇长文后的刺痛点，或决定暂时放下的执念……"></textarea>
+          </div>
+        </div>
+
+        <div class="board-panel">
+          <h3 class="serif" style="margin:0 0 6px; font-size:19px;">生成 AI 圆桌推演 Prompt</h3>
+          <p style="margin:0 0 14px; font-size:13.5px; color:var(--ink-2);">
+            写下你此刻卡住的具体议题，下方实时注入当前席位委员的视角与提问准则，可直接粘贴到任意大模型对话中开展圆桌辩论。
+          </p>
+          <label for="board-topic-input" class="field-label">当下议题 / 面临的抉择</label>
+          <input id="board-topic-input" type="text" class="text-input" placeholder="例如：AI 写代码越来越快，我该继续深耕技术架构还是转向一人产品？">
+
+          <pre class="prompt-preview" id="board-prompt-output" aria-live="polite"></pre>
+
+          <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+            <button type="button" class="btn btn-primary" id="btn-copy-board-prompt">一键复制圆桌 Prompt</button>
+          </div>
+          <div id="prompt-copy-fallback" class="copy-fallback-box" hidden>
+            <div style="font-size:12px; color:var(--ink-2); margin-bottom:6px;">请全选以下 Prompt 手动复制：</div>
+            <textarea readonly class="text-area mono" id="prompt-fallback-textarea" aria-label="可手动复制的圆桌 Prompt"></textarea>
+          </div>
+
+          <details style="margin-top:18px; border-top:1px solid var(--hairline); padding-top:12px;">
+            <summary style="cursor:pointer; font-size:13px; font-weight:600; color:var(--ink-2);">
+              本地 Agent Skill 接入指引（life-committee CLI / lookup.py）
+            </summary>
+            <div style="margin-top:10px; font-size:12.5px; color:var(--ink-2); display:flex; flex-direction:column; gap:8px;">
+              <div>在支持 Agent Skills 的终端中安装（或直接使用仓库内 <code class="mono">scripts/lookup.py</code>）：</div>
+              <pre class="prompt-preview" style="margin:0; padding:10px;">npx skills add Wjiajie/life-committee --skill life-committee</pre>
+              <pre class="prompt-preview" style="margin:0; padding:10px;">python scripts/lookup.py --dilemma ai-shift --limit 5</pre>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong class="serif" style="color:var(--ink);">人生董事会</strong> · 方案一《博雅沙龙 · 递归预览与圆桌书阁》探索原型
+    </div>
+    <div class="mono" style="font-size:12px;">
+      纯静态单文件 · 零外部请求 · 状态隔离键 <span style="color:var(--ink);">lc.proto.opt1.state.v1</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Gwern 式两层递归原地预览层 -->
+<div id="popover-layer" class="popover-layer" aria-live="polite">
+  <!-- 第 1 层预览卡 -->
+  <article id="gwern-card-1" class="gwern-card layer-1" hidden role="dialog" aria-modal="false" aria-labelledby="gwern-1-title">
+    <div class="gwern-card-head">
+      <div style="min-width:0;">
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span class="eyebrow" id="gwern-1-eyebrow">第 1 层 · 原地预判</span>
+          <span class="gwern-pin-badge" id="gwern-1-pin-badge">悬停预展</span>
+        </div>
+        <h3 id="gwern-1-title" class="gwern-card-title"></h3>
+      </div>
+      <button type="button" class="btn btn-sm" id="gwern-1-close" aria-label="关闭第 1 层预览">关闭</button>
+    </div>
+    <div id="gwern-1-body" style="display:flex; flex-direction:column; gap:12px;"></div>
+    <div id="gwern-1-foot" class="gwern-card-foot"></div>
+  </article>
+
+  <!-- 第 2 层嵌套预览卡 -->
+  <article id="gwern-card-2" class="gwern-card layer-2" hidden role="dialog" aria-modal="false" aria-labelledby="gwern-2-title">
+    <div class="gwern-card-head">
+      <div style="min-width:0;">
+        <div class="eyebrow" id="gwern-2-eyebrow">第 2 层 · 嵌套延伸</div>
+        <h3 id="gwern-2-title" class="gwern-card-title"></h3>
+      </div>
+      <button type="button" class="btn btn-sm" id="gwern-2-close" aria-label="关闭第 2 层预览">返回</button>
+    </div>
+    <div id="gwern-2-body" style="display:flex; flex-direction:column; gap:12px;"></div>
+    <div id="gwern-2-foot" class="gwern-card-foot"></div>
+  </article>
+</div>
+
+<!-- ⌘K 全局检索原生 Modal Dialog -->
+<dialog id="search-dialog" class="salon-dialog" closedby="any" aria-labelledby="search-dialog-title">
+  <div class="dialog-head">
+    <h1 id="search-dialog-title" class="visually-hidden">全局思想与文章检索</h1>
+    <div class="search-input-wrap">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <circle cx="11" cy="11" r="7.5"/>
+        <path d="M20 20l-3.8-3.8"/>
+      </svg>
+      <input id="global-search-input" class="search-input" type="text" inputmode="search" aria-label="检索委员、文章、思维模型或困境" placeholder="检索委员、文章标题、思维模型或困境（如：AI、逆向思维、德鲁克、undated）…" autofocus>
+    </div>
+    <form method="dialog">
+      <button type="submit" class="btn btn-sm">Esc 关闭</button>
+    </form>
+  </div>
+  <div class="dialog-body" id="search-results-body"></div>
+</dialog>
+
+<!-- AI Skill & 圆桌 Prompt 快捷 Modal Dialog -->
+<dialog id="skill-dialog" class="salon-dialog" closedby="any" aria-labelledby="skill-dialog-title">
+  <div class="dialog-head">
+    <h1 id="skill-dialog-title" class="serif" style="margin:0; font-size:18px;">召唤你的 AI 私人董事会</h1>
+    <form method="dialog">
+      <button type="submit" class="btn btn-sm">关闭</button>
+    </form>
+  </div>
+  <div class="dialog-body" id="skill-dialog-body"></div>
+</dialog>
+
+<!-- Toast Live Region -->
+<div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+<script>
+const CORPUS = {"totals": {"authors": 382, "articles": 589, "dilemmas": 15, "tags": 30}, "dilemmaGroups": [{"id": "self", "name": "关于自己与人生定位", "dilemmas": [{"id": "lost", "name": "迷失方向", "example": "找不到长期坐标，不知道该往哪里去、怕虚度"}, {"id": "anxious", "name": "焦虑内耗", "example": "反复自我怀疑、被比较裹挟，停不下来地内耗"}, {"id": "overwhelmed", "name": "忙乱拖延", "example": "事情做不完，被琐事推着走，越忙越失控"}, {"id": "money", "name": "钱的不安", "example": "对财务安全与财富自由没有底气，不知如何配置"}]}, {"id": "work", "name": "关于工作与组织", "dilemmas": [{"id": "burnout", "name": "工作倦怠", "example": "日复一日感到耗竭和无意义，不知该坚持还是离开"}, {"id": "office", "name": "看不懂职场", "example": "组织里的潜规则、权力分配、晋升逻辑让人困惑"}, {"id": "leading", "name": "带人之难", "example": "刚开始带团队或协作不顺，难在信任与效率间平衡"}, {"id": "venture", "name": "想自己干", "example": "考虑独立创业、做产品或一人公司，不知如何验证可行性"}]}, {"id": "mind", "name": "关于头脑与思维训练", "dilemmas": [{"id": "muddled", "name": "想不清楚", "example": "容易被直觉偏见、情绪或二手叙事带偏，缺乏判断框架"}, {"id": "deciding", "name": "难以抉择", "example": "面对多目标冲突或重大人生取舍，迟迟下不了决心"}, {"id": "plateau", "name": "学而不进", "example": "信息看了很多却没有长进，在信息过载中失去独立思考"}, {"id": "blocked", "name": "创作卡壳", "example": "想写作、做作品或表达观点，却总是下不了笔"}]}, {"id": "world", "name": "关于世界、关系与 AI 时代", "dilemmas": [{"id": "people", "name": "关系困扰", "example": "亲密关系、友谊、深度沟通与孤独感里的摩擦"}, {"id": "world", "name": "看不懂世界", "example": "宏观周期、社会规则与技术浪潮剧变，需要底层坐标系"}, {"id": "ai-shift", "name": "AI 时代重构", "example": "面对大模型与智能体冲击，不知如何重塑人机协作与个人护城河"}]}], "dilemmaCounts": {"authors": {"office": 48, "world": 117, "ai-shift": 20, "venture": 78, "muddled": 109, "blocked": 64, "people": 52, "deciding": 83, "money": 32, "lost": 95, "plateau": 92, "anxious": 68, "overwhelmed": 61, "burnout": 45, "leading": 81}, "articles": {"ai-shift": 50, "leading": 80, "lost": 119, "overwhelmed": 80, "plateau": 119, "muddled": 136, "world": 146, "office": 55, "blocked": 84, "deciding": 88, "venture": 97, "money": 41, "burnout": 48, "anxious": 89, "people": 65}}, "tags": [{"id": "first-principles", "name": "第一性原理", "category": "思维模型", "description": "剥离行业惯例与类比假设，从最基本的事实与物理/人性约束出发推演问题。", "dilemma_ids": ["muddled", "deciding", "venture"], "article_count": 71, "author_count": 64}, {"id": "systems-thinking", "name": "系统思维", "category": "思维模型", "description": "识别复杂系统中的反馈回路、延迟效应与高杠杆干预点，警惕治标引发的逆向反噬。", "dilemma_ids": ["world", "leading", "muddled"], "article_count": 132, "author_count": 110}, {"id": "inversion", "name": "逆向思维", "category": "思维模型", "description": "先追问怎样做一定会失败或彻底搞砸，通过避开愚蠢和致命陷阱来提高胜率。", "dilemma_ids": ["muddled", "deciding", "money"], "article_count": 18, "author_count": 18}, {"id": "probabilistic-thinking", "name": "概率与期望", "category": "思维模型", "description": "用概率分布、赔率思维与置信度校准替代非黑即白的确定性幻觉。", "dilemma_ids": ["deciding", "muddled", "money"], "article_count": 26, "author_count": 24}, {"id": "second-order-effects", "name": "二阶效应", "category": "思维模型", "description": "推演短期行动引发的连锁后果与边际妥协代价，看清长期隐性账单。", "dilemma_ids": ["deciding", "lost", "leading"], "article_count": 22, "author_count": 19}, {"id": "mental-calibration", "name": "认知校准", "category": "思维模型", "description": "识别过度自信、幸存者偏差与事后诸葛亮叙事，在争议和迷雾中保持智力诚实。", "dilemma_ids": ["muddled", "plateau", "anxious"], "article_count": 158, "author_count": 124}, {"id": "reversible-decisions", "name": "可逆与不可逆决策", "category": "决策框架", "description": "区分可快速试错回退的双向门与不可逆的单向门，避免在低风险选择上过度犹豫。", "dilemma_ids": ["deciding", "venture", "overwhelmed"], "article_count": 25, "author_count": 22}, {"id": "opportunity-cost", "name": "机会成本与取舍", "category": "决策框架", "description": "明确说“不”的边界，懂得放弃次优选项才能把有限精力集中到真正重要的事。", "dilemma_ids": ["overwhelmed", "deciding", "burnout"], "article_count": 59, "author_count": 53}, {"id": "asymmetric-bets", "name": "非对称下注", "category": "决策框架", "description": "寻找下行风险封顶、上行收益开放且随时间产生复利的职业或人生布局。", "dilemma_ids": ["venture", "money", "deciding"], "article_count": 31, "author_count": 23}, {"id": "long-term-compass", "name": "长期坐标系", "category": "决策框架", "description": "以十年或一生的尺度重新衡量当下得失，摆脱短期外部评价标准的裹挟。", "dilemma_ids": ["lost", "burnout", "deciding"], "article_count": 127, "author_count": 108}, {"id": "action-over-analysis", "name": "行动产生信息", "category": "决策框架", "description": "在推演无法穷尽的不确定地带，用小步真实行动换取一手反馈来修正认知。", "dilemma_ids": ["deciding", "anxious", "blocked"], "article_count": 70, "author_count": 58}, {"id": "career-positioning", "name": "职业定位与护城河", "category": "职业定位", "description": "识别自身独特优势与时代交汇点，在非共识赛道建立难以被复制的个人位置。", "dilemma_ids": ["lost", "burnout", "ai-shift"], "article_count": 50, "author_count": 38}, {"id": "craft-and-taste", "name": "审美、品味与手艺", "category": "职业定位", "description": "在工具日益平权的时代，凭借高标准、细节判断力与作品质感构筑差异化。", "dilemma_ids": ["blocked", "venture", "ai-shift"], "article_count": 72, "author_count": 59}, {"id": "solo-business", "name": "一人公司与独立创业", "category": "职业定位", "description": "探索不依赖庞大组织和融资的独立盈利模式，用小规模高利润换取自主生活。", "dilemma_ids": ["venture", "money", "lost"], "article_count": 15, "author_count": 12}, {"id": "product-strategy", "name": "产品战略与 PMF", "category": "职业定位", "description": "分辨真实用户痛点与伪需求，围绕核心优势打造清晰不可替代的产品切口。", "dilemma_ids": ["venture", "leading", "deciding"], "article_count": 64, "author_count": 52}, {"id": "agency-and-initiative", "name": "高度能动性", "category": "职业定位", "description": "跳出被动等待许可和抱怨环境的脚本，主动定义问题并推动现实改变。", "dilemma_ids": ["lost", "anxious", "office"], "article_count": 64, "author_count": 57}, {"id": "human-ai-workflow", "name": "人机协作工作流", "category": "AI 时代能力", "description": "将大模型与智能体融入研究、编码与创作工作流，人类专注拆解、审校与把关。", "dilemma_ids": ["ai-shift", "overwhelmed", "blocked"], "article_count": 18, "author_count": 15}, {"id": "ai-verifiability", "name": "可验证性与 AI 护城河", "category": "AI 时代能力", "description": "理解任务可验证性如何决定 AI 自动化速度，找到人类判断力和责任的不可替代边界。", "dilemma_ids": ["ai-shift", "world", "lost"], "article_count": 13, "author_count": 13}, {"id": "ai-capability-shift", "name": "AI 能力演进与范式", "category": "AI 时代能力", "description": "跟踪大模型推理、智能体扩散与技术曲线拐点，预判工作与行业结构的长期重写。", "dilemma_ids": ["ai-shift", "world", "venture"], "article_count": 29, "author_count": 26}, {"id": "protecting-human-agency", "name": "守住人类主体性", "category": "AI 时代能力", "description": "警惕把思考完全外包给对话式 AI，刻意保留亲自推演、试错与价值判断的自主权。", "dilemma_ids": ["ai-shift", "plateau", "muddled"], "article_count": 41, "author_count": 33}, {"id": "tacit-knowledge", "name": "隐性知识与品味", "category": "AI 时代能力", "description": "沉淀无法写进 SOP 和提示词的现场体感、经验直觉与组织默会智慧。", "dilemma_ids": ["ai-shift", "plateau", "leading"], "article_count": 37, "author_count": 37}, {"id": "organizational-politics", "name": "组织规则与显隐权力", "category": "组织博弈", "description": "看懂组织层级、话语体系与真实晋升逻辑，看清制度背后人的博弈而不天真。", "dilemma_ids": ["office", "leading", "world"], "article_count": 44, "author_count": 40}, {"id": "leadership-and-trust", "name": "领导力与团队信任", "category": "组织博弈", "description": "从管事转向营造信任与清晰约定，解决团队扩张期协作失灵与信息失真难题。", "dilemma_ids": ["leading", "office", "venture"], "article_count": 78, "author_count": 77}, {"id": "communication-craft", "name": "深度沟通与写作", "category": "组织博弈", "description": "通过清晰写作、真诚对话与结构化表达澄清思考、消除内耗并建立有效连接。", "dilemma_ids": ["blocked", "people", "leading"], "article_count": 66, "author_count": 61}, {"id": "incentives-and-games", "name": "激励结构与博弈", "category": "组织博弈", "description": "顺着激励机制而非表面口号分析人性的真实反应，看懂社会与组织系统为何如此运转。", "dilemma_ids": ["world", "office", "muddled"], "article_count": 56, "author_count": 47}, {"id": "relationships-and-empathy", "name": "亲密关系与依恋", "category": "组织博弈", "description": "在友谊、伴侣与家庭中理解安全依恋、退出伦理与边界感，减少关系消耗。", "dilemma_ids": ["people", "anxious", "lost"], "article_count": 53, "author_count": 53}, {"id": "information-diet", "name": "信息甄别与降噪", "category": "个人系统与认知独立", "description": "过滤短时效资讯、焦虑营销与失真评估指标，保留长半衰期的一手信息源。", "dilemma_ids": ["plateau", "muddled", "anxious"], "article_count": 64, "author_count": 55}, {"id": "deep-learning", "name": "深度习得与提问", "category": "个人系统与认知独立", "description": "围绕真实问题与自建项目设计学习反馈回路，把被动输入转化为可迁移能力。", "dilemma_ids": ["plateau", "blocked", "lost"], "article_count": 105, "author_count": 82}, {"id": "attention-and-energy", "name": "注意力与精力保护", "category": "个人系统与认知独立", "description": "识别倦怠与伪工作对精力的侵蚀，重夺整块专注时间与内在自我契约。", "dilemma_ids": ["burnout", "overwhelmed", "anxious"], "article_count": 108, "author_count": 99}, {"id": "wealth-and-freedom", "name": "财富心理与自由度", "category": "个人系统与认知独立", "description": "梳理金钱观念、消费欲望与资产杠杆，用财务缓冲换取人生选择权而非虚荣炫耀。", "dilemma_ids": ["money", "lost", "deciding"], "article_count": 36, "author_count": 32}], "authors": [{"id": "venkatesh-rao", "catalog_no": 1, "name": "Venkatesh Rao", "name_en": "Venkatesh Rao", "role": "组织理论作家 / Ribbonfarm 创始人", "bio": "独立技术与文化评论人，博客 Ribbonfarm 创始人，以极富辨识度的冷峻反讽笔法解剖现代组织与社会潜规则。从美剧《办公室》提炼职场权力结构，到提出精致的平庸与文本即玩具，他总能用惊艳隐喻刺穿习以为常的假象。", "lens": ["组织权力解剖", "文化隐喻发明", "反常视角破局"], "when_to_consult": "当你看不透职场潜规则、厌倦成功学鸡汤、或想用全新隐喻理解世界剧变时。", "quote_hook": "看懂世界荒诞底层的结构，人才能既不天真陪跑也不必愤世嫉俗", "primary_dilemmas": ["office", "world", "ai-shift"], "primary_site": {"url": "https://www.ribbonfarm.com", "label": "ribbonfarm.com"}, "signature_article_id": "vol0043-c04", "article_count": 22, "mark": {"glyph": "VR", "kind": "person", "size": "l", "gap_deg": 135.88235294117646, "start_deg": 186.3529411764706, "stroke_scale": 0.858235294117647, "rotate_deg": 0.07843137254901933}}, {"id": "paul-graham", "catalog_no": 2, "name": "保罗·格雷厄姆", "name_en": "Paul Graham", "role": "Y Combinator联合创始人与程序员随笔家", "bio": "知名创业孵化器 Y Combinator 联合创始人，也是《黑客与画家》等随笔的作者。他的文字横跨创业增长、创造者时间管理、独立思考与写作训练，善于从黑客与创办人的第一线经验出发，用直白精准的语言拆解财富杠杆、审美品味以及大环境对个人雄心的隐秘塑造。", "lens": ["创业增长", "独立思考", "创造者哲学"], "when_to_consult": "当你想自己做产品、苦于时间被会议切碎、或想练就更锐利的判断力时", "quote_hook": "找一个自己真正遇到的小问题动手做出来，别等万事俱备才开始", "primary_dilemmas": ["venture", "muddled", "blocked"], "primary_site": {"url": "https://paulgraham.com", "label": "paulgraham.com"}, "signature_article_id": "vol0003-c06", "article_count": 18, "mark": {"glyph": "格", "kind": "person", "size": "l", "gap_deg": 115.64705882352942, "start_deg": 319.05882352941177, "stroke_scale": 1.0605882352941176, "rotate_deg": 3.2784313725490195}}, {"id": "naval-ravikant", "catalog_no": 6, "name": "纳瓦尔", "name_en": "Naval Ravikant", "role": "AngelList 创始人与天使投资人", "bio": "AngelList 联合创始人及硅谷天使投资人，曾投资 Uber、Twitter 等公司。融合商业杠杆、独立判断与幸福哲学思考。", "lens": ["商业杠杆", "专长判断", "内在平静"], "when_to_consult": "想摆脱单纯出卖时间换钱、规划个人杠杆路径或重新对齐财富与幸福时", "quote_hook": "用专长、责任与无许可杠杆创造睡后财富，但最终要换回身心的平静", "primary_dilemmas": ["money", "deciding", "ai-shift"], "primary_site": {"url": "https://nav.al", "label": "nav.al"}, "signature_article_id": "sup-naval-ravikant-2", "article_count": 9, "mark": {"glyph": "纳", "kind": "person", "size": "l", "gap_deg": 107.64705882352942, "start_deg": 199.05882352941177, "stroke_scale": 1.0970588235294116, "rotate_deg": -1.3019607843137253}}, {"id": "charlie-munger", "catalog_no": 14, "name": "查理·芒格", "name_en": "Charlie Munger", "role": "投资人 / 多元思维模型倡导者", "bio": "伯克希尔与每日期刊公司长期掌舵者，擅长把数学、心理学、微观经济学等基础学科融合成实用判断框架。他一方面系统拆解人类常见的认知误判与自我服务偏见，另一方面倡导用逆向思考、克制欲望和耐心等待少数大机会来度过清醒一生。", "lens": ["多元思维格栅", "人类误判心理", "逆向与低预期"], "when_to_consult": "当你面临重大人生或财务抉择，担心被盲区、狂热情绪或短期诱惑误导时。", "quote_hook": "集齐基础学科的几把硬核尺子，专门用来避开愚蠢和低胜率诱惑", "primary_dilemmas": ["deciding", "muddled", "money"], "primary_site": {"url": "https://mungerarchive.com/", "label": "mungerarchive.com"}, "signature_article_id": "vol0005-c03", "article_count": 5, "mark": {"glyph": "芒", "kind": "person", "size": "l", "gap_deg": 141.05882352941177, "start_deg": 136.94117647058823, "stroke_scale": 1.025294117647059, "rotate_deg": -2.5882352941176467}}, {"id": "tiago-forte", "catalog_no": 16, "name": "Tiago Forte", "name_en": "Tiago Forte", "role": "生产力方法专家 / Forte Labs 创始人", "bio": "个人知识管理与效率体系研究者，Forte Labs 创始人。他不满足于泛泛而谈的自控力建议，擅长把制造业的约束理论（TOC）和科学实验方法引入个人学习、习惯养成与团队知识流，把自我提升改造成可观测、可调优的日常实验。", "lens": ["约束理论迁移", "自我实验框架", "知识工作流"], "when_to_consult": "当你收藏了一堆资料却没改变行为、或团队天天加班却依然积压严重不见产出时。", "quote_hook": "别再盲目堆积信息和鸡汤，把习惯和工作流当成找瓶颈、验假设的实验室", "primary_dilemmas": ["overwhelmed", "plateau", "office"], "primary_site": {"url": "https://fortelabs.com/", "label": "fortelabs.com"}, "signature_article_id": "vol0008-c05", "article_count": 5, "mark": {"glyph": "TF", "kind": "person", "size": "l", "gap_deg": 62.94117647058824, "start_deg": 69.1764705882353, "stroke_scale": 1.0547058823529412, "rotate_deg": -3.0274509803921568}}, {"id": "bertrand-russell", "catalog_no": 18, "name": "伯特兰·罗素", "name_en": "Bertrand Russell", "role": "英国哲学家 / 数学家与社会思想家", "bio": "二十世纪英国哲学家、数学家与诺贝尔文学奖得主。他兼具逻辑分析的清澈与人文关怀的幽默，既能用理性拆解人类欲望与政治冲突的心理根源，也反思工业社会把过度劳作奉为美德的偏见，主张为心灵留出闲暇与耐受单调的定力。", "lens": ["理性与宽容", "闲暇价值重估", "欲望心理剖析"], "when_to_consult": "当你陷入盲目忙碌与工作内疚、对人性欲望与时代纷争感到困惑时。", "quote_hook": "智慧需要只看事实的清醒，善意需要放下仇恨的胸怀，而创造诞生于闲暇", "primary_dilemmas": ["world", "burnout", "lost"], "primary_site": {"url": "https://plato.stanford.edu/entries/russell/", "label": "plato.stanford.edu"}, "signature_article_id": "vol0004-c05", "article_count": 4, "mark": {"glyph": "罗", "kind": "person", "size": "m", "gap_deg": 104.82352941176471, "start_deg": 189.1764705882353, "stroke_scale": 0.8723529411764706, "rotate_deg": -0.7372549019607844}}, {"id": "dan-luu", "catalog_no": 26, "name": "Dan Luu", "name_en": "Dan Luu", "role": "独立博主 / 认知与成长观察者", "bio": "个人博客 danluu.com 作者，擅长从真实面试与工作观察中提炼反直觉的成长策略。他拆解聪明人常掉进的面子陷阱，论证宁愿显得愚蠢、敢于直面笨问题与早期失败，反而能换来更快的纠错速度与被主流忽视的高回报洞见。", "lens": ["放下体面包袱", "笨问题驱动洞察", "反直觉实证思维"], "when_to_consult": "当你因为害怕丢脸而不敢提问、或担心想法不够成熟而迟迟不敢动手时。", "quote_hook": "宁愿当场显得愚蠢而追问到底，也别为了保住聪明人的体面错失真相", "primary_dilemmas": ["plateau", "ai-shift", "muddled"], "primary_site": {"url": "https://danluu.com/", "label": "danluu.com"}, "signature_article_id": "sup-dan-luu-1", "article_count": 3, "mark": {"glyph": "DL", "kind": "person", "size": "m", "gap_deg": 109.52941176470588, "start_deg": 45.17647058823529, "stroke_scale": 1.101764705882353, "rotate_deg": 3.874509803921568}}, {"id": "derek-sivers", "catalog_no": 27, "name": "Derek Sivers", "name_en": "Derek Sivers", "role": "独立创始人 / 极简人生随笔家", "bio": "CD Baby 创始人与极简生活哲学践行者，擅长用寥寥数百字写透人生取舍与独立思考的本质。他以「要么极度兴奋，要么干脆拒绝」的筛选原则、对自身常识盲区的提醒以及构建非相关视角组合的主张，帮助人在喧嚣选择中做减法、找回自主性。", "lens": ["极端减法取舍", "非相关视角组合", "独立价值创造"], "when_to_consult": "当你被过多选项消耗精力、或者因为觉得自己所知太普通而迟迟不敢动手创造时。", "quote_hook": "凡不是让你由衷说太棒了的机会，都应该果断拒绝，把空间留给真正重要的少数", "primary_dilemmas": ["deciding", "overwhelmed", "venture"], "primary_site": {"url": "https://sive.rs", "label": "sive.rs"}, "signature_article_id": "sup-derek-sivers-1", "article_count": 3, "mark": {"glyph": "DS", "kind": "person", "size": "m", "gap_deg": 147.1764705882353, "start_deg": 297.88235294117646, "stroke_scale": 0.9629411764705882, "rotate_deg": -3.1215686274509804}}, {"id": "ethan-mollick", "catalog_no": 30, "name": "Ethan Mollick", "name_en": "Ethan Mollick", "role": "沃顿商学院教授 / AI 组织变革学者", "bio": "宾夕法尼亚大学沃顿商学院教授，《Co-Intelligence》作者，也是全球最早系统追踪生成式 AI 进入真实职场与组织的研究者之一。他持续通过实证观察揭示人机协作、智能体普及与组织流程重构之间的张力，提醒人在 AI 加速时代守住自身能动性。", "lens": ["人机协作边界", "组织 AI 鸿沟", "人类主体性"], "when_to_consult": "当你想看清 AI 如何改写团队流程与分工，并重新确立个人不可替代的主动权时。", "quote_hook": "技术从不会自动重塑工作，真正决定差距的是你是否还保留按下方向键的能动性", "primary_dilemmas": ["ai-shift", "leading", "lost"], "primary_site": {"url": "https://www.oneusefulthing.org", "label": "oneusefulthing.org"}, "signature_article_id": "sup-ethan-mollick-1", "article_count": 3, "mark": {"glyph": "EM", "kind": "person", "size": "m", "gap_deg": 46.94117647058823, "start_deg": 62.11764705882353, "stroke_scale": 1.1405882352941177, "rotate_deg": 0.6745098039215689}}, {"id": "morgan-housel", "catalog_no": 35, "name": "Morgan Housel", "name_en": "Morgan Housel", "role": "《金钱心理学》作者与投资撰稿人", "bio": "协同基金合伙人，《金钱心理学》作者。擅长用浅白故事讲透金钱背后的人性欲望、风险规律与跨学科常识，少谈公式而重心理定力。", "lens": ["金钱心理", "跨界常识", "结果超然"], "when_to_consult": "纠结怎么花钱才值、被市场波动搅乱心态，或想看透人性弱点时", "quote_hook": "花钱是自我认知的镜子，而长期胜算来自对短期起伏保持不在乎的定力", "primary_dilemmas": ["money", "anxious", "world"], "primary_site": {"url": "https://collabfund.com/blog/authors/morgan/", "label": "collabfund.com"}, "signature_article_id": "vol0032-c06", "article_count": 3, "mark": {"glyph": "MH", "kind": "person", "size": "m", "gap_deg": 86.47058823529412, "start_deg": 345.88235294117646, "stroke_scale": 0.998235294117647, "rotate_deg": -3.843137254901961}}, {"id": "simon-willison", "catalog_no": 37, "name": "Simon Willison", "name_en": "Simon Willison", "role": "独立软件工程师 / Datasette 创造者", "bio": "Django 联合创始人及开源项目 Datasette 作者，也是大模型工程实践领域最具长期口碑的一线记录者。他不谈空洞概念，而是通过每日亲手验证大量模型与编程工作流，提炼出如何在编码成本骤降后重新定义工程判断力与人机协作节奏的方法论。", "lens": ["人机编码工作流", "能力拐点实测", "工程判断力"], "when_to_consult": "当编码与产出变得越来越快，你想建立扎实的 LLM 协作习惯与工程质量把关标准时。", "quote_hook": "写代码越快，越要靠清醒的规格拆解、测试边界与人机审校守住工程质量", "primary_dilemmas": ["ai-shift", "plateau", "overwhelmed"], "primary_site": {"url": "https://simonwillison.net", "label": "simonwillison.net"}, "signature_article_id": "sup-simon-willison-1", "article_count": 3, "mark": {"glyph": "SW", "kind": "person", "size": "m", "gap_deg": 102.94117647058823, "start_deg": 307.7647058823529, "stroke_scale": 1.0158823529411765, "rotate_deg": -2.368627450980392}}, {"id": "craig-mod", "catalog_no": 52, "name": "Craig Mod", "name_en": "Craig Mod", "role": "作家与深度观察实践者", "bio": "关注行走、出版与注意力的作家，著有《Things Become Other Things》，擅长以放慢节奏和持续记录的方式训练细致观察力，从日常琐碎中提炼创作养分。", "lens": ["深度观察", "慢节奏", "日常感知"], "when_to_consult": "被信息流冲刷得麻木疲惫、觉得生活乏味或创作找不到切入点时。", "quote_hook": "观察不是被动接收信息，而是主动放慢去发现被忽略的细节。", "primary_dilemmas": ["plateau", "overwhelmed", "blocked"], "primary_site": {"url": "https://craigmod.com", "label": "craigmod.com"}, "signature_article_id": "vol0058-c06", "article_count": 2, "mark": {"glyph": "CM", "kind": "person", "size": "m", "gap_deg": 125.52941176470587, "start_deg": 259.7647058823529, "stroke_scale": 1.0688235294117647, "rotate_deg": -2.1176470588235294}}, {"id": "dan-wang", "catalog_no": 54, "name": "Dan Wang", "name_en": "Dan Wang", "role": "技术研究者 / 产业与社会写作者", "bio": "长期撰写年度长信与产业观察的技术研究者，著有《Breakneck》。他既能用勒内·吉拉尔的模仿欲望理论剖开校园和职场里无休止的同辈内卷，也能从工具、说明书与隐性过程知识的三层结构，解释产业链集群与个人核心壁垒从何而来。", "lens": ["过程隐性知识", "模仿欲望冲突", "产业能力演进"], "when_to_consult": "当你困惑为何身处同质化环境总被卷进比较，或想看清不可替代的职场壁垒在哪时。", "quote_hook": "真正带得走也最难复制的壁垒，往往藏在具体工作流的过程知识里", "primary_dilemmas": ["world", "office", "plateau"], "primary_site": {"url": "https://danwang.co/", "label": "danwang.co"}, "signature_article_id": "vol0061-c04", "article_count": 2, "mark": {"glyph": "DW", "kind": "person", "size": "m", "gap_deg": 90.70588235294117, "start_deg": 310.5882352941177, "stroke_scale": 0.9347058823529412, "rotate_deg": -2.2745098039215685}}, {"id": "peter-drucker", "catalog_no": 75, "name": "彼得·德鲁克", "name_en": "Peter Drucker", "role": "现代管理学之父 / 思想家", "bio": "被誉为现代管理学之父的学者与作家，著有《后资本主义社会》与《管理自己》等经典作品。他既预见知识社会到来后组织必须超越命令与控制、改用信任与信息共享带队，也提醒每个知识工作者必须亲自担任自己人生的首席执行官。", "lens": ["做人生的 CEO", "回馈分析法", "超越命令控制"], "when_to_consult": "当你在职业规划上依赖外部安排感到被动、或管理知识型团队发现传统权威失灵时。", "quote_hook": "没有哪家公司能替你对整个人生负责，知识工作者必须亲手接过自我管理的方向盘", "primary_dilemmas": ["lost", "leading", "deciding"], "primary_site": {"url": "https://drucker.institute/about-peter-drucker/", "label": "drucker.institute"}, "signature_article_id": "vol0008-c07", "article_count": 2, "mark": {"glyph": "德", "kind": "person", "size": "m", "gap_deg": 70.94117647058823, "start_deg": 331.7647058823529, "stroke_scale": 0.8876470588235293, "rotate_deg": 2.870588235294117}}, {"id": "richard-hamming", "catalog_no": 80, "name": "理查德·汉明", "name_en": "Richard Hamming", "role": "数学家与计算机科学家 / 科研方法导师", "bio": "曾在洛斯阿拉莫斯与贝尔实验室工作的著名数学家和计算机科学家，著有《The Art of Doing Science and Engineering》。他以直率甚至尖锐的追问闻名：督促人挑真正重要且可解的问题去干，并像打磨手艺一样建立属于自己的持续学习风格。", "lens": ["一流问题筛选", "学会学习的方法", "工作方式重于蛮干"], "when_to_consult": "当你每天忙忙碌碌却总在琐碎问题里打转、渴望做出真正拿得出手的一流成果时。", "quote_hook": "别用战术上的拼命掩盖选题的平庸，先找值得做且能解决的真问题再全力投入", "primary_dilemmas": ["lost", "plateau", "deciding"], "primary_site": {"url": "https://savage.nps.edu/hamming/HammingLearningToLearnRecovered/", "label": "savage.nps.edu"}, "signature_article_id": "vol0001-c04", "article_count": 2, "mark": {"glyph": "汉", "kind": "person", "size": "m", "gap_deg": 126.94117647058823, "start_deg": 159.52941176470588, "stroke_scale": 1.101764705882353, "rotate_deg": -2.1176470588235294}}, {"id": "nassim-taleb", "catalog_no": 306, "name": "纳西姆·塔勒布", "name_en": "Nassim Nicholas Taleb", "role": "风险学者 / 《反脆弱》作者", "bio": "以黑天鹅与反脆弱理论闻名世界的风险学者与随笔作家。他长期批判过度迷信事后解释与宏大蓝图的学术幻觉，指出科学与商业突破的真正引擎不是完全想明白再行动，而是通过低成本反复试错去捕捉收益远大于损失的不对称回报。", "lens": ["凸性与反脆弱", "不对称回报", "低成本试错"], "when_to_consult": "当你因为害怕没想透彻就不敢动手尝试，或想设计一种输得起但赢面巨大的探索策略时。", "quote_hook": "别等把原理全部理解透再出发，关键是把单次试错成本压到最低并站在回报不对称的这一边", "primary_dilemmas": ["deciding", "venture", "blocked"], "primary_site": {"url": "https://edge.org", "label": "edge.org"}, "signature_article_id": "vol0074-c06", "article_count": 1, "mark": {"glyph": "塔", "kind": "person", "size": "s", "gap_deg": 127.41176470588235, "start_deg": 327.52941176470586, "stroke_scale": 0.9676470588235294, "rotate_deg": -2.7450980392156863}}], "articles": [{"id": "sup-ethan-mollick-1", "title": "The Organizational AI Gap", "author_ids": ["ethan-mollick"], "published_at": "2026-11-30", "year": "2026", "date_precision": "day", "date_status": "verified", "date_note": "HTTP 200 源站核验 (json_ld.datePublished)", "est_minutes": 14, "help": "perspective", "topic": "AI时代的组织与工作", "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap", "summary": "剖析个人使用 AI 提效快而组织级改造慢的结构性鸿沟，指出制度流程与激励机制才是技术落地真正的瓶颈。", "mental_models": ["组织 AI 鸿沟", "激励相容", "系统惯性"], "decision_scenarios": ["团队引入 AI 却收效甚微时定位症结", "评估大组织与小团队 AI 转型节奏差"], "tags": ["ai-capability-shift", "organizational-politics", "systems-thinking"], "dilemmas": [{"id": "ai-shift", "weight": "primary", "reason": "解释个人用上 AI 很快但组织迟迟不动的真实原因，帮你找准推进切口"}, {"id": "leading", "weight": "secondary", "reason": "带团队落地 AI 时，先改工作流与评价机制而非只发工具账号"}]}, {"id": "sup-simon-willison-2", "title": "Lenny’s Podcast: Coding is solved—now what do we do?", "author_ids": ["simon-willison"], "published_at": "2026-11-29", "year": "2026", "date_precision": "day", "date_status": "verified", "date_note": "HTTP 200 源站核验 (url_path)", "est_minutes": 3, "help": "perspective", "topic": "AI时代软件工程定位", "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/", "summary": "直面「编码成本趋近于零」后的工程师转型焦虑，指出价值正从打字实现迁移向产品定义、系统权衡与品味把关。", "mental_models": ["价值链上移", "规格定义力", "工程品味"], "decision_scenarios": ["软件工程师在 AI 辅助编码普及后重新校准职业角色", "团队重新分配开发与产品探索精力"], "tags": ["career-positioning", "ai-verifiability", "craft-and-taste"], "dilemmas": [{"id": "ai-shift", "weight": "primary", "reason": "直接回答代码变便宜后程序员该往哪里站，帮你把重心转向问题定义与判断"}, {"id": "lost", "weight": "secondary", "reason": "在技术栈剧变中帮你看清长期不变的核心工程竞争力"}]}, {"id": "sup-simon-willison-3", "title": "Three LLM inflection points in twelve months", "author_ids": ["simon-willison"], "published_at": "2026-11-24", "year": "2026", "date_precision": "day", "date_status": "verified", "date_note": "HTTP 200 源站核验 (url_path)", "est_minutes": 6, "help": "method", "topic": "AI能力拐点与工作流", "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/", "summary": "复盘十二个月内推理模型、智能体工具链与上下文能力的三个拐点，示范如何用一线实测替代跟风焦虑。", "mental_models": ["技术拐点追踪", "一手实测验证", "能力边界测绘"], "decision_scenarios": ["分辨 AI 领域哪些新能力是真拐点而非营销噪声", "规划季度级别的工具链与工作方法升级"], "tags": ["ai-capability-shift", "information-diet", "mental-calibration"], "dilemmas": [{"id": "ai-shift", "weight": "primary", "reason": "示范如何透过密集发布看清真正改写能力上限的关键拐点"}, {"id": "overwhelmed", "weight": "secondary", "reason": "帮你建立去噪的一手测试习惯，不被每天更新的 AI 资讯牵着跑"}]}, {"id": "sup-naval-ravikant-2", "title": "Waste Tokens, Save Time", "author_ids": ["naval-ravikant"], "published_at": "2026-05-27", "year": "2026", "date_precision": "day", "date_status": "verified", "date_note": "HTTP 200 源站核验 (json_ld.datePublished)", "est_minutes": 10, "help": "method", "topic": "AI时代算力与时间杠杆", "url": "https://nav.al/tokens", "summary": "阐明 AI 时代全新的资源置换公式：用廉价可再生的算力 Token 换取极度稀缺的人类时间与注意力，做时间杠杆赢家。", "mental_models": ["算力换时间杠杆", "稀缺资源重估", "个人杠杆率"], "decision_scenarios": ["纠结花钱订阅模型或并发跑多路方案值不值得", "重构 AI 时代个人时间分配与试错成本观"], "tags": ["human-ai-workflow", "wealth-and-freedom", "opportunity-cost"], "dilemmas": [{"id": "ai-shift", "weight": "primary", "reason": "重构你的成本直觉：省钱省 Token 却浪费自己宝贵的小时数才是最贵亏损"}, {"id": "overwhelmed", "weight": "secondary", "reason": "把大量初级草拟与信息整理转交给并发算力，释放时间用于高判断力决策"}]}, {"id": "vol0032-c06", "title": "世界运转的小方式", "author_ids": ["morgan-housel"], "published_at": "2022-07-20", "year": "2022", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 11, "help": "perspective", "topic": "世界是如何运转的？", "url": "https://collabfund.com/blog/little-ways-the-world-works/", "summary": "从冷水金鱼生长慢却寿命长的实验讲起，梳理那些横跨生物、商业与生活的共通规律，提醒警惕“来得太快”背后的脆弱性。", "mental_models": ["跨学科共通底律", "速成与脆弱正相关", "冷水慢长法则"], "decision_scenarios": ["看到同行一夜爆红或暴富而焦虑急躁想走捷径时", "用跨学科常识审视自己业务增长是否稳固健康时"], "tags": ["systems-thinking", "second-order-effects", "long-term-compass"], "dilemmas": [{"id": "world", "weight": "primary", "reason": "提炼跨学科通行的底层法则，看清事物速成与速朽的代价"}, {"id": "muddled", "weight": "secondary", "reason": "示范如何用不同领域的简单案例互相印证，避免狭隘归因"}]}, {"id": "vol0058-c06", "title": "仔细观察就是一切", "author_ids": ["craig-mod"], "published_at": "2021", "year": "2021", "date_precision": "year", "date_status": "year_only", "date_note": "源站静态页未标精确日期，沿用原档案年份", "est_minutes": 19, "help": "method", "topic": "如何更好地工作", "url": "https://craigmod.com/roden/052/", "summary": "将观察力视为可借冥想、写作与阅读主动锻炼的技能，帮助人在快节奏麻木中重新捕捉日常细节与线索。", "mental_models": ["主动观察肌肉", "放慢采样频率", "日常微线索捕捉"], "decision_scenarios": ["每天机械打卡赶进度、对身边变化彻底麻木时", "写作或做用户调研找不到独特切入视角时"], "tags": ["attention-and-energy", "tacit-knowledge", "craft-and-taste"], "dilemmas": [{"id": "plateau", "weight": "primary", "reason": "教你用「嗯」式观察，从日常细节里重新学会看见"}, {"id": "overwhelmed", "weight": "secondary", "reason": "慢下来观察，对抗信息爆炸里的麻木"}]}, {"id": "vol0003-c06", "title": "保罗·格雷厄姆：如何独立思考", "author_ids": ["paul-graham"], "published_at": "2020-11", "year": "2020", "date_precision": "month", "date_status": "verified", "date_note": "取自作者静态页署名日期", "est_minutes": 18, "help": "method", "topic": "思维", "url": "http://paulgraham.com/think.html", "summary": "归纳独立思考者的三项特质——挑剔真相、拒受摆布与旺盛好奇心，并给出筛选信息圈子与对抗从众心理的实用练习。", "mental_models": ["真相挑剔度", "拒受摆布能力", "圈层回声室过滤"], "decision_scenarios": ["发现自己总随大流附和行业主流共识时", "搭建日常阅读信源与挑剔性社交讨论圈时"], "tags": ["first-principles", "information-diet", "mental-calibration"], "dilemmas": [{"id": "muddled", "weight": "primary", "reason": "教你建起质疑过滤网并亲近异见者，摆脱人云亦云的从众思维"}, {"id": "plateau", "weight": "secondary", "reason": "把座右铭从喜欢换成好奇，借挑剔求真的习惯持续发现新想法"}]}, {"id": "vol0005-c03", "title": "查理·芒格的人生操作系统", "author_ids": ["charlie-munger"], "published_at": "2020-11-18", "year": "2020", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 24, "help": "method", "topic": "思维/成长", "url": "https://jamesclear.com/great-speeches/2007-usc-law-school-commencement-address-by-charlie-munger", "summary": "汇集跨学科学习、逆向思维、远离恶劣激励与避免自怜等十五条处事原则，勾勒一套可终身迭代的做人与思考框架。", "mental_models": ["多元思维格栅", "警惕恶劣激励偏颇", "逆向思考处事原则"], "decision_scenarios": ["面对复杂局势不知依循什么底层准则时", "需要梳理一套经得起时间检验的工作底座时", "因自我服务偏见陷入盲目自信需要校准时"], "tags": ["inversion", "incentives-and-games", "mental-calibration"], "dilemmas": [{"id": "deciding", "weight": "primary", "reason": "面对复杂局势不知依循什么准则行动时，提供逆向思考与警惕激励偏颇的实操原则"}, {"id": "lost", "weight": "secondary", "reason": "希望梳理一套经得起时间检验的价值观与工作底座时，可直接对照这十五条清单"}, {"id": "muddled", "weight": "secondary", "reason": "容易陷入自我服务偏见或极端立场时，提醒你靠公正习惯与多学科视角校准认知"}]}, {"id": "vol0061-c04", "title": "暴力与神圣：学院是吉拉尔式恐怖的温床", "author_ids": ["dan-wang"], "published_at": "2017-06-25", "year": "2017", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 20, "help": "perspective", "topic": "如何高效学习", "url": "https://danwang.co/college-girardian-terror/", "summary": "借勒内·吉拉尔的模仿欲望理论剖析校园与职场中的剧烈竞争，指出人们往往不是因为差异、而是因为太过相似才彼此敌对。", "mental_models": ["吉拉尔模仿欲望理论", "相似性引发零和冲突", "退出同质化内卷"], "decision_scenarios": ["身处高度同质化却互相紧盯升迁的职场时", "总是忍不住顺着同辈标准焦虑攀比时", "不解为何越接近的圈子越容易内部敌对时"], "tags": ["incentives-and-games", "organizational-politics", "mental-calibration"], "dilemmas": [{"id": "office", "weight": "primary", "reason": "身处高度同质化却人人紧盯彼此升迁的内卷环境时，揭开内部摩擦不断的深层诱因"}, {"id": "anxious", "weight": "secondary", "reason": "总忍不住顺着同辈和同事的标准焦虑攀比时，帮你看穿欲望是如何被环境模仿传染的"}, {"id": "people", "weight": "secondary", "reason": "不解为何越接近的圈子越容易因细小分歧起冲突时，提供模仿欲望视角的剖析"}]}, {"id": "vol0043-c04", "title": "热尔韦原则", "author_ids": ["venkatesh-rao"], "published_at": "2009-10-07", "year": "2009", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 25, "help": "perspective", "topic": "更好的工作", "url": "https://www.ribbonfarm.com/2009/10/07/the-gervais-principle-or-the-office-according-to-the-office/", "summary": "借美剧《办公室》提炼热尔韦原则，辛辣剖析组织里的高管、中层与基层角色，揭开反直觉的晋升与留存逻辑。", "mental_models": ["热尔韦三层角色", "无能者晋升悖论", "组织理性背离"], "decision_scenarios": ["困惑于为什么踏实骨干难升迁而平庸者上位时", "评估自己在当前公司处于哪一层博弈位置时"], "tags": ["organizational-politics", "incentives-and-games"], "dilemmas": [{"id": "office", "weight": "primary", "reason": "当你困惑为何拼命干活却升不上去、懒散的人反而混得好时，给你一套清醒解剖图"}, {"id": "muddled", "weight": "secondary", "reason": "帮你抛开官方企业文化宣讲的滤镜，看清组织内部真实流动的激励与博弈结构"}]}, {"id": "sup-derek-sivers-1", "title": "No “yes.” Either “HELL YEAH!” or “no.”", "author_ids": ["derek-sivers"], "published_at": "2009-08-26", "year": "2009", "date_precision": "day", "date_status": "verified", "date_note": "HTTP 200 源站核验 (time_tag)", "est_minutes": 3, "help": "method", "topic": "人生决策取舍", "url": "https://sive.rs/hellyeah", "summary": "提出极简却锋利的「要么极度兴奋，要么干脆拒绝」筛选原则，帮你砍掉消耗精力的温吞承诺，重夺时间主导权。", "mental_models": ["二元极简过滤", "机会成本原则", "说不的纪律"], "decision_scenarios": ["日程排满却觉得没在做重要事情时清理承诺", "面对食之无味弃之可惜的机会做减法"], "tags": ["opportunity-cost", "reversible-decisions", "attention-and-energy"], "dilemmas": [{"id": "deciding", "weight": "primary", "reason": "给你一把极简决策剪刀：把所有「还行吧」的选项剪掉，空间自然留给真正想做的事"}, {"id": "overwhelmed", "weight": "secondary", "reason": "从源头减少低热情承诺，解决事情做不完的根本病因"}]}, {"id": "vol0008-c07", "title": "德鲁克：做自己人生的CEO", "author_ids": ["peter-drucker"], "published_at": "2005-01-01", "year": "2005", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 36, "help": "method", "topic": "个人管理", "url": "https://hbr.org/2005/01/managing-oneself", "summary": "阐述知识工作者如何像经营企业一样管理自己，借助回馈分析法看清自身优势、工作习惯与价值观，在漫长职业生涯中主动掌舵。", "mental_models": ["回馈分析法盘点优势", "阅读型与倾听型适配", "个人价值观对齐"], "decision_scenarios": ["指望公司安排前途却对职业走向越来越迷茫时", "面临岗位转型不知自己到底擅长什么时", "用回馈分析法记录预期与结果校准判断时"], "tags": ["career-positioning", "long-term-compass", "mental-calibration"], "dilemmas": [{"id": "lost", "weight": "primary", "reason": "指望公司安排前途却越来越迷茫时，教你盘点自身优势与价值观成为自己人生的掌舵人"}, {"id": "deciding", "weight": "secondary", "reason": "面临岗位选择或职业下半场转型时，提供用回馈分析法校准判断的实操工具"}]}, {"id": "vol0001-c04", "title": "如何在有限的生命里，做真正重要的事", "author_ids": ["richard-hamming"], "published_at": "1986-03-07", "year": "1986", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 45, "help": "method", "topic": null, "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html", "summary": "汉明1986年贝尔实验室经典演讲，直面科研与人生中的平庸陷阱，追问如何选出真正重要且能解决的大问题并做出一流工作。", "mental_models": ["重要且有解筛选法", "伟大问题自检清单", "容忍模糊啃硬骨头"], "decision_scenarios": ["每天很忙却感觉在重复平庸任务时用汉明提问法筛选核心课题", "决定未来几年把主精力投向哪项研究、产品或职业方向时"], "tags": ["long-term-compass", "agency-and-initiative", "deep-learning"], "dilemmas": [{"id": "lost", "weight": "primary", "reason": "当你想在有限生命里做出拿得出手的作品，帮你校准选方向和选课题的标准"}, {"id": "deciding", "weight": "secondary", "reason": "教你区分「单纯很难的事」和「重要且有解的事」，把精力押在真正有价值的战场上"}, {"id": "plateau", "weight": "secondary", "reason": "点出杰出者与普通人拉开差距的关键习惯：容忍模糊、勇于直面核心难题"}]}, {"id": "vol0004-c05", "title": "罗素：对“千年后人类”的2条建议", "author_ids": ["bertrand-russell"], "published_at": "1959-03-04", "year": "1959", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 17, "help": "exemplar", "topic": "哲学", "url": "https://www.bbc.co.uk/programmes/p04qgxlv", "summary": "1959年BBC访谈精华，87岁的罗素留给千年后人类的两条核心叮嘱：智识上只问事实本身，道德上明白爱比恨更明智。", "mental_models": ["只问事实智识诚实", "爱比恨更明智原则", "千年尺度善意坐标"], "decision_scenarios": ["在群体极化和信息战里站队前先用只看事实本身的标准过滤自身偏见", "面对长期矛盾或仇恨循环时评估报复与宽容哪一方带来更健康的长期解"], "tags": ["mental-calibration", "long-term-compass", "relationships-and-empathy"], "dilemmas": [{"id": "world", "weight": "primary", "reason": "在观点撕裂的时代，提供跨越千年的理性与善意坐标，提醒人类勿因疯狂自毁"}, {"id": "muddled", "weight": "secondary", "reason": "教你用只问事实而非立场偏好的智识诚实，摆脱偏见与宣传的裹挟"}]}, {"id": "vol0074-c06", "title": "理解是反脆弱性的不良替代品", "author_ids": ["nassim-taleb"], "published_at": null, "year": null, "date_precision": "unknown", "date_status": "undated", "date_note": "源站静态页未标注发表日期且原档案无年份", "est_minutes": 12, "help": "method", "topic": "如何更好地思考", "url": "https://www.edge.org/conversation/nassim_nicholas_taleb-understanding-is-a-poor-substitute-for-convexity-antifragility", "summary": "反驳进步全靠精准规划的迷思，用“凸性”概念说明科学发现往往源于低成本试错与收益不对称，倡导在可控损失下大胆摸索。", "mental_models": ["凸性收益不对称", "试错优于纯推理", "下行封顶上行开放"], "decision_scenarios": ["还没把全部逻辑想透就不敢上线产品时先做亏得起的小规模实测", "对比两种职业路径时优先选择失败成本可控但上限无限的方向"], "tags": ["asymmetric-bets", "action-over-analysis", "probabilistic-thinking"], "dilemmas": [{"id": "venture", "weight": "primary", "reason": "教你设计亏得起、赢了赚翻的试错结构，用行动探索代替漫长的纸上推演"}, {"id": "deciding", "weight": "secondary", "reason": "摆脱必须先把所有因果搞懂才拍板的完美主义束缚，转向更有韧性的选择策略"}, {"id": "blocked", "weight": "secondary", "reason": "鼓励通过低代价的密集动手试验打破卡顿，而不是空等灵光乍现"}]}, {"id": "sup-dan-luu-1", "title": "There's no point at which turning your brain off will work", "author_ids": ["dan-luu"], "published_at": null, "year": null, "date_precision": "unknown", "date_status": "undated", "date_note": "源站静态文章页未标注明确发表日期", "est_minutes": 13, "help": "perspective", "topic": "AI时代不停止思考", "url": "https://danluu.com/brain-off/", "summary": "结合工程实践警示：无论工具或大模型多强，一旦开发者停下主动思考与验证，复杂系统很快就会把账连本带利讨回来。", "mental_models": ["不可省略的思考税", "自动化自满陷阱", "一线校验纪律"], "decision_scenarios": ["在使用 AI 生成方案或代码时决定自己必须把守的环节", "警惕依赖成熟框架后丧失底层排障能力"], "tags": ["protecting-human-agency", "ai-verifiability", "mental-calibration"], "dilemmas": [{"id": "ai-shift", "weight": "primary", "reason": "泼下一盆清醒的冷水：AI 可以加速产出，但永远替你省不掉动脑验证这一步"}, {"id": "muddled", "weight": "secondary", "reason": "提醒在任何复杂系统中放弃独立判断最终都要付出高昂代价"}]}, {"id": "vol0008-c05", "title": "学习的吞吐量（The Throughput of Learning）", "author_ids": ["tiago-forte"], "published_at": null, "year": null, "date_precision": "unknown", "date_status": "undated", "date_note": "源站返回 HTTP 403 拦截且原档案无年份", "est_minutes": 15, "help": "perspective", "topic": "学习理念", "url": "https://fortelabs.com/blog/the-throughput-of-learning/", "summary": "颠覆“学习就是多囤知识”的传统观念，提出21世纪学习的核心吞吐量在于加速提出并验证个人假设，用行动检验认知。", "mental_models": ["假设验证吞吐量", "反知识囤积症", "行动检验认知"], "decision_scenarios": ["收藏夹塞满几千篇文章却没改变任何能力时停止收藏立刻选一条去实操验证", "评估自己最近学习是否有效时只看提出了多少真假设并拿到多少现实反馈"], "tags": ["deep-learning", "information-diet", "action-over-analysis"], "dilemmas": [{"id": "plateau", "weight": "primary", "reason": "治好“看了很多文章依然没长进”的囤积症，把重心从输入量转向假设验证"}, {"id": "overwhelmed", "weight": "secondary", "reason": "在信息爆炸下帮人断舍离，不再为追不完的资料清单感到焦虑内疚"}]}]};
+
+const STORAGE_KEY = 'lc.proto.opt1.state.v1';
+const THEME_KEY = 'lc.proto.opt1.theme.v1';
+const MAX_BOARD = 7;
+
+const HELP_LABELS = {
+  method: '方法论',
+  perspective: '换视角',
+  exemplar: '典范坐标',
+  solace: '安顿共鸣'
+};
+
+const ROUNDTABLE_SETS = [
+  {
+    id: 'ai-moat',
+    title: 'AI 时代还能建立什么护城河？',
+    tension: '当代码与文本生成成本趋近于零，人的不可替代性究竟在「算力杠杆」「组织流程重塑」还是「过程隐性知识」？',
+    seats: [
+      { authorId: 'naval-ravikant', era: 'AI 前沿 · 2026', isAi: true, articleId: 'sup-naval-ravikant-2' },
+      { authorId: 'ethan-mollick', era: 'AI 组织实证 · 2026', isAi: true, articleId: 'sup-ethan-mollick-1' },
+      { authorId: 'dan-wang', era: '产业与隐性知识 · 2017', isAi: false, articleId: 'vol0061-c04' }
+    ]
+  },
+  {
+    id: 'venture-or-stay',
+    title: '想自己干，还是先守住稳态？',
+    tension: '启动独立创作或一人公司时，应该先用「极端减法」清理低热情承诺，用「低成本凸性试错」边做边验，还是顺着真实痛点长出产品？',
+    seats: [
+      { authorId: 'paul-graham', era: '创造者哲学 · 2020', isAi: false, articleId: 'vol0003-c06' },
+      { authorId: 'nassim-taleb', era: '反脆弱风险学 · undated', isAi: false, articleId: 'vol0074-c06' },
+      { authorId: 'derek-sivers', era: '极简创始人 · 2009', isAi: false, articleId: 'sup-derek-sivers-1' }
+    ]
+  },
+  {
+    id: 'long-term-compass',
+    title: '如何穿透迷茫做长期决策？',
+    tension: '面对人生转向或大问题筛选：芒格要求用逆向清单避开愚蠢，汉明追问什么才是一流大事，罗素则给出千年尺度的智识诚实。',
+    seats: [
+      { authorId: 'charlie-munger', era: '多元格栅 · 2020', isAi: false, articleId: 'vol0005-c03' },
+      { authorId: 'richard-hamming', era: '科研大师课 · 1986', isAi: false, articleId: 'vol0001-c04' },
+      { authorId: 'bertrand-russell', era: '哲学坐标 · 1959', isAi: false, articleId: 'vol0004-c05' }
+    ]
+  },
+  {
+    id: 'brain-on-edge',
+    title: '工具越强，人越容易停止思考吗？',
+    tension: '编码与信息整理提速十倍后，一线实测、不省略思考税、以及放慢脚步主动观察细节，如何共同构成认知护城河？',
+    seats: [
+      { authorId: 'simon-willison', era: 'LLM 工程拐点 · 2026', isAi: true, articleId: 'sup-simon-willison-2' },
+      { authorId: 'dan-luu', era: '一线校验纪律 · undated', isAi: true, articleId: 'sup-dan-luu-1' },
+      { authorId: 'craig-mod', era: '深度慢观察 · 2021', isAi: false, articleId: 'vol0058-c06' }
+    ]
+  }
+];
+
+const QUICK_DILEMMA_IDS = ['all', 'ai-shift', 'deciding', 'lost', 'venture', 'muddled', 'office', 'plateau'];
+
+// 查找索引
+const AUTHOR_MAP = Object.fromEntries(CORPUS.authors.map(a => [a.id, a]));
+const ARTICLE_MAP = Object.fromEntries(CORPUS.articles.map(a => [a.id, a]));
+const TAG_MAP = Object.fromEntries(CORPUS.tags.map(t => [t.id, t]));
+const DILEMMA_MAP = {};
+for (const g of CORPUS.dilemmaGroups) {
+  for (const d of g.dilemmas) {
+    DILEMMA_MAP[d.id] = { ...d, groupName: g.name };
+  }
+}
+
+function defaultState() {
+  return {
+    view: 'salon',
+    boardIds: ['naval-ravikant', 'ethan-mollick', 'charlie-munger'],
+    readIds: [],
+    notes: '',
+    topicInput: '',
+    roundtableIndex: 0,
+    dilemmaFilter: 'all',
+    helpFilter: 'all',
+    unreadOnly: false,
+    selectedDilemmaId: 'ai-shift',
+    memberTagCategory: 'all',
+    memberDilemmaFilter: 'all'
+  };
+}
+
+let state = loadState();
+let pendingImportIds = null;
+
+function loadState() {
+  const def = defaultState();
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return def;
+    const parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return def;
+
+    const validViews = new Set(['salon', 'dilemmas', 'members', 'board']);
+    const validHelps = new Set(['all', 'method', 'perspective', 'exemplar', 'solace']);
+    const validCategories = new Set(['all', ...CORPUS.tags.map(t => t.category)]);
+
+    const boardIds = Array.isArray(parsed.boardIds)
+      ? Array.from(new Set(parsed.boardIds.filter(id => typeof id === 'string' && Boolean(AUTHOR_MAP[id])))).slice(0, MAX_BOARD)
+      : def.boardIds;
+
+    const readIds = Array.isArray(parsed.readIds)
+      ? Array.from(new Set(parsed.readIds.filter(id => typeof id === 'string' && Boolean(ARTICLE_MAP[id]))))
+      : def.readIds;
+
+    const rtIdx = Number.isInteger(parsed.roundtableIndex) && parsed.roundtableIndex >= 0 && parsed.roundtableIndex < ROUNDTABLE_SETS.length
+      ? parsed.roundtableIndex
+      : def.roundtableIndex;
+
+    return {
+      view: typeof parsed.view === 'string' && validViews.has(parsed.view) ? parsed.view : def.view,
+      boardIds,
+      readIds,
+      notes: typeof parsed.notes === 'string' ? parsed.notes : def.notes,
+      topicInput: typeof parsed.topicInput === 'string' ? parsed.topicInput : def.topicInput,
+      roundtableIndex: rtIdx,
+      dilemmaFilter: typeof parsed.dilemmaFilter === 'string' && (parsed.dilemmaFilter === 'all' || DILEMMA_MAP[parsed.dilemmaFilter]) ? parsed.dilemmaFilter : def.dilemmaFilter,
+      helpFilter: typeof parsed.helpFilter === 'string' && validHelps.has(parsed.helpFilter) ? parsed.helpFilter : def.helpFilter,
+      unreadOnly: typeof parsed.unreadOnly === 'boolean' ? parsed.unreadOnly : def.unreadOnly,
+      selectedDilemmaId: typeof parsed.selectedDilemmaId === 'string' && DILEMMA_MAP[parsed.selectedDilemmaId] ? parsed.selectedDilemmaId : def.selectedDilemmaId,
+      memberTagCategory: typeof parsed.memberTagCategory === 'string' && validCategories.has(parsed.memberTagCategory) ? parsed.memberTagCategory : def.memberTagCategory,
+      memberDilemmaFilter: typeof parsed.memberDilemmaFilter === 'string' && (parsed.memberDilemmaFilter === 'all' || DILEMMA_MAP[parsed.memberDilemmaFilter]) ? parsed.memberDilemmaFilter : def.memberDilemmaFilter
+    };
+  } catch {
+    return def;
+  }
+}
+
+function saveState() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch {
+    // 忽略无存储权限环境
+  }
+}
+
+// ── 主题管理 ──
+function initTheme() {
+  let theme = 'light';
+  try {
+    const saved = localStorage.getItem(THEME_KEY);
+    if (saved === 'dark' || saved === 'light') {
+      theme = saved;
+    } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      theme = 'dark';
+    }
+  } catch {}
+  applyTheme(theme, false);
+}
+
+function applyTheme(theme, persist = true) {
+  document.documentElement.setAttribute('data-theme', theme);
+  const meta = document.querySelector('meta[name="color-scheme"]');
+  if (meta) meta.setAttribute('content', theme);
+  const icon = document.getElementById('theme-icon');
+  const label = document.getElementById('theme-label');
+  if (icon && label) {
+    icon.textContent = theme === 'dark' ? '☾' : '☀';
+    label.textContent = theme === 'dark' ? '夜·沙龙' : '昼·和纸';
+  }
+  if (persist) {
+    try { localStorage.setItem(THEME_KEY, theme); } catch {}
+  }
+}
+
+// ── 确定性 SVG Mark 印记渲染 ──
+function renderMarkSvg(author, size = 40) {
+  const m = author.mark || { glyph: author.name.slice(0, 1), start_deg: 20, gap_deg: 80, stroke_scale: 1, rotate_deg: 0 };
+  const r = 18;
+  const c = 2 * Math.PI * r;
+  const gapLen = (Math.min(160, Math.max(40, m.gap_deg || 90)) / 360) * c;
+  const arcLen = c - gapLen;
+  const rot = (m.start_deg || 0) + (m.rotate_deg || 0);
+  const sw = (1.5 * (m.stroke_scale || 1)).toFixed(2);
+  const fontSize = (m.glyph && m.glyph.length > 1) ? 11.5 : 14;
+  return `<svg width="${size}" height="${size}" viewBox="0 0 44 44" role="img" aria-label="${escapeHtml(author.name)} 印记" style="flex-shrink:0;">
+    <circle cx="22" cy="22" r="20" fill="var(--surface)" />
+    <circle cx="22" cy="22" r="${r}" fill="none" stroke="var(--accent)" stroke-width="${sw}" stroke-dasharray="${arcLen.toFixed(1)} ${gapLen.toFixed(1)}" transform="rotate(${rot.toFixed(1)} 22 22)" stroke-linecap="round" />
+    <text x="22" y="23" text-anchor="middle" dominant-baseline="central" fill="var(--ink)" font-family="var(--font-serif)" font-weight="700" font-size="${fontSize}">${escapeHtml(m.glyph || author.name.slice(0, 1))}</text>
+  </svg>`;
+}
+
+function escapeHtml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+// ── Toast 通知 ──
+function showToast(msg) {
+  const region = document.getElementById('toast-region');
+  const el = document.createElement('div');
+  el.className = 'toast-item';
+  el.textContent = msg;
+  region.appendChild(el);
+  setTimeout(() => {
+    el.remove();
+  }, 3400);
+}
+
+// ── 安全剪贴板复制（try/catch + execCommand + 可选中降级） ──
+async function safeCopy(text, fallbackBoxId, fallbackInputId, successMsg) {
+  const box = fallbackBoxId ? document.getElementById(fallbackBoxId) : null;
+  const inp = fallbackInputId ? document.getElementById(fallbackInputId) : null;
+  if (box) box.hidden = true;
+
+  let copied = false;
+  try {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function' && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+      copied = true;
+    }
+  } catch {
+    copied = false;
+  }
+
+  if (!copied) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      copied = document.execCommand('copy');
+      ta.remove();
+    } catch {
+      copied = false;
+    }
+  }
+
+  if (copied) {
+    showToast(successMsg || '已复制到剪贴板');
+  } else {
+    if (box && inp) {
+      inp.value = text;
+      box.hidden = false;
+      inp.focus();
+      inp.select();
+    }
+    showToast('已生成文本，请手动复制下方选中内容');
+  }
+}
+
+// ── 董事会席位操作（严格 7 席上限）──
+function isOnBoard(authorId) {
+  return state.boardIds.includes(authorId);
+}
+
+function toggleBoardMember(authorId) {
+  const author = AUTHOR_MAP[authorId];
+  if (!author) return;
+  if (isOnBoard(authorId)) {
+    state.boardIds = state.boardIds.filter(id => id !== authorId);
+    saveState();
+    showToast(`已将 ${author.name} 移出我的席位`);
+  } else {
+    if (state.boardIds.length >= MAX_BOARD) {
+      showToast(`私人董事会最多保留 ${MAX_BOARD} 个席位，请先移出一位`);
+      return;
+    }
+    state.boardIds = [...state.boardIds, authorId];
+    saveState();
+    showToast(`已邀 ${author.name} 入席（${state.boardIds.length}/${MAX_BOARD}）`);
+  }
+  syncAllViewsAfterMutation();
+}
+
+function toggleReadArticle(articleId) {
+  const art = ARTICLE_MAP[articleId];
+  if (!art) return;
+  if (state.readIds.includes(articleId)) {
+    state.readIds = state.readIds.filter(id => id !== articleId);
+    showToast(`已取消「${art.title}」的已读标记`);
+  } else {
+    state.readIds = [...state.readIds, articleId];
+    showToast(`已标记已读：${art.title}`);
+  }
+  saveState();
+  syncAllViewsAfterMutation();
+}
+
+// ── #v2. / #v1. 分享链接编解码 ──
+function encodeShareHash(ids) {
+  return `#v2.${ids.join(',')}`;
+}
+
+function parseShareHash(hashStr) {
+  if (!hashStr || !hashStr.startsWith('#')) return null;
+  if (hashStr.startsWith('#v2.')) {
+    const raw = hashStr.slice(4).trim();
+    if (!raw) return [];
+    return raw.split(',').map(s => s.trim()).filter(id => AUTHOR_MAP[id]);
+  }
+  if (hashStr.startsWith('#v1.')) {
+    const parts = hashStr.slice(4).split('.');
+    const idPart = parts.length > 1 ? parts[1] : parts[0];
+    return idPart.split(',').map(s => s.trim()).filter(id => AUTHOR_MAP[id]);
+  }
+  return null;
+}
+
+function openShareImportBanner(ids) {
+  if (!ids || ids.length === 0) return;
+  pendingImportIds = ids;
+  const names = ids.map(id => AUTHOR_MAP[id]?.name || id).join('、');
+  document.getElementById('import-banner-desc').textContent = `共 ${ids.length} 位委员（${names}）`;
+  document.getElementById('import-banner').hidden = false;
+}
+
+function applyImportMerge() {
+  if (!pendingImportIds) return;
+  const combined = [];
+  for (const id of [...state.boardIds, ...pendingImportIds]) {
+    if (!combined.includes(id) && AUTHOR_MAP[id]) combined.push(id);
+  }
+  const truncatedCount = Math.max(0, combined.length - MAX_BOARD);
+  state.boardIds = combined.slice(0, MAX_BOARD);
+  saveState();
+  document.getElementById('import-banner').hidden = true;
+  pendingImportIds = null;
+  if (truncatedCount > 0) {
+    showToast(`已合并并保留前 ${MAX_BOARD} 席，其余 ${truncatedCount} 位已按上限截断`);
+  } else {
+    showToast(`已合并入席，当前共 ${state.boardIds.length} 位委员`);
+  }
+  syncAllViewsAfterMutation();
+}
+
+function applyImportReplace() {
+  if (!pendingImportIds) return;
+  const deduped = [];
+  for (const id of pendingImportIds) {
+    if (!deduped.includes(id) && AUTHOR_MAP[id]) deduped.push(id);
+  }
+  const truncatedCount = Math.max(0, deduped.length - MAX_BOARD);
+  state.boardIds = deduped.slice(0, MAX_BOARD);
+  saveState();
+  document.getElementById('import-banner').hidden = true;
+  pendingImportIds = null;
+  if (truncatedCount > 0) {
+    showToast(`已替换并保留前 ${MAX_BOARD} 席，其余 ${truncatedCount} 位已按上限截断`);
+  } else {
+    showToast(`已替换为分享席位（共 ${state.boardIds.length} 位）`);
+  }
+  syncAllViewsAfterMutation();
+}
+
+function simulateIncomingShareLink() {
+  // 故意构造 8 位委员（含与当前不重叠的委员）以支持验证 7 席上限按序截断行为
+  const demoIds = [
+    'paul-graham', 'charlie-munger', 'ethan-mollick', 'simon-willison',
+    'dan-wang', 'richard-hamming', 'nassim-taleb', 'bertrand-russell'
+  ];
+  const hash = encodeShareHash(demoIds);
+  try {
+    history.replaceState(null, '', hash);
+  } catch {}
+  openShareImportBanner(demoIds);
+  showToast('已模拟打开包含 8 位委员的 #v2. 分享链接');
+}
+
+// ── 视图切换 ──
+function setView(viewName) {
+  state.view = viewName;
+  saveState();
+  document.querySelectorAll('.view-pane').forEach(sec => {
+    sec.hidden = sec.id !== `view-${viewName}`;
+  });
+  document.querySelectorAll('.nav-tab[data-nav]').forEach(btn => {
+    if (btn.dataset.nav === viewName) {
+      btn.setAttribute('aria-current', 'page');
+    } else {
+      btn.removeAttribute('aria-current');
+    }
+  });
+  closeAllGwernCards();
+  if (viewName === 'salon') {
+    renderSalonDilemmaPills();
+    renderRoundtable();
+    renderArticleStream();
+  }
+  if (viewName === 'dilemmas') renderDilemmasView();
+  if (viewName === 'members') renderMembersView();
+  if (viewName === 'board') renderBoardView();
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+// ── 渲染日期诚实标签 ──
+function renderDateMarkup(article) {
+  if (article.date_status === 'undated' || !article.published_at) {
+    return `<span class="date-badge undated" title="${escapeHtml(article.date_note || '源站未标注发表日期')}">源站未标日期</span>`;
+  }
+  return `<span class="date-badge">${escapeHtml(article.published_at)}</span>`;
+}
+
+// ── 渲染视图 1：沙龙花园 ──
+function renderSalonDilemmaPills() {
+  const host = document.getElementById('salon-dilemma-pills');
+  let items = QUICK_DILEMMA_IDS.map(id => {
+    if (id === 'all') {
+      return `<button type="button" class="pill" data-dilemma="all" aria-pressed="${state.dilemmaFilter === 'all'}">全部困境</button>`;
+    }
+    const d = DILEMMA_MAP[id];
+    if (!d) return '';
+    return `<button type="button" class="pill" data-dilemma="${id}" aria-pressed="${state.dilemmaFilter === id}">${escapeHtml(d.name)}</button>`;
+  }).join('');
+
+  if (state.dilemmaFilter !== 'all' && !QUICK_DILEMMA_IDS.includes(state.dilemmaFilter) && DILEMMA_MAP[state.dilemmaFilter]) {
+    const activeD = DILEMMA_MAP[state.dilemmaFilter];
+    items += `<button type="button" class="pill pill-accent" data-dilemma-clear="1" aria-pressed="true" title="点击清除当前困境筛选">当前：${escapeHtml(activeD.name)} ×</button>`;
+  }
+
+  host.innerHTML = items;
+  host.querySelectorAll('button[data-dilemma]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.dilemmaFilter = btn.dataset.dilemma;
+      saveState();
+      renderSalonDilemmaPills();
+      renderArticleStream();
+    });
+  });
+  const clearBtn = host.querySelector('button[data-dilemma-clear]');
+  if (clearBtn) {
+    clearBtn.addEventListener('click', () => {
+      state.dilemmaFilter = 'all';
+      saveState();
+      renderSalonDilemmaPills();
+      renderArticleStream();
+    });
+  }
+}
+
+function renderRoundtable() {
+  const tabsHost = document.getElementById('roundtable-topic-tabs');
+  const noteEl = document.getElementById('roundtable-tension-note');
+  const colsHost = document.getElementById('roundtable-cols');
+
+  tabsHost.innerHTML = ROUNDTABLE_SETS.map((s, idx) => `
+    <button type="button" class="topic-tab" role="tab" aria-selected="${idx === state.roundtableIndex}" data-rt-idx="${idx}">
+      ${escapeHtml(s.title)}
+    </button>
+  `).join('');
+
+  tabsHost.querySelectorAll('button[data-rt-idx]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.roundtableIndex = Number(btn.dataset.rtIdx);
+      saveState();
+      renderRoundtable();
+    });
+  });
+
+  const current = ROUNDTABLE_SETS[state.roundtableIndex] || ROUNDTABLE_SETS[0];
+  noteEl.innerHTML = `<strong class="serif">圆桌张力：</strong>${escapeHtml(current.tension)}`;
+
+  colsHost.innerHTML = current.seats.map(seat => {
+    const author = AUTHOR_MAP[seat.authorId];
+    const art = ARTICLE_MAP[seat.articleId];
+    if (!author || !art) return '';
+    const onBoard = isOnBoard(author.id);
+    return `
+      <div class="seat-col">
+        <div class="seat-era">
+          <span class="seat-era-badge ${seat.isAi ? 'ai' : ''}">${escapeHtml(seat.era)}</span>
+        </div>
+        <div class="seat-author-row">
+          ${renderMarkSvg(author, 44)}
+          <div style="min-width:0;">
+            <button type="button" class="seat-author-name gwern-link" data-preview-type="author" data-preview-id="${author.id}">${escapeHtml(author.name)}</button>
+            <div class="seat-author-role">${escapeHtml(author.role)}</div>
+          </div>
+        </div>
+        <div class="lens-list">
+          ${author.lens.map(l => `<span class="lens-chip">${escapeHtml(l)}</span>`).join('')}
+        </div>
+        <p class="seat-when">${escapeHtml(author.when_to_consult)}</p>
+        <blockquote class="seat-quote">“${escapeHtml(author.quote_hook)}”</blockquote>
+        <div class="seat-footer">
+          <button type="button" class="btn btn-sm gwern-link" style="border-style:dotted;" data-preview-type="article" data-preview-id="${art.id}">
+            预览代表作 · ${art.est_minutes}′
+          </button>
+          <button type="button" class="btn btn-sm ${onBoard ? 'btn-sage' : ''}" data-toggle-board="${author.id}">
+            ${onBoard ? '已在席位 ✓' : '+ 邀入席位'}
+          </button>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function getFilteredArticles() {
+  return CORPUS.articles.filter(art => {
+    if (state.dilemmaFilter !== 'all') {
+      const hit = (art.dilemmas || []).some(d => d.id === state.dilemmaFilter);
+      if (!hit) return false;
+    }
+    if (state.helpFilter !== 'all' && art.help !== state.helpFilter) {
+      return false;
+    }
+    if (state.unreadOnly && state.readIds.includes(art.id)) {
+      return false;
+    }
+    return true;
+  });
+}
+
+function renderArticleStream() {
+  const list = document.getElementById('article-stream');
+  const countEl = document.getElementById('garden-count');
+  const items = getFilteredArticles();
+  countEl.textContent = String(items.length);
+
+  // 同步按钮激活态
+  document.querySelectorAll('#help-filter-tabs button[data-help]').forEach(btn => {
+    btn.setAttribute('aria-pressed', String(btn.dataset.help === state.helpFilter));
+  });
+  document.getElementById('btn-filter-unread').setAttribute('aria-pressed', String(state.unreadOnly));
+
+  if (items.length === 0) {
+    list.innerHTML = `<li style="padding:36px 0; text-align:center; color:var(--ink-3);">
+      <div>当前筛选组合下暂无匹配文章。</div>
+      <button type="button" class="btn btn-sm" id="btn-empty-garden-reset" style="margin-top:12px;">重置全部筛选</button>
+    </li>`;
+    document.getElementById('btn-empty-garden-reset')?.addEventListener('click', () => {
+      state.dilemmaFilter = 'all';
+      state.helpFilter = 'all';
+      state.unreadOnly = false;
+      saveState();
+      renderSalonDilemmaPills();
+      renderArticleStream();
+    });
+    return;
+  }
+
+  list.innerHTML = items.map(art => {
+    const author = AUTHOR_MAP[art.author_ids[0]];
+    const isRead = state.readIds.includes(art.id);
+    const helpLabel = HELP_LABELS[art.help] || art.help;
+    return `
+      <li class="article-row">
+        <div class="article-date-col">
+          ${renderDateMarkup(art)}
+          <span class="help-badge ${escapeHtml(art.help)}">${escapeHtml(helpLabel)}</span>
+          <span class="mono" style="font-size:11.5px; color:var(--ink-3);">${art.est_minutes} min</span>
+        </div>
+        <div class="article-main">
+          <div class="article-title-line">
+            <button type="button" class="article-title-btn gwern-link" data-preview-type="article" data-preview-id="${art.id}">
+              ${escapeHtml(art.title)}
+            </button>
+          </div>
+          <p class="article-summary">${escapeHtml(art.summary)}</p>
+          <div class="article-meta-row">
+            ${author ? `
+              <button type="button" class="author-inline-btn gwern-link" data-preview-type="author" data-preview-id="${author.id}">
+                ${renderMarkSvg(author, 22)}
+                <span>${escapeHtml(author.name)}</span>
+              </button>
+            ` : ''}
+            <span aria-hidden="true">·</span>
+            ${(art.mental_models || []).map(m => `
+              <button type="button" class="model-chip-inline" data-preview-type="model" data-preview-id="${escapeHtml(m)}" data-source-article="${art.id}">
+                ${escapeHtml(m)}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+        <div class="article-side-actions">
+          <button type="button" class="read-pill" data-toggle-read="${art.id}" aria-pressed="${isRead}">
+            ${isRead ? '已读 ✓' : '标记已读'}
+          </button>
+          <a href="${escapeHtml(art.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="font-size:12px;">
+            原文 ↗
+          </a>
+        </div>
+      </li>
+    `;
+  }).join('');
+}
+
+// ── Gwern 式两层递归原地预览弹窗系统 ──
+let hoverOpenTimer = null;
+let hoverCloseTimer = null;
+let layer1State = { open: false, pinned: false, type: null, id: null, anchorEl: null };
+let layer2State = { open: false, type: null, id: null, sourceArticleId: null };
+
+function isMobileViewport() {
+  return window.innerWidth < 768;
+}
+
+function clearHoverTimers() {
+  clearTimeout(hoverOpenTimer);
+  clearTimeout(hoverCloseTimer);
+}
+
+function positionGwernCard(cardEl, anchorEl, avoidRect = null) {
+  if (isMobileViewport()) {
+    cardEl.style.maxHeight = '';
+    return;
+  }
+  const vw = window.innerWidth;
+  const vh = window.innerHeight;
+  const margin = 12;
+
+  cardEl.style.maxHeight = 'min(76vh, 620px)';
+  let rect = cardEl.getBoundingClientRect();
+  const cardW = rect.width || 420;
+  let cardH = rect.height || 380;
+
+  let left = margin;
+  let top = margin;
+
+  if (avoidRect) {
+    // 第 2 层卡片：优先贴紧第 1 层右侧，空间不足则贴左侧，绝不越界
+    const rightSpace = vw - avoidRect.right - margin;
+    const leftSpace = avoidRect.left - margin;
+    if (rightSpace >= cardW + 10) {
+      left = avoidRect.right + 10;
+    } else if (leftSpace >= cardW + 10) {
+      left = avoidRect.left - cardW - 10;
+    } else {
+      left = Math.max(margin, vw - cardW - margin);
+    }
+    const availH = vh - margin * 2;
+    if (cardH > availH) {
+      cardEl.style.maxHeight = `${availH}px`;
+      cardH = availH;
+    }
+    top = Math.min(Math.max(margin, avoidRect.top), Math.max(margin, vh - cardH - margin));
+  } else if (anchorEl) {
+    const aRect = anchorEl.getBoundingClientRect();
+    left = Math.min(Math.max(margin, aRect.left), Math.max(margin, vw - cardW - margin));
+    const belowSpace = vh - aRect.bottom - margin - 8;
+    const aboveSpace = aRect.top - margin - 8;
+
+    if (belowSpace >= cardH || (belowSpace >= 240 && belowSpace >= aboveSpace)) {
+      const cap = Math.max(220, belowSpace);
+      if (cardH > cap) cardEl.style.maxHeight = `${cap}px`;
+      top = aRect.bottom + 8;
+    } else {
+      const cap = Math.max(220, aboveSpace);
+      if (cardH > cap) {
+        cardEl.style.maxHeight = `${cap}px`;
+        cardH = cap;
+      }
+      top = Math.max(margin, aRect.top - cardH - 8);
+    }
+  }
+
+  cardEl.style.left = `${Math.round(left)}px`;
+  cardEl.style.top = `${Math.round(top)}px`;
+}
+
+function syncMobileBackdropClass() {
+  const layer = document.getElementById('popover-layer');
+  const open = layer1State.open || layer2State.open;
+  if (isMobileViewport() && open) {
+    layer.classList.add('has-mobile-open');
+  } else {
+    layer.classList.remove('has-mobile-open');
+  }
+}
+
+function buildAuthorCardContent(author) {
+  const sigArt = ARTICLE_MAP[author.signature_article_id];
+  const authorArts = CORPUS.articles.filter(a => a.author_ids.includes(author.id));
+  const onBoard = isOnBoard(author.id);
+  const bodyHtml = `
+    <div style="display:flex; align-items:center; gap:12px;">
+      ${renderMarkSvg(author, 48)}
+      <div>
+        <div class="mono" style="font-size:11px; color:var(--ink-3);">NO.${String(author.catalog_no).padStart(3, '0')} · 收录 ${author.article_count} 篇</div>
+        <div style="font-size:13px; color:var(--ink-2);">${escapeHtml(author.role)}</div>
+      </div>
+    </div>
+    <div>
+      <div class="gwern-block-label">三把思想棱镜 LENS</div>
+      <div class="lens-list">${author.lens.map(l => `<span class="lens-chip">${escapeHtml(l)}</span>`).join('')}</div>
+    </div>
+    <div>
+      <div class="gwern-block-label">何时请教他 WHEN TO CONSULT</div>
+      <p style="margin:0; font-size:13.5px; color:var(--ink-2);">${escapeHtml(author.when_to_consult)}</p>
+    </div>
+    <p style="margin:0; font-size:13px; color:var(--ink-3);">${escapeHtml(author.bio)}</p>
+    ${authorArts.length > 0 ? `
+      <div>
+        <div class="gwern-block-label">本览代表篇目</div>
+        <div style="display:flex; flex-direction:column; gap:6px;">
+          ${authorArts.map(a => `
+            <button type="button" class="gwern-link" style="text-align:left; font-size:13.5px;" data-open-l1-article="${a.id}">
+              ${escapeHtml(a.title)} <span class="mono" style="font-size:11px; color:var(--ink-3);">(${a.date_status === 'undated' ? '源站未标日期' : a.published_at})</span>
+            </button>
+          `).join('')}
+        </div>
+      </div>
+    ` : (sigArt ? '' : '')}
+  `;
+  const footHtml = `
+    <button type="button" class="btn btn-sm ${onBoard ? 'btn-sage' : 'btn-primary'}" data-toggle-board="${author.id}">
+      ${onBoard ? '已在我的席位 ✓（移出）' : '+ 邀入我的席位'}
+    </button>
+    ${author.primary_site ? `<a href="${escapeHtml(author.primary_site.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm">主页 ${escapeHtml(author.primary_site.label)} ↗</a>` : ''}
+  `;
+  return { eyebrow: `思想委员 · NO.${String(author.catalog_no).padStart(3, '0')}`, title: `${author.name} · ${author.name_en}`, bodyHtml, footHtml };
+}
+
+function buildModelCardContent(modelName, sourceArticleId) {
+  const sourceArt = sourceArticleId ? ARTICLE_MAP[sourceArticleId] : null;
+  const sourceTags = new Set(sourceArt ? sourceArt.tags : []);
+  // 匹配相同模型或共享受控标签的跨文章关联
+  const related = CORPUS.articles.filter(a => {
+    if (a.mental_models.includes(modelName)) return true;
+    return a.tags.some(t => sourceTags.has(t));
+  }).slice(0, 5);
+
+  const matchedTags = (sourceArt ? sourceArt.tags : []).map(tid => TAG_MAP[tid]).filter(Boolean);
+
+  const bodyHtml = `
+    <div>
+      <div class="gwern-block-label">思维模型与跨文章关联索引</div>
+      <p style="margin:0; font-size:13.5px; color:var(--ink-2);">
+        「${escapeHtml(modelName)}」不仅是单篇观点，也可通过受控标签在以下跨时代篇目中互相印证：
+      </p>
+    </div>
+    ${matchedTags.length > 0 ? `
+      <div style="display:flex; flex-wrap:wrap; gap:6px;">
+        ${matchedTags.map(t => `<span class="lens-chip"># ${escapeHtml(t.name)}</span>`).join('')}
+      </div>
+    ` : ''}
+    <div style="display:flex; flex-direction:column; gap:8px;">
+      ${related.map(a => {
+        const auth = AUTHOR_MAP[a.author_ids[0]];
+        return `
+          <div style="padding:8px 10px; border:1px solid var(--hairline); background:var(--bg);">
+            <button type="button" class="gwern-link serif" style="text-align:left; font-size:14px; font-weight:700;" data-open-l1-article="${a.id}">
+              ${escapeHtml(a.title)}
+            </button>
+            <div style="font-size:12px; color:var(--ink-3); margin-top:2px;">
+              ${auth ? escapeHtml(auth.name) : ''} · ${a.date_status === 'undated' ? '源站未标日期' : escapeHtml(a.published_at)} · ${a.mental_models.join(' / ')}
+            </div>
+          </div>
+        `;
+      }).join('')}
+    </div>
+  `;
+  const footHtml = `<span style="font-size:12px; color:var(--ink-3);">点击任意篇目即可切换第 1 层预览</span>`;
+  return { eyebrow: '第 2 层 · 思维模型索引', title: modelName, bodyHtml, footHtml };
+}
+
+function buildArticleCardContent(art) {
+  const author = AUTHOR_MAP[art.author_ids[0]];
+  const isRead = state.readIds.includes(art.id);
+  const helpLabel = HELP_LABELS[art.help] || art.help;
+  const dateTag = art.date_status === 'undated' || !art.published_at
+    ? `<span class="date-badge undated">源站未标日期</span>`
+    : `<span class="mono" style="font-size:12px; color:var(--ink-2);">${escapeHtml(art.published_at)}</span>`;
+
+  const bodyHtml = `
+    <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px;">
+      ${dateTag}
+      <span class="help-badge ${escapeHtml(art.help)}">${escapeHtml(helpLabel)}</span>
+      <span class="mono" style="font-size:12px; color:var(--ink-3);">约 ${art.est_minutes} 分钟阅读</span>
+      ${author ? `
+        <button type="button" class="author-inline-btn gwern-link" data-open-l2-type="author" data-open-l2-id="${author.id}">
+          ${renderMarkSvg(author, 22)}
+          <span>${escapeHtml(author.name)}（看档案 →）</span>
+        </button>
+      ` : ''}
+    </div>
+    <div>
+      <div class="gwern-block-label">原创中文导读 SUMMARY</div>
+      <p style="margin:0; font-size:14px; color:var(--ink);">${escapeHtml(art.summary)}</p>
+    </div>
+    <div>
+      <div class="gwern-block-label">思维模型 MENTAL MODELS（点击展开第 2 层关联）</div>
+      <div style="display:flex; flex-wrap:wrap; gap:6px;">
+        ${art.mental_models.map(m => `
+          <button type="button" class="model-chip-inline" data-open-l2-type="model" data-open-l2-id="${escapeHtml(m)}" data-source-article="${art.id}">
+            ${escapeHtml(m)} ↗
+          </button>
+        `).join('')}
+      </div>
+    </div>
+    <div>
+      <div class="gwern-block-label">适用决策场景 DECISION SCENARIOS</div>
+      <ul class="gwern-scenarios">
+        ${art.decision_scenarios.map(s => `<li>${escapeHtml(s)}</li>`).join('')}
+      </ul>
+    </div>
+    <div style="display:flex; flex-wrap:wrap; gap:6px;">
+      ${(art.dilemmas || []).map(d => `<span class="lens-chip">${escapeHtml(DILEMMA_MAP[d.id]?.name || d.id)}</span>`).join('')}
+    </div>
+  `;
+
+  const footHtml = `
+    <button type="button" class="read-pill" data-toggle-read="${art.id}" aria-pressed="${isRead}">
+      ${isRead ? '已读 ✓' : '标记已读'}
+    </button>
+    <a href="${escapeHtml(art.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+      去读原文 ↗
+    </a>
+  `;
+  return { eyebrow: '第 1 层 · 原地预判', title: art.title, bodyHtml, footHtml };
+}
+
+function openLayer1(type, id, anchorEl, pin = true) {
+  const card = document.getElementById('gwern-card-1');
+  let content = null;
+  if (type === 'article' && ARTICLE_MAP[id]) content = buildArticleCardContent(ARTICLE_MAP[id]);
+  else if (type === 'author' && AUTHOR_MAP[id]) content = buildAuthorCardContent(AUTHOR_MAP[id]);
+  else if (type === 'model') content = buildModelCardContent(id, anchorEl?.dataset?.sourceArticle || null);
+  if (!content) return;
+
+  layer1State = { open: true, pinned: pin || isMobileViewport(), type, id, anchorEl };
+  closeLayer2();
+
+  document.getElementById('gwern-1-eyebrow').textContent = content.eyebrow;
+  document.getElementById('gwern-1-title').textContent = content.title;
+  document.getElementById('gwern-1-body').innerHTML = content.bodyHtml;
+  document.getElementById('gwern-1-foot').innerHTML = content.footHtml;
+
+  const pinBadge = document.getElementById('gwern-1-pin-badge');
+  pinBadge.textContent = layer1State.pinned ? '已固定 Pin' : '悬停预展';
+  pinBadge.classList.toggle('pinned', layer1State.pinned);
+
+  card.hidden = false;
+  syncMobileBackdropClass();
+  requestAnimationFrame(() => positionGwernCard(card, anchorEl));
+}
+
+function openLayer2(type, id, sourceArticleId = null) {
+  const card1 = document.getElementById('gwern-card-1');
+  const card2 = document.getElementById('gwern-card-2');
+  let content = null;
+  if (type === 'author' && AUTHOR_MAP[id]) content = buildAuthorCardContent(AUTHOR_MAP[id]);
+  else if (type === 'model') content = buildModelCardContent(id, sourceArticleId);
+  if (!content) return;
+
+  // 一旦展开第 2 层，自动固定第 1 层
+  layer1State.pinned = true;
+  const pinBadge = document.getElementById('gwern-1-pin-badge');
+  pinBadge.textContent = '已固定 Pin';
+  pinBadge.classList.add('pinned');
+
+  layer2State = { open: true, type, id, sourceArticleId };
+  document.getElementById('gwern-2-eyebrow').textContent = content.eyebrow;
+  document.getElementById('gwern-2-title').textContent = content.title;
+  document.getElementById('gwern-2-body').innerHTML = content.bodyHtml;
+  document.getElementById('gwern-2-foot').innerHTML = content.footHtml;
+
+  card2.hidden = false;
+  syncMobileBackdropClass();
+  requestAnimationFrame(() => {
+    const r1 = card1.hidden ? null : card1.getBoundingClientRect();
+    positionGwernCard(card2, null, r1);
+  });
+}
+
+function closeLayer2() {
+  layer2State = { open: false, type: null, id: null, sourceArticleId: null };
+  document.getElementById('gwern-card-2').hidden = true;
+  syncMobileBackdropClass();
+}
+
+function closeAllGwernCards() {
+  clearHoverTimers();
+  closeLayer2();
+  layer1State = { open: false, pinned: false, type: null, id: null, anchorEl: null };
+  document.getElementById('gwern-card-1').hidden = true;
+  syncMobileBackdropClass();
+}
+
+function refreshOpenGwernCards() {
+  const prevL2 = layer2State.open ? { ...layer2State } : null;
+  if (layer1State.open) {
+    openLayer1(layer1State.type, layer1State.id, layer1State.anchorEl, layer1State.pinned);
+  }
+  if (prevL2) {
+    openLayer2(prevL2.type, prevL2.id, prevL2.sourceArticleId);
+  }
+}
+
+// ── 视图 2：困境专题（4 组 15 项 + 3 步阶梯路径）──
+function renderDilemmasView() {
+  const grid = document.getElementById('dilemma-groups-grid');
+  grid.innerHTML = CORPUS.dilemmaGroups.map((g, idx) => `
+    <div class="dilemma-group-block">
+      <div class="eyebrow">GROUP 0${idx + 1}</div>
+      <h3 class="dilemma-group-title">${escapeHtml(g.name)}</h3>
+      <div>
+        ${g.dilemmas.map(d => {
+          const aCount = CORPUS.dilemmaCounts.authors[d.id] || 0;
+          const artCount = CORPUS.dilemmaCounts.articles[d.id] || 0;
+          const selected = state.selectedDilemmaId === d.id;
+          return `
+            <button type="button" class="dilemma-item-btn" data-select-dilemma="${d.id}" aria-selected="${selected}">
+              <div>
+                <div class="dilemma-item-name">${escapeHtml(d.name)}</div>
+                <div class="dilemma-item-ex">${escapeHtml(d.example)}</div>
+              </div>
+              <div class="dilemma-item-stat">${aCount} 位 / ${artCount} 篇</div>
+            </button>
+          `;
+        }).join('')}
+      </div>
+    </div>
+  `).join('');
+
+  grid.querySelectorAll('button[data-select-dilemma]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.selectedDilemmaId = btn.dataset.selectDilemma;
+      saveState();
+      renderDilemmasView();
+    });
+  });
+
+  renderDilemmaLadder();
+}
+
+function renderDilemmaLadder() {
+  const panel = document.getElementById('dilemma-ladder-panel');
+  const d = DILEMMA_MAP[state.selectedDilemmaId] || DILEMMA_MAP['ai-shift'];
+  const aCount = CORPUS.dilemmaCounts.authors[d.id] || 0;
+  const artCount = CORPUS.dilemmaCounts.articles[d.id] || 0;
+
+  // 为选定困境从 17 篇真实文章中遴选 3 步阶梯阅读路径
+  const matched = CORPUS.articles.filter(a => (a.dilemmas || []).some(x => x.id === d.id));
+  const pool = matched.length >= 3 ? matched : [...matched, ...CORPUS.articles.filter(a => !matched.includes(a))];
+
+  const step1 = pool.find(a => a.help === 'solace' || a.help === 'perspective' || a.help === 'exemplar') || pool[0];
+  const step2 = pool.find(a => a.id !== step1?.id && (a.help === 'perspective' || a.help === 'method')) || pool[1] || pool[0];
+  const step3 = pool.find(a => a.id !== step1?.id && a.id !== step2?.id && a.help === 'method') || pool.find(a => a.id !== step1?.id && a.id !== step2?.id) || pool[2] || pool[0];
+
+  const steps = [
+    { label: '第 1 步 · 先止痛 / 换视角', desc: '拆掉当下最先困住你的执念或叙事滤镜', art: step1 },
+    { label: '第 2 步 · 拆解底层框架', desc: '辨明激励、边界与真正决定长期胜算的结构', art: step2 },
+    { label: '第 3 步 · 落地行动与风控', desc: '把思考转为低成本可验证的小步实践', art: step3 }
+  ];
+
+  panel.innerHTML = `
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:12px;">
+      <div>
+        <div class="eyebrow">${escapeHtml(d.groupName)} · 3 步阶梯阅读路径</div>
+        <h3 class="serif" style="font-size:24px; margin:6px 0 4px;">${escapeHtml(d.name)}</h3>
+        <p style="margin:0; color:var(--ink-2); font-size:14px;">${escapeHtml(d.example)}（全库收录 ${aCount} 位主命中委员 / ${artCount} 篇关联长文）</p>
+      </div>
+      <button type="button" class="btn btn-primary btn-sm" id="btn-dilemma-to-garden">在花园中仅看此困境 →</button>
+    </div>
+    <div class="ladder-steps">
+      ${steps.map(st => {
+        const a = st.art;
+        const auth = a ? AUTHOR_MAP[a.author_ids[0]] : null;
+        return `
+          <div class="ladder-step">
+            <div class="step-tag">${st.label}</div>
+            <div style="font-size:12.5px; color:var(--ink-3);">${st.desc}</div>
+            ${a ? `
+              <button type="button" class="gwern-link serif" style="text-align:left; font-size:16.5px; font-weight:700;" data-preview-type="article" data-preview-id="${a.id}">
+                ${escapeHtml(a.title)}
+              </button>
+              <p style="margin:0; font-size:13.5px; color:var(--ink-2); flex:1;">${escapeHtml(a.summary)}</p>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding-top:8px; border-top:1px dashed var(--hairline);">
+                ${auth ? `<button type="button" class="gwern-link" style="font-size:12.5px;" data-preview-type="author" data-preview-id="${auth.id}">${escapeHtml(auth.name)}</button>` : ''}
+                <span class="mono" style="font-size:11.5px; color:var(--ink-3);">${a.date_status === 'undated' ? '源站未标日期' : escapeHtml(a.published_at)}</span>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('')}
+    </div>
+  `;
+
+  document.getElementById('btn-dilemma-to-garden').addEventListener('click', () => {
+    state.dilemmaFilter = d.id;
+    saveState();
+    setView('salon');
+  });
+}
+
+// ── 视图 3：委员名录 ──
+function renderMembersView() {
+  const categories = ['all', ...Array.from(new Set(CORPUS.tags.map(t => t.category)))];
+  const catHost = document.getElementById('member-category-pills');
+  catHost.innerHTML = categories.map(cat => `
+    <button type="button" class="pill" data-member-cat="${escapeHtml(cat)}" aria-pressed="${state.memberTagCategory === cat}">
+      ${cat === 'all' ? '全部标签域' : escapeHtml(cat)}
+    </button>
+  `).join('');
+  catHost.querySelectorAll('button[data-member-cat]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.memberTagCategory = btn.dataset.memberCat;
+      saveState();
+      renderMembersView();
+    });
+  });
+
+  const dilHost = document.getElementById('member-dilemma-pills');
+  const dilIds = ['all', ...CORPUS.dilemmaGroups.flatMap(g => g.dilemmas.map(d => d.id))];
+  dilHost.innerHTML = dilIds.map(id => `
+    <button type="button" class="pill" data-member-dil="${id}" aria-pressed="${state.memberDilemmaFilter === id}">
+      ${id === 'all' ? '全部困境' : escapeHtml(DILEMMA_MAP[id]?.name || id)}
+    </button>
+  `).join('');
+  dilHost.querySelectorAll('button[data-member-dil]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.memberDilemmaFilter = btn.dataset.memberDil;
+      saveState();
+      renderMembersView();
+    });
+  });
+
+  // 计算每位委员关联到的标签域
+  const authorCategoryMap = {};
+  for (const art of CORPUS.articles) {
+    const cats = art.tags.map(tid => TAG_MAP[tid]?.category).filter(Boolean);
+    for (const aid of art.author_ids) {
+      authorCategoryMap[aid] = authorCategoryMap[aid] || new Set();
+      cats.forEach(c => authorCategoryMap[aid].add(c));
+    }
+  }
+
+  const filtered = CORPUS.authors.filter(a => {
+    if (state.memberDilemmaFilter !== 'all' && !a.primary_dilemmas.includes(state.memberDilemmaFilter)) {
+      return false;
+    }
+    if (state.memberTagCategory !== 'all') {
+      const cats = authorCategoryMap[a.id];
+      if (!cats || !cats.has(state.memberTagCategory)) return false;
+    }
+    return true;
+  });
+
+  const grid = document.getElementById('members-grid');
+  if (filtered.length === 0) {
+    grid.innerHTML = `<div style="padding:36px; color:var(--ink-3); grid-column:1/-1; text-align:center;">
+      <div>当前组合下暂无匹配委员。</div>
+      <button type="button" class="btn btn-sm" id="btn-empty-members-reset" style="margin-top:12px;">重置名录筛选</button>
+    </div>`;
+    document.getElementById('btn-empty-members-reset')?.addEventListener('click', () => {
+      state.memberTagCategory = 'all';
+      state.memberDilemmaFilter = 'all';
+      saveState();
+      renderMembersView();
+    });
+    return;
+  }
+
+  grid.innerHTML = filtered.map(a => {
+    const onBoard = isOnBoard(a.id);
+    return `
+      <article class="member-cell">
+        <div class="member-head">
+          <div class="member-identity">
+            ${renderMarkSvg(a, 46)}
+            <div style="min-width:0;">
+              <div class="member-no">NO.${String(a.catalog_no).padStart(3, '0')} · ${a.article_count} 篇</div>
+              <button type="button" class="member-name gwern-link" data-preview-type="author" data-preview-id="${a.id}">${escapeHtml(a.name)}</button>
+              <div class="member-role">${escapeHtml(a.role)}</div>
+            </div>
+          </div>
+          <button type="button" class="btn btn-sm ${onBoard ? 'btn-sage' : ''}" data-toggle-board="${a.id}">
+            ${onBoard ? '已在席 ✓' : '+ 入席'}
+          </button>
+        </div>
+        <div class="lens-list">
+          ${a.lens.map(l => `<span class="lens-chip">${escapeHtml(l)}</span>`).join('')}
+        </div>
+        <p style="margin:0; font-size:13.5px; color:var(--ink-2); flex:1;">${escapeHtml(a.when_to_consult)}</p>
+        <div style="display:flex; flex-wrap:wrap; gap:6px; padding-top:8px; border-top:1px dashed var(--hairline);">
+          ${a.primary_dilemmas.map(did => `<span class="mono" style="font-size:11px; color:var(--ink-3);">#${escapeHtml(DILEMMA_MAP[did]?.name || did)}</span>`).join('')}
+        </div>
+      </article>
+    `;
+  }).join('');
+}
+
+// ── 视图 4：我的席位 ──
+function generateRoundtablePromptText(topicText) {
+  const topic = (topicText || '').trim() || '面对 AI 时代的能力重构，我该如何确立未来 3 年最值得投入的个人定位与护城河？';
+  const members = state.boardIds.map(id => AUTHOR_MAP[id]).filter(Boolean);
+  if (members.length === 0) {
+    return `请先在「沙龙花园」或「委员名录」中邀请至少 1 位委员入席，以生成专属圆桌 Prompt。\n\n当前议题：${topic}`;
+  }
+  const roster = members.map((m, idx) =>
+    `${idx + 1}. ${m.name}（${m.role}）\n   - 棱镜：${m.lens.join(' · ')}\n   - 请教准则：${m.when_to_consult}`
+  ).join('\n');
+
+  return `你现在扮演「人生董事会」圆桌主持人，请严格依照以下 ${members.length} 位委员各自的真实思想棱镜（不要编造立场，也不要替我直接下结论）展开圆桌推演：
+
+【入席委员】
+${roster}
+
+【我的当下议题】
+${topic}
+
+【推演要求】
+1. 位置校准：先用一句话重述我这个提问背后的隐含假设或定位盲区。
+2. 圆桌交锋：让上述委员按各自棱镜依次发声，明确指出彼此之间的分歧与制衡点。
+3. 独立思考反问：不要直接替我拍板，在最后提出 3 个迫使我亲自回答的尖锐反问，并给出 1 个明天就能低成本验证的小行动。`;
+}
+
+function renderBoardView() {
+  document.getElementById('board-count-heading').textContent = String(state.boardIds.length);
+  document.getElementById('board-hash-preview').textContent = encodeShareHash(state.boardIds);
+
+  const listEl = document.getElementById('board-slots-list');
+  const filled = state.boardIds.map(id => AUTHOR_MAP[id]).filter(Boolean);
+  const emptyCount = MAX_BOARD - filled.length;
+
+  listEl.innerHTML = filled.map((a, idx) => `
+    <div class="seat-slot-item">
+      <div style="display:flex; align-items:center; gap:12px; min-width:0;">
+        <span class="mono" style="font-size:11.5px; color:var(--ink-3);">0${idx + 1}</span>
+        ${renderMarkSvg(a, 36)}
+        <div style="min-width:0;">
+          <button type="button" class="gwern-link serif" style="font-weight:700; font-size:15px;" data-preview-type="author" data-preview-id="${a.id}">${escapeHtml(a.name)}</button>
+          <div style="font-size:12px; color:var(--ink-3);">${escapeHtml(a.lens.join(' · '))}</div>
+        </div>
+      </div>
+      <button type="button" class="btn btn-sm" data-toggle-board="${a.id}">移出</button>
+    </div>
+  `).join('') + (emptyCount > 0 ? `<div class="seat-slot-empty">还可再邀 ${emptyCount} 位思想委员入席（最多 ${MAX_BOARD} 席）</div>` : '');
+
+  const notesEl = document.getElementById('personal-notes-input');
+  if (notesEl.value !== state.notes) notesEl.value = state.notes;
+
+  const topicEl = document.getElementById('board-topic-input');
+  if (topicEl.value !== state.topicInput) topicEl.value = state.topicInput;
+
+  document.getElementById('board-prompt-output').textContent = generateRoundtablePromptText(state.topicInput);
+}
+
+// ── 全局 ⌘K 检索 ──
+function openSearchDialog() {
+  const dlg = document.getElementById('search-dialog');
+  if (!dlg.open) dlg.showModal();
+  const inp = document.getElementById('global-search-input');
+  inp.focus();
+  renderSearchResults(inp.value);
+}
+
+function renderSearchResults(query) {
+  const q = (query || '').trim().toLowerCase();
+  const body = document.getElementById('search-results-body');
+
+  const authorHits = CORPUS.authors.filter(a => {
+    if (!q) return true;
+    const hay = `${a.name} ${a.name_en} ${a.role} ${a.lens.join(' ')} ${a.when_to_consult}`.toLowerCase();
+    return hay.includes(q);
+  }).slice(0, 6);
+
+  const artHits = CORPUS.articles.filter(a => {
+    if (!q) return true;
+    const authName = AUTHOR_MAP[a.author_ids[0]]?.name || '';
+    const dateFlag = a.date_status === 'undated' ? 'undated 未标日期' : (a.published_at || '');
+    const hay = `${a.title} ${authName} ${a.summary} ${a.mental_models.join(' ')} ${a.decision_scenarios.join(' ')} ${dateFlag}`.toLowerCase();
+    return hay.includes(q);
+  }).slice(0, 8);
+
+  if (authorHits.length === 0 && artHits.length === 0) {
+    body.innerHTML = `<div style="padding:28px; text-align:center; color:var(--ink-3);">未找到与「${escapeHtml(query)}」匹配的委员或长文。</div>`;
+    return;
+  }
+
+  body.innerHTML = `
+    ${authorHits.length > 0 ? `
+      <div class="eyebrow" style="margin:4px 0 8px;">思想委员（${authorHits.length}）</div>
+      <div>
+        ${authorHits.map(a => `
+          <button type="button" class="search-result-item" data-search-pick-type="author" data-search-pick-id="${a.id}">
+            <div style="display:flex; align-items:center; gap:10px;">
+              ${renderMarkSvg(a, 30)}
+              <div>
+                <div class="serif" style="font-weight:700; font-size:15px;">${escapeHtml(a.name)}</div>
+                <div style="font-size:12.5px; color:var(--ink-3);">${escapeHtml(a.lens.join(' · '))}</div>
+              </div>
+            </div>
+            <span class="mono" style="font-size:11.5px; color:var(--ink-3);">NO.${String(a.catalog_no).padStart(3, '0')}</span>
+          </button>
+        `).join('')}
+      </div>
+    ` : ''}
+    ${artHits.length > 0 ? `
+      <div class="eyebrow" style="margin:16px 0 8px;">长文与思维模型（${artHits.length}）</div>
+      <div>
+        ${artHits.map(a => {
+          const auth = AUTHOR_MAP[a.author_ids[0]];
+          return `
+            <button type="button" class="search-result-item" data-search-pick-type="article" data-search-pick-id="${a.id}">
+              <div style="min-width:0;">
+                <div class="serif" style="font-weight:700; font-size:15px;">${escapeHtml(a.title)}</div>
+                <div style="font-size:12.5px; color:var(--ink-3);">${auth ? escapeHtml(auth.name) : ''} · ${escapeHtml(a.mental_models.join(' · '))}</div>
+              </div>
+              <span class="mono" style="font-size:11.5px; color:var(--ink-3); white-space:nowrap;">${a.date_status === 'undated' ? '未标日期' : escapeHtml(a.published_at)}</span>
+            </button>
+          `;
+        }).join('')}
+      </div>
+    ` : ''}
+  `;
+
+  body.querySelectorAll('button[data-search-pick-type]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const t = btn.dataset.searchPickType;
+      const id = btn.dataset.searchPickId;
+      document.getElementById('search-dialog').close();
+      openLayer1(t, id, document.getElementById('btn-open-search'), true);
+    });
+  });
+}
+
+// ── Skill 快捷模态框 ──
+function openSkillDialog() {
+  const dlg = document.getElementById('skill-dialog');
+  const body = document.getElementById('skill-dialog-body');
+  const promptText = generateRoundtablePromptText(state.topicInput);
+
+  body.innerHTML = `
+    <p style="margin:0 0 12px; font-size:14px; color:var(--ink-2);">
+      当前已入席 <strong>${state.boardIds.length} / ${MAX_BOARD}</strong> 位委员。你可在此直接修改当下议题并复制圆桌 Prompt，或前往「我的席位」管理分享链接。
+    </p>
+    <label for="modal-topic-input" class="field-label">当下议题</label>
+    <input id="modal-topic-input" type="text" class="text-input" value="${escapeHtml(state.topicInput)}" placeholder="输入你当前卡住的问题…">
+    <pre class="prompt-preview" id="modal-prompt-preview">${escapeHtml(promptText)}</pre>
+    <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px;">
+      <button type="button" class="btn btn-primary" id="btn-modal-copy-prompt">复制圆桌 Prompt</button>
+      <button type="button" class="btn" id="btn-modal-goto-board">前往我的席位管理 →</button>
+    </div>
+    <div id="modal-copy-fallback" class="copy-fallback-box" hidden>
+      <textarea readonly class="text-area mono" id="modal-fallback-textarea" aria-label="可手动复制的 Prompt"></textarea>
+    </div>
+    <details style="border-top:1px solid var(--hairline); padding-top:12px;">
+      <summary style="cursor:pointer; font-size:13px; font-weight:600; color:var(--ink-2);">CLI Skill 安装与脚本检索（可选）</summary>
+      <pre class="prompt-preview" style="margin-top:8px;">npx skills add Wjiajie/life-committee --skill life-committee
+python scripts/lookup.py --dilemma ai-shift --limit 5</pre>
+    </details>
+  `;
+
+  dlg.showModal();
+
+  const modalInput = document.getElementById('modal-topic-input');
+  modalInput.addEventListener('input', () => {
+    state.topicInput = modalInput.value;
+    saveState();
+    document.getElementById('modal-prompt-preview').textContent = generateRoundtablePromptText(state.topicInput);
+  });
+  document.getElementById('btn-modal-copy-prompt').addEventListener('click', () => {
+    safeCopy(generateRoundtablePromptText(state.topicInput), 'modal-copy-fallback', 'modal-fallback-textarea', '已复制 AI 圆桌 Prompt');
+  });
+  document.getElementById('btn-modal-goto-board').addEventListener('click', () => {
+    dlg.close();
+    setView('board');
+  });
+}
+
+// ── 同步所有视图状态 ──
+function syncAllViewsAfterMutation() {
+  document.getElementById('nav-board-count').textContent = String(state.boardIds.length);
+  renderRoundtable();
+  renderArticleStream();
+  if (state.view === 'dilemmas') renderDilemmasView();
+  if (state.view === 'members') renderMembersView();
+  if (state.view === 'board') renderBoardView();
+  refreshOpenGwernCards();
+}
+
+// ── 对话框 closedby 回退兼容（Safari 等未支持 closedby 属性的浏览器）──
+function attachClosedByFallback(dialogEl) {
+  if ('closedBy' in HTMLDialogElement.prototype) return;
+  let pressedOutside = false;
+  const outside = (e) => {
+    const r = dialogEl.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  dialogEl.addEventListener('pointerdown', (e) => { pressedOutside = outside(e); });
+  dialogEl.addEventListener('pointerup', (e) => { if (pressedOutside && outside(e)) dialogEl.close(); });
+}
+
+// ── 事件委托与初始化 ──
+function bindGlobalEvents() {
+  // 导航按钮
+  document.querySelectorAll('[data-nav]').forEach(btn => {
+    btn.addEventListener('click', () => setView(btn.dataset.nav));
+  });
+
+  // 主题切换
+  document.getElementById('btn-theme-toggle').addEventListener('click', () => {
+    const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    applyTheme(next, true);
+  });
+
+  // 顶部检索与 Skill 按钮
+  document.getElementById('btn-open-search').addEventListener('click', openSearchDialog);
+  document.getElementById('btn-hero-skill').addEventListener('click', openSkillDialog);
+  document.getElementById('btn-simulate-share').addEventListener('click', simulateIncomingShareLink);
+  document.getElementById('btn-board-simulate-share').addEventListener('click', simulateIncomingShareLink);
+
+  // 分享横幅按钮
+  document.getElementById('btn-import-merge').addEventListener('click', applyImportMerge);
+  document.getElementById('btn-import-replace').addEventListener('click', applyImportReplace);
+  document.getElementById('btn-import-preview').addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (!pendingImportIds) return;
+    openLayer1('author', pendingImportIds[0], document.getElementById('import-banner'), true);
+  });
+  document.getElementById('btn-import-dismiss').addEventListener('click', () => {
+    document.getElementById('import-banner').hidden = true;
+    pendingImportIds = null;
+  });
+
+  // 换一组圆桌对撞
+  document.getElementById('btn-shuffle-roundtable').addEventListener('click', () => {
+    state.roundtableIndex = (state.roundtableIndex + 1) % ROUNDTABLE_SETS.length;
+    saveState();
+    renderRoundtable();
+  });
+
+  // 花园筛选控制
+  document.getElementById('help-filter-tabs').addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-help]');
+    if (!btn) return;
+    state.helpFilter = btn.dataset.help;
+    saveState();
+    renderArticleStream();
+  });
+  document.getElementById('btn-filter-unread').addEventListener('click', () => {
+    state.unreadOnly = !state.unreadOnly;
+    saveState();
+    renderArticleStream();
+  });
+  document.getElementById('btn-reset-filters').addEventListener('click', () => {
+    state.dilemmaFilter = 'all';
+    state.helpFilter = 'all';
+    state.unreadOnly = false;
+    saveState();
+    renderSalonDilemmaPills();
+    renderArticleStream();
+  });
+
+  // 我的席位页面操作
+  document.getElementById('board-topic-input').addEventListener('input', (e) => {
+    state.topicInput = e.target.value;
+    saveState();
+    document.getElementById('board-prompt-output').textContent = generateRoundtablePromptText(state.topicInput);
+  });
+  document.getElementById('personal-notes-input').addEventListener('input', (e) => {
+    state.notes = e.target.value;
+    saveState();
+  });
+  document.getElementById('btn-copy-board-prompt').addEventListener('click', () => {
+    safeCopy(generateRoundtablePromptText(state.topicInput), 'prompt-copy-fallback', 'prompt-fallback-textarea', '已复制圆桌 Prompt');
+  });
+  document.getElementById('btn-copy-share-link').addEventListener('click', () => {
+    const url = `${window.location.href.split('#')[0]}${encodeShareHash(state.boardIds)}`;
+    safeCopy(url, 'share-copy-fallback', 'share-fallback-input', `已复制 #v2. 分享链接（${state.boardIds.length} 席）`);
+  });
+  document.getElementById('btn-preset-classic-ai').addEventListener('click', () => {
+    state.boardIds = ['naval-ravikant', 'ethan-mollick', 'paul-graham', 'charlie-munger', 'bertrand-russell'];
+    saveState();
+    showToast('已载入经典 × AI 五席圆桌');
+    syncAllViewsAfterMutation();
+  });
+  document.getElementById('btn-board-clear').addEventListener('click', () => {
+    state.boardIds = [];
+    saveState();
+    showToast('已清空董事会席位');
+    syncAllViewsAfterMutation();
+  });
+
+  // 全局点击委托（入席、标记已读、触发第 1 / 第 2 层 Gwern 预览）
+  document.addEventListener('click', (e) => {
+    const boardBtn = e.target.closest('[data-toggle-board]');
+    if (boardBtn) {
+      toggleBoardMember(boardBtn.dataset.toggleBoard);
+      return;
+    }
+    const readBtn = e.target.closest('[data-toggle-read]');
+    if (readBtn) {
+      toggleReadArticle(readBtn.dataset.toggleRead);
+      return;
+    }
+    const l2Btn = e.target.closest('[data-open-l2-type]');
+    if (l2Btn) {
+      openLayer2(l2Btn.dataset.openL2Type, l2Btn.dataset.openL2Id, l2Btn.dataset.sourceArticle || null);
+      return;
+    }
+    const l1SwitchBtn = e.target.closest('[data-open-l1-article]');
+    if (l1SwitchBtn) {
+      openLayer1('article', l1SwitchBtn.dataset.openL1Article, layer1State.anchorEl, true);
+      return;
+    }
+    const previewTrigger = e.target.closest('[data-preview-type]');
+    if (previewTrigger) {
+      clearHoverTimers();
+      openLayer1(previewTrigger.dataset.previewType, previewTrigger.dataset.previewId, previewTrigger, true);
+      return;
+    }
+    // 点击空白处关闭已钉住的预览层（不关闭 dialog）
+    if ((layer1State.open || layer2State.open) && !e.target.closest('.gwern-card')) {
+      closeAllGwernCards();
+    }
+  });
+
+  // 桌面端（>= 768px）210ms 悬停预展（移动端严格禁 hover）
+  document.addEventListener('mouseover', (e) => {
+    if (isMobileViewport()) return;
+    const trigger = e.target.closest('[data-preview-type]');
+    if (trigger) {
+      clearHoverTimers();
+      if (layer1State.open && layer1State.pinned) return;
+      hoverOpenTimer = setTimeout(() => {
+        if (!layer1State.pinned) {
+          openLayer1(trigger.dataset.previewType, trigger.dataset.previewId, trigger, false);
+        }
+      }, 210);
+      return;
+    }
+    if (e.target.closest('.gwern-card')) {
+      clearTimeout(hoverCloseTimer);
+    }
+  });
+
+  document.addEventListener('mouseout', (e) => {
+    if (isMobileViewport()) return;
+    const fromTrigger = e.target.closest('[data-preview-type]');
+    const fromCard = e.target.closest('.gwern-card');
+    if (fromTrigger || fromCard) {
+      clearTimeout(hoverOpenTimer);
+      if (layer1State.open && !layer1State.pinned) {
+        clearTimeout(hoverCloseTimer);
+        hoverCloseTimer = setTimeout(() => {
+          const hoveredCard = document.querySelector('.gwern-card:hover');
+          const hoveredTrigger = document.querySelector('[data-preview-type]:hover');
+          if (!hoveredCard && !hoveredTrigger && !layer1State.pinned) {
+            closeAllGwernCards();
+          }
+        }, 240);
+      }
+    }
+  });
+
+  // 预览卡关闭按钮
+  document.getElementById('gwern-1-close').addEventListener('click', closeAllGwernCards);
+  document.getElementById('gwern-2-close').addEventListener('click', closeLayer2);
+
+  // 搜索框 IME-safe 输入过滤
+  const searchInp = document.getElementById('global-search-input');
+  searchInp.addEventListener('input', () => renderSearchResults(searchInp.value));
+  searchInp.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      if (e.isComposing || e.keyCode === 229) return;
+      e.preventDefault();
+      const firstHit = document.querySelector('#search-results-body button[data-search-pick-type]');
+      if (firstHit) firstHit.click();
+    }
+  });
+
+  // 全局快捷键：⌘K / Ctrl+K（输入聚焦时不冲突），Esc 逐层关闭
+  document.addEventListener('keydown', (e) => {
+    const active = document.activeElement;
+    const isTyping = active && (
+      active.tagName === 'INPUT' ||
+      active.tagName === 'TEXTAREA' ||
+      active.isContentEditable
+    );
+
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+      if (isTyping) return;
+      e.preventDefault();
+      const dlg = document.getElementById('search-dialog');
+      if (dlg.open) dlg.close();
+      else openSearchDialog();
+      return;
+    }
+
+    if (e.key === 'Escape') {
+      if (layer2State.open) {
+        e.preventDefault();
+        e.stopPropagation();
+        closeLayer2();
+        return;
+      }
+      if (layer1State.open) {
+        e.preventDefault();
+        e.stopPropagation();
+        closeAllGwernCards();
+      }
+    }
+  });
+
+  attachClosedByFallback(document.getElementById('search-dialog'));
+  attachClosedByFallback(document.getElementById('skill-dialog'));
+
+  window.addEventListener('hashchange', () => {
+    const hashIds = parseShareHash(window.location.hash);
+    if (hashIds && hashIds.length > 0) {
+      openShareImportBanner(hashIds);
+    }
+  });
+}
+
+// ── 启动入口 ──
+initTheme();
+bindGlobalEvents();
+const initialHashIds = parseShareHash(window.location.hash);
+if (initialHashIds && initialHashIds.length > 0) {
+  openShareImportBanner(initialHashIds);
+}
+document.getElementById('nav-board-count').textContent = String(state.boardIds.length);
+renderSalonDilemmaPills();
+renderRoundtable();
+renderArticleStream();
+setView(state.view || 'salon');
+</script>
+</body>
+</html>

@@ -206,3 +206,103 @@ export type SavedState = {
   readArticles: string[];
   note: string;
 };
+
+export type ThemePreference = "system" | "light" | "dark";
+export type AtlasMode = "sectors" | "zones";
+export type AtlasTheme = "cosmic" | "archival";
+export type DebateStyle = "sharp" | "balanced" | "socratic";
+
+export type UserPreferences = {
+  theme: ThemePreference;
+  atlasMode: AtlasMode;
+  atlasTheme: AtlasTheme;
+  hoverPreview: boolean;
+  debateStyle: DebateStyle;
+  includeNotesInPrompt: boolean;
+  includeArticleBriefs: boolean;
+};
+
+export type UserCacheData = {
+  roundtableSeats: SavedMemberEntry[];
+  savedMembers: SavedMemberEntry[];
+  readArticles: string[];
+  wantToReadArticles: string[];
+  debateTopic: string;
+  note: string;
+  prismPair: [string, string];
+};
+
+export type UserCacheState = {
+  schemaVersion: 3;
+  updatedAt: string;
+  lastBackupAt: string | null;
+  preferences: UserPreferences;
+  data: UserCacheData;
+};
+
+export type BackupEnvelopeV3 = {
+  app: "life-committee";
+  format: "life-committee-backup";
+  schemaVersion: 3;
+  exportedAt: string;
+  summary: {
+    roundtableSeatCount: number;
+    savedMemberCount: number;
+    readArticleCount: number;
+    wantToReadCount: number;
+    hasDebateTopic: boolean;
+    hasPrivateNote: boolean;
+  };
+  preferences: UserPreferences;
+  data: UserCacheData;
+};
+
+/** 供思想星图、圆桌与双人棱镜消费的精简全库委员节点 */
+export type AtlasMemberNode = {
+  id: string;
+  catalog_no?: number;
+  name: string;
+  name_en: string | null;
+  role: string;
+  mark: MarkDef;
+  avatar: string | null;
+  featured: boolean;
+  article_count: number;
+  primary_dilemmas: string[];
+  all_dilemmas: string[];
+  tags: string[];
+  lens: string[];
+  when_to_consult: string;
+  quote_hook: string;
+  sig_id: string | null;
+  sig_title: string | null;
+  sig_url: string | null;
+  sig_date: string | null;
+  sig_status: DateStatus;
+  sig_minutes: number | null;
+  sig_models: string[];
+};
+
+export type AtlasSector = {
+  id: string;
+  code: string;
+  name: string;
+  shortName: string;
+  subtitle: string;
+  accentHex: string;
+  tagIds: string[];
+  memberIds: string[];
+  articleCount: number;
+};
+
+export type AtlasZone = {
+  id: string;
+  code: string;
+  name: string;
+  example: string;
+  groupId: string;
+  groupName: string;
+  primaryMemberIds: string[];
+  secondaryMemberIds: string[];
+  allMemberIds: string[];
+};

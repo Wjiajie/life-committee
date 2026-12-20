@@ -11,8 +11,8 @@ import {
 export async function generateMetadata(): Promise<Metadata> {
   const authors = await loadAuthors();
   return {
-    title: "委员会全景",
-    description: `自由浏览与筛选人生董事会全部 ${authors.length} 位思想者、思维透镜与代表长文。`,
+    title: "委员会图谱",
+    description: `浏览与筛选人生董事会 ${authors.length} 位思想者及其代表长文。`,
   };
 }
 

@@ -2,9 +2,10 @@
 
 import Link from "next/link";
 import { Mark } from "@/components/Mark";
-import { SaveButton } from "@/components/SaveButton";
-import { useSavedStore } from "@/lib/saved-storage";
+import { PreviewTrigger } from "@/components/PreviewTrigger";
+import { RoundtableSeatButton } from "@/components/RoundtableSeatButton";
 import type { MemberMiniCard } from "@/lib/types";
+import { useUserCache } from "@/lib/user-cache";
 
 type Props = {
   member: MemberMiniCard;
@@ -19,11 +20,19 @@ export function MemberCard({
   badge,
   showQuote = true,
 }: Props) {
-  const saved = useSavedStore();
-  const isSaved = saved.members.some((m) => m.id === member.id);
+  const cache = useUserCache();
+  const isSeated = cache.data.roundtableSeats.some((s) => s.id === member.id);
+  const isSaved =
+    isSeated || cache.data.savedMembers.some((m) => m.id === member.id);
 
   return (
-    <article className="cv-card group relative flex flex-col rounded-[3px] border border-border bg-surface transition-colors hover:border-control">
+    <article
+      className={`cv-card group relative flex flex-col rounded-[3px] border bg-surface transition-colors ${
+        isSeated
+          ? "border-accent/65"
+          : "border-border hover:border-control"
+      }`}
+    >
       <div className="relative">
         <Link
           href={`/members/${member.id}/`}
@@ -51,13 +60,13 @@ export function MemberCard({
       <div className="flex flex-1 flex-col p-4">
         <div className="flex items-baseline justify-between gap-2">
           <div className="min-w-0">
-            <h3 className="text-[0.98rem] font-semibold leading-snug text-text">
-              <Link
-                href={`/members/${member.id}/`}
-                className="no-underline hover:underline"
+            <h3 className="font-serif-display text-[1rem] font-bold leading-snug text-text">
+              <PreviewTrigger
+                target={{ kind: "author", id: member.id }}
+                className="font-serif-display font-bold text-text"
               >
                 {member.name}
-              </Link>
+              </PreviewTrigger>
             </h3>
             {member.name_en && member.name_en !== member.name ? (
               <p className="truncate text-xs text-text-3" lang="en">
@@ -82,18 +91,25 @@ export function MemberCard({
           </p>
         ) : null}
 
-        <div className="mt-auto flex items-center justify-between gap-2 pt-3.5">
-          <div className="flex flex-wrap gap-1">
-            {member.primary_dilemmas.slice(0, 2).map((did) => (
-              <span
-                key={did}
-                className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-xs text-text-3"
-              >
-                {dilemmaNames?.[did] || did}
-              </span>
-            ))}
-          </div>
-          <SaveButton
+        <div className="mt-3 flex flex-wrap gap-1">
+          {member.primary_dilemmas.slice(0, 2).map((did) => (
+            <span
+              key={did}
+              className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-[11px] text-text-3"
+            >
+              {dilemmaNames?.[did] || did}
+            </span>
+          ))}
+        </div>
+
+        <div className="mt-auto flex flex-wrap items-center justify-between gap-1.5 border-t border-border/70 pt-3">
+          <Link
+            href={`/members/${member.id}/`}
+            className="text-xs font-medium text-text-2 no-underline hover:text-accent"
+          >
+            人物志 →
+          </Link>
+          <RoundtableSeatButton
             authorId={member.id}
             authorName={member.name}
             compact

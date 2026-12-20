@@ -1,0 +1,3125 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%238C3B2B' stroke-width='3' stroke-dasharray='52 24'/%3E%3Ctext x='16' y='20.5' text-anchor='middle' font-size='13' font-family='serif' fill='%23151412'%3E%E8%91%A3%3C/text%3E%3C/svg%3E">
+  <title>人生董事会 · 思想档案与星图特刊 | Archival Atlas Edition</title>
+  <script>
+    (function () {
+      var THEME_KEY = "lc.proto.opt3.theme.v1";
+      var stored = null;
+      try { stored = localStorage.getItem(THEME_KEY); } catch (e) {}
+      var sysDark = false;
+      try { sysDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches; } catch (e) {}
+      var resolved = (stored === "light" || stored === "dark") ? stored : (sysDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", resolved);
+      var meta = document.querySelector('meta[name="color-scheme"]');
+      if (meta) meta.setAttribute("content", stored ? resolved : "light dark");
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --font-serif: "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, "Times New Roman", serif;
+      --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+      /* Day: 亚麻新闻纸大报头档案馆 */
+      --bg-page: #EFECE4;
+      --bg-paper: #F7F5EF;
+      --bg-elevated: #FCFBF7;
+      --bg-recessed: #E5E0D4;
+      --bg-tray: #EAE5D9;
+      --ink: #151412;
+      --ink-secondary: #433F38;
+      --ink-muted: #5E594F;
+      --rule-strong: #151412;
+      --rule-mid: rgba(21, 20, 18, 0.28);
+      --rule-hair: rgba(21, 20, 18, 0.14);
+      --accent-red: #8C3B2B;
+      --accent-red-soft: rgba(140, 59, 43, 0.10);
+      --accent-green: #2C5E4F;
+      --accent-green-soft: rgba(44, 94, 79, 0.11);
+      --accent-gold: #8A6218;
+      --star-bg: #F3F0E7;
+      --star-grid: rgba(21, 20, 18, 0.12);
+      --star-edge: rgba(44, 94, 79, 0.28);
+      --star-edge-active: #8C3B2B;
+      --shadow-card: 0 2px 10px rgba(21, 20, 18, 0.06);
+      --shadow-float: 0 -6px 28px rgba(21, 20, 18, 0.14);
+      --backdrop: rgba(21, 20, 18, 0.55);
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      /* Night: 天文馆暗室星图 */
+      --bg-page: #090A0E;
+      --bg-paper: #11141C;
+      --bg-elevated: #171B26;
+      --bg-recessed: #0E1017;
+      --bg-tray: #131722;
+      --ink: #EAE6DC;
+      --ink-secondary: #C5C0B4;
+      --ink-muted: #989387;
+      --rule-strong: rgba(234, 230, 220, 0.82);
+      --rule-mid: rgba(234, 230, 220, 0.24);
+      --rule-hair: rgba(234, 230, 220, 0.12);
+      --accent-red: #E2B86B;
+      --accent-red-soft: rgba(226, 184, 107, 0.14);
+      --accent-green: #6EB89F;
+      --accent-green-soft: rgba(110, 184, 159, 0.14);
+      --accent-gold: #E2B86B;
+      --star-bg: #0B0D14;
+      --star-grid: rgba(226, 184, 107, 0.14);
+      --star-edge: rgba(110, 184, 159, 0.26);
+      --star-edge-active: #E2B86B;
+      --shadow-card: 0 4px 18px rgba(0, 0, 0, 0.45);
+      --shadow-float: 0 -8px 34px rgba(0, 0, 0, 0.65);
+      --backdrop: rgba(4, 5, 8, 0.78);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-page);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.62;
+      min-height: 100vh;
+      overflow-x: clip;
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(140, 59, 43, 0.035), transparent 46%),
+        radial-gradient(circle at 82% 80%, rgba(44, 94, 79, 0.035), transparent 48%);
+    }
+
+    html[data-theme="dark"] body {
+      background-image:
+        radial-gradient(circle at 20% 15%, rgba(226, 184, 107, 0.06), transparent 45%),
+        radial-gradient(circle at 80% 75%, rgba(110, 184, 159, 0.05), transparent 48%);
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: 8px;
+      left: 8px;
+      z-index: 200;
+      background: var(--ink);
+      color: var(--bg-page);
+      padding: 8px 14px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      text-decoration: none;
+      border: 1px solid var(--accent-red);
+    }
+
+    :where(a:any-link, button, input, textarea, select, summary, [tabindex]):focus-visible {
+      outline: 3px solid var(--accent-red);
+      outline-offset: 2px;
+    }
+
+    button {
+      font-family: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    a {
+      color: var(--accent-green);
+      text-underline-offset: 3px;
+    }
+    a:hover { color: var(--accent-red); }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+    .serif {
+      font-family: var(--font-serif);
+    }
+
+    .page-shell {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding-inline: clamp(12px, 2.6vw, 32px);
+      padding-bottom: 112px;
+    }
+
+    /* ============== BROADSHEET MASTHEAD ============== */
+    .masthead {
+      padding-top: 14px;
+      margin-bottom: 20px;
+    }
+
+    .folio-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      padding: 6px 0;
+      border-top: 2px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule-mid);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .folio-bar strong {
+      color: var(--accent-red);
+      font-weight: 700;
+    }
+
+    .masthead-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 14px 24px;
+      align-items: end;
+      padding: 18px 0 14px;
+      border-bottom: 4px double var(--rule-strong);
+    }
+
+    .masthead-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--accent-green);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .seal-stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 8px;
+      border: 1px solid var(--accent-red);
+      color: var(--accent-red);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      background: var(--accent-red-soft);
+    }
+
+    .masthead-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-weight: 800;
+      font-size: clamp(1.75rem, 3.6vw, 2.95rem);
+      line-height: 1.14;
+      letter-spacing: -0.01em;
+    }
+
+    .masthead-deck {
+      margin: 8px 0 0;
+      color: var(--ink-secondary);
+      font-size: 14px;
+      max-width: 68ch;
+    }
+
+    .masthead-stats {
+      display: grid;
+      grid-template-columns: repeat(3, auto);
+      gap: 12px 18px;
+      border-left: 1px solid var(--rule-mid);
+      padding-left: 18px;
+      text-align: right;
+    }
+
+    .stat-cell {
+      display: flex;
+      flex-direction: column;
+    }
+    .stat-num {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+    .stat-label {
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* Navigation & Utility Ribbon */
+    .command-ribbon {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--rule-mid);
+    }
+
+    .view-nav {
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
+      overflow-x: auto;
+      max-width: 100%;
+      scrollbar-width: thin;
+    }
+
+    .view-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-block-size: 38px;
+      padding: 7px 14px;
+      background: transparent;
+      border: 1px solid transparent;
+      font-family: var(--font-serif);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .view-btn:hover {
+      color: var(--ink);
+      background: var(--bg-recessed);
+    }
+
+    .view-btn[aria-pressed="true"] {
+      color: var(--accent-red);
+      background: var(--bg-paper);
+      border-color: var(--rule-mid);
+    }
+
+    .view-btn[aria-pressed="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      border-bottom: 3px solid var(--accent-red);
+    }
+
+    .view-code {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      opacity: 0.72;
+      letter-spacing: 0.05em;
+    }
+
+    .utility-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-block-size: 34px;
+      padding: 5px 11px;
+      background: var(--bg-paper);
+      border: 1px solid var(--rule-mid);
+      font-size: 12.5px;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .tool-btn:hover {
+      border-color: var(--accent-red);
+      color: var(--accent-red);
+    }
+
+    .kbd-chip {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      padding: 1px 5px;
+      border: 1px solid var(--rule-mid);
+      background: var(--bg-recessed);
+      color: var(--ink-muted);
+    }
+
+    /* ============== SHARE IMPORT BANNER (#v2. / #v1.) ============== */
+    .share-banner {
+      margin: 14px 0 18px;
+      padding: 14px 16px;
+      background: var(--bg-paper);
+      border: 2px solid var(--accent-red);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 18px;
+    }
+    .share-banner[hidden] { display: none; }
+
+    .share-banner-info {
+      flex: 1 1 320px;
+    }
+    .share-banner-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--accent-red);
+      margin-bottom: 4px;
+    }
+    .share-banner-desc {
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+    .share-banner-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* ============== COMMON BUTTONS & BADGES ============== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-block-size: 32px;
+      padding: 5px 12px;
+      border: 1px solid var(--rule-mid);
+      background: var(--bg-paper);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+    .btn:hover {
+      border-color: var(--ink);
+      background: var(--bg-recessed);
+    }
+    .btn-primary {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: #FAF8F5;
+    }
+    html[data-theme="dark"] .btn-primary {
+      color: #090A0E;
+      font-weight: 700;
+    }
+    .btn-primary:hover {
+      opacity: 0.9;
+      background: var(--accent-red);
+    }
+    .btn-green {
+      background: var(--accent-green-soft);
+      border-color: var(--accent-green);
+      color: var(--accent-green);
+    }
+    .btn-active {
+      background: var(--accent-red-soft);
+      border-color: var(--accent-red);
+      color: var(--accent-red);
+      font-weight: 600;
+    }
+    .btn-sm {
+      min-block-size: 28px;
+      padding: 3px 9px;
+      font-size: 12px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      font-size: 11px;
+      font-family: var(--font-mono);
+      border: 1px solid var(--rule-mid);
+      background: var(--bg-recessed);
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+    .badge-undated {
+      border-style: dashed;
+      border-color: var(--accent-red);
+      color: var(--accent-red);
+      background: var(--accent-red-soft);
+    }
+    .badge-help-perspective {
+      border-color: var(--accent-green);
+      color: var(--accent-green);
+      background: var(--accent-green-soft);
+    }
+    .badge-help-method {
+      border-color: var(--accent-red);
+      color: var(--accent-red);
+      background: var(--accent-red-soft);
+    }
+    .badge-help-exemplar {
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+      background: var(--accent-red-soft);
+    }
+
+    .model-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      font-size: 11.5px;
+      border: 1px solid var(--rule-mid);
+      background: var(--bg-elevated);
+      color: var(--ink);
+    }
+
+    /* ============== VIEW PANELS ============== */
+    .view-panel[hidden] { display: none; }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 16px;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      border-bottom: 2px solid var(--rule-strong);
+    }
+    .section-head h2 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+      font-weight: 700;
+    }
+    .section-sub {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    /* ============== VIEW 1: STAR ATLAS (12-COL ASYMMETRIC) ============== */
+    .atlas-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 18px;
+      align-items: start;
+    }
+
+    .atlas-plate {
+      grid-column: span 7;
+      background: var(--bg-paper);
+      border: 1px solid var(--rule-mid);
+      padding: 14px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .atlas-briefing {
+      grid-column: span 5;
+      background: var(--bg-paper);
+      border: 1px solid var(--rule-mid);
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+      max-height: 820px;
+      overflow-y: auto;
+    }
+
+    .atlas-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--rule-hair);
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      border: 1px solid var(--rule-mid);
+      background: var(--bg-recessed);
+    }
+    .mode-switch button {
+      border: 0;
+      background: transparent;
+      padding: 5px 10px;
+      font-size: 12px;
+      min-block-size: 30px;
+      color: var(--ink-secondary);
+    }
+    .mode-switch button[aria-pressed="true"] {
+      background: var(--ink);
+      color: var(--bg-page);
+      font-weight: 600;
+    }
+
+    .atlas-svg-wrap {
+      position: relative;
+      background: var(--star-bg);
+      border: 1px solid var(--rule-mid);
+      overflow: hidden;
+    }
+
+    .atlas-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 820 / 680;
+      user-select: none;
+    }
+
+    .atlas-edge {
+      fill: none;
+      stroke: var(--star-edge);
+      stroke-width: 1.2;
+      transition: opacity 0.2s ease, stroke 0.2s ease, stroke-width 0.2s ease;
+    }
+    .atlas-edge.is-dim {
+      opacity: 0.08;
+    }
+    .atlas-edge.is-lit {
+      stroke: var(--star-edge-active);
+      stroke-width: 2.3;
+      opacity: 0.96;
+    }
+
+    .atlas-node {
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+    }
+    .atlas-node.is-dim {
+      opacity: 0.26;
+    }
+    .atlas-node:focus-visible {
+      outline: none;
+    }
+    .atlas-node:focus-visible .node-focus-ring {
+      stroke: var(--accent-red);
+      stroke-width: 2.5;
+      opacity: 1;
+    }
+    .node-focus-ring {
+      fill: none;
+      opacity: 0;
+    }
+    .atlas-node.is-active .node-aura {
+      opacity: 1;
+    }
+    .node-aura {
+      fill: none;
+      stroke: var(--accent-red);
+      stroke-width: 1.8;
+      stroke-dasharray: 3 3;
+      opacity: 0;
+    }
+
+    .atlas-quick-strip {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--rule-hair);
+    }
+    .quick-strip-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .chip-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .chip-btn {
+      min-block-size: 27px;
+      padding: 3px 9px;
+      font-size: 11.5px;
+      border: 1px solid var(--rule-mid);
+      background: var(--bg-elevated);
+      color: var(--ink-secondary);
+    }
+    .chip-btn:hover {
+      border-color: var(--accent-red);
+      color: var(--ink);
+    }
+    .chip-btn[aria-pressed="true"] {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: #FAF8F5;
+      font-weight: 600;
+    }
+    html[data-theme="dark"] .chip-btn[aria-pressed="true"] {
+      color: #090A0E;
+    }
+
+    .briefing-header {
+      border-bottom: 2px solid var(--rule-strong);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+    .briefing-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent-red);
+      letter-spacing: 0.06em;
+    }
+    .briefing-title {
+      margin: 4px 0 4px;
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+    }
+
+    .briefing-card {
+      border-bottom: 1px solid var(--rule-mid);
+      padding: 12px 0;
+    }
+    .briefing-card:last-child { border-bottom: 0; }
+
+    .fellow-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+    }
+    .fellow-meta { flex: 1 1 auto; min-width: 0; }
+    .fellow-name {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 15.5px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px;
+    }
+    .fellow-role {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin: 2px 0 6px;
+    }
+    .lens-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 6px;
+    }
+    .lens-pill {
+      font-size: 11px;
+      padding: 1px 7px;
+      border: 1px solid var(--rule-mid);
+      background: var(--bg-recessed);
+    }
+
+    .briefing-article {
+      margin-top: 8px;
+      padding: 10px 12px;
+      background: var(--bg-elevated);
+      border-left: 3px solid var(--accent-green);
+    }
+
+    /* ============== VIEW 2: CHRONICLE (1959-2026) ============== */
+    .echo-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .echo-card {
+      text-align: left;
+      padding: 12px 14px;
+      background: var(--bg-paper);
+      border: 1px solid var(--rule-mid);
+      border-top: 3px solid var(--accent-green);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .echo-card[aria-pressed="true"] {
+      border-color: var(--accent-red);
+      border-top-color: var(--accent-red);
+      background: var(--accent-red-soft);
+    }
+    .echo-years {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent-red);
+      font-weight: 700;
+    }
+    .echo-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 14.5px;
+    }
+    .echo-desc {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+
+    .chronicle-filters {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      background: var(--bg-paper);
+      border: 1px solid var(--rule-mid);
+      margin-bottom: 18px;
+    }
+
+    .epoch-block {
+      margin-bottom: 24px;
+      background: var(--bg-paper);
+      border: 1px solid var(--rule-mid);
+      box-shadow: var(--shadow-card);
+    }
+    .epoch-block.is-undated {
+      border-style: dashed;
+      border-color: var(--accent-red);
+    }
+
+    .epoch-header {
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 12px 20px;
+      padding: 14px 18px;
+      border-bottom: 2px solid var(--rule-strong);
+      background: var(--bg-recessed);
+    }
+    .epoch-span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-red);
+      letter-spacing: 0.06em;
+    }
+    .epoch-title {
+      margin: 2px 0 0;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+    }
+    .epoch-note {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      margin: 0;
+      align-self: center;
+    }
+
+    .dossier-row {
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 12px 20px;
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--rule-hair);
+    }
+    .dossier-row:last-child { border-bottom: 0; }
+    .dossier-row.is-highlighted {
+      background: var(--accent-red-soft);
+    }
+
+    .dossier-margin {
+      border-right: 1px solid var(--rule-hair);
+      padding-right: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .dossier-date {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .dossier-body h4 {
+      margin: 0 0 6px;
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      line-height: 1.35;
+    }
+    .dossier-summary {
+      margin: 0 0 10px;
+      color: var(--ink-secondary);
+      font-size: 14px;
+    }
+    .dossier-details {
+      padding: 10px 12px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--rule-hair);
+      margin-bottom: 10px;
+    }
+    .dossier-details[hidden] { display: none; }
+    .dossier-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ============== VIEW 3: FELLOWS & PRISM COMPARATOR ============== */
+    .prism-panel {
+      background: var(--bg-paper);
+      border: 2px solid var(--rule-strong);
+      padding: 18px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-card);
+    }
+    .prism-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--rule-mid);
+      margin-bottom: 14px;
+    }
+    .prism-pickers {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .prism-select {
+      min-block-size: 32px;
+      padding: 4px 10px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--rule-mid);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 13px;
+    }
+
+    .prism-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 220px minmax(0, 1fr);
+      gap: 14px;
+      align-items: stretch;
+    }
+    .prism-col {
+      background: var(--bg-elevated);
+      border: 1px solid var(--rule-mid);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .prism-bridge {
+      background: var(--bg-recessed);
+      border: 1px dashed var(--accent-red);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .prism-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-red);
+      margin-bottom: 2px;
+    }
+
+    .fellows-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .fellow-card {
+      background: var(--bg-paper);
+      border: 1px solid var(--rule-mid);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow-card);
+    }
+    .fellow-card.is-seated {
+      border-top: 3px solid var(--accent-green);
+    }
+    .fellow-card.is-compared {
+      border-color: var(--accent-red);
+    }
+    .fellow-card-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .fellow-no {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent-red);
+      font-weight: 700;
+    }
+    .fellow-quote {
+      margin: 0;
+      padding: 8px 10px;
+      background: var(--bg-elevated);
+      border-left: 2px solid var(--rule-mid);
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+    .fellow-card-foot {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--rule-hair);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    /* ============== PERSISTENT BOTTOM DESK TRAY ============== */
+    .desk-tray {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 40;
+      background: var(--bg-tray);
+      border-top: 3px double var(--rule-strong);
+      box-shadow: var(--shadow-float);
+    }
+
+    .tray-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding-inline: clamp(12px, 2.6vw, 32px);
+    }
+
+    .tray-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-block-size: 56px;
+      padding: 6px 0;
+    }
+
+    .tray-bar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+
+    .tray-title-tag {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tray-marks {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 2px 0;
+    }
+    .tray-mini-seat {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px 2px 3px;
+      background: var(--bg-paper);
+      border: 1px solid var(--rule-mid);
+      font-size: 11.5px;
+      white-space: nowrap;
+    }
+
+    .tray-bar-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .tray-panel {
+      border-top: 1px solid var(--rule-mid);
+      padding: 14px 0 16px;
+      max-height: 74vh;
+      overflow-y: auto;
+    }
+    .tray-panel[hidden] { display: none; }
+
+    .tray-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1.25fr;
+      gap: 18px;
+    }
+
+    .tray-box {
+      background: var(--bg-paper);
+      border: 1px solid var(--rule-mid);
+      padding: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .tray-box h3 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 15px;
+      border-bottom: 1px solid var(--rule-hair);
+      padding-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .seated-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .seated-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 8px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--rule-mid);
+      font-size: 12.5px;
+    }
+
+    .field-input, .field-textarea {
+      width: 100%;
+      padding: 7px 10px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--rule-mid);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 13px;
+    }
+    .field-textarea {
+      min-height: 62px;
+      resize: vertical;
+    }
+
+    .prompt-preview {
+      margin: 0;
+      padding: 10px;
+      background: var(--bg-recessed);
+      border: 1px solid var(--rule-mid);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 160px;
+      overflow-y: auto;
+    }
+
+    .copy-fallback {
+      padding: 8px;
+      border: 1px dashed var(--accent-red);
+      background: var(--accent-red-soft);
+    }
+    .copy-fallback[hidden] { display: none; }
+
+    /* ============== NATIVE MODAL DIALOGS ============== */
+    dialog {
+      margin: auto;
+      padding: 0;
+      border: 2px solid var(--rule-strong);
+      background: var(--bg-paper);
+      color: var(--ink);
+      max-width: min(760px, calc(100vw - 24px));
+      width: 100%;
+      max-height: calc(100vh - 32px);
+      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.42);
+    }
+    dialog[open] {
+      display: flex;
+      flex-direction: column;
+    }
+    dialog:modal {
+      overscroll-behavior: contain;
+    }
+    dialog::backdrop {
+      background: var(--backdrop);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+
+    .dialog-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      border-bottom: 2px solid var(--rule-strong);
+      background: var(--bg-recessed);
+    }
+    .dialog-head h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+    }
+    .dialog-body {
+      padding: 16px 18px;
+      overflow-y: auto;
+    }
+
+    .search-results {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .search-item {
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--rule-mid);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .search-item:hover {
+      border-color: var(--accent-red);
+      background: var(--accent-red-soft);
+    }
+
+    /* A5 Roster Booklet Style */
+    .a5-sheet {
+      max-width: 540px;
+      margin: 0 auto;
+      background: #FAF8F2;
+      color: #151412;
+      border: 4px double #151412;
+      padding: 22px 20px;
+      font-family: var(--font-serif);
+    }
+    .a5-header {
+      text-align: center;
+      border-bottom: 2px solid #151412;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+    .a5-item {
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(21, 20, 18, 0.18);
+      font-family: var(--font-sans);
+      font-size: 13px;
+    }
+    .a5-item:last-child { border-bottom: 0; }
+
+    /* Toast */
+    .toast-box {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 120;
+      max-width: min(380px, calc(100vw - 32px));
+      padding: 10px 14px;
+      background: var(--ink);
+      color: var(--bg-page);
+      border-left: 4px solid var(--accent-red);
+      font-size: 13px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.28);
+    }
+    .toast-box[hidden] { display: none; }
+
+    .site-footer {
+      margin-top: 30px;
+      padding: 14px 0 18px;
+      border-top: 3px double var(--rule-strong);
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+
+    /* ============== RESPONSIVE (< 1024px & < 768px) ============== */
+    @media (max-width: 1023px) {
+      .atlas-plate, .atlas-briefing { grid-column: span 12; }
+      .atlas-briefing { max-height: none; }
+      .fellows-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .prism-grid { grid-template-columns: 1fr; }
+      .tray-grid { grid-template-columns: 1fr; }
+      .echo-strip { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 767px) {
+      .masthead-hero {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .masthead-stats {
+        border-left: 0;
+        border-top: 1px solid var(--rule-hair);
+        padding-left: 0;
+        padding-top: 10px;
+        text-align: left;
+      }
+      .epoch-header, .dossier-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      .dossier-margin {
+        border-right: 0;
+        border-bottom: 1px solid var(--rule-hair);
+        padding-right: 0;
+        padding-bottom: 8px;
+      }
+      .fellows-grid {
+        grid-template-columns: 1fr;
+      }
+      .view-btn {
+        padding: 7px 10px;
+        font-size: 14px;
+        gap: 5px;
+      }
+      .tray-marks { display: none; }
+      .tray-bar-actions .btn-hide-sm { display: none; }
+      .tool-btn .kbd-chip { display: none; }
+    }
+
+    @media (pointer: coarse) {
+      .btn, .view-btn, .tool-btn, .chip-btn {
+        min-block-size: 36px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    @media print {
+      body * { visibility: hidden; }
+      #roster-dialog, #roster-dialog * { visibility: visible; }
+      #roster-dialog {
+        position: static;
+        border: 0;
+        box-shadow: none;
+        max-height: none;
+      }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">跳至主卷宗内容</a>
+  <div id="sr-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  <div id="toast" class="toast-box" role="status" hidden></div>
+
+  <div class="page-shell">
+    <!-- ============== MASTHEAD ============== -->
+    <header class="masthead">
+      <div class="folio-bar">
+        <span><strong>VOL.382 · 589 ARCHIVES</strong> · 人生董事会档案特刊</span>
+        <span>ARCHIVE ATLAS EDITION · 1959–2026</span>
+        <span>PURE STATIC · ZERO TRACKING</span>
+      </div>
+
+      <div class="masthead-hero">
+        <div>
+          <div class="masthead-kicker">
+            <span class="seal-stamp">乙巳档案版 · 真实语料样本库</span>
+            <span>382 位委员 × 589 篇长文 · 本刊精编 16 席 × 17 篇代表卷宗</span>
+          </div>
+          <h1 class="masthead-title">人生董事会 · 思想档案与星图特刊</h1>
+          <p class="masthead-deck">
+            面向遇到决策困难、想重新校准定位与锻炼独立思维的人。用星图看清跨代际思想关联，用编年卷宗对照 1959 经典与 2026 AI 拐点，再用双人棱镜与桌面托盘召集你的私人参谋席。
+          </p>
+        </div>
+
+        <div class="masthead-stats" aria-label="馆藏体量指标">
+          <div class="stat-cell">
+            <span class="stat-num">382</span>
+            <span class="stat-label">馆藏委员（精展 16）</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-num">589</span>
+            <span class="stat-label">高半衰期外链（精编 17）</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-num">15 / 30</span>
+            <span class="stat-label">核心困境 / 受控标签</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="command-ribbon">
+        <nav class="view-nav" aria-label="档案视角切换">
+          <button type="button" class="view-btn" data-view="atlas" aria-pressed="true">
+            <span class="view-code">01</span>
+            <span>思想星图</span>
+          </button>
+          <button type="button" class="view-btn" data-view="chronicle" aria-pressed="false">
+            <span class="view-code">02</span>
+            <span>跨时代卷宗</span>
+          </button>
+          <button type="button" class="view-btn" data-view="fellows" aria-pressed="false">
+            <span class="view-code">03</span>
+            <span>委员图谱</span>
+          </button>
+        </nav>
+
+        <div class="utility-group">
+          <button type="button" id="open-search-btn" class="tool-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <span>档案检索</span>
+            <span class="kbd-chip">⌘K</span>
+          </button>
+
+          <button type="button" id="theme-toggle-btn" class="tool-btn" aria-pressed="false">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line>
+            </svg>
+            <span id="theme-toggle-label">切至天文暗室</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============== SHARE LINK IMPORT BANNER ============== -->
+    <section id="share-banner" class="share-banner" aria-label="分享席位导入" hidden>
+      <div class="share-banner-info">
+        <div class="share-banner-title" id="share-banner-title">收到外部 #v2. 董事会席位分享</div>
+        <div class="share-banner-desc" id="share-banner-desc"></div>
+      </div>
+      <div class="share-banner-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="share-merge-btn">合并入席</button>
+        <button type="button" class="btn btn-sm" id="share-replace-btn">替换当前</button>
+        <button type="button" class="btn btn-sm" id="share-preview-btn">仅预览</button>
+      </div>
+    </section>
+
+    <!-- ============== MAIN WORKSPACE ============== -->
+    <main id="main-content" tabindex="-1">
+      <!-- VIEW 1: STAR ATLAS -->
+      <section id="panel-atlas" class="view-panel" aria-labelledby="atlas-heading">
+        <div class="section-head">
+          <div>
+            <h2 id="atlas-heading">思想关联星图 · Topology Star Atlas</h2>
+            <div class="section-sub">点击星图内环「标签域 / 困境星区」或外环「委员印记」，点亮跨时代思想连线并读取右栏卷宗简报。</div>
+          </div>
+          <div id="atlas-status-pill" class="seal-stamp">全览模式 · 6 标签域 × 16 委员</div>
+        </div>
+
+        <div class="atlas-grid">
+          <div class="atlas-plate">
+            <div class="atlas-controls">
+              <div class="mode-switch" role="group" aria-label="星图内环拓扑维度">
+                <button type="button" id="mode-tags-btn" aria-pressed="true">6 大标签域连线</button>
+                <button type="button" id="mode-dilemmas-btn" aria-pressed="false">15 项困境星区</button>
+              </div>
+              <button type="button" id="atlas-reset-btn" class="btn btn-sm">重置星图全览</button>
+            </div>
+
+            <div class="atlas-svg-wrap">
+              <svg id="star-atlas-svg" class="atlas-svg" viewBox="0 0 820 680" role="img" aria-label="人生董事会思想关联星图：内环为标签域或困境，外环为 16 位代表委员">
+                <title>思想关联星图</title>
+              </svg>
+            </div>
+
+            <div class="atlas-quick-strip">
+              <div class="quick-strip-label">
+                <span id="quick-strip-title">快捷点亮：6 大受控标签域与 15 项核心困境</span>
+                <span class="mono">点击即高亮星图与右栏档案</span>
+              </div>
+              <div id="atlas-quick-chips" class="chip-cloud"></div>
+            </div>
+          </div>
+
+          <aside class="atlas-briefing" aria-label="星图档案简报栏">
+            <div id="atlas-briefing-content"></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- VIEW 2: CHRONICLE -->
+      <section id="panel-chronicle" class="view-panel" aria-labelledby="chronicle-heading" hidden>
+        <div class="section-head">
+          <div>
+            <h2 id="chronicle-heading">跨时代编年卷宗流 · 1959–2026</h2>
+            <div class="section-sub">拒绝“永不停止的当下”新闻流：把 2026 AI 拐点实测与 1959 罗素、1986 汉明并置对照，并诚实单列未标日期文献。</div>
+          </div>
+          <div class="seal-stamp" id="chronicle-read-counter">已内化 0 / 17 篇</div>
+        </div>
+
+        <div class="echo-strip" aria-label="跨世纪思想呼应">
+          <button type="button" class="echo-card" data-echo="ai-anchor" aria-pressed="false">
+            <span class="echo-years">1959 · 1986 ⇄ 2026</span>
+            <span class="echo-title">跨世纪呼应 I：技术剧变下守住一线判断</span>
+            <span class="echo-desc">罗素「只问事实」、汉明「重要且有解问题」对话 Ethan Mollick、Simon Willison。</span>
+          </button>
+          <button type="button" class="echo-card" data-echo="leverage-time" aria-pressed="false">
+            <span class="echo-years">2009 · 2021 ⇄ 2026</span>
+            <span class="echo-title">跨世纪呼应 II：算力杠杆与说不的纪律</span>
+            <span class="echo-desc">Derek Sivers 极简过滤、Craig Mod 慢观察对话 Naval「浪费 Token 省时间」。</span>
+          </button>
+          <button type="button" class="echo-card" data-echo="anti-brain-off" aria-pressed="false">
+            <span class="echo-years">1986 ⇄ UNDATED 实践录</span>
+            <span class="echo-title">跨世纪呼应 III：反脆弱试错与假设吞吐</span>
+            <span class="echo-desc">汉明联手未标日期经典：Taleb 凸性试错、Dan Luu 思考税、Tiago Forte 吞吐量。</span>
+          </button>
+        </div>
+
+        <div class="chronicle-filters">
+          <div class="chip-cloud" id="chronicle-era-filters" aria-label="按时代筛选">
+            <button type="button" class="chip-btn" data-era="all" aria-pressed="true">全部时代 (17)</button>
+            <button type="button" class="chip-btn" data-era="ai" aria-pressed="false">AI 拐点前沿 2025–2026</button>
+            <button type="button" class="chip-btn" data-era="deep" aria-pressed="false">当代深水期 2015–2022</button>
+            <button type="button" class="chip-btn" data-era="classic" aria-pressed="false">管理与思想经典 1959–2009</button>
+            <button type="button" class="chip-btn" data-era="undated" aria-pressed="false">源站未标日期 · Undated</button>
+          </div>
+          <div class="chip-cloud" id="chronicle-help-filters" aria-label="按助益类型筛选">
+            <button type="button" class="chip-btn" data-help="all" aria-pressed="true">全部助益</button>
+            <button type="button" class="chip-btn" data-help="perspective" aria-pressed="false">换视角 perspective</button>
+            <button type="button" class="chip-btn" data-help="method" aria-pressed="false">给方法 method</button>
+            <button type="button" class="chip-btn" data-help="exemplar" aria-pressed="false">找坐标 exemplar</button>
+          </div>
+        </div>
+
+        <div id="chronicle-ledger"></div>
+      </section>
+
+      <!-- VIEW 3: FELLOWS & PRISM -->
+      <section id="panel-fellows" class="view-panel" aria-labelledby="fellows-heading" hidden>
+        <div class="section-head">
+          <div>
+            <h2 id="fellows-heading">委员图谱与双人棱镜对比器</h2>
+            <div class="section-sub">任选 2 位委员放入棱镜，并排对照 3 维视角（lens）、咨询时机与思想张力，并可一键生成对抗辩论 Prompt。</div>
+          </div>
+          <div class="seal-stamp" id="fellows-seat-badge">当前入席 3 / 7 席</div>
+        </div>
+
+        <section class="prism-panel" aria-label="双人视角棱镜对比器">
+          <div class="prism-top">
+            <div>
+              <span class="prism-label">DUAL-LENS PRISM COMPARATOR</span>
+              <h3 style="margin:2px 0 0;font-family:var(--font-serif);font-size:1.15rem;">双人 lens 棱镜对比器</h3>
+            </div>
+            <div class="prism-pickers">
+              <label for="prism-select-a" class="visually-hidden">选择左席委员</label>
+              <select id="prism-select-a" class="prism-select"></select>
+              <span class="mono" style="font-size:12px;color:var(--accent-red);">VS</span>
+              <label for="prism-select-b" class="visually-hidden">选择右席委员</label>
+              <select id="prism-select-b" class="prism-select"></select>
+              <button type="button" id="prism-swap-btn" class="btn btn-sm">对调席位</button>
+              <button type="button" id="prism-debate-btn" class="btn btn-primary btn-sm">生成两人对抗辩论 Prompt</button>
+            </div>
+          </div>
+          <div id="prism-body" class="prism-grid"></div>
+        </section>
+
+        <div class="chronicle-filters">
+          <div class="chip-cloud" id="fellow-dilemma-filters" aria-label="按主要困境筛选委员"></div>
+        </div>
+
+        <div id="fellows-grid" class="fellows-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>人生董事会 · 方案三原型（思想档案卷宗与关联星图）· 仅使用本地存储与 URL 片段，零后端追踪。</span>
+      <span class="mono">Storage: lc.proto.opt3.state.v1 · Theme: lc.proto.opt3.theme.v1</span>
+    </footer>
+  </div>
+
+  <!-- ============== PERSISTENT BOTTOM DESK TRAY ============== -->
+  <aside class="desk-tray" aria-label="桌面席位托盘">
+    <div class="tray-inner">
+      <div class="tray-bar">
+        <div class="tray-bar-left">
+          <span class="tray-title-tag">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="1"></rect><line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <span>桌面席位托盘</span>
+            <span class="seal-stamp" id="tray-count-pill">3 / 7 席</span>
+          </span>
+          <div id="tray-mini-marks" class="tray-marks" aria-label="已入席委员缩略印记"></div>
+        </div>
+
+        <div class="tray-bar-actions">
+          <button type="button" id="tray-prism-jump-btn" class="btn btn-sm btn-hide-sm">双人棱镜</button>
+          <button type="button" id="tray-roster-btn" class="btn btn-sm">A5 名册预览</button>
+          <button type="button" id="tray-toggle-btn" class="btn btn-primary btn-sm" aria-expanded="false" aria-controls="tray-panel">
+            <span id="tray-toggle-text">展开托盘 ▲</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="tray-panel" class="tray-panel" hidden>
+        <div class="tray-grid">
+          <!-- Left Box: Seats & #v2 Share -->
+          <div class="tray-box">
+            <h3>
+              <span>当前入席委员（上限 7 席）</span>
+              <span class="mono" style="font-size:11px;color:var(--ink-muted);" id="tray-seat-limit-hint">最多 7 席</span>
+            </h3>
+            <div id="tray-seated-list" class="seated-chips"></div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+              <label for="tray-quick-add" class="visually-hidden">快速添加委员入席</label>
+              <select id="tray-quick-add" class="prism-select" style="flex:1 1 180px;"></select>
+              <button type="button" id="tray-quick-add-btn" class="btn btn-sm">放入托盘</button>
+              <button type="button" id="tray-clear-btn" class="btn btn-sm">清空</button>
+            </div>
+
+            <div style="border-top:1px solid var(--rule-hair);padding-top:10px;">
+              <div class="prism-label">#v2. 分享链接编解码（绝不含私人笔记与已读记录）</div>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:5px;">
+                <input id="share-url-output" type="text" class="field-input mono" readonly aria-label="生成的 #v2. 分享链接" style="flex:1 1 200px;font-size:12px;">
+                <button type="button" id="copy-share-btn" class="btn btn-sm btn-green">复制 #v2. 链接</button>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;">
+                <button type="button" id="demo-import-btn" class="btn btn-sm">演示导入他人 #v2. 分享（8 席测试截断）</button>
+                <button type="button" id="tray-trigger-prism-btn" class="btn btn-sm">以托盘前 2 席激活棱镜</button>
+              </div>
+            </div>
+
+            <div style="border-top:1px solid var(--rule-hair);padding-top:10px;">
+              <label for="tray-note-input" class="prism-label" style="display:block;">私人推演随想笔记（仅存本地 lc.proto.opt3.state.v1）</label>
+              <textarea id="tray-note-input" class="field-textarea" placeholder="写下你自己的判断草稿或反问回答（不会被编码进 #v2. 分享链接）..."></textarea>
+            </div>
+          </div>
+
+          <!-- Right Box: AI Prompt & Skill CLI -->
+          <div class="tray-box">
+            <h3>
+              <span>AI 圆桌 / 对抗辩论 Prompt 导出</span>
+              <div class="mode-switch" role="group" aria-label="Prompt 生成模式">
+                <button type="button" id="prompt-mode-roundtable" aria-pressed="true">圆桌参谋</button>
+                <button type="button" id="prompt-mode-debate" aria-pressed="false">双人对抗辩论</button>
+              </div>
+            </h3>
+
+            <div>
+              <label for="tray-topic-input" class="visually-hidden">输入你的当前决策议题</label>
+              <input id="tray-topic-input" type="text" class="field-input" placeholder="输入你的当前困扰或决策选项（自动注入 Prompt）...">
+            </div>
+
+            <pre id="prompt-preview-box" class="prompt-preview" aria-label="生成的 AI Prompt 预览"></pre>
+
+            <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+              <button type="button" id="copy-prompt-btn" class="btn btn-primary btn-sm">一键复制 Prompt</button>
+              <button type="button" id="tray-open-roster-btn" class="btn btn-sm">打开 A5 名册打印预览</button>
+            </div>
+
+            <div id="copy-fallback-box" class="copy-fallback" hidden>
+              <div style="font-size:12px;margin-bottom:4px;color:var(--accent-red);">当前环境剪贴板受限，请直接全选复制下方文本：</div>
+              <textarea id="copy-fallback-text" class="field-textarea mono" readonly style="font-size:11.5px;"></textarea>
+            </div>
+
+            <details style="border-top:1px solid var(--rule-hair);padding-top:8px;">
+              <summary style="cursor:pointer;font-size:12.5px;font-weight:600;">Agent Skill 本地接入命令（npx skills add / lookup.py）</summary>
+              <div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;">
+                <code class="prompt-preview" id="skill-cmd-code" style="max-height:none;">npx skills add Wjiajie/life-committee --skill life-committee</code>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <button type="button" id="copy-skill-cmd-btn" class="btn btn-sm">复制安装命令</button>
+                  <button type="button" id="copy-lookup-cmd-btn" class="btn btn-sm">复制当前席位 lookup.py 命令</button>
+                </div>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============== SEARCH MODAL (<dialog>) ============== -->
+  <dialog id="search-dialog" closedby="any" aria-labelledby="search-dialog-title">
+    <div class="dialog-head">
+      <h1 id="search-dialog-title">全局档案检索 · 委员 / 卷宗 / 思维模型 / 困境</h1>
+      <button type="button" class="btn btn-sm" id="close-search-btn">关闭 (Esc)</button>
+    </div>
+    <div class="dialog-body">
+      <label for="search-input" class="visually-hidden">搜索关键词</label>
+      <input id="search-input" type="text" autocomplete="off" class="field-input" placeholder="输入委员姓名、思维模型（如 逆向、吉拉尔、AI 鸿沟、反脆弱）、困境或年份..." autofocus>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </dialog>
+
+  <!-- ============== A5 ROSTER PRINT PREVIEW MODAL (<dialog>) ============== -->
+  <dialog id="roster-dialog" closedby="any" aria-labelledby="roster-dialog-title">
+    <div class="dialog-head no-print">
+      <h1 id="roster-dialog-title">A5 实体书阁董事会名册 · 打印预览</h1>
+      <div style="display:flex;gap:8px;">
+        <button type="button" class="btn btn-primary btn-sm" id="print-roster-btn">打印 / 存为 PDF</button>
+        <button type="button" class="btn btn-sm" id="close-roster-btn">关闭 (Esc)</button>
+      </div>
+    </div>
+    <div class="dialog-body">
+      <div id="a5-sheet-container" class="a5-sheet"></div>
+    </div>
+  </dialog>
+
+  <script>
+    const CORPUS = {"fellows": [{"id": "venkatesh-rao", "no": "001", "name": "Venkatesh Rao", "name_en": "Venkatesh Rao", "kind": "person", "mark": {"glyph": "VR", "kind": "person", "size": "l", "gap_deg": 135.88235294117646, "start_deg": 186.3529411764706, "stroke_scale": 0.858235294117647, "rotate_deg": 0.07843137254901933}, "role": "组织理论作家 / Ribbonfarm 创始人", "bio": "独立技术与文化评论人，博客 Ribbonfarm 创始人，以极富辨识度的冷峻反讽笔法解剖现代组织与社会潜规则。从美剧《办公室》提炼职场权力结构，到提出精致的平庸与文本即玩具，他总能用惊艳隐喻刺穿习以为常的假象。", "lens": ["组织权力解剖", "文化隐喻发明", "反常视角破局"], "when_to_consult": "当你看不透职场潜规则、厌倦成功学鸡汤、或想用全新隐喻理解世界剧变时。", "quote_hook": "看懂世界荒诞底层的结构，人才能既不天真陪跑也不必愤世嫉俗", "primary_dilemmas": ["office", "world", "ai-shift"], "all_dilemmas": ["office", "world", "ai-shift", "muddled"], "primary_site": {"url": "https://www.ribbonfarm.com", "label": "ribbonfarm.com"}, "article_count": 22, "tag_categories": ["cat-org", "cat-mind", "cat-career"], "all_tag_categories": ["cat-org", "cat-mind", "cat-career", "cat-ai", "cat-decision", "cat-self"], "tags": ["action-over-analysis", "ai-capability-shift", "ai-verifiability", "attention-and-energy", "career-positioning", "communication-craft", "craft-and-taste", "deep-learning", "first-principles", "human-ai-workflow", "incentives-and-games", "information-diet", "inversion", "leadership-and-trust", "long-term-compass", "mental-calibration", "opportunity-cost", "organizational-politics", "product-strategy", "protecting-human-agency", "relationships-and-empathy", "second-order-effects", "solo-business", "systems-thinking", "tacit-knowledge", "wealth-and-freedom"]}, {"id": "paul-graham", "no": "002", "name": "保罗·格雷厄姆", "name_en": "Paul Graham", "kind": "person", "mark": {"glyph": "格", "kind": "person", "size": "l", "gap_deg": 115.64705882352942, "start_deg": 319.05882352941177, "stroke_scale": 1.0605882352941176, "rotate_deg": 3.2784313725490195}, "role": "Y Combinator联合创始人与程序员随笔家", "bio": "知名创业孵化器 Y Combinator 联合创始人，也是《黑客与画家》等随笔的作者。他的文字横跨创业增长、创造者时间管理、独立思考与写作训练，善于从黑客与创办人的第一线经验出发，用直白精准的语言拆解财富杠杆、审美品味以及大环境对个人雄心的隐秘塑造。", "lens": ["创业增长", "独立思考", "创造者哲学"], "when_to_consult": "当你想自己做产品、苦于时间被会议切碎、或想练就更锐利的判断力时", "quote_hook": "找一个自己真正遇到的小问题动手做出来，别等万事俱备才开始", "primary_dilemmas": ["venture", "muddled", "blocked"], "all_dilemmas": ["venture", "muddled", "blocked", "plateau"], "primary_site": {"url": "https://paulgraham.com", "label": "paulgraham.com"}, "article_count": 18, "tag_categories": ["cat-career", "cat-decision", "cat-mind"], "all_tag_categories": ["cat-career", "cat-decision", "cat-mind", "cat-self", "cat-org", "cat-ai"], "tags": ["action-over-analysis", "agency-and-initiative", "ai-capability-shift", "asymmetric-bets", "attention-and-energy", "career-positioning", "communication-craft", "craft-and-taste", "deep-learning", "first-principles", "information-diet", "inversion", "leadership-and-trust", "long-term-compass", "mental-calibration", "opportunity-cost", "product-strategy", "protecting-human-agency", "second-order-effects", "solo-business", "wealth-and-freedom"]}, {"id": "naval-ravikant", "no": "006", "name": "纳瓦尔", "name_en": "Naval Ravikant", "kind": "person", "mark": {"glyph": "纳", "kind": "person", "size": "l", "gap_deg": 107.64705882352942, "start_deg": 199.05882352941177, "stroke_scale": 1.0970588235294116, "rotate_deg": -1.3019607843137253}, "role": "AngelList 创始人与天使投资人", "bio": "AngelList 联合创始人及硅谷天使投资人，曾投资 Uber、Twitter 等公司。融合商业杠杆、独立判断与幸福哲学思考。", "lens": ["商业杠杆", "专长判断", "内在平静"], "when_to_consult": "想摆脱单纯出卖时间换钱、规划个人杠杆路径或重新对齐财富与幸福时", "quote_hook": "用专长、责任与无许可杠杆创造睡后财富，但最终要换回身心的平静", "primary_dilemmas": ["money", "deciding", "ai-shift"], "all_dilemmas": ["money", "deciding", "ai-shift", "overwhelmed"], "primary_site": {"url": "https://nav.al", "label": "nav.al"}, "article_count": 9, "tag_categories": ["cat-decision", "cat-self", "cat-career"], "all_tag_categories": ["cat-decision", "cat-self", "cat-career", "cat-ai", "cat-mind", "cat-org"], "tags": ["agency-and-initiative", "ai-capability-shift", "asymmetric-bets", "career-positioning", "deep-learning", "first-principles", "human-ai-workflow", "information-diet", "long-term-compass", "mental-calibration", "opportunity-cost", "protecting-human-agency", "relationships-and-empathy", "solo-business", "tacit-knowledge", "wealth-and-freedom"]}, {"id": "charlie-munger", "no": "014", "name": "查理·芒格", "name_en": "Charlie Munger", "kind": "person", "mark": {"glyph": "芒", "kind": "person", "size": "l", "gap_deg": 141.05882352941177, "start_deg": 136.94117647058823, "stroke_scale": 1.025294117647059, "rotate_deg": -2.5882352941176467}, "role": "投资人 / 多元思维模型倡导者", "bio": "伯克希尔与每日期刊公司长期掌舵者，擅长把数学、心理学、微观经济学等基础学科融合成实用判断框架。他一方面系统拆解人类常见的认知误判与自我服务偏见，另一方面倡导用逆向思考、克制欲望和耐心等待少数大机会来度过清醒一生。", "lens": ["多元思维格栅", "人类误判心理", "逆向与低预期"], "when_to_consult": "当你面临重大人生或财务抉择，担心被盲区、狂热情绪或短期诱惑误导时。", "quote_hook": "集齐基础学科的几把硬核尺子，专门用来避开愚蠢和低胜率诱惑", "primary_dilemmas": ["deciding", "muddled", "money"], "all_dilemmas": ["deciding", "muddled", "money", "lost"], "primary_site": {"url": "https://mungerarchive.com/", "label": "mungerarchive.com"}, "article_count": 5, "tag_categories": ["cat-mind", "cat-decision", "cat-org"], "all_tag_categories": ["cat-mind", "cat-decision", "cat-org", "cat-self"], "tags": ["asymmetric-bets", "deep-learning", "first-principles", "incentives-and-games", "inversion", "long-term-compass", "mental-calibration", "opportunity-cost", "probabilistic-thinking", "systems-thinking", "wealth-and-freedom"]}, {"id": "tiago-forte", "no": "016", "name": "Tiago Forte", "name_en": "Tiago Forte", "kind": "person", "mark": {"glyph": "TF", "kind": "person", "size": "l", "gap_deg": 62.94117647058824, "start_deg": 69.1764705882353, "stroke_scale": 1.0547058823529412, "rotate_deg": -3.0274509803921568}, "role": "生产力方法专家 / Forte Labs 创始人", "bio": "个人知识管理与效率体系研究者，Forte Labs 创始人。他不满足于泛泛而谈的自控力建议，擅长把制造业的约束理论（TOC）和科学实验方法引入个人学习、习惯养成与团队知识流，把自我提升改造成可观测、可调优的日常实验。", "lens": ["约束理论迁移", "自我实验框架", "知识工作流"], "when_to_consult": "当你收藏了一堆资料却没改变行为、或团队天天加班却依然积压严重不见产出时。", "quote_hook": "别再盲目堆积信息和鸡汤，把习惯和工作流当成找瓶颈、验假设的实验室", "primary_dilemmas": ["overwhelmed", "plateau", "office"], "all_dilemmas": ["overwhelmed", "plateau", "office"], "primary_site": {"url": "https://fortelabs.com/", "label": "fortelabs.com"}, "article_count": 5, "tag_categories": ["cat-self", "cat-decision", "cat-mind"], "all_tag_categories": ["cat-self", "cat-decision", "cat-mind", "cat-career", "cat-org"], "tags": ["action-over-analysis", "agency-and-initiative", "attention-and-energy", "deep-learning", "first-principles", "information-diet", "leadership-and-trust", "mental-calibration", "opportunity-cost", "reversible-decisions", "systems-thinking"]}, {"id": "bertrand-russell", "no": "018", "name": "伯特兰·罗素", "name_en": "Bertrand Russell", "kind": "person", "mark": {"glyph": "罗", "kind": "person", "size": "m", "gap_deg": 104.82352941176471, "start_deg": 189.1764705882353, "stroke_scale": 0.8723529411764706, "rotate_deg": -0.7372549019607844}, "role": "英国哲学家 / 数学家与社会思想家", "bio": "二十世纪英国哲学家、数学家与诺贝尔文学奖得主。他兼具逻辑分析的清澈与人文关怀的幽默，既能用理性拆解人类欲望与政治冲突的心理根源，也反思工业社会把过度劳作奉为美德的偏见，主张为心灵留出闲暇与耐受单调的定力。", "lens": ["理性与宽容", "闲暇价值重估", "欲望心理剖析"], "when_to_consult": "当你陷入盲目忙碌与工作内疚、对人性欲望与时代纷争感到困惑时。", "quote_hook": "智慧需要只看事实的清醒，善意需要放下仇恨的胸怀，而创造诞生于闲暇", "primary_dilemmas": ["world", "burnout", "lost"], "all_dilemmas": ["world", "burnout", "lost", "muddled"], "primary_site": {"url": "https://plato.stanford.edu/entries/russell/", "label": "plato.stanford.edu"}, "article_count": 4, "tag_categories": ["cat-mind", "cat-org", "cat-self"], "all_tag_categories": ["cat-mind", "cat-org", "cat-self", "cat-decision", "cat-career"], "tags": ["attention-and-energy", "craft-and-taste", "deep-learning", "incentives-and-games", "long-term-compass", "mental-calibration", "organizational-politics", "relationships-and-empathy", "systems-thinking", "wealth-and-freedom"]}, {"id": "dan-luu", "no": "026", "name": "Dan Luu", "name_en": "Dan Luu", "kind": "person", "mark": {"glyph": "DL", "kind": "person", "size": "m", "gap_deg": 109.52941176470588, "start_deg": 45.17647058823529, "stroke_scale": 1.101764705882353, "rotate_deg": 3.874509803921568}, "role": "独立博主 / 认知与成长观察者", "bio": "个人博客 danluu.com 作者，擅长从真实面试与工作观察中提炼反直觉的成长策略。他拆解聪明人常掉进的面子陷阱，论证宁愿显得愚蠢、敢于直面笨问题与早期失败，反而能换来更快的纠错速度与被主流忽视的高回报洞见。", "lens": ["放下体面包袱", "笨问题驱动洞察", "反直觉实证思维"], "when_to_consult": "当你因为害怕丢脸而不敢提问、或担心想法不够成熟而迟迟不敢动手时。", "quote_hook": "宁愿当场显得愚蠢而追问到底，也别为了保住聪明人的体面错失真相", "primary_dilemmas": ["plateau", "ai-shift", "muddled"], "all_dilemmas": ["plateau", "ai-shift", "muddled"], "primary_site": {"url": "https://danluu.com/", "label": "danluu.com"}, "article_count": 3, "tag_categories": ["cat-ai", "cat-mind", "cat-self"], "all_tag_categories": ["cat-ai", "cat-mind", "cat-self", "cat-career", "cat-decision", "cat-org"], "tags": ["agency-and-initiative", "ai-verifiability", "asymmetric-bets", "deep-learning", "incentives-and-games", "information-diet", "mental-calibration", "protecting-human-agency"]}, {"id": "derek-sivers", "no": "027", "name": "Derek Sivers", "name_en": "Derek Sivers", "kind": "person", "mark": {"glyph": "DS", "kind": "person", "size": "m", "gap_deg": 147.1764705882353, "start_deg": 297.88235294117646, "stroke_scale": 0.9629411764705882, "rotate_deg": -3.1215686274509804}, "role": "独立创始人 / 极简人生随笔家", "bio": "CD Baby 创始人与极简生活哲学践行者，擅长用寥寥数百字写透人生取舍与独立思考的本质。他以「要么极度兴奋，要么干脆拒绝」的筛选原则、对自身常识盲区的提醒以及构建非相关视角组合的主张，帮助人在喧嚣选择中做减法、找回自主性。", "lens": ["极端减法取舍", "非相关视角组合", "独立价值创造"], "when_to_consult": "当你被过多选项消耗精力、或者因为觉得自己所知太普通而迟迟不敢动手创造时。", "quote_hook": "凡不是让你由衷说太棒了的机会，都应该果断拒绝，把空间留给真正重要的少数", "primary_dilemmas": ["deciding", "overwhelmed", "venture"], "all_dilemmas": ["deciding", "overwhelmed", "venture"], "primary_site": {"url": "https://sive.rs", "label": "sive.rs"}, "article_count": 3, "tag_categories": ["cat-decision", "cat-career", "cat-self"], "all_tag_categories": ["cat-decision", "cat-career", "cat-self", "cat-mind"], "tags": ["agency-and-initiative", "attention-and-energy", "career-positioning", "information-diet", "long-term-compass", "mental-calibration", "opportunity-cost", "reversible-decisions", "solo-business"]}, {"id": "ethan-mollick", "no": "030", "name": "Ethan Mollick", "name_en": "Ethan Mollick", "kind": "person", "mark": {"glyph": "EM", "kind": "person", "size": "m", "gap_deg": 46.94117647058823, "start_deg": 62.11764705882353, "stroke_scale": 1.1405882352941177, "rotate_deg": 0.6745098039215689}, "role": "沃顿商学院教授 / AI 组织变革学者", "bio": "宾夕法尼亚大学沃顿商学院教授，《Co-Intelligence》作者，也是全球最早系统追踪生成式 AI 进入真实职场与组织的研究者之一。他持续通过实证观察揭示人机协作、智能体普及与组织流程重构之间的张力，提醒人在 AI 加速时代守住自身能动性。", "lens": ["人机协作边界", "组织 AI 鸿沟", "人类主体性"], "when_to_consult": "当你想看清 AI 如何改写团队流程与分工，并重新确立个人不可替代的主动权时。", "quote_hook": "技术从不会自动重塑工作，真正决定差距的是你是否还保留按下方向键的能动性", "primary_dilemmas": ["ai-shift", "leading", "lost"], "all_dilemmas": ["ai-shift", "leading", "lost"], "primary_site": {"url": "https://www.oneusefulthing.org", "label": "oneusefulthing.org"}, "article_count": 3, "tag_categories": ["cat-ai", "cat-org", "cat-career"], "all_tag_categories": ["cat-ai", "cat-org", "cat-career", "cat-mind"], "tags": ["agency-and-initiative", "ai-capability-shift", "career-positioning", "human-ai-workflow", "organizational-politics", "protecting-human-agency", "relationships-and-empathy", "systems-thinking"]}, {"id": "morgan-housel", "no": "035", "name": "Morgan Housel", "name_en": "Morgan Housel", "kind": "person", "mark": {"glyph": "MH", "kind": "person", "size": "m", "gap_deg": 86.47058823529412, "start_deg": 345.88235294117646, "stroke_scale": 0.998235294117647, "rotate_deg": -3.843137254901961}, "role": "《金钱心理学》作者与投资撰稿人", "bio": "协同基金合伙人，《金钱心理学》作者。擅长用浅白故事讲透金钱背后的人性欲望、风险规律与跨学科常识，少谈公式而重心理定力。", "lens": ["金钱心理", "跨界常识", "结果超然"], "when_to_consult": "纠结怎么花钱才值、被市场波动搅乱心态，或想看透人性弱点时", "quote_hook": "花钱是自我认知的镜子，而长期胜算来自对短期起伏保持不在乎的定力", "primary_dilemmas": ["money", "anxious", "world"], "all_dilemmas": ["money", "anxious", "world", "muddled"], "primary_site": {"url": "https://collabfund.com/blog/authors/morgan/", "label": "collabfund.com"}, "article_count": 3, "tag_categories": ["cat-mind", "cat-decision", "cat-self"], "all_tag_categories": ["cat-mind", "cat-decision", "cat-self", "cat-org"], "tags": ["asymmetric-bets", "long-term-compass", "mental-calibration", "relationships-and-empathy", "second-order-effects", "systems-thinking", "wealth-and-freedom"]}, {"id": "simon-willison", "no": "037", "name": "Simon Willison", "name_en": "Simon Willison", "kind": "person", "mark": {"glyph": "SW", "kind": "person", "size": "m", "gap_deg": 102.94117647058823, "start_deg": 307.7647058823529, "stroke_scale": 1.0158823529411765, "rotate_deg": -2.368627450980392}, "role": "独立软件工程师 / Datasette 创造者", "bio": "Django 联合创始人及开源项目 Datasette 作者，也是大模型工程实践领域最具长期口碑的一线记录者。他不谈空洞概念，而是通过每日亲手验证大量模型与编程工作流，提炼出如何在编码成本骤降后重新定义工程判断力与人机协作节奏的方法论。", "lens": ["人机编码工作流", "能力拐点实测", "工程判断力"], "when_to_consult": "当编码与产出变得越来越快，你想建立扎实的 LLM 协作习惯与工程质量把关标准时。", "quote_hook": "写代码越快，越要靠清醒的规格拆解、测试边界与人机审校守住工程质量", "primary_dilemmas": ["ai-shift", "plateau", "overwhelmed"], "all_dilemmas": ["ai-shift", "plateau", "overwhelmed", "lost"], "primary_site": {"url": "https://simonwillison.net", "label": "simonwillison.net"}, "article_count": 3, "tag_categories": ["cat-ai", "cat-career", "cat-mind"], "all_tag_categories": ["cat-ai", "cat-career", "cat-mind", "cat-self", "cat-decision"], "tags": ["action-over-analysis", "ai-capability-shift", "ai-verifiability", "career-positioning", "craft-and-taste", "human-ai-workflow", "information-diet", "mental-calibration"]}, {"id": "craig-mod", "no": "052", "name": "Craig Mod", "name_en": "Craig Mod", "kind": "person", "mark": {"glyph": "CM", "kind": "person", "size": "m", "gap_deg": 125.52941176470587, "start_deg": 259.7647058823529, "stroke_scale": 1.0688235294117647, "rotate_deg": -2.1176470588235294}, "role": "作家与深度观察实践者", "bio": "关注行走、出版与注意力的作家，著有《Things Become Other Things》，擅长以放慢节奏和持续记录的方式训练细致观察力，从日常琐碎中提炼创作养分。", "lens": ["深度观察", "慢节奏", "日常感知"], "when_to_consult": "被信息流冲刷得麻木疲惫、觉得生活乏味或创作找不到切入点时。", "quote_hook": "观察不是被动接收信息，而是主动放慢去发现被忽略的细节。", "primary_dilemmas": ["plateau", "overwhelmed", "blocked"], "all_dilemmas": ["plateau", "overwhelmed", "blocked"], "primary_site": {"url": "https://craigmod.com", "label": "craigmod.com"}, "article_count": 2, "tag_categories": ["cat-self", "cat-ai", "cat-career"], "all_tag_categories": ["cat-self", "cat-ai", "cat-career"], "tags": ["attention-and-energy", "craft-and-taste", "deep-learning", "information-diet", "tacit-knowledge"]}, {"id": "dan-wang", "no": "054", "name": "Dan Wang", "name_en": "Dan Wang", "kind": "person", "mark": {"glyph": "DW", "kind": "person", "size": "m", "gap_deg": 90.70588235294117, "start_deg": 310.5882352941177, "stroke_scale": 0.9347058823529412, "rotate_deg": -2.2745098039215685}, "role": "技术研究者 / 产业与社会写作者", "bio": "长期撰写年度长信与产业观察的技术研究者，著有《Breakneck》。他既能用勒内·吉拉尔的模仿欲望理论剖开校园和职场里无休止的同辈内卷，也能从工具、说明书与隐性过程知识的三层结构，解释产业链集群与个人核心壁垒从何而来。", "lens": ["过程隐性知识", "模仿欲望冲突", "产业能力演进"], "when_to_consult": "当你困惑为何身处同质化环境总被卷进比较，或想看清不可替代的职场壁垒在哪时。", "quote_hook": "真正带得走也最难复制的壁垒，往往藏在具体工作流的过程知识里", "primary_dilemmas": ["world", "office", "plateau"], "all_dilemmas": ["world", "office", "plateau", "anxious", "people"], "primary_site": {"url": "https://danwang.co/", "label": "danwang.co"}, "article_count": 2, "tag_categories": ["cat-org", "cat-ai", "cat-mind"], "all_tag_categories": ["cat-org", "cat-ai", "cat-mind", "cat-career"], "tags": ["ai-verifiability", "career-positioning", "incentives-and-games", "mental-calibration", "organizational-politics", "tacit-knowledge"]}, {"id": "peter-drucker", "no": "075", "name": "彼得·德鲁克", "name_en": "Peter Drucker", "kind": "person", "mark": {"glyph": "德", "kind": "person", "size": "m", "gap_deg": 70.94117647058823, "start_deg": 331.7647058823529, "stroke_scale": 0.8876470588235293, "rotate_deg": 2.870588235294117}, "role": "现代管理学之父 / 思想家", "bio": "被誉为现代管理学之父的学者与作家，著有《后资本主义社会》与《管理自己》等经典作品。他既预见知识社会到来后组织必须超越命令与控制、改用信任与信息共享带队，也提醒每个知识工作者必须亲自担任自己人生的首席执行官。", "lens": ["做人生的 CEO", "回馈分析法", "超越命令控制"], "when_to_consult": "当你在职业规划上依赖外部安排感到被动、或管理知识型团队发现传统权威失灵时。", "quote_hook": "没有哪家公司能替你对整个人生负责，知识工作者必须亲手接过自我管理的方向盘", "primary_dilemmas": ["lost", "leading", "deciding"], "all_dilemmas": ["lost", "leading", "deciding"], "primary_site": {"url": "https://drucker.institute/about-peter-drucker/", "label": "drucker.institute"}, "article_count": 2, "tag_categories": ["cat-org", "cat-career", "cat-decision"], "all_tag_categories": ["cat-org", "cat-career", "cat-decision", "cat-mind"], "tags": ["career-positioning", "communication-craft", "leadership-and-trust", "long-term-compass", "mental-calibration", "organizational-politics"]}, {"id": "richard-hamming", "no": "080", "name": "理查德·汉明", "name_en": "Richard Hamming", "kind": "person", "mark": {"glyph": "汉", "kind": "person", "size": "m", "gap_deg": 126.94117647058823, "start_deg": 159.52941176470588, "stroke_scale": 1.101764705882353, "rotate_deg": -2.1176470588235294}, "role": "数学家与计算机科学家 / 科研方法导师", "bio": "曾在洛斯阿拉莫斯与贝尔实验室工作的著名数学家和计算机科学家，著有《The Art of Doing Science and Engineering》。他以直率甚至尖锐的追问闻名：督促人挑真正重要且可解的问题去干，并像打磨手艺一样建立属于自己的持续学习风格。", "lens": ["一流问题筛选", "学会学习的方法", "工作方式重于蛮干"], "when_to_consult": "当你每天忙忙碌碌却总在琐碎问题里打转、渴望做出真正拿得出手的一流成果时。", "quote_hook": "别用战术上的拼命掩盖选题的平庸，先找值得做且能解决的真问题再全力投入", "primary_dilemmas": ["lost", "plateau", "deciding"], "all_dilemmas": ["lost", "plateau", "deciding"], "primary_site": {"url": "https://savage.nps.edu/hamming/HammingLearningToLearnRecovered/", "label": "savage.nps.edu"}, "article_count": 2, "tag_categories": ["cat-career", "cat-decision", "cat-self"], "all_tag_categories": ["cat-career", "cat-decision", "cat-self"], "tags": ["agency-and-initiative", "craft-and-taste", "deep-learning", "long-term-compass"]}, {"id": "nassim-taleb", "no": "306", "name": "纳西姆·塔勒布", "name_en": "Nassim Nicholas Taleb", "kind": "person", "mark": {"glyph": "塔", "kind": "person", "size": "s", "gap_deg": 127.41176470588235, "start_deg": 327.52941176470586, "stroke_scale": 0.9676470588235294, "rotate_deg": -2.7450980392156863}, "role": "风险学者 / 《反脆弱》作者", "bio": "以黑天鹅与反脆弱理论闻名世界的风险学者与随笔作家。他长期批判过度迷信事后解释与宏大蓝图的学术幻觉，指出科学与商业突破的真正引擎不是完全想明白再行动，而是通过低成本反复试错去捕捉收益远大于损失的不对称回报。", "lens": ["凸性与反脆弱", "不对称回报", "低成本试错"], "when_to_consult": "当你因为害怕没想透彻就不敢动手尝试，或想设计一种输得起但赢面巨大的探索策略时。", "quote_hook": "别等把原理全部理解透再出发，关键是把单次试错成本压到最低并站在回报不对称的这一边", "primary_dilemmas": ["deciding", "venture", "blocked"], "all_dilemmas": ["deciding", "venture", "blocked"], "primary_site": {"url": "https://edge.org", "label": "edge.org"}, "article_count": 1, "tag_categories": ["cat-decision", "cat-mind"], "all_tag_categories": ["cat-decision", "cat-mind"], "tags": ["action-over-analysis", "asymmetric-bets", "probabilistic-thinking"]}], "articles": [{"id": "sup-ethan-mollick-1", "title": "The Organizational AI Gap", "author_id": "ethan-mollick", "year": "2026", "published_at": "2026-11-30", "date_precision": "day", "date_status": "verified", "date_note": "HTTP 200 源站核验 (json_ld.datePublished)", "est_minutes": 14, "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap", "summary": "剖析个人使用 AI 提效快而组织级改造慢的结构性鸿沟，指出制度流程与激励机制才是技术落地真正的瓶颈。", "help": "perspective", "mental_models": ["组织 AI 鸿沟", "激励相容", "系统惯性"], "decision_scenarios": ["团队引入 AI 却收效甚微时定位症结", "评估大组织与小团队 AI 转型节奏差"], "tags": ["ai-capability-shift", "organizational-politics", "systems-thinking"], "tag_categories": ["cat-ai", "cat-org", "cat-mind"], "dilemmas": [{"id": "ai-shift", "weight": "primary", "reason": "解释个人用上 AI 很快但组织迟迟不动的真实原因，帮你找准推进切口"}, {"id": "leading", "weight": "secondary", "reason": "带团队落地 AI 时，先改工作流与评价机制而非只发工具账号"}]}, {"id": "sup-simon-willison-2", "title": "Lenny’s Podcast: Coding is solved—now what do we do?", "author_id": "simon-willison", "year": "2026", "published_at": "2026-11-29", "date_precision": "day", "date_status": "verified", "date_note": "HTTP 200 源站核验 (url_path)", "est_minutes": 3, "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/", "summary": "直面「编码成本趋近于零」后的工程师转型焦虑，指出价值正从打字实现迁移向产品定义、系统权衡与品味把关。", "help": "perspective", "mental_models": ["价值链上移", "规格定义力", "工程品味"], "decision_scenarios": ["软件工程师在 AI 辅助编码普及后重新校准职业角色", "团队重新分配开发与产品探索精力"], "tags": ["career-positioning", "ai-verifiability", "craft-and-taste"], "tag_categories": ["cat-career", "cat-ai"], "dilemmas": [{"id": "ai-shift", "weight": "primary", "reason": "直接回答代码变便宜后程序员该往哪里站，帮你把重心转向问题定义与判断"}, {"id": "lost", "weight": "secondary", "reason": "在技术栈剧变中帮你看清长期不变的核心工程竞争力"}]}, {"id": "sup-simon-willison-3", "title": "Three LLM inflection points in twelve months", "author_id": "simon-willison", "year": "2026", "published_at": "2026-11-24", "date_precision": "day", "date_status": "verified", "date_note": "HTTP 200 源站核验 (url_path)", "est_minutes": 6, "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/", "summary": "复盘十二个月内推理模型、智能体工具链与上下文能力的三个拐点，示范如何用一线实测替代跟风焦虑。", "help": "method", "mental_models": ["技术拐点追踪", "一手实测验证", "能力边界测绘"], "decision_scenarios": ["分辨 AI 领域哪些新能力是真拐点而非营销噪声", "规划季度级别的工具链与工作方法升级"], "tags": ["ai-capability-shift", "information-diet", "mental-calibration"], "tag_categories": ["cat-ai", "cat-self", "cat-mind"], "dilemmas": [{"id": "ai-shift", "weight": "primary", "reason": "示范如何透过密集发布看清真正改写能力上限的关键拐点"}, {"id": "overwhelmed", "weight": "secondary", "reason": "帮你建立去噪的一手测试习惯，不被每天更新的 AI 资讯牵着跑"}]}, {"id": "sup-naval-ravikant-2", "title": "Waste Tokens, Save Time", "author_id": "naval-ravikant", "year": "2026", "published_at": "2026-05-27", "date_precision": "day", "date_status": "verified", "date_note": "HTTP 200 源站核验 (json_ld.datePublished)", "est_minutes": 10, "url": "https://nav.al/tokens", "summary": "阐明 AI 时代全新的资源置换公式：用廉价可再生的算力 Token 换取极度稀缺的人类时间与注意力，做时间杠杆赢家。", "help": "method", "mental_models": ["算力换时间杠杆", "稀缺资源重估", "个人杠杆率"], "decision_scenarios": ["纠结花钱订阅模型或并发跑多路方案值不值得", "重构 AI 时代个人时间分配与试错成本观"], "tags": ["human-ai-workflow", "wealth-and-freedom", "opportunity-cost"], "tag_categories": ["cat-ai", "cat-self", "cat-decision"], "dilemmas": [{"id": "ai-shift", "weight": "primary", "reason": "重构你的成本直觉：省钱省 Token 却浪费自己宝贵的小时数才是最贵亏损"}, {"id": "overwhelmed", "weight": "secondary", "reason": "把大量初级草拟与信息整理转交给并发算力，释放时间用于高判断力决策"}]}, {"id": "vol0032-c06", "title": "世界运转的小方式", "author_id": "morgan-housel", "year": "2022", "published_at": "2022-07-20", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 11, "url": "https://collabfund.com/blog/little-ways-the-world-works/", "summary": "从冷水金鱼生长慢却寿命长的实验讲起，梳理那些横跨生物、商业与生活的共通规律，提醒警惕“来得太快”背后的脆弱性。", "help": "perspective", "mental_models": ["跨学科共通底律", "速成与脆弱正相关", "冷水慢长法则"], "decision_scenarios": ["看到同行一夜爆红或暴富而焦虑急躁想走捷径时", "用跨学科常识审视自己业务增长是否稳固健康时"], "tags": ["systems-thinking", "second-order-effects", "long-term-compass"], "tag_categories": ["cat-mind", "cat-decision"], "dilemmas": [{"id": "world", "weight": "primary", "reason": "提炼跨学科通行的底层法则，看清事物速成与速朽的代价"}, {"id": "muddled", "weight": "secondary", "reason": "示范如何用不同领域的简单案例互相印证，避免狭隘归因"}]}, {"id": "vol0058-c06", "title": "仔细观察就是一切", "author_id": "craig-mod", "year": "2021", "published_at": "2021", "date_precision": "year", "date_status": "year_only", "date_note": "源站静态页未标精确日期，沿用原档案年份", "est_minutes": 19, "url": "https://craigmod.com/roden/052/", "summary": "将观察力视为可借冥想、写作与阅读主动锻炼的技能，帮助人在快节奏麻木中重新捕捉日常细节与线索。", "help": "method", "mental_models": ["主动观察肌肉", "放慢采样频率", "日常微线索捕捉"], "decision_scenarios": ["每天机械打卡赶进度、对身边变化彻底麻木时", "写作或做用户调研找不到独特切入视角时"], "tags": ["attention-and-energy", "tacit-knowledge", "craft-and-taste"], "tag_categories": ["cat-self", "cat-ai", "cat-career"], "dilemmas": [{"id": "plateau", "weight": "primary", "reason": "教你用「嗯」式观察，从日常细节里重新学会看见"}, {"id": "overwhelmed", "weight": "secondary", "reason": "慢下来观察，对抗信息爆炸里的麻木"}]}, {"id": "vol0003-c06", "title": "保罗·格雷厄姆：如何独立思考", "author_id": "paul-graham", "year": "2020", "published_at": "2020-11", "date_precision": "month", "date_status": "verified", "date_note": "取自作者静态页署名日期", "est_minutes": 18, "url": "http://paulgraham.com/think.html", "summary": "归纳独立思考者的三项特质——挑剔真相、拒受摆布与旺盛好奇心，并给出筛选信息圈子与对抗从众心理的实用练习。", "help": "method", "mental_models": ["真相挑剔度", "拒受摆布能力", "圈层回声室过滤"], "decision_scenarios": ["发现自己总随大流附和行业主流共识时", "搭建日常阅读信源与挑剔性社交讨论圈时"], "tags": ["first-principles", "information-diet", "mental-calibration"], "tag_categories": ["cat-mind", "cat-self"], "dilemmas": [{"id": "muddled", "weight": "primary", "reason": "教你建起质疑过滤网并亲近异见者，摆脱人云亦云的从众思维"}, {"id": "plateau", "weight": "secondary", "reason": "把座右铭从喜欢换成好奇，借挑剔求真的习惯持续发现新想法"}]}, {"id": "vol0005-c03", "title": "查理·芒格的人生操作系统", "author_id": "charlie-munger", "year": "2020", "published_at": "2020-11-18", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 24, "url": "https://jamesclear.com/great-speeches/2007-usc-law-school-commencement-address-by-charlie-munger", "summary": "汇集跨学科学习、逆向思维、远离恶劣激励与避免自怜等十五条处事原则，勾勒一套可终身迭代的做人与思考框架。", "help": "method", "mental_models": ["多元思维格栅", "警惕恶劣激励偏颇", "逆向思考处事原则"], "decision_scenarios": ["面对复杂局势不知依循什么底层准则时", "需要梳理一套经得起时间检验的工作底座时", "因自我服务偏见陷入盲目自信需要校准时"], "tags": ["inversion", "incentives-and-games", "mental-calibration"], "tag_categories": ["cat-mind", "cat-org"], "dilemmas": [{"id": "deciding", "weight": "primary", "reason": "面对复杂局势不知依循什么准则行动时，提供逆向思考与警惕激励偏颇的实操原则"}, {"id": "lost", "weight": "secondary", "reason": "希望梳理一套经得起时间检验的价值观与工作底座时，可直接对照这十五条清单"}, {"id": "muddled", "weight": "secondary", "reason": "容易陷入自我服务偏见或极端立场时，提醒你靠公正习惯与多学科视角校准认知"}]}, {"id": "vol0061-c04", "title": "暴力与神圣：学院是吉拉尔式恐怖的温床", "author_id": "dan-wang", "year": "2017", "published_at": "2017-06-25", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 20, "url": "https://danwang.co/college-girardian-terror/", "summary": "借勒内·吉拉尔的模仿欲望理论剖析校园与职场中的剧烈竞争，指出人们往往不是因为差异、而是因为太过相似才彼此敌对。", "help": "perspective", "mental_models": ["吉拉尔模仿欲望理论", "相似性引发零和冲突", "退出同质化内卷"], "decision_scenarios": ["身处高度同质化却互相紧盯升迁的职场时", "总是忍不住顺着同辈标准焦虑攀比时", "不解为何越接近的圈子越容易内部敌对时"], "tags": ["incentives-and-games", "organizational-politics", "mental-calibration"], "tag_categories": ["cat-org", "cat-mind"], "dilemmas": [{"id": "office", "weight": "primary", "reason": "身处高度同质化却人人紧盯彼此升迁的内卷环境时，揭开内部摩擦不断的深层诱因"}, {"id": "anxious", "weight": "secondary", "reason": "总忍不住顺着同辈和同事的标准焦虑攀比时，帮你看穿欲望是如何被环境模仿传染的"}, {"id": "people", "weight": "secondary", "reason": "不解为何越接近的圈子越容易因细小分歧起冲突时，提供模仿欲望视角的剖析"}]}, {"id": "vol0043-c04", "title": "热尔韦原则", "author_id": "venkatesh-rao", "year": "2009", "published_at": "2009-10-07", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 25, "url": "https://www.ribbonfarm.com/2009/10/07/the-gervais-principle-or-the-office-according-to-the-office/", "summary": "借美剧《办公室》提炼热尔韦原则，辛辣剖析组织里的高管、中层与基层角色，揭开反直觉的晋升与留存逻辑。", "help": "perspective", "mental_models": ["热尔韦三层角色", "无能者晋升悖论", "组织理性背离"], "decision_scenarios": ["困惑于为什么踏实骨干难升迁而平庸者上位时", "评估自己在当前公司处于哪一层博弈位置时"], "tags": ["organizational-politics", "incentives-and-games"], "tag_categories": ["cat-org"], "dilemmas": [{"id": "office", "weight": "primary", "reason": "当你困惑为何拼命干活却升不上去、懒散的人反而混得好时，给你一套清醒解剖图"}, {"id": "muddled", "weight": "secondary", "reason": "帮你抛开官方企业文化宣讲的滤镜，看清组织内部真实流动的激励与博弈结构"}]}, {"id": "sup-derek-sivers-1", "title": "No “yes.” Either “HELL YEAH!” or “no.”", "author_id": "derek-sivers", "year": "2009", "published_at": "2009-08-26", "date_precision": "day", "date_status": "verified", "date_note": "HTTP 200 源站核验 (time_tag)", "est_minutes": 3, "url": "https://sive.rs/hellyeah", "summary": "提出极简却锋利的「要么极度兴奋，要么干脆拒绝」筛选原则，帮你砍掉消耗精力的温吞承诺，重夺时间主导权。", "help": "method", "mental_models": ["二元极简过滤", "机会成本原则", "说不的纪律"], "decision_scenarios": ["日程排满却觉得没在做重要事情时清理承诺", "面对食之无味弃之可惜的机会做减法"], "tags": ["opportunity-cost", "reversible-decisions", "attention-and-energy"], "tag_categories": ["cat-decision", "cat-self"], "dilemmas": [{"id": "deciding", "weight": "primary", "reason": "给你一把极简决策剪刀：把所有「还行吧」的选项剪掉，空间自然留给真正想做的事"}, {"id": "overwhelmed", "weight": "secondary", "reason": "从源头减少低热情承诺，解决事情做不完的根本病因"}]}, {"id": "vol0008-c07", "title": "德鲁克：做自己人生的CEO", "author_id": "peter-drucker", "year": "2005", "published_at": "2005-01-01", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 36, "url": "https://hbr.org/2005/01/managing-oneself", "summary": "阐述知识工作者如何像经营企业一样管理自己，借助回馈分析法看清自身优势、工作习惯与价值观，在漫长职业生涯中主动掌舵。", "help": "method", "mental_models": ["回馈分析法盘点优势", "阅读型与倾听型适配", "个人价值观对齐"], "decision_scenarios": ["指望公司安排前途却对职业走向越来越迷茫时", "面临岗位转型不知自己到底擅长什么时", "用回馈分析法记录预期与结果校准判断时"], "tags": ["career-positioning", "long-term-compass", "mental-calibration"], "tag_categories": ["cat-career", "cat-decision", "cat-mind"], "dilemmas": [{"id": "lost", "weight": "primary", "reason": "指望公司安排前途却越来越迷茫时，教你盘点自身优势与价值观成为自己人生的掌舵人"}, {"id": "deciding", "weight": "secondary", "reason": "面临岗位选择或职业下半场转型时，提供用回馈分析法校准判断的实操工具"}]}, {"id": "vol0001-c04", "title": "如何在有限的生命里，做真正重要的事", "author_id": "richard-hamming", "year": "1986", "published_at": "1986-03-07", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 45, "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html", "summary": "汉明1986年贝尔实验室经典演讲，直面科研与人生中的平庸陷阱，追问如何选出真正重要且能解决的大问题并做出一流工作。", "help": "method", "mental_models": ["重要且有解筛选法", "伟大问题自检清单", "容忍模糊啃硬骨头"], "decision_scenarios": ["每天很忙却感觉在重复平庸任务时用汉明提问法筛选核心课题", "决定未来几年把主精力投向哪项研究、产品或职业方向时"], "tags": ["long-term-compass", "agency-and-initiative", "deep-learning"], "tag_categories": ["cat-decision", "cat-career", "cat-self"], "dilemmas": [{"id": "lost", "weight": "primary", "reason": "当你想在有限生命里做出拿得出手的作品，帮你校准选方向和选课题的标准"}, {"id": "deciding", "weight": "secondary", "reason": "教你区分「单纯很难的事」和「重要且有解的事」，把精力押在真正有价值的战场上"}, {"id": "plateau", "weight": "secondary", "reason": "点出杰出者与普通人拉开差距的关键习惯：容忍模糊、勇于直面核心难题"}]}, {"id": "vol0004-c05", "title": "罗素：对“千年后人类”的2条建议", "author_id": "bertrand-russell", "year": "1959", "published_at": "1959-03-04", "date_precision": "day", "date_status": "verified", "date_note": null, "est_minutes": 17, "url": "https://www.bbc.co.uk/programmes/p04qgxlv", "summary": "1959年BBC访谈精华，87岁的罗素留给千年后人类的两条核心叮嘱：智识上只问事实本身，道德上明白爱比恨更明智。", "help": "exemplar", "mental_models": ["只问事实智识诚实", "爱比恨更明智原则", "千年尺度善意坐标"], "decision_scenarios": ["在群体极化和信息战里站队前先用只看事实本身的标准过滤自身偏见", "面对长期矛盾或仇恨循环时评估报复与宽容哪一方带来更健康的长期解"], "tags": ["mental-calibration", "long-term-compass", "relationships-and-empathy"], "tag_categories": ["cat-mind", "cat-decision", "cat-org"], "dilemmas": [{"id": "world", "weight": "primary", "reason": "在观点撕裂的时代，提供跨越千年的理性与善意坐标，提醒人类勿因疯狂自毁"}, {"id": "muddled", "weight": "secondary", "reason": "教你用只问事实而非立场偏好的智识诚实，摆脱偏见与宣传的裹挟"}]}, {"id": "vol0074-c06", "title": "理解是反脆弱性的不良替代品", "author_id": "nassim-taleb", "year": null, "published_at": null, "date_precision": "unknown", "date_status": "undated", "date_note": "源站静态页未标注发表日期且原档案无年份", "est_minutes": 12, "url": "https://www.edge.org/conversation/nassim_nicholas_taleb-understanding-is-a-poor-substitute-for-convexity-antifragility", "summary": "反驳进步全靠精准规划的迷思，用“凸性”概念说明科学发现往往源于低成本试错与收益不对称，倡导在可控损失下大胆摸索。", "help": "method", "mental_models": ["凸性收益不对称", "试错优于纯推理", "下行封顶上行开放"], "decision_scenarios": ["还没把全部逻辑想透就不敢上线产品时先做亏得起的小规模实测", "对比两种职业路径时优先选择失败成本可控但上限无限的方向"], "tags": ["asymmetric-bets", "action-over-analysis", "probabilistic-thinking"], "tag_categories": ["cat-decision", "cat-mind"], "dilemmas": [{"id": "venture", "weight": "primary", "reason": "教你设计亏得起、赢了赚翻的试错结构，用行动探索代替漫长的纸上推演"}, {"id": "deciding", "weight": "secondary", "reason": "摆脱必须先把所有因果搞懂才拍板的完美主义束缚，转向更有韧性的选择策略"}, {"id": "blocked", "weight": "secondary", "reason": "鼓励通过低代价的密集动手试验打破卡顿，而不是空等灵光乍现"}]}, {"id": "sup-dan-luu-1", "title": "There's no point at which turning your brain off will work", "author_id": "dan-luu", "year": null, "published_at": null, "date_precision": "unknown", "date_status": "undated", "date_note": "源站静态文章页未标注明确发表日期", "est_minutes": 13, "url": "https://danluu.com/brain-off/", "summary": "结合工程实践警示：无论工具或大模型多强，一旦开发者停下主动思考与验证，复杂系统很快就会把账连本带利讨回来。", "help": "perspective", "mental_models": ["不可省略的思考税", "自动化自满陷阱", "一线校验纪律"], "decision_scenarios": ["在使用 AI 生成方案或代码时决定自己必须把守的环节", "警惕依赖成熟框架后丧失底层排障能力"], "tags": ["protecting-human-agency", "ai-verifiability", "mental-calibration"], "tag_categories": ["cat-ai", "cat-mind"], "dilemmas": [{"id": "ai-shift", "weight": "primary", "reason": "泼下一盆清醒的冷水：AI 可以加速产出，但永远替你省不掉动脑验证这一步"}, {"id": "muddled", "weight": "secondary", "reason": "提醒在任何复杂系统中放弃独立判断最终都要付出高昂代价"}]}, {"id": "vol0008-c05", "title": "学习的吞吐量（The Throughput of Learning）", "author_id": "tiago-forte", "year": null, "published_at": null, "date_precision": "unknown", "date_status": "undated", "date_note": "源站返回 HTTP 403 拦截且原档案无年份", "est_minutes": 15, "url": "https://fortelabs.com/blog/the-throughput-of-learning/", "summary": "颠覆“学习就是多囤知识”的传统观念，提出21世纪学习的核心吞吐量在于加速提出并验证个人假设，用行动检验认知。", "help": "perspective", "mental_models": ["假设验证吞吐量", "反知识囤积症", "行动检验认知"], "decision_scenarios": ["收藏夹塞满几千篇文章却没改变任何能力时停止收藏立刻选一条去实操验证", "评估自己最近学习是否有效时只看提出了多少真假设并拿到多少现实反馈"], "tags": ["deep-learning", "information-diet", "action-over-analysis"], "tag_categories": ["cat-self", "cat-decision"], "dilemmas": [{"id": "plateau", "weight": "primary", "reason": "治好“看了很多文章依然没长进”的囤积症，把重心从输入量转向假设验证"}, {"id": "overwhelmed", "weight": "secondary", "reason": "在信息爆炸下帮人断舍离，不再为追不完的资料清单感到焦虑内疚"}]}], "dilemmaGroups": [{"id": "self", "name": "关于自己与人生定位", "dilemmas": [{"id": "lost", "name": "迷失方向", "example": "找不到长期坐标，不知道该往哪里去、怕虚度"}, {"id": "anxious", "name": "焦虑内耗", "example": "反复自我怀疑、被比较裹挟，停不下来地内耗"}, {"id": "overwhelmed", "name": "忙乱拖延", "example": "事情做不完，被琐事推着走，越忙越失控"}, {"id": "money", "name": "钱的不安", "example": "对财务安全与财富自由没有底气，不知如何配置"}]}, {"id": "work", "name": "关于工作与组织", "dilemmas": [{"id": "burnout", "name": "工作倦怠", "example": "日复一日感到耗竭和无意义，不知该坚持还是离开"}, {"id": "office", "name": "看不懂职场", "example": "组织里的潜规则、权力分配、晋升逻辑让人困惑"}, {"id": "leading", "name": "带人之难", "example": "刚开始带团队或协作不顺，难在信任与效率间平衡"}, {"id": "venture", "name": "想自己干", "example": "考虑独立创业、做产品或一人公司，不知如何验证可行性"}]}, {"id": "mind", "name": "关于头脑与思维训练", "dilemmas": [{"id": "muddled", "name": "想不清楚", "example": "容易被直觉偏见、情绪或二手叙事带偏，缺乏判断框架"}, {"id": "deciding", "name": "难以抉择", "example": "面对多目标冲突或重大人生取舍，迟迟下不了决心"}, {"id": "plateau", "name": "学而不进", "example": "信息看了很多却没有长进，在信息过载中失去独立思考"}, {"id": "blocked", "name": "创作卡壳", "example": "想写作、做作品或表达观点，却总是下不了笔"}]}, {"id": "world", "name": "关于世界、关系与 AI 时代", "dilemmas": [{"id": "people", "name": "关系困扰", "example": "亲密关系、友谊、深度沟通与孤独感里的摩擦"}, {"id": "world", "name": "看不懂世界", "example": "宏观周期、社会规则与技术浪潮剧变，需要底层坐标系"}, {"id": "ai-shift", "name": "AI 时代重构", "example": "面对大模型与智能体冲击，不知如何重塑人机协作与个人护城河"}]}], "tagCategories": [{"id": "cat-mind", "name": "思维模型", "short": "思维模型", "code": "I · MIND", "tags": [{"id": "first-principles", "name": "第一性原理", "description": "剥离行业惯例与类比假设，从最基本的事实与物理/人性约束出发推演问题。", "dilemma_ids": ["muddled", "deciding", "venture"]}, {"id": "systems-thinking", "name": "系统思维", "description": "识别复杂系统中的反馈回路、延迟效应与高杠杆干预点，警惕治标引发的逆向反噬。", "dilemma_ids": ["world", "leading", "muddled"]}, {"id": "inversion", "name": "逆向思维", "description": "先追问怎样做一定会失败或彻底搞砸，通过避开愚蠢和致命陷阱来提高胜率。", "dilemma_ids": ["muddled", "deciding", "money"]}, {"id": "probabilistic-thinking", "name": "概率与期望", "description": "用概率分布、赔率思维与置信度校准替代非黑即白的确定性幻觉。", "dilemma_ids": ["deciding", "muddled", "money"]}, {"id": "second-order-effects", "name": "二阶效应", "description": "推演短期行动引发的连锁后果与边际妥协代价，看清长期隐性账单。", "dilemma_ids": ["deciding", "lost", "leading"]}, {"id": "mental-calibration", "name": "认知校准", "description": "识别过度自信、幸存者偏差与事后诸葛亮叙事，在争议和迷雾中保持智力诚实。", "dilemma_ids": ["muddled", "plateau", "anxious"]}]}, {"id": "cat-decision", "name": "决策框架", "short": "决策框架", "code": "II · DECIDE", "tags": [{"id": "reversible-decisions", "name": "可逆与不可逆决策", "description": "区分可快速试错回退的双向门与不可逆的单向门，避免在低风险选择上过度犹豫。", "dilemma_ids": ["deciding", "venture", "overwhelmed"]}, {"id": "opportunity-cost", "name": "机会成本与取舍", "description": "明确说“不”的边界，懂得放弃次优选项才能把有限精力集中到真正重要的事。", "dilemma_ids": ["overwhelmed", "deciding", "burnout"]}, {"id": "asymmetric-bets", "name": "非对称下注", "description": "寻找下行风险封顶、上行收益开放且随时间产生复利的职业或人生布局。", "dilemma_ids": ["venture", "money", "deciding"]}, {"id": "long-term-compass", "name": "长期坐标系", "description": "以十年或一生的尺度重新衡量当下得失，摆脱短期外部评价标准的裹挟。", "dilemma_ids": ["lost", "burnout", "deciding"]}, {"id": "action-over-analysis", "name": "行动产生信息", "description": "在推演无法穷尽的不确定地带，用小步真实行动换取一手反馈来修正认知。", "dilemma_ids": ["deciding", "anxious", "blocked"]}]}, {"id": "cat-career", "name": "职业定位", "short": "职业定位", "code": "III · CRAFT", "tags": [{"id": "career-positioning", "name": "职业定位与护城河", "description": "识别自身独特优势与时代交汇点，在非共识赛道建立难以被复制的个人位置。", "dilemma_ids": ["lost", "burnout", "ai-shift"]}, {"id": "craft-and-taste", "name": "审美、品味与手艺", "description": "在工具日益平权的时代，凭借高标准、细节判断力与作品质感构筑差异化。", "dilemma_ids": ["blocked", "venture", "ai-shift"]}, {"id": "solo-business", "name": "一人公司与独立创业", "description": "探索不依赖庞大组织和融资的独立盈利模式，用小规模高利润换取自主生活。", "dilemma_ids": ["venture", "money", "lost"]}, {"id": "product-strategy", "name": "产品战略与 PMF", "description": "分辨真实用户痛点与伪需求，围绕核心优势打造清晰不可替代的产品切口。", "dilemma_ids": ["venture", "leading", "deciding"]}, {"id": "agency-and-initiative", "name": "高度能动性", "description": "跳出被动等待许可和抱怨环境的脚本，主动定义问题并推动现实改变。", "dilemma_ids": ["lost", "anxious", "office"]}]}, {"id": "cat-ai", "name": "AI 时代能力", "short": "AI 时代", "code": "IV · AI", "tags": [{"id": "human-ai-workflow", "name": "人机协作工作流", "description": "将大模型与智能体融入研究、编码与创作工作流，人类专注拆解、审校与把关。", "dilemma_ids": ["ai-shift", "overwhelmed", "blocked"]}, {"id": "ai-verifiability", "name": "可验证性与 AI 护城河", "description": "理解任务可验证性如何决定 AI 自动化速度，找到人类判断力和责任的不可替代边界。", "dilemma_ids": ["ai-shift", "world", "lost"]}, {"id": "ai-capability-shift", "name": "AI 能力演进与范式", "description": "跟踪大模型推理、智能体扩散与技术曲线拐点，预判工作与行业结构的长期重写。", "dilemma_ids": ["ai-shift", "world", "venture"]}, {"id": "protecting-human-agency", "name": "守住人类主体性", "description": "警惕把思考完全外包给对话式 AI，刻意保留亲自推演、试错与价值判断的自主权。", "dilemma_ids": ["ai-shift", "plateau", "muddled"]}, {"id": "tacit-knowledge", "name": "隐性知识与品味", "description": "沉淀无法写进 SOP 和提示词的现场体感、经验直觉与组织默会智慧。", "dilemma_ids": ["ai-shift", "plateau", "leading"]}]}, {"id": "cat-org", "name": "组织博弈", "short": "组织博弈", "code": "V · ORG", "tags": [{"id": "organizational-politics", "name": "组织规则与显隐权力", "description": "看懂组织层级、话语体系与真实晋升逻辑，看清制度背后人的博弈而不天真。", "dilemma_ids": ["office", "leading", "world"]}, {"id": "leadership-and-trust", "name": "领导力与团队信任", "description": "从管事转向营造信任与清晰约定，解决团队扩张期协作失灵与信息失真难题。", "dilemma_ids": ["leading", "office", "venture"]}, {"id": "communication-craft", "name": "深度沟通与写作", "description": "通过清晰写作、真诚对话与结构化表达澄清思考、消除内耗并建立有效连接。", "dilemma_ids": ["blocked", "people", "leading"]}, {"id": "incentives-and-games", "name": "激励结构与博弈", "description": "顺着激励机制而非表面口号分析人性的真实反应，看懂社会与组织系统为何如此运转。", "dilemma_ids": ["world", "office", "muddled"]}, {"id": "relationships-and-empathy", "name": "亲密关系与依恋", "description": "在友谊、伴侣与家庭中理解安全依恋、退出伦理与边界感，减少关系消耗。", "dilemma_ids": ["people", "anxious", "lost"]}]}, {"id": "cat-self", "name": "个人系统与认知独立", "short": "认知独立", "code": "VI · SELF", "tags": [{"id": "information-diet", "name": "信息甄别与降噪", "description": "过滤短时效资讯、焦虑营销与失真评估指标，保留长半衰期的一手信息源。", "dilemma_ids": ["plateau", "muddled", "anxious"]}, {"id": "deep-learning", "name": "深度习得与提问", "description": "围绕真实问题与自建项目设计学习反馈回路，把被动输入转化为可迁移能力。", "dilemma_ids": ["plateau", "blocked", "lost"]}, {"id": "attention-and-energy", "name": "注意力与精力保护", "description": "识别倦怠与伪工作对精力的侵蚀，重夺整块专注时间与内在自我契约。", "dilemma_ids": ["burnout", "overwhelmed", "anxious"]}, {"id": "wealth-and-freedom", "name": "财富心理与自由度", "description": "梳理金钱观念、消费欲望与资产杠杆，用财务缓冲换取人生选择权而非虚荣炫耀。", "dilemma_ids": ["money", "lost", "deciding"]}]}]};
+
+    const STORAGE_STATE_KEY = "lc.proto.opt3.state.v1";
+    const STORAGE_THEME_KEY = "lc.proto.opt3.theme.v1";
+    const MAX_SEATS = 7;
+
+    const HELP_LABELS = {
+      perspective: "换视角 · Perspective",
+      method: "给方法 · Method",
+      exemplar: "找坐标 · Exemplar",
+      solace: "安顿止损 · Solace"
+    };
+
+    const CROSS_ECHOES = {
+      "ai-anchor": ["vol0004-c05", "vol0001-c04", "sup-ethan-mollick-1", "sup-simon-willison-2", "sup-simon-willison-3"],
+      "leverage-time": ["sup-derek-sivers-1", "vol0058-c06", "sup-naval-ravikant-2"],
+      "anti-brain-off": ["vol0001-c04", "vol0074-c06", "sup-dan-luu-1", "vol0008-c05"]
+    };
+
+    const fellowById = Object.fromEntries(CORPUS.fellows.map(f => [f.id, f]));
+    const articleById = Object.fromEntries(CORPUS.articles.map(a => [a.id, a]));
+    const catById = Object.fromEntries(CORPUS.tagCategories.map(c => [c.id, c]));
+    const allDilemmas = CORPUS.dilemmaGroups.flatMap(g => g.dilemmas.map(d => ({ ...d, groupName: g.name, groupId: g.id })));
+    const dilemmaById = Object.fromEntries(allDilemmas.map(d => [d.id, d]));
+
+    const DEFAULT_STATE = {
+      seats: ["ethan-mollick", "venkatesh-rao", "richard-hamming"],
+      compareIds: ["ethan-mollick", "bertrand-russell"],
+      readIds: [],
+      notes: "",
+      userTopic: "面对 AI 能力持续跃迁，我该如何重新确立个人定位与不可替代的判断力？",
+      activeView: "atlas",
+      atlasMode: "tags", // "tags" | "dilemmas"
+      atlasFocus: null,  // { type: "tagCat" | "dilemma" | "fellow", id: string }
+      chronicleEra: "all",
+      chronicleHelp: "all",
+      activeEcho: null,
+      fellowDilemmaFilter: "all",
+      promptMode: "roundtable",
+      trayOpen: false
+    };
+
+    let state = loadState();
+    let pendingShareIds = null;
+
+    const VALID_VIEWS = new Set(["atlas", "chronicle", "fellows"]);
+    const VALID_ATLAS_MODES = new Set(["tags", "dilemmas"]);
+    const VALID_ERAS = new Set(["all", "ai", "deep", "classic", "undated"]);
+    const VALID_HELPS = new Set(["all", "perspective", "method", "exemplar", "solace"]);
+    const VALID_PROMPT_MODES = new Set(["roundtable", "debate"]);
+
+    function sanitizeAtlasFocus(raw) {
+      if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
+      const type = raw.type;
+      const id = raw.id;
+      if (typeof type !== "string" || typeof id !== "string") return null;
+      if (type === "tagCat" && Object.hasOwn(catById, id)) return { type, id };
+      if (type === "dilemma" && Object.hasOwn(dilemmaById, id)) return { type, id };
+      if (type === "fellow" && Object.hasOwn(fellowById, id)) return { type, id };
+      return null;
+    }
+
+    function sanitizeIdList(arr, lookup) {
+      if (!Array.isArray(arr)) return null;
+      const seen = new Set();
+      const out = [];
+      for (const id of arr) {
+        if (typeof id === "string" && Object.hasOwn(lookup, id) && !seen.has(id)) {
+          seen.add(id);
+          out.push(id);
+        }
+      }
+      return out;
+    }
+
+    function loadState() {
+      const base = structuredClone(DEFAULT_STATE);
+      try {
+        const raw = localStorage.getItem(STORAGE_STATE_KEY);
+        if (!raw) return base;
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return base;
+
+        const seatsRaw = sanitizeIdList(Array.isArray(parsed.seats) ? parsed.seats : parsed.boardIds, fellowById);
+        const compareRaw = sanitizeIdList(Array.isArray(parsed.compareIds) ? parsed.compareIds : parsed.prismIds, fellowById);
+        const readRaw = sanitizeIdList(parsed.readIds, articleById);
+        const rawView = typeof parsed.activeView === "string" ? parsed.activeView : parsed.view;
+        const rawTopic = typeof parsed.userTopic === "string" ? parsed.userTopic : parsed.topic;
+
+        return {
+          seats: seatsRaw ? seatsRaw.slice(0, MAX_SEATS) : base.seats,
+          compareIds: compareRaw && compareRaw.length >= 2 ? compareRaw.slice(0, 2) : base.compareIds,
+          readIds: readRaw || base.readIds,
+          notes: typeof parsed.notes === "string" ? parsed.notes : base.notes,
+          userTopic: typeof rawTopic === "string" ? rawTopic : base.userTopic,
+          activeView: VALID_VIEWS.has(rawView) ? rawView : base.activeView,
+          atlasMode: VALID_ATLAS_MODES.has(parsed.atlasMode) ? parsed.atlasMode : base.atlasMode,
+          atlasFocus: sanitizeAtlasFocus(parsed.atlasFocus),
+          chronicleEra: VALID_ERAS.has(parsed.chronicleEra) ? parsed.chronicleEra : base.chronicleEra,
+          chronicleHelp: VALID_HELPS.has(parsed.chronicleHelp) ? parsed.chronicleHelp : base.chronicleHelp,
+          activeEcho: typeof parsed.activeEcho === "string" && Object.hasOwn(CROSS_ECHOES, parsed.activeEcho) ? parsed.activeEcho : null,
+          fellowDilemmaFilter: parsed.fellowDilemmaFilter === "all" || (typeof parsed.fellowDilemmaFilter === "string" && Object.hasOwn(dilemmaById, parsed.fellowDilemmaFilter))
+            ? parsed.fellowDilemmaFilter
+            : base.fellowDilemmaFilter,
+          promptMode: VALID_PROMPT_MODES.has(parsed.promptMode) ? parsed.promptMode : base.promptMode,
+          trayOpen: typeof parsed.trayOpen === "boolean" ? parsed.trayOpen : base.trayOpen
+        };
+      } catch (e) {
+        return base;
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_STATE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const box = document.getElementById("toast");
+      const sr = document.getElementById("sr-announcer");
+      box.textContent = msg;
+      box.hidden = false;
+      sr.textContent = msg;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { box.hidden = true; }, 3800);
+    }
+
+    /* ============== SAFE CLIPBOARD ============== */
+    async function safeCopy(text, label) {
+      const fallbackBox = document.getElementById("copy-fallback-box");
+      const fallbackText = document.getElementById("copy-fallback-text");
+      if (fallbackBox) fallbackBox.hidden = true;
+
+      let copied = false;
+      try {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+          await navigator.clipboard.writeText(text);
+          copied = true;
+        }
+      } catch (e) {}
+
+      if (!copied) {
+        try {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.left = "-9999px";
+          document.body.appendChild(ta);
+          ta.select();
+          copied = document.execCommand("copy");
+          document.body.removeChild(ta);
+        } catch (e) {
+          copied = false;
+        }
+      }
+
+      if (copied) {
+        showToast(`已复制${label}`);
+      } else {
+        if (fallbackBox && fallbackText) {
+          fallbackText.value = text;
+          fallbackBox.hidden = false;
+          fallbackText.focus();
+          fallbackText.select();
+        }
+        showToast(`剪贴板受限，已在托盘内展示${label}供手动复制`);
+      }
+    }
+
+    /* ============== DETERMINISTIC SVG MARK ============== */
+    function renderMarkSvg(mark, sizePx = 40, accent = false) {
+      const r = 17;
+      const c = 2 * Math.PI * r;
+      const arcDeg = Math.max(40, 360 - (mark.gap_deg || 95));
+      const dash = (c * (arcDeg / 360)).toFixed(2);
+      const gap = (c - Number(dash)).toFixed(2);
+      const rot = ((mark.start_deg || 0) + (mark.rotate_deg || 0)).toFixed(1);
+      const sw = (1.75 * (mark.stroke_scale || 1)).toFixed(2);
+      const glyph = escapeHtml(mark.glyph || "?");
+      const fontSize = glyph.length > 1 ? "11.5" : "14";
+      const strokeColor = accent ? "var(--accent-red)" : "currentColor";
+      return `<svg width="${sizePx}" height="${sizePx}" viewBox="0 0 44 44" aria-hidden="true" style="flex-shrink:0;color:${strokeColor};">
+        <circle cx="22" cy="22" r="${r}" fill="none" stroke="currentColor" stroke-width="${sw}"
+          stroke-dasharray="${dash} ${gap}" stroke-linecap="round" transform="rotate(${rot} 22 22)"></circle>
+        <text x="22" y="22.8" text-anchor="middle" dominant-baseline="central"
+          fill="currentColor" font-family="var(--font-serif)" font-weight="700" font-size="${fontSize}">${glyph}</text>
+      </svg>`;
+    }
+
+    /* ============== THEME TOGGLE ============== */
+    function syncThemeUI() {
+      const cur = document.documentElement.getAttribute("data-theme") || "light";
+      const btn = document.getElementById("theme-toggle-btn");
+      const label = document.getElementById("theme-toggle-label");
+      const isDark = cur === "dark";
+      btn.setAttribute("aria-pressed", String(isDark));
+      label.textContent = isDark ? "切回亚麻新闻纸" : "切至天文暗室";
+    }
+
+    function toggleTheme() {
+      const cur = document.documentElement.getAttribute("data-theme") || "light";
+      const next = cur === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      const meta = document.querySelector('meta[name="color-scheme"]');
+      if (meta) meta.setAttribute("content", next);
+      try { localStorage.setItem(STORAGE_THEME_KEY, next); } catch (e) {}
+      syncThemeUI();
+      showToast(next === "dark" ? "已切换至「夜 · 天文馆暗室星图」" : "已切换至「昼 · 亚麻新闻纸大报头」");
+    }
+
+    /* ============== SEAT & SHARE #v2. LOGIC ============== */
+    function toggleSeat(fellowId) {
+      const f = fellowById[fellowId];
+      if (!f) return;
+      const idx = state.seats.indexOf(fellowId);
+      if (idx >= 0) {
+        state.seats.splice(idx, 1);
+        saveState();
+        renderAll();
+        showToast(`已将 ${f.name} 移出桌面托盘`);
+      } else {
+        if (state.seats.length >= MAX_SEATS) {
+          showToast("私人董事会最多保留 7 个席位，请先移出一位");
+          return;
+        }
+        state.seats.push(fellowId);
+        saveState();
+        renderAll();
+        showToast(`已将 ${f.name} 放入桌面托盘（${state.seats.length}/7 席）`);
+      }
+    }
+
+    function parseShareHash(hashStr) {
+      if (!hashStr) return [];
+      const clean = hashStr.replace(/^#/, "").trim();
+      if (clean.startsWith("v2.")) {
+        return clean.slice(3).split(",").map(s => s.trim()).filter(id => fellowById[id]);
+      }
+      if (clean.startsWith("v1.")) {
+        const parts = clean.split(".");
+        const idsPart = parts[2] || parts[1] || "";
+        return idsPart.split(",").map(s => s.trim()).filter(id => fellowById[id]);
+      }
+      return [];
+    }
+
+    function triggerShareBanner(ids) {
+      const unique = [...new Set(ids)].filter(id => fellowById[id]);
+      if (!unique.length) return;
+      pendingShareIds = unique;
+      const banner = document.getElementById("share-banner");
+      const title = document.getElementById("share-banner-title");
+      const desc = document.getElementById("share-banner-desc");
+      const names = unique.map(id => fellowById[id].name).join("、");
+      title.textContent = `收到 #v2. 席位分享（共 ${unique.length} 位委员）`;
+      desc.textContent = `来访名录：${names}。请选择将这组席位「合并入席」「替换当前」或「仅预览」（若合并/替换后超过 7 席将按顺序确定性截断至前 7 席）。`;
+      banner.hidden = false;
+    }
+
+    function applyShare(mode) {
+      if (!pendingShareIds) return;
+      const banner = document.getElementById("share-banner");
+      if (mode === "preview") {
+        banner.hidden = true;
+        showToast(`仅预览来访分享（${pendingShareIds.length} 位），未修改当前本地席位`);
+        pendingShareIds = null;
+        return;
+      }
+      let combined = mode === "merge"
+        ? [...new Set([...state.seats, ...pendingShareIds])]
+        : [...new Set(pendingShareIds)];
+      let truncated = 0;
+      if (combined.length > MAX_SEATS) {
+        truncated = combined.length - MAX_SEATS;
+        combined = combined.slice(0, MAX_SEATS);
+      }
+      state.seats = combined;
+      saveState();
+      banner.hidden = true;
+      pendingShareIds = null;
+      renderAll();
+      if (truncated > 0) {
+        showToast(`已保留前 7 席，其余 ${truncated} 位已按上限截断`);
+      } else {
+        showToast(mode === "merge" ? `已合并入席，当前共 ${combined.length} 席` : `已替换为分享席位，共 ${combined.length} 席`);
+      }
+    }
+
+    /* ============== VIEW SWITCHING ============== */
+    function switchView(viewName) {
+      if (!["atlas", "chronicle", "fellows"].includes(viewName)) return;
+      state.activeView = viewName;
+      saveState();
+      document.querySelectorAll(".view-btn").forEach(btn => {
+        btn.setAttribute("aria-pressed", String(btn.dataset.view === viewName));
+      });
+      document.getElementById("panel-atlas").hidden = viewName !== "atlas";
+      document.getElementById("panel-chronicle").hidden = viewName !== "chronicle";
+      document.getElementById("panel-fellows").hidden = viewName !== "fellows";
+    }
+
+    /* ============== VIEW 1: SVG STAR ATLAS ============== */
+    function getAtlasRelations() {
+      const focus = sanitizeAtlasFocus(state.atlasFocus);
+      if (!focus) return { activeFellows: null, activeInners: null, activeEdges: null };
+
+      const activeFellows = new Set();
+      const activeInners = new Set();
+      const activeEdges = new Set();
+
+      if (focus.type === "fellow" && Object.hasOwn(fellowById, focus.id)) {
+        const f = fellowById[focus.id];
+        activeFellows.add(f.id);
+        const keys = state.atlasMode === "tags" ? f.tag_categories : f.primary_dilemmas;
+        keys.forEach(k => {
+          activeInners.add(k);
+          activeEdges.add(`${k}__${f.id}`);
+        });
+      } else if (focus.type === "tagCat" && Object.hasOwn(catById, focus.id)) {
+        activeInners.add(focus.id);
+        CORPUS.fellows.forEach(f => {
+          if (f.tag_categories.includes(focus.id)) {
+            activeFellows.add(f.id);
+            activeEdges.add(`${focus.id}__${f.id}`);
+          }
+        });
+      } else if (focus.type === "dilemma" && Object.hasOwn(dilemmaById, focus.id)) {
+        activeInners.add(focus.id);
+        CORPUS.fellows.forEach(f => {
+          if (f.all_dilemmas.includes(focus.id)) {
+            activeFellows.add(f.id);
+            activeEdges.add(`${focus.id}__${f.id}`);
+          }
+        });
+      } else {
+        return { activeFellows: null, activeInners: null, activeEdges: null };
+      }
+      return { activeFellows, activeInners, activeEdges };
+    }
+
+    function setAtlasFocus(type, id) {
+      if (state.atlasFocus && state.atlasFocus.type === type && state.atlasFocus.id === id) {
+        state.atlasFocus = null;
+      } else {
+        state.atlasFocus = { type, id };
+      }
+      saveState();
+      renderAtlas();
+    }
+
+    function renderAtlas() {
+      const svg = document.getElementById("star-atlas-svg");
+      const cx = 410, cy = 340;
+      const rInner = state.atlasMode === "tags" ? 118 : 148;
+      const rOuter = 258;
+
+      const innerNodes = state.atlasMode === "tags"
+        ? CORPUS.tagCategories.map((c, idx) => {
+            const ang = (-Math.PI / 2) + (idx * 2 * Math.PI) / CORPUS.tagCategories.length;
+            return {
+              type: "tagCat",
+              id: c.id,
+              label: c.short,
+              sub: c.code,
+              x: cx + rInner * Math.cos(ang),
+              y: cy + rInner * Math.sin(ang)
+            };
+          })
+        : allDilemmas.map((d, idx) => {
+            const ang = (-Math.PI / 2) + (idx * 2 * Math.PI) / allDilemmas.length;
+            return {
+              type: "dilemma",
+              id: d.id,
+              label: d.name,
+              sub: d.id,
+              x: cx + rInner * Math.cos(ang),
+              y: cy + rInner * Math.sin(ang)
+            };
+          });
+
+      const innerMap = Object.fromEntries(innerNodes.map(n => [n.id, n]));
+
+      const outerNodes = CORPUS.fellows.map((f, idx) => {
+        const ang = (-Math.PI / 2) + (idx * 2 * Math.PI) / CORPUS.fellows.length;
+        return {
+          fellow: f,
+          x: cx + rOuter * Math.cos(ang),
+          y: cy + rOuter * Math.sin(ang),
+          ang
+        };
+      });
+
+      const rel = getAtlasRelations();
+      const hasFocus = Boolean(state.atlasFocus);
+
+      let parts = [];
+      // Celestial rings & compass ticks
+      parts.push(`<g aria-hidden="true">`);
+      parts.push(`<circle cx="${cx}" cy="${cy}" r="54" fill="none" stroke="var(--star-grid)" stroke-dasharray="3 4"/>`);
+      parts.push(`<circle cx="${cx}" cy="${cy}" r="${rInner}" fill="none" stroke="var(--star-grid)" stroke-width="1.2"/>`);
+      parts.push(`<circle cx="${cx}" cy="${cy}" r="${rOuter}" fill="none" stroke="var(--star-grid)" stroke-width="1.2" stroke-dasharray="5 4"/>`);
+      parts.push(`<line x1="${cx - 310}" y1="${cy}" x2="${cx + 310}" y2="${cy}" stroke="var(--star-grid)" stroke-width="0.8"/>`);
+      parts.push(`<line x1="${cx}" y1="${cy - 305}" x2="${cx}" y2="${cy + 305}" stroke="var(--star-grid)" stroke-width="0.8"/>`);
+      for (let deg = 0; deg < 360; deg += 15) {
+        const rad = deg * Math.PI / 180;
+        const r1 = rOuter + 12;
+        const r2 = deg % 45 === 0 ? rOuter + 22 : rOuter + 16;
+        parts.push(`<line x1="${(cx + r1 * Math.cos(rad)).toFixed(1)}" y1="${(cy + r1 * Math.sin(rad)).toFixed(1)}" x2="${(cx + r2 * Math.cos(rad)).toFixed(1)}" y2="${(cy + r2 * Math.sin(rad)).toFixed(1)}" stroke="var(--star-grid)" stroke-width="1"/>`);
+      }
+      parts.push(`<text x="${cx}" y="${cy - 4}" text-anchor="middle" font-family="var(--font-mono)" font-size="10" fill="var(--ink-muted)">ATLAS</text>`);
+      parts.push(`<text x="${cx}" y="${cy + 10}" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" fill="var(--accent-red)">1959–2026</text>`);
+      parts.push(`<text x="20" y="26" font-family="var(--font-mono)" font-size="10" fill="var(--ink-muted)">PLATE I · ${state.atlasMode === "tags" ? "6 TAG DOMAINS" : "15 DILEMMAS"} × 16 FELLOWS</text>`);
+      parts.push(`<text x="800" y="664" text-anchor="end" font-family="var(--font-mono)" font-size="10" fill="var(--ink-muted)">CLICK NODE TO ILLUMINATE CONSTELLATION</text>`);
+      parts.push(`</g>`);
+
+      // Edges (Bezier curves via slight center pull)
+      parts.push(`<g aria-hidden="true">`);
+      outerNodes.forEach(o => {
+        const keys = state.atlasMode === "tags" ? o.fellow.tag_categories : o.fellow.primary_dilemmas;
+        keys.forEach(k => {
+          const inn = innerMap[k];
+          if (!inn) return;
+          const edgeKey = `${k}__${o.fellow.id}`;
+          const isLit = hasFocus && rel.activeEdges.has(edgeKey);
+          const isDim = hasFocus && !isLit;
+          const midX = (inn.x + o.x) / 2;
+          const midY = (inn.y + o.y) / 2;
+          const ctrlX = midX * 0.86 + cx * 0.14;
+          const ctrlY = midY * 0.86 + cy * 0.14;
+          const cls = `atlas-edge${isLit ? " is-lit" : ""}${isDim ? " is-dim" : ""}`;
+          parts.push(`<path class="${cls}" d="M ${inn.x.toFixed(1)} ${inn.y.toFixed(1)} Q ${ctrlX.toFixed(1)} ${ctrlY.toFixed(1)} ${o.x.toFixed(1)} ${o.y.toFixed(1)}"/>`);
+        });
+      });
+      // If a dilemma is focused while in tags mode, also draw dashed rays from center to active fellows
+      if (hasFocus && state.atlasFocus.type === "dilemma" && state.atlasMode === "tags") {
+        outerNodes.forEach(o => {
+          if (rel.activeFellows.has(o.fellow.id)) {
+            parts.push(`<line x1="${cx}" y1="${cy}" x2="${o.x.toFixed(1)}" y2="${o.y.toFixed(1)}" stroke="var(--accent-red)" stroke-width="1.8" stroke-dasharray="4 3"/>`);
+          }
+        });
+      }
+      parts.push(`</g>`);
+
+      // Inner Nodes
+      innerNodes.forEach(n => {
+        const isActive = hasFocus && rel.activeInners.has(n.id);
+        const isDim = hasFocus && !isActive;
+        const rBox = state.atlasMode === "tags" ? 27 : 13;
+        const cls = `atlas-node${isActive ? " is-active" : ""}${isDim ? " is-dim" : ""}`;
+        parts.push(`<g class="${cls}" role="button" tabindex="0" data-node-type="${n.type}" data-node-id="${n.id}" aria-label="${escapeHtml(n.label)}">
+          <circle class="node-focus-ring" cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="${rBox + 5}"/>
+          <circle class="node-aura" cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="${rBox + 4}"/>
+          <circle cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="${rBox}" fill="var(--bg-paper)" stroke="${isActive ? "var(--accent-red)" : "var(--accent-green)"}" stroke-width="${isActive ? "2.4" : "1.5"}"/>
+          <text x="${n.x.toFixed(1)}" y="${(n.y + (state.atlasMode === "tags" ? -1 : 3)).toFixed(1)}" text-anchor="middle" font-family="var(--font-serif)" font-weight="700" font-size="${state.atlasMode === "tags" ? "12" : "10"}" fill="${isActive ? "var(--accent-red)" : "var(--ink)"}">${escapeHtml(n.label)}</text>
+          ${state.atlasMode === "tags" ? `<text x="${n.x.toFixed(1)}" y="${(n.y + 12).toFixed(1)}" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="var(--ink-muted)">${escapeHtml(n.sub)}</text>` : ""}
+        </g>`);
+      });
+
+      // Outer Fellow Nodes
+      outerNodes.forEach(o => {
+        const f = o.fellow;
+        const isActive = hasFocus && rel.activeFellows.has(f.id);
+        const isDim = hasFocus && !isActive;
+        const isSeated = state.seats.includes(f.id);
+        const cls = `atlas-node${isActive ? " is-active" : ""}${isDim ? " is-dim" : ""}`;
+        const labelR = rOuter + 30;
+        const lx = cx + labelR * Math.cos(o.ang);
+        const ly = cy + labelR * Math.sin(o.ang);
+        const cos = Math.cos(o.ang);
+        const anchor = cos > 0.25 ? "start" : (cos < -0.25 ? "end" : "middle");
+        const markR = 16;
+        const c = 2 * Math.PI * markR;
+        const arcDeg = Math.max(40, 360 - (f.mark.gap_deg || 95));
+        const dash = (c * (arcDeg / 360)).toFixed(2);
+        const gap = (c - Number(dash)).toFixed(2);
+        const rot = ((f.mark.start_deg || 0) + (f.mark.rotate_deg || 0)).toFixed(1);
+        const shortName = f.name.length > 7 ? f.name_en.split(" ").pop() : f.name;
+
+        parts.push(`<g class="${cls}" role="button" tabindex="0" data-node-type="fellow" data-node-id="${f.id}" aria-label="委员 ${escapeHtml(f.name)}">
+          <circle class="node-focus-ring" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="23"/>
+          <circle class="node-aura" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="22"/>
+          <circle cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="19" fill="var(--bg-paper)" stroke="${isSeated ? "var(--accent-green)" : "transparent"}" stroke-width="1.5"/>
+          <circle cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${markR}" fill="none" stroke="${isActive ? "var(--accent-red)" : "var(--ink)"}" stroke-width="1.8" stroke-dasharray="${dash} ${gap}" stroke-linecap="round" transform="rotate(${rot} ${o.x.toFixed(1)} ${o.y.toFixed(1)})"/>
+          <text x="${o.x.toFixed(1)}" y="${(o.y + 4).toFixed(1)}" text-anchor="middle" font-family="var(--font-serif)" font-weight="700" font-size="${f.mark.glyph.length > 1 ? "10" : "12.5"}" fill="${isActive ? "var(--accent-red)" : "var(--ink)"}">${escapeHtml(f.mark.glyph)}</text>
+          <text x="${lx.toFixed(1)}" y="${(ly + 3).toFixed(1)}" text-anchor="${anchor}" font-family="var(--font-sans)" font-weight="${isActive ? "700" : "500"}" font-size="11.5" fill="${isActive ? "var(--accent-red)" : "var(--ink)"}">${escapeHtml(shortName)}</text>
+        </g>`);
+      });
+
+      svg.innerHTML = parts.join("");
+
+      // Bind node clicks & keyboard activation
+      svg.querySelectorAll(".atlas-node").forEach(el => {
+        el.addEventListener("click", () => {
+          setAtlasFocus(el.dataset.nodeType, el.dataset.nodeId);
+        });
+        el.addEventListener("keydown", e => {
+          if (e.key === "Enter") {
+            e.preventDefault();
+            setAtlasFocus(el.dataset.nodeType, el.dataset.nodeId);
+          } else if (e.key === " ") {
+            e.preventDefault();
+          }
+        });
+        el.addEventListener("keyup", e => {
+          if (e.key === " ") {
+            e.preventDefault();
+            setAtlasFocus(el.dataset.nodeType, el.dataset.nodeId);
+          }
+        });
+      });
+
+      // Mode buttons & quick chips
+      document.getElementById("mode-tags-btn").setAttribute("aria-pressed", String(state.atlasMode === "tags"));
+      document.getElementById("mode-dilemmas-btn").setAttribute("aria-pressed", String(state.atlasMode === "dilemmas"));
+
+      const quickWrap = document.getElementById("atlas-quick-chips");
+      const tagChips = CORPUS.tagCategories.map(c => {
+        const active = state.atlasFocus?.type === "tagCat" && state.atlasFocus?.id === c.id;
+        return `<button type="button" class="chip-btn" data-qtype="tagCat" data-qid="${c.id}" aria-pressed="${active}">标签域 · ${escapeHtml(c.short)}</button>`;
+      }).join("");
+      const dilChips = allDilemmas.map(d => {
+        const active = state.atlasFocus?.type === "dilemma" && state.atlasFocus?.id === d.id;
+        return `<button type="button" class="chip-btn" data-qtype="dilemma" data-qid="${d.id}" aria-pressed="${active}">${escapeHtml(d.name)}</button>`;
+      }).join("");
+      quickWrap.innerHTML = tagChips + dilChips;
+      quickWrap.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          setAtlasFocus(btn.dataset.qtype, btn.dataset.qid);
+        });
+      });
+
+      renderAtlasBriefing(rel);
+    }
+
+    function renderAtlasBriefing(rel) {
+      const box = document.getElementById("atlas-briefing-content");
+      const statusPill = document.getElementById("atlas-status-pill");
+      const focus = sanitizeAtlasFocus(state.atlasFocus);
+      if (state.atlasFocus && !focus) {
+        state.atlasFocus = null;
+      }
+
+      let title = "档案星图全览（点击节点过滤）";
+      let kicker = "ATLAS BRIEFING · ALL 16 FELLOWS";
+      let desc = "当前未锁定特定星区。点击左侧 SVG 中的 6 大标签域、15 项困境或 16 位委员印记，即可点亮思想关联并调取对应卷宗。";
+      let matchedFellows = CORPUS.fellows;
+      let matchedArticles = CORPUS.articles;
+
+      const cat = focus?.type === "tagCat" ? catById[focus.id] : null;
+      const dil = focus?.type === "dilemma" ? dilemmaById[focus.id] : null;
+      const fel = focus?.type === "fellow" ? fellowById[focus.id] : null;
+
+      if (cat) {
+        kicker = `标签域聚焦 · ${cat.code}`;
+        title = `${cat.name}（${cat.tags.length} 个受控标签）`;
+        desc = `包含受控标签：${cat.tags.map(t => t.name).join(" / ")}。以下委员与文章在此思维域形成高频连接。`;
+        matchedFellows = CORPUS.fellows.filter(f => f.tag_categories.includes(cat.id));
+        matchedArticles = CORPUS.articles.filter(a => a.tag_categories.includes(cat.id));
+        statusPill.textContent = `聚焦标签域：${cat.short}（${matchedFellows.length} 位）`;
+      } else if (dil) {
+        kicker = `困境星区 · ${dil.groupName}`;
+        title = `${dil.name}（${dil.id}）`;
+        desc = dil.example;
+        matchedFellows = CORPUS.fellows.filter(f => f.all_dilemmas.includes(dil.id));
+        matchedArticles = CORPUS.articles.filter(a => a.dilemmas.some(x => x.id === dil.id));
+        statusPill.textContent = `聚焦困境：${dil.name}（${matchedFellows.length} 位）`;
+      } else if (fel) {
+        kicker = `委员档案 · NO.${fel.no}`;
+        title = `${fel.name}（${fel.name_en}）`;
+        desc = `${fel.role} — ${fel.when_to_consult}`;
+        matchedFellows = [fel];
+        matchedArticles = CORPUS.articles.filter(a => a.author_id === fel.id);
+        statusPill.textContent = `聚焦委员：${fel.name}`;
+      } else {
+        statusPill.textContent = `全览模式 · ${state.atlasMode === "tags" ? "6 标签域" : "15 困境"} × 16 委员`;
+      }
+
+      const fellowsHtml = matchedFellows.map(f => {
+        const isSeated = state.seats.includes(f.id);
+        const isCompared = state.compareIds.includes(f.id);
+        const art = matchedArticles.find(a => a.author_id === f.id) || CORPUS.articles.find(a => a.author_id === f.id);
+        return `<article class="briefing-card">
+          <div class="fellow-row">
+            ${renderMarkSvg(f.mark, 40, isSeated)}
+            <div class="fellow-meta">
+              <div class="fellow-name">
+                <span class="mono" style="font-size:11px;color:var(--accent-red);">NO.${f.no}</span>
+                <span>${escapeHtml(f.name)}</span>
+              </div>
+              <div class="fellow-role">${escapeHtml(f.role)}</div>
+              <div class="lens-line">
+                ${f.lens.map(l => `<span class="lens-pill">${escapeHtml(l)}</span>`).join("")}
+              </div>
+              <div style="font-size:12.5px;color:var(--ink-secondary);margin-bottom:8px;">
+                <strong>何时请教：</strong>${escapeHtml(f.when_to_consult)}
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                <button type="button" class="btn btn-sm ${isSeated ? "btn-active" : "btn-primary"}" data-action="seat" data-fid="${f.id}">
+                  ${isSeated ? "✓ 已在桌面托盘" : "+ 放入桌面托盘"}
+                </button>
+                <button type="button" class="btn btn-sm ${isCompared ? "btn-green" : ""}" data-action="prism" data-fid="${f.id}">
+                  ${isCompared ? "已入棱镜槽位" : "加入双人棱镜"}
+                </button>
+              </div>
+              ${art ? renderCompactArticle(art) : ""}
+            </div>
+          </div>
+        </article>`;
+      }).join("");
+
+      box.innerHTML = `
+        <div class="briefing-header">
+          <div class="briefing-kicker">${escapeHtml(kicker)}</div>
+          <h3 class="briefing-title">${escapeHtml(title)}</h3>
+          <div style="font-size:13px;color:var(--ink-secondary);">${escapeHtml(desc)}</div>
+          ${focus ? `<div style="margin-top:8px;"><button type="button" class="btn btn-sm" id="briefing-clear-btn">返回全览 (16 席)</button></div>` : ""}
+        </div>
+        <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);margin-bottom:4px;">
+          命中 ${matchedFellows.length} 位委员 · ${matchedArticles.length} 篇代表卷宗
+        </div>
+        ${fellowsHtml}
+      `;
+
+      box.querySelector("#briefing-clear-btn")?.addEventListener("click", () => {
+        state.atlasFocus = null;
+        saveState();
+        renderAtlas();
+      });
+      box.querySelectorAll("[data-action='seat']").forEach(btn => {
+        btn.addEventListener("click", () => toggleSeat(btn.dataset.fid));
+      });
+      box.querySelectorAll("[data-action='prism']").forEach(btn => {
+        btn.addEventListener("click", () => addToPrism(btn.dataset.fid));
+      });
+    }
+
+    function renderCompactArticle(art) {
+      const dateBadge = art.date_status === "undated"
+        ? `<span class="badge badge-undated">源站未标日期 · UNDATED</span>`
+        : `<span class="badge">${escapeHtml(art.published_at)}${art.date_status === "year_only" ? " · 仅年份" : ""}</span>`;
+      return `<div class="briefing-article">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:5px;">
+          ${dateBadge}
+          <span class="badge">${art.est_minutes} min</span>
+          <span class="badge badge-help-${art.help}">${escapeHtml(HELP_LABELS[art.help] || art.help)}</span>
+        </div>
+        <div style="font-family:var(--font-serif);font-weight:700;font-size:14px;margin-bottom:4px;">
+          《${escapeHtml(art.title)}》
+        </div>
+        <div style="font-size:12.5px;color:var(--ink-secondary);margin-bottom:6px;">${escapeHtml(art.summary)}</div>
+        <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px;">
+          ${art.mental_models.map(m => `<span class="model-chip">${escapeHtml(m)}</span>`).join("")}
+        </div>
+        <div style="font-size:12px;color:var(--ink-muted);margin-bottom:6px;">
+          <strong>适用场景：</strong>${art.decision_scenarios.map(s => escapeHtml(s)).join("；")}
+        </div>
+        <a href="${escapeHtml(art.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm">前往原文 ↗</a>
+      </div>`;
+    }
+
+    /* ============== VIEW 2: CHRONICLE ============== */
+    function getArticleEra(art) {
+      if (art.date_status === "undated" || !art.year) return "undated";
+      const y = Number(art.year);
+      if (y >= 2025) return "ai";
+      if (y >= 2015) return "deep";
+      return "classic";
+    }
+
+    function renderChronicle() {
+      const readCount = state.readIds.length;
+      document.getElementById("chronicle-read-counter").textContent = `已内化 ${readCount} / ${CORPUS.articles.length} 篇`;
+
+      document.querySelectorAll("#chronicle-era-filters button").forEach(b => {
+        b.setAttribute("aria-pressed", String(b.dataset.era === state.chronicleEra));
+      });
+      document.querySelectorAll("#chronicle-help-filters button").forEach(b => {
+        b.setAttribute("aria-pressed", String(b.dataset.help === state.chronicleHelp));
+      });
+      document.querySelectorAll(".echo-card").forEach(b => {
+        b.setAttribute("aria-pressed", String(b.dataset.echo === state.activeEcho));
+      });
+
+      const epochs = [
+        { id: "ai", span: "EPOCH I · 2025–2026", title: "AI 拐点前沿卷宗", note: "来自 Ethan Mollick、Simon Willison、Naval Ravikant 的一线实测与组织观察。" },
+        { id: "deep", span: "EPOCH II · 2015–2022", title: "当代深水期卷宗", note: "在信息过载、金融心理、模仿内卷与慢观察之间校准长期坐标。" },
+        { id: "classic", span: "EPOCH III · 1959–2009", title: "管理、互联网与 20 世纪思想底座", note: "从 1959 年罗素到 1986 年汉明、2005 德鲁克与 2009 热尔韦原则，高半衰期元框架。" },
+        { id: "undated", span: "APPENDIX · UNDATED", title: "源站未标日期 · 诚实标注专区", note: "严格依据核验记录：源站静态页未标注发表日期（Taleb、Dan Luu、Tiago Forte），绝不伪造年份。" }
+      ];
+
+      const echoIds = state.activeEcho ? new Set(CROSS_ECHOES[state.activeEcho] || []) : null;
+
+      const html = epochs
+        .filter(ep => state.chronicleEra === "all" || state.chronicleEra === ep.id)
+        .map(ep => {
+          const rows = CORPUS.articles.filter(a => {
+            if (getArticleEra(a) !== ep.id) return false;
+            if (state.chronicleHelp !== "all" && a.help !== state.chronicleHelp) return false;
+            if (echoIds && !echoIds.has(a.id)) return false;
+            return true;
+          });
+          if (!rows.length) return "";
+          const rowsHtml = rows.map(a => {
+            const f = fellowById[a.author_id];
+            const isRead = state.readIds.includes(a.id);
+            const isSeated = state.seats.includes(f.id);
+            const dateDisplay = a.date_status === "undated"
+              ? `<span class="badge badge-undated">源站未标日期 · UNDATED</span>`
+              : `<span class="dossier-date">${escapeHtml(a.published_at)}${a.date_status === "year_only" ? "（仅年份）" : ""}</span>`;
+            return `<article class="dossier-row${echoIds && echoIds.has(a.id) ? " is-highlighted" : ""}" id="dossier-${a.id}">
+              <div class="dossier-margin">
+                ${dateDisplay}
+                <div style="display:flex;align-items:center;gap:8px;margin-top:4px;">
+                  ${renderMarkSvg(f.mark, 32, isSeated)}
+                  <div>
+                    <div style="font-weight:700;font-size:13.5px;">${escapeHtml(f.name)}</div>
+                    <div class="mono" style="font-size:10.5px;color:var(--ink-muted);">NO.${f.no} · ${a.est_minutes} min</div>
+                  </div>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:4px;">
+                  <span class="badge badge-help-${a.help}">${escapeHtml(HELP_LABELS[a.help] || a.help)}</span>
+                </div>
+              </div>
+              <div class="dossier-body">
+                <h4>《${escapeHtml(a.title)}》</h4>
+                <p class="dossier-summary">${escapeHtml(a.summary)}</p>
+                <div class="dossier-details">
+                  <div style="margin-bottom:6px;">
+                    <span class="mono" style="font-size:11px;color:var(--accent-red);font-weight:700;">核心思维模型：</span>
+                    ${a.mental_models.map(m => `<span class="model-chip">${escapeHtml(m)}</span>`).join(" ")}
+                  </div>
+                  <div style="font-size:12.5px;color:var(--ink-secondary);margin-bottom:4px;">
+                    <strong>适用决策场景：</strong>${a.decision_scenarios.map(s => escapeHtml(s)).join("；")}
+                  </div>
+                  <div style="font-size:12px;color:var(--ink-muted);">
+                    <strong>关联困境：</strong>${a.dilemmas.map(d => `${escapeHtml(dilemmaById[d.id]?.name || d.id)}（${escapeHtml(d.reason)}）`).join(" · ")}
+                  </div>
+                  ${a.date_note ? `<div class="mono" style="font-size:11px;color:var(--ink-muted);margin-top:4px;">日期核验注记：${escapeHtml(a.date_note)}</div>` : ""}
+                </div>
+                <div class="dossier-actions">
+                  <button type="button" class="btn btn-sm ${isRead ? "btn-green" : ""}" data-read-id="${a.id}">
+                    ${isRead ? "✓ 已内化阅读" : "标记已读"}
+                  </button>
+                  <button type="button" class="btn btn-sm ${isSeated ? "btn-active" : ""}" data-seat-id="${f.id}">
+                    ${isSeated ? "✓ 作者已在席" : "+ 放入作者入席"}
+                  </button>
+                  <a href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm">阅读原文 ↗</a>
+                </div>
+              </div>
+            </article>`;
+          }).join("");
+
+          return `<section class="epoch-block${ep.id === "undated" ? " is-undated" : ""}">
+            <header class="epoch-header">
+              <div>
+                <div class="epoch-span">${ep.span}</div>
+                <h3 class="epoch-title">${ep.title}</h3>
+              </div>
+              <p class="epoch-note">${ep.note}</p>
+            </header>
+            ${rowsHtml}
+          </section>`;
+        }).join("");
+
+      const ledger = document.getElementById("chronicle-ledger");
+      ledger.innerHTML = html || `<div class="tray-box" style="align-items:flex-start;">
+        <div style="font-size:13.5px;color:var(--ink-secondary);">当前筛选条件下暂无匹配卷宗（例如该时代与助益类型组合无条目）。</div>
+        <button type="button" id="chronicle-reset-filters-btn" class="btn btn-primary btn-sm">重置筛选（显示全部 17 篇）</button>
+      </div>`;
+
+      ledger.querySelector("#chronicle-reset-filters-btn")?.addEventListener("click", () => {
+        state.chronicleEra = "all";
+        state.chronicleHelp = "all";
+        state.activeEcho = null;
+        saveState();
+        renderChronicle();
+        showToast("已重置卷宗时代与助益筛选");
+      });
+
+      ledger.querySelectorAll("[data-read-id]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const aid = btn.dataset.readId;
+          const idx = state.readIds.indexOf(aid);
+          if (idx >= 0) state.readIds.splice(idx, 1);
+          else state.readIds.push(aid);
+          saveState();
+          renderChronicle();
+          showToast(idx >= 0 ? "已取消已读标记" : "已盖章「已内化阅读」");
+        });
+      });
+      ledger.querySelectorAll("[data-seat-id]").forEach(btn => {
+        btn.addEventListener("click", () => toggleSeat(btn.dataset.seatId));
+      });
+    }
+
+    /* ============== VIEW 3: FELLOWS & PRISM COMPARATOR ============== */
+    function addToPrism(fellowId) {
+      if (!fellowById[fellowId]) return;
+      if (state.compareIds[0] === fellowId || state.compareIds[1] === fellowId) {
+        switchView("fellows");
+        showToast(`${fellowById[fellowId].name} 已在双人棱镜对比器中`);
+        return;
+      }
+      state.compareIds = [state.compareIds[1], fellowId];
+      saveState();
+      renderFellowsAndPrism();
+      showToast(`已将 ${fellowById[fellowId].name} 放入棱镜右席对比`);
+    }
+
+    function renderFellowsAndPrism() {
+      document.getElementById("fellows-seat-badge").textContent = `当前入席 ${state.seats.length} / ${MAX_SEATS} 席`;
+
+      const selA = document.getElementById("prism-select-a");
+      const selB = document.getElementById("prism-select-b");
+      const optionsHtml = CORPUS.fellows.map(f => `<option value="${f.id}">NO.${f.no} · ${escapeHtml(f.name)}</option>`).join("");
+      selA.innerHTML = optionsHtml;
+      selB.innerHTML = optionsHtml;
+      selA.value = state.compareIds[0];
+      selB.value = state.compareIds[1];
+
+      const fA = fellowById[state.compareIds[0]];
+      const fB = fellowById[state.compareIds[1]];
+      const artA = CORPUS.articles.find(a => a.author_id === fA.id);
+      const artB = CORPUS.articles.find(a => a.author_id === fB.id);
+      const sharedDilemmas = fA.primary_dilemmas.filter(d => fB.primary_dilemmas.includes(d));
+      const onlyA = fA.primary_dilemmas.filter(d => !fB.primary_dilemmas.includes(d));
+      const onlyB = fB.primary_dilemmas.filter(d => !fA.primary_dilemmas.includes(d));
+
+      const renderPrismCol = (f, art, sideLabel) => `
+        <div class="prism-col">
+          <div style="display:flex;align-items:center;gap:10px;">
+            ${renderMarkSvg(f.mark, 44, true)}
+            <div>
+              <div class="prism-label">${sideLabel} · NO.${f.no}</div>
+              <div style="font-family:var(--font-serif);font-weight:700;font-size:1.08rem;">${escapeHtml(f.name)}</div>
+              <div style="font-size:12px;color:var(--ink-muted);">${escapeHtml(f.role)}</div>
+            </div>
+          </div>
+          <div>
+            <div class="prism-label">三维视角 · LENS</div>
+            <div style="display:flex;flex-direction:column;gap:4px;">
+              ${f.lens.map((l, i) => `<div class="lens-pill">0${i + 1} · ${escapeHtml(l)}</div>`).join("")}
+            </div>
+          </div>
+          <div>
+            <div class="prism-label">何时请教</div>
+            <div style="font-size:13px;color:var(--ink-secondary);">${escapeHtml(f.when_to_consult)}</div>
+          </div>
+          <div>
+            <div class="prism-label">代表文章与核心模型</div>
+            <div style="font-size:12.5px;font-weight:600;">《${escapeHtml(art.title)}》</div>
+            <div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:4px;">
+              ${art.mental_models.map(m => `<span class="model-chip">${escapeHtml(m)}</span>`).join("")}
+            </div>
+          </div>
+        </div>
+      `;
+
+      const tensionSummary = fA.id === fB.id
+        ? "当前左右选择了同一位委员，请切换另一位委员以形成视角对撞。"
+        : `${fA.name}以「${fA.lens[0]}」切入，${fB.name}以「${fB.lens[0]}」回应；前者偏重${onlyA.map(d => dilemmaById[d]?.name).join("、") || "同一核心议题"}，后者补足${onlyB.map(d => dilemmaById[d]?.name).join("、") || "同轴深度校验"}。`;
+
+      document.getElementById("prism-body").innerHTML = `
+        ${renderPrismCol(fA, artA, "LEFT LENS")}
+        <div class="prism-bridge">
+          <div>
+            <div class="prism-label">思想张力交叉区</div>
+            <p style="font-size:12.5px;margin:6px 0;color:var(--ink-secondary);">${escapeHtml(tensionSummary)}</p>
+          </div>
+          <div>
+            <div class="prism-label">共同命中主困境</div>
+            <div class="chip-cloud" style="margin-top:4px;">
+              ${sharedDilemmas.length
+                ? sharedDilemmas.map(d => `<span class="badge">${escapeHtml(dilemmaById[d]?.name || d)}</span>`).join("")
+                : `<span class="badge">跨界互补（无重叠主困境）</span>`}
+            </div>
+          </div>
+          <div>
+            <div class="prism-label">棱镜建议追问</div>
+            <div style="font-size:12px;color:var(--ink);">
+              如果同时用「${escapeHtml(artA.mental_models[0])}」与「${escapeHtml(artB.mental_models[0])}」重审你当下的选择，哪一部分会立刻露出盲区？
+            </div>
+          </div>
+        </div>
+        ${renderPrismCol(fB, artB, "RIGHT LENS")}
+      `;
+
+      // Fellow Dilemma Filters
+      const filterDilemmas = ["all", "ai-shift", "deciding", "lost", "muddled", "office", "venture", "plateau", "world"];
+      const dilBar = document.getElementById("fellow-dilemma-filters");
+      dilBar.innerHTML = filterDilemmas.map(did => {
+        const label = did === "all" ? `全部代表委员 (${CORPUS.fellows.length})` : `${dilemmaById[did].name} (${did})`;
+        return `<button type="button" class="chip-btn" data-fdil="${did}" aria-pressed="${state.fellowDilemmaFilter === did}">${escapeHtml(label)}</button>`;
+      }).join("");
+      dilBar.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.fellowDilemmaFilter = btn.dataset.fdil;
+          saveState();
+          renderFellowsAndPrism();
+        });
+      });
+
+      // Fellows Cards Grid
+      const filtered = CORPUS.fellows.filter(f =>
+        state.fellowDilemmaFilter === "all" || f.all_dilemmas.includes(state.fellowDilemmaFilter)
+      );
+
+      const grid = document.getElementById("fellows-grid");
+      grid.innerHTML = filtered.map(f => {
+        const isSeated = state.seats.includes(f.id);
+        const isCompared = state.compareIds.includes(f.id);
+        const art = CORPUS.articles.find(a => a.author_id === f.id);
+        const dateTag = art.date_status === "undated"
+          ? `<span class="badge badge-undated">源站未标日期</span>`
+          : `<span class="badge">${escapeHtml(art.published_at)}</span>`;
+
+        return `<article class="fellow-card${isSeated ? " is-seated" : ""}${isCompared ? " is-compared" : ""}">
+          <div class="fellow-card-head">
+            ${renderMarkSvg(f.mark, 44, isSeated || isCompared)}
+            <div style="min-width:0;flex:1;">
+              <div class="fellow-no">NO.${f.no} · 馆藏 ${f.article_count} 篇</div>
+              <h3 style="margin:2px 0;font-family:var(--font-serif);font-size:1.08rem;">${escapeHtml(f.name)}</h3>
+              <div style="font-size:12px;color:var(--ink-muted);">${escapeHtml(f.role)}</div>
+            </div>
+          </div>
+          <div class="lens-line">
+            ${f.lens.map(l => `<span class="lens-pill">${escapeHtml(l)}</span>`).join("")}
+          </div>
+          <div style="font-size:13px;color:var(--ink-secondary);">
+            <strong>咨询时机：</strong>${escapeHtml(f.when_to_consult)}
+          </div>
+          <p class="fellow-quote">${escapeHtml(f.quote_hook)}</p>
+          <div style="font-size:12.5px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+            ${dateTag}
+            <a href="${escapeHtml(art.url)}" target="_blank" rel="noopener noreferrer" style="font-weight:600;">《${escapeHtml(art.title)}》↗</a>
+          </div>
+          <div class="fellow-card-foot">
+            <button type="button" class="btn btn-sm ${isSeated ? "btn-active" : "btn-primary"}" data-card-seat="${f.id}">
+              ${isSeated ? "✓ 已在托盘" : "+ 放入托盘"}
+            </button>
+            <button type="button" class="btn btn-sm ${isCompared ? "btn-green" : ""}" data-card-prism="${f.id}">
+              ${isCompared ? "✓ 棱镜中" : "加入棱镜对比"}
+            </button>
+          </div>
+        </article>`;
+      }).join("");
+
+      grid.querySelectorAll("[data-card-seat]").forEach(b => {
+        b.addEventListener("click", () => toggleSeat(b.dataset.cardSeat));
+      });
+      grid.querySelectorAll("[data-card-prism]").forEach(b => {
+        b.addEventListener("click", () => addToPrism(b.dataset.cardPrism));
+      });
+    }
+
+    /* ============== DESK TRAY & PROMPTS & A5 ROSTER ============== */
+    function buildPromptText() {
+      const topic = state.userTopic.trim() || "我正面临重要职业与人生抉择，想理清盲区并建立独立判断框架。";
+      if (state.promptMode === "debate") {
+        const fA = fellowById[state.compareIds[0]];
+        const fB = fellowById[state.compareIds[1]];
+        const artA = CORPUS.articles.find(a => a.author_id === fA.id);
+        const artB = CORPUS.articles.find(a => a.author_id === fB.id);
+        return [
+          `请扮演「人生董事会」双人对抗辩论主持人（严格声明：以下推演基于两位委员公开思想框架，并非本人原话）：`,
+          ``,
+          `【我的议题】${topic}`,
+          ``,
+          `【正方视角 · ${fA.name}（NO.${fA.no}）】`,
+          `- 三维 lens：${fA.lens.join(" · ")}`,
+          `- 代表作思维模型：《${artA.title}》（${artA.mental_models.join(" / ")}）`,
+          `- 原文：${artA.url}`,
+          ``,
+          `【反方制衡 · ${fB.name}（NO.${fB.no}）】`,
+          `- 三维 lens：${fB.lens.join(" · ")}`,
+          `- 代表作思维模型：《${artB.title}》（${artB.mental_models.join(" / ")}）`,
+          `- 原文：${artB.url}`,
+          ``,
+          `请先分别站在两位委员框架下指出我隐藏的定位偏差，再让双方展开 2 轮针锋相对的辩论，最后只给我 2 个必须由我自己作答的反问推演题。`
+        ].join("\n");
+      }
+
+      const seated = state.seats.map(id => fellowById[id]).filter(Boolean);
+      const rosterLines = seated.length
+        ? seated.map((f, i) => {
+            const art = CORPUS.articles.find(a => a.author_id === f.id);
+            const dateStr = art.date_status === "undated" ? "源站未标日期" : art.published_at;
+            return `${i + 1}. ${f.name}（NO.${f.no}｜${f.lens.join("·")}）— 推荐先读《${art.title}》（${dateStr}｜模型：${art.mental_models.join("、")}｜${art.url}）`;
+          }).join("\n")
+        : "（当前桌面托盘尚未入席委员，请先放入 1–7 位委员）";
+
+      return [
+        `请使用「人生董事会（Life Committee）」顾问协议与我推演（克制、不代劳决定、不编造原话）：`,
+        ``,
+        `【我的当前议题】${topic}`,
+        ``,
+        `【我已召集的桌面席位（${seated.length}/7 席）】`,
+        rosterLines,
+        ``,
+        `请按 4 步结构回复：1) 刺穿我此刻真正的定位偏差；2) 调度上述委员的核心思维模型拆解处境；3) 给出 7 天内可验证的一手小动作；4) 提出 2 个我必须自己回答的独立思考反问。`
+      ].join("\n");
+    }
+
+    function renderDeskTray() {
+      document.getElementById("tray-count-pill").textContent = `${state.seats.length} / ${MAX_SEATS} 席`;
+      const miniWrap = document.getElementById("tray-mini-marks");
+      miniWrap.innerHTML = state.seats.map(id => {
+        const f = fellowById[id];
+        return `<span class="tray-mini-seat">${renderMarkSvg(f.mark, 20, true)}<span>${escapeHtml(f.name)}</span></span>`;
+      }).join("");
+
+      const toggleBtn = document.getElementById("tray-toggle-btn");
+      const trayPanel = document.getElementById("tray-panel");
+      trayPanel.hidden = !state.trayOpen;
+      toggleBtn.setAttribute("aria-expanded", String(state.trayOpen));
+      document.getElementById("tray-toggle-text").textContent = state.trayOpen ? "收起托盘 ▼" : "展开托盘 ▲";
+
+      // Seated list
+      const seatedList = document.getElementById("tray-seated-list");
+      seatedList.innerHTML = state.seats.length
+        ? state.seats.map(id => {
+            const f = fellowById[id];
+            return `<span class="seated-pill">
+              ${renderMarkSvg(f.mark, 24, true)}
+              <span>${escapeHtml(f.name)}</span>
+              <button type="button" class="btn btn-sm" data-remove-seat="${f.id}" aria-label="移出 ${escapeHtml(f.name)}" style="min-block-size:22px;padding:0 6px;">×</button>
+            </span>`;
+          }).join("")
+        : `<span style="font-size:12.5px;color:var(--ink-muted);">托盘暂无入席委员，可从星图、卷宗或下方下拉框加入。</span>`;
+
+      seatedList.querySelectorAll("[data-remove-seat]").forEach(b => {
+        b.addEventListener("click", () => toggleSeat(b.dataset.removeSeat));
+      });
+
+      // Quick add select
+      const quickSel = document.getElementById("tray-quick-add");
+      quickSel.innerHTML = CORPUS.fellows.map(f => {
+        const seatedMark = state.seats.includes(f.id) ? " [已在席]" : "";
+        return `<option value="${f.id}">NO.${f.no} ${escapeHtml(f.name)}${seatedMark}</option>`;
+      }).join("");
+
+      // Share URL
+      const shareHash = `#v2.${state.seats.join(",")}`;
+      document.getElementById("share-url-output").value = `${location.origin && location.origin !== "null" ? location.origin + location.pathname : "option-3-archival-atlas.html"}${shareHash}`;
+
+      // Topic & notes
+      const topicEl = document.getElementById("tray-topic-input");
+      if (document.activeElement !== topicEl) topicEl.value = state.userTopic;
+      const noteEl = document.getElementById("tray-note-input");
+      if (document.activeElement !== noteEl) noteEl.value = state.notes;
+
+      // Prompt mode buttons
+      document.getElementById("prompt-mode-roundtable").setAttribute("aria-pressed", String(state.promptMode === "roundtable"));
+      document.getElementById("prompt-mode-debate").setAttribute("aria-pressed", String(state.promptMode === "debate"));
+      document.getElementById("prompt-preview-box").textContent = buildPromptText();
+    }
+
+    function openA5RosterDialog() {
+      const seated = state.seats.map(id => fellowById[id]).filter(Boolean);
+      const container = document.getElementById("a5-sheet-container");
+      const itemsHtml = seated.length
+        ? seated.map((f, idx) => {
+            const art = CORPUS.articles.find(a => a.author_id === f.id);
+            const dateStr = art.date_status === "undated" ? "源站未标日期 (undated)" : art.published_at;
+            return `<div class="a5-item">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px;">
+                ${renderMarkSvg(f.mark, 32, false)}
+                <div>
+                  <strong>0${idx + 1}. ${escapeHtml(f.name)}（${escapeHtml(f.name_en)}）</strong>
+                  <div style="font-size:11.5px;color:#4F4B43;">NO.${f.no} · ${escapeHtml(f.role)}</div>
+                </div>
+              </div>
+              <div style="margin:3px 0;"><strong>lens：</strong>${f.lens.map(escapeHtml).join(" · ")}</div>
+              <div style="margin:3px 0;"><strong>何时请教：</strong>${escapeHtml(f.when_to_consult)}</div>
+              <div style="margin:3px 0;"><strong>推荐阅读：</strong>《${escapeHtml(art.title)}》〔${escapeHtml(dateStr)} · ${art.est_minutes} min〕</div>
+              <div class="mono" style="font-size:10.5px;color:#4F4B43;word-break:break-all;">${escapeHtml(art.url)}</div>
+            </div>`;
+          }).join("")
+        : `<p style="font-size:13px;">当前托盘暂无入席委员，请先放入 1–7 位委员后再生成 A5 名册。</p>`;
+
+      container.innerHTML = `
+        <div class="a5-header">
+          <div class="mono" style="font-size:10px;letter-spacing:0.12em;">LIFE COMMITTEE · A5 ARCHIVAL ROSTER</div>
+          <h2 style="margin:4px 0;font-size:1.35rem;">私人人生董事会 · 书阁名册</h2>
+          <div style="font-size:12px;color:#4F4B43;">已选 ${seated.length} / ${MAX_SEATS} 席 · 分享指纹 #v2.${escapeHtml(state.seats.join(","))}</div>
+        </div>
+        <div style="margin-bottom:10px;padding:8px 10px;border:1px solid rgba(21,20,18,0.2);font-family:var(--font-sans);font-size:12.5px;">
+          <strong>本期决策议题：</strong>${escapeHtml(state.userTopic || "未填写议题")}
+          ${state.notes ? `<div style="margin-top:4px;color:#4F4B43;"><strong>本地随想笔记：</strong>${escapeHtml(state.notes)}</div>` : ""}
+        </div>
+        ${itemsHtml}
+        <div style="margin-top:14px;padding-top:10px;border-top:1px dashed #151412;font-family:var(--font-sans);font-size:11.5px;color:#4F4B43;">
+          印记说明：圆相印记由委员 ID 确定性生成；所有日期严格追溯至一手源站，未标注日期者诚实保留 Undated 记号。
+        </div>
+      `;
+      document.getElementById("roster-dialog").showModal();
+    }
+
+    /* ============== GLOBAL SEARCH DIALOG ============== */
+    function renderSearchResults(q) {
+      const term = (q || "").trim().toLowerCase();
+      const box = document.getElementById("search-results");
+      const items = [];
+
+      CORPUS.fellows.forEach(f => {
+        const hay = `${f.name} ${f.name_en} ${f.role} ${f.lens.join(" ")} ${f.when_to_consult} ${f.no}`.toLowerCase();
+        if (!term || hay.includes(term)) {
+          items.push({
+            kind: "委员档案",
+            title: `NO.${f.no} · ${f.name}（${f.name_en}）`,
+            sub: `${f.role} · ${f.lens.join(" / ")}`,
+            onClick: () => {
+              switchView("atlas");
+              setAtlasFocus("fellow", f.id);
+            }
+          });
+        }
+      });
+
+      CORPUS.articles.forEach(a => {
+        const f = fellowById[a.author_id];
+        const hay = `${a.title} ${a.summary} ${a.mental_models.join(" ")} ${a.decision_scenarios.join(" ")} ${a.year || "undated"} ${f.name}`.toLowerCase();
+        if (!term || hay.includes(term)) {
+          const dateLabel = a.date_status === "undated" ? "源站未标日期" : a.published_at;
+          items.push({
+            kind: `卷宗 · ${dateLabel}`,
+            title: `《${a.title}》— ${f.name}`,
+            sub: `模型：${a.mental_models.join(" · ")}`,
+            onClick: () => {
+              switchView("chronicle");
+              state.chronicleEra = "all";
+              state.chronicleHelp = "all";
+              state.activeEcho = null;
+              saveState();
+              renderChronicle();
+              document.getElementById(`dossier-${a.id}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+            }
+          });
+        }
+      });
+
+      if (!term) {
+        allDilemmas.slice(0, 6).forEach(d => {
+          items.push({
+            kind: "核心困境",
+            title: `${d.name}（${d.id}）`,
+            sub: d.example,
+            onClick: () => {
+              switchView("atlas");
+              setAtlasFocus("dilemma", d.id);
+            }
+          });
+        });
+      }
+
+      const slice = items.slice(0, 14);
+      box.innerHTML = slice.length
+        ? slice.map((it, idx) => `<button type="button" class="search-item" data-sidx="${idx}">
+            <span class="mono" style="font-size:10.5px;color:var(--accent-red);">${escapeHtml(it.kind)}</span>
+            <strong style="font-family:var(--font-serif);font-size:14.5px;">${escapeHtml(it.title)}</strong>
+            <span style="font-size:12.5px;color:var(--ink-secondary);">${escapeHtml(it.sub)}</span>
+          </button>`).join("")
+        : `<div style="font-size:13px;color:var(--ink-muted);padding:12px 0;">未找到匹配的委员、卷宗或思维模型，可尝试「AI」「汉明」「逆向」「undated」。</div>`;
+
+      box.querySelectorAll(".search-item").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const item = slice[Number(btn.dataset.sidx)];
+          document.getElementById("search-dialog").close();
+          item.onClick();
+        });
+      });
+    }
+
+    function renderAll() {
+      switchView(state.activeView);
+      renderAtlas();
+      renderChronicle();
+      renderFellowsAndPrism();
+      renderDeskTray();
+    }
+
+    /* ============== EVENT WIRING & DEFENSIVE KEYBOARD ============== */
+    function init() {
+      syncThemeUI();
+
+      // View nav
+      document.querySelectorAll(".view-btn").forEach(btn => {
+        btn.addEventListener("click", () => switchView(btn.dataset.view));
+      });
+
+      // Theme
+      document.getElementById("theme-toggle-btn").addEventListener("click", toggleTheme);
+
+      // Atlas controls
+      document.getElementById("mode-tags-btn").addEventListener("click", () => {
+        state.atlasMode = "tags";
+        if (state.atlasFocus?.type === "dilemma") state.atlasFocus = null;
+        saveState();
+        renderAtlas();
+      });
+      document.getElementById("mode-dilemmas-btn").addEventListener("click", () => {
+        state.atlasMode = "dilemmas";
+        if (state.atlasFocus?.type === "tagCat") state.atlasFocus = null;
+        saveState();
+        renderAtlas();
+      });
+      document.getElementById("atlas-reset-btn").addEventListener("click", () => {
+        state.atlasFocus = null;
+        saveState();
+        renderAtlas();
+        showToast("已重置星图全览");
+      });
+
+      // Chronicle filters & echoes
+      document.querySelectorAll("#chronicle-era-filters button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.chronicleEra = btn.dataset.era;
+          state.activeEcho = null;
+          saveState();
+          renderChronicle();
+        });
+      });
+      document.querySelectorAll("#chronicle-help-filters button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.chronicleHelp = btn.dataset.help;
+          saveState();
+          renderChronicle();
+        });
+      });
+      document.querySelectorAll(".echo-card").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const eid = btn.dataset.echo;
+          state.activeEcho = state.activeEcho === eid ? null : eid;
+          state.chronicleEra = "all";
+          state.chronicleHelp = "all";
+          saveState();
+          renderChronicle();
+        });
+      });
+
+      // Prism controls
+      document.getElementById("prism-select-a").addEventListener("change", e => {
+        state.compareIds = [e.target.value, state.compareIds[1]];
+        saveState();
+        renderFellowsAndPrism();
+      });
+      document.getElementById("prism-select-b").addEventListener("change", e => {
+        state.compareIds = [state.compareIds[0], e.target.value];
+        saveState();
+        renderFellowsAndPrism();
+      });
+      document.getElementById("prism-swap-btn").addEventListener("click", () => {
+        state.compareIds = [state.compareIds[1], state.compareIds[0]];
+        saveState();
+        renderFellowsAndPrism();
+      });
+      document.getElementById("prism-debate-btn").addEventListener("click", () => {
+        state.promptMode = "debate";
+        state.trayOpen = true;
+        saveState();
+        renderDeskTray();
+        document.getElementById("copy-prompt-btn").focus();
+        showToast("已生成双人对抗辩论 Prompt，可在底部托盘复制");
+      });
+
+      // Desk Tray controls
+      document.getElementById("tray-toggle-btn").addEventListener("click", () => {
+        state.trayOpen = !state.trayOpen;
+        saveState();
+        renderDeskTray();
+      });
+      document.getElementById("tray-prism-jump-btn").addEventListener("click", () => {
+        switchView("fellows");
+        document.querySelector(".prism-panel")?.scrollIntoView({ behavior: "smooth" });
+      });
+      document.getElementById("tray-trigger-prism-btn").addEventListener("click", () => {
+        if (state.seats.length >= 2) {
+          state.compareIds = [state.seats[0], state.seats[1]];
+          saveState();
+          switchView("fellows");
+          renderFellowsAndPrism();
+          showToast(`已用托盘前两位（${fellowById[state.seats[0]].name} VS ${fellowById[state.seats[1]].name}）激活双人棱镜`);
+        } else {
+          showToast("请至少先在托盘保留 2 位委员");
+        }
+      });
+      document.getElementById("tray-quick-add-btn").addEventListener("click", () => {
+        const fid = document.getElementById("tray-quick-add").value;
+        if (state.seats.includes(fid)) {
+          showToast(`${fellowById[fid].name} 已在桌面托盘中`);
+          return;
+        }
+        toggleSeat(fid);
+      });
+      document.getElementById("tray-clear-btn").addEventListener("click", () => {
+        state.seats = [];
+        saveState();
+        renderAll();
+        showToast("已清空桌面席位托盘");
+      });
+
+      document.getElementById("tray-topic-input").addEventListener("input", e => {
+        state.userTopic = e.target.value;
+        saveState();
+        document.getElementById("prompt-preview-box").textContent = buildPromptText();
+      });
+      document.getElementById("tray-note-input").addEventListener("input", e => {
+        state.notes = e.target.value;
+        saveState();
+      });
+
+      document.getElementById("prompt-mode-roundtable").addEventListener("click", () => {
+        state.promptMode = "roundtable";
+        saveState();
+        renderDeskTray();
+      });
+      document.getElementById("prompt-mode-debate").addEventListener("click", () => {
+        state.promptMode = "debate";
+        saveState();
+        renderDeskTray();
+      });
+
+      document.getElementById("copy-prompt-btn").addEventListener("click", () => {
+        safeCopy(buildPromptText(), " AI Prompt");
+      });
+      document.getElementById("copy-share-btn").addEventListener("click", () => {
+        const val = document.getElementById("share-url-output").value;
+        safeCopy(val, " #v2. 分享链接");
+      });
+      document.getElementById("copy-skill-cmd-btn").addEventListener("click", () => {
+        safeCopy("npx skills add Wjiajie/life-committee --skill life-committee", " Skill 安装命令");
+      });
+      document.getElementById("copy-lookup-cmd-btn").addEventListener("click", () => {
+        const ids = state.seats.length ? state.seats.join(",") : "ethan-mollick,richard-hamming";
+        safeCopy(`python scripts/lookup.py --id ${ids}`, " lookup.py 查询命令");
+      });
+
+      // Demo import 8-seat #v2. link
+      document.getElementById("demo-import-btn").addEventListener("click", () => {
+        const demoHash = "#v2.paul-graham,naval-ravikant,charlie-munger,bertrand-russell,dan-luu,derek-sivers,craig-mod,nassim-taleb";
+        triggerShareBanner(parseShareHash(demoHash));
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      document.getElementById("share-merge-btn").addEventListener("click", () => applyShare("merge"));
+      document.getElementById("share-replace-btn").addEventListener("click", () => applyShare("replace"));
+      document.getElementById("share-preview-btn").addEventListener("click", () => applyShare("preview"));
+
+      // Dialogs
+      const searchDialog = document.getElementById("search-dialog");
+      const rosterDialog = document.getElementById("roster-dialog");
+      document.getElementById("open-search-btn").addEventListener("click", () => {
+        renderSearchResults(document.getElementById("search-input").value);
+        searchDialog.showModal();
+      });
+      document.getElementById("close-search-btn").addEventListener("click", () => searchDialog.close());
+      document.getElementById("search-input").addEventListener("input", e => renderSearchResults(e.target.value));
+
+      document.getElementById("tray-roster-btn").addEventListener("click", openA5RosterDialog);
+      document.getElementById("tray-open-roster-btn").addEventListener("click", openA5RosterDialog);
+      document.getElementById("close-roster-btn").addEventListener("click", () => rosterDialog.close());
+      document.getElementById("print-roster-btn").addEventListener("click", () => {
+        try { window.print(); } catch (e) {}
+      });
+
+      // Progressive light-dismiss fallback for <dialog closedby="any">
+      if (!("closedBy" in HTMLDialogElement.prototype)) {
+        const outside = (e, d) => {
+          const r = d.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        [searchDialog, rosterDialog].forEach(d => {
+          let pressedOut = false;
+          d.addEventListener("pointerdown", e => { pressedOut = outside(e, d); });
+          d.addEventListener("pointerup", e => { if (pressedOut && outside(e, d)) d.close(); });
+        });
+      }
+
+      // Keyboard shortcuts: Cmd/Ctrl+K (not in input/textarea/contentEditable) & Esc layer closing
+      document.addEventListener("keydown", e => {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+          const ae = document.activeElement;
+          const tag = ae ? ae.tagName : "";
+          if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || ae?.isContentEditable) {
+            return;
+          }
+          e.preventDefault();
+          if (searchDialog.open) searchDialog.close();
+          else {
+            renderSearchResults(document.getElementById("search-input").value);
+            searchDialog.showModal();
+          }
+          return;
+        }
+        if (e.key === "Escape") {
+          if (rosterDialog.open || searchDialog.open) return; // Native <dialog> handles top-layer Esc
+          if (state.trayOpen) {
+            state.trayOpen = false;
+            saveState();
+            renderDeskTray();
+          }
+        }
+      });
+
+      // Initial hash check & hashchange listener
+      const initialShare = parseShareHash(location.hash);
+      if (initialShare.length) triggerShareBanner(initialShare);
+      window.addEventListener("hashchange", () => {
+        const ids = parseShareHash(location.hash);
+        if (ids.length) triggerShareBanner(ids);
+      });
+
+      renderAll();
+    }
+
+    init();
+  </script>
+</body>
+</html>

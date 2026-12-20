@@ -44,20 +44,15 @@ export default async function SkillPage() {
 
   return (
     <div className="mx-auto max-w-4xl px-5 pb-16 pt-10">
-      <header className="border-b border-border pb-8">
+      <header className="border-b border-border pb-7">
         <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
-          AGENT SKILL · 远程直连安装
+          AGENT SKILL
         </p>
-        <h1 className="mt-2 text-3xl font-semibold tracking-tight text-text sm:text-4xl">
-          在你的 AI 客户端里召集董事会
+        <h1 className="font-serif-display mt-1.5 text-3xl font-bold tracking-tight text-text sm:text-4xl">
+          在 AI 客户端里召集董事会
         </h1>
-        <p className="prose-copy mt-4 text-base text-text-2">
-          我们刻意不在这个静态网站里塞登录、数据库和聊天框——把「从容浏览与发现」留给网页，把「深度倾听、组席与破局推演」交给运行在你自己
-          AI 客户端里的标准 Skill。
-          <strong className="font-medium text-text">
-            无需手动下载或克隆仓库源码
-          </strong>
-          ，直接把 GitHub 公开地址交给 Agent 即可自动拉取使用。
+        <p className="prose-copy mt-3 text-sm text-text-2">
+          直接把公开仓库地址交给 Agent，自动拉取安装，无需手动克隆。
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
           <a
