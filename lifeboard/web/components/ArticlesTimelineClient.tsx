@@ -1,16 +1,21 @@
 "use client";
 
-import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useMemo, useState } from "react";
+import { useCallback, useDeferredValue, useEffect, useMemo, useState } from "react";
 import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { ReadToggle } from "@/components/ReadToggle";
+import { SmartLink } from "@/components/SmartLink";
+import {
+  getCachedArticlesTimeline,
+  loadArticlesTimelineClient,
+} from "@/lib/client-catalog";
 import { formatArticleDate, helpLabel, readingMinutes } from "@/lib/format";
 import { toggleWantToRead, useUserCache } from "@/lib/user-cache";
 import type { ArticleTimelineItem, DilemmaGroup, TagDef } from "@/lib/types";
 
 type Props = {
-  articles: ArticleTimelineItem[];
+  initialArticles: ArticleTimelineItem[];
+  totalArticleCount: number;
   groups: DilemmaGroup[];
   tags: TagDef[];
   authorNames: Record<string, string>;
@@ -55,7 +60,8 @@ type InnerProps = Props & {
 };
 
 function ArticlesTimelineInner({
-  articles,
+  initialArticles,
+  totalArticleCount,
   groups,
   tags,
   authorNames,
@@ -66,8 +72,14 @@ function ArticlesTimelineInner({
   initialHelp,
 }: InnerProps) {
   const cache = useUserCache();
+  const [fullArticles, setFullArticles] = useState<ArticleTimelineItem[] | null>(
+    () => getCachedArticlesTimeline(),
+  );
+  const [fullLoadError, setFullLoadError] = useState<string | null>(null);
+  const articles = fullArticles ?? initialArticles;
 
   const [query, setQuery] = useState(initialQuery);
+  const deferredQuery = useDeferredValue(query);
   const [dilemmaId, setDilemmaId] = useState(initialDilemma);
   const [helpType, setHelpType] = useState(initialHelp);
   const [tagId, setTagId] = useState(initialTag);
@@ -77,10 +89,87 @@ function ArticlesTimelineInner({
   const [showAllTags, setShowAllTags] = useState(initialTag !== "all");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
+  const hasActiveFilters =
+    query.trim() !== "" ||
+    dilemmaId !== "all" ||
+    helpType !== "all" ||
+    tagId !== "all" ||
+    readFilter !== "all";
+  const needsFullNow = hasActiveFilters || visibleCount > PAGE_SIZE;
+
+  const ensureFullArticles = useCallback(() => {
+    if (fullArticles) return;
+    setFullLoadError(null);
+    loadArticlesTimelineClient()
+      .then((list) => {
+        setFullArticles(list);
+        setFullLoadError(null);
+      })
+      .catch(() => {
+        setFullLoadError("完整文章时间线索引未能载入，当前仅显示最新 40 篇。");
+      });
+  }, [fullArticles]);
+
+  useEffect(() => {
+    if (fullArticles) return;
+    let alive = true;
+    const load = () => {
+      loadArticlesTimelineClient()
+        .then((list) => {
+          if (!alive) return;
+          setFullArticles(list);
+          setFullLoadError(null);
+        })
+        .catch(() => {
+          if (alive) {
+            setFullLoadError("完整文章时间线索引未能载入，当前仅显示最新 40 篇。");
+          }
+        });
+    };
+    if (needsFullNow) {
+      load();
+      return () => {
+        alive = false;
+      };
+    }
+    if (
+      typeof window !== "undefined" &&
+      typeof window.requestIdleCallback === "function"
+    ) {
+      const idleId = window.requestIdleCallback(load, { timeout: 600 });
+      return () => {
+        alive = false;
+        window.cancelIdleCallback(idleId);
+      };
+    }
+    const timer = globalThis.setTimeout(load, 80);
+    return () => {
+      alive = false;
+      globalThis.clearTimeout(timer);
+    };
+  }, [fullArticles, needsFullNow]);
+
   const tagMap = useMemo(
     () => Object.fromEntries(tags.map((t) => [t.id, t])),
     [tags],
   );
+
+  const searchHaystackMap = useMemo(() => {
+    const map = new Map<string, string>();
+    for (const art of articles) {
+      const authorsText = art.author_ids
+        .map((aid) => authorNames[aid] || aid)
+        .join(" ");
+      const tagsText = art.tags
+        .map((tid) => tagMap[tid]?.name || tid)
+        .join(" ");
+      map.set(
+        art.id,
+        `${art.title} ${art.summary} ${authorsText} ${art.mental_models.join(" ")} ${art.decision_scenarios.join(" ")} ${tagsText}`.toLowerCase(),
+      );
+    }
+    return map;
+  }, [articles, authorNames, tagMap]);
 
   const readSet = useMemo(
     () => new Set(cache.data.readArticles),
@@ -98,7 +187,7 @@ function ArticlesTimelineInner({
 
   // articles 已在构建期按 published_at 严格倒序排列（undated 在末尾），此处仅做筛选绝不打乱顺序
   const filtered = useMemo(() => {
-    const needle = query.trim().toLowerCase();
+    const needle = deferredQuery.trim().toLowerCase();
     return articles.filter((art) => {
       if (dilemmaId !== "all" && !art.dilemma_ids.includes(dilemmaId)) {
         return false;
@@ -119,33 +208,17 @@ function ArticlesTimelineInner({
         return false;
       }
       if (!needle) return true;
-
-      const authorsText = art.author_ids
-        .map((aid) => authorNames[aid] || aid)
-        .join(" ");
-      const tagsText = art.tags.map((tid) => tagMap[tid]?.name || tid).join(" ");
-      const hay = [
-        art.title,
-        art.summary,
-        authorsText,
-        art.mental_models.join(" "),
-        art.decision_scenarios.join(" "),
-        tagsText,
-      ]
-        .join(" ")
-        .toLowerCase();
-      return hay.includes(needle);
+      return (searchHaystackMap.get(art.id) ?? "").includes(needle);
     });
   }, [
     articles,
-    authorNames,
+    deferredQuery,
     dilemmaId,
     helpType,
-    query,
     readFilter,
     readSet,
+    searchHaystackMap,
     tagId,
-    tagMap,
     wantSet,
   ]);
 
@@ -153,18 +226,15 @@ function ArticlesTimelineInner({
   const firstUndatedIdx = visible.findIndex(
     (a) => !a.published_at || a.date_status === "undated",
   );
-  const totalReadInArchive = useMemo(
-    () => articles.filter((a) => readSet.has(a.id)).length,
-    [articles, readSet],
-  );
+  const totalReadInArchive = useMemo(() => {
+    if (!fullArticles) {
+      return Math.min(totalArticleCount, cache.data.readArticles.length);
+    }
+    return fullArticles.filter((a) => readSet.has(a.id)).length;
+  }, [cache.data.readArticles.length, fullArticles, readSet, totalArticleCount]);
 
   const displayedTags = showAllTags ? tags : tags.slice(0, 10);
-  const hasActiveFilters =
-    query.trim() !== "" ||
-    dilemmaId !== "all" ||
-    helpType !== "all" ||
-    tagId !== "all" ||
-    readFilter !== "all";
+  const isHydratingFull = !fullArticles && !fullLoadError;
 
   function resetFilters() {
     setQuery("");
@@ -187,10 +257,12 @@ function ArticlesTimelineInner({
           </h1>
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <span className="font-mono-num rounded-[3px] border border-read/30 bg-[var(--read-soft)] px-2.5 py-1 text-read-soft-text">
-              已读 {totalReadInArchive} / {articles.length} 篇
+              已读 {totalReadInArchive} / {totalArticleCount} 篇
             </span>
             <span className="font-mono-num rounded-[3px] border border-border bg-surface px-2.5 py-1 text-text-2">
-              当前匹配 {filtered.length} 篇
+              {hasActiveFilters && isHydratingFull
+                ? `检索全库 ${totalArticleCount} 篇中…`
+                : `当前匹配 ${hasActiveFilters || fullArticles ? filtered.length : totalArticleCount} 篇`}
             </span>
           </div>
         </div>
@@ -370,23 +442,51 @@ function ArticlesTimelineInner({
         </div>
       </header>
 
-      {/* 时间线列表 */}
-      {!filtered.length ? (
-        <div className="py-20 text-center">
-          <p className="text-xl font-semibold text-text">
-            没有找到符合条件的文章
-          </p>
-          <p className="mt-2 text-sm text-text-2">
-            试试切换受控标签、清空关键词，或放宽困境与帮助类型筛选。
-          </p>
+      {/* 全库索引加载失败提示（带重试） */}
+      {fullLoadError ? (
+        <div
+          role="status"
+          className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-[3px] border border-accent/45 bg-[var(--accent-soft)] px-4 py-2.5 text-xs"
+        >
+          <span className="text-text">{fullLoadError}</span>
           <button
             type="button"
-            onClick={resetFilters}
-            className="btn-ghost mt-6"
+            onClick={ensureFullArticles}
+            className="font-medium text-accent underline underline-offset-4"
           >
-            查看全部 {articles.length} 篇文章
+            重新载入全库 ({totalArticleCount} 篇)
           </button>
         </div>
+      ) : null}
+
+      {/* 时间线列表 */}
+      {!filtered.length ? (
+        hasActiveFilters && isHydratingFull ? (
+          <div className="py-20 text-center" aria-busy="true">
+            <p className="text-base font-medium text-text">
+              正在载入全部 {totalArticleCount} 篇文章索引以完成筛选……
+            </p>
+            <p className="mt-2 text-xs text-text-3">
+              首次载入后将在会话内复用，后续筛选即时响应。
+            </p>
+          </div>
+        ) : (
+          <div className="py-20 text-center">
+            <p className="text-xl font-semibold text-text">
+              没有找到符合条件的文章
+            </p>
+            <p className="mt-2 text-sm text-text-2">
+              试试切换受控标签、清空关键词，或放宽困境与帮助类型筛选。
+            </p>
+            <button
+              type="button"
+              onClick={resetFilters}
+              className="btn-ghost mt-6"
+            >
+              查看全部 {totalArticleCount} 篇文章
+            </button>
+          </div>
+        )
       ) : (
         <div className="mt-8 space-y-4">
           {visible.map((art, idx) => {
@@ -553,13 +653,13 @@ function ArticlesTimelineInner({
                         </button>
                       ))}
                       {art.dilemma_ids.map((did) => (
-                        <Link
+                        <SmartLink
                           key={did}
                           href={`/dilemmas/${did}/`}
                           className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-xs text-text-2 no-underline hover:text-accent"
                         >
                           {dilemmaNames[did] || did}
-                        </Link>
+                        </SmartLink>
                       ))}
                     </div>
                   </div>
@@ -570,18 +670,37 @@ function ArticlesTimelineInner({
         </div>
       )}
 
-      {visible.length < filtered.length ? (
+      {visible.length < (hasActiveFilters || fullArticles ? filtered.length : totalArticleCount) ? (
         <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
           <button
             type="button"
-            onClick={() => setVisibleCount((n) => n + PAGE_SIZE)}
+            onClick={() => {
+              if (!fullArticles) {
+                ensureFullArticles();
+              }
+              setVisibleCount((n) => n + PAGE_SIZE);
+            }}
             className="btn-ghost"
           >
-            加载更多（已显示 {visible.length} / {filtered.length}）
+            加载更多（已显示 {visible.length} / {hasActiveFilters || fullArticles ? filtered.length : totalArticleCount}）
           </button>
           <button
             type="button"
-            onClick={() => setVisibleCount(filtered.length)}
+            onClick={() => {
+              if (!fullArticles) {
+                setFullLoadError(null);
+                loadArticlesTimelineClient()
+                  .then((list) => {
+                    setFullArticles(list);
+                    setVisibleCount(list.length);
+                  })
+                  .catch(() => {
+                    setFullLoadError("完整文章时间线索引未能载入，当前仅显示最新 40 篇。");
+                  });
+              } else {
+                setVisibleCount(filtered.length);
+              }
+            }}
             className="min-h-10 px-3 text-xs text-text-3 underline underline-offset-4 hover:text-text"
           >
             展开全部

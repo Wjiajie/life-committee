@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Mark } from "@/components/Mark";
 import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { RoundtableSeatButton } from "@/components/RoundtableSeatButton";
+import { SmartLink } from "@/components/SmartLink";
 import { loadDilemmaMap, loadDilemmaMembers, loadDilemmas } from "@/lib/data";
 import { formatArticleDate, helpLabel, readingMinutes } from "@/lib/format";
 
@@ -142,17 +143,17 @@ export default async function DilemmaDetailPage({ params }: Props) {
         </h2>
 
         <ul className="mt-6 space-y-4">
-          {primary.map((item) => {
+          {primary.map((item, idx) => {
             const hLabel = helpLabel(item.help);
             const dateInfo = formatArticleDate(item.publishedAt, item.dateStatus);
             return (
               <li
                 key={item.author.id}
-                className="rounded-[3px] border border-border bg-surface p-5 transition-colors hover:border-control"
+                className={`${idx >= 4 ? "cv-row " : ""}rounded-[3px] border border-border bg-surface p-5 transition-colors hover:border-control`}
               >
                 <div className="flex flex-wrap items-start justify-between gap-4">
                   <div className="flex items-start gap-3.5">
-                    <Link
+                    <SmartLink
                       href={`/members/${item.author.id}/`}
                       className="shrink-0 no-underline"
                     >
@@ -162,8 +163,9 @@ export default async function DilemmaDetailPage({ params }: Props) {
                         name={item.author.name}
                         variant="square"
                         size={56}
+                        eager={idx < 3}
                       />
-                    </Link>
+                    </SmartLink>
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-baseline gap-2">
                         <PreviewTrigger
@@ -196,12 +198,12 @@ export default async function DilemmaDetailPage({ params }: Props) {
                       authorName={item.author.name}
                       compact
                     />
-                    <Link
+                    <SmartLink
                       href={`/members/${item.author.id}/`}
                       className="px-2 text-xs text-text-3 no-underline hover:text-text"
                     >
                       人物志 →
-                    </Link>
+                    </SmartLink>
                   </div>
                 </div>
 
@@ -284,7 +286,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
             {secondary.slice(0, 24).map((item) => (
               <div
                 key={item.author.id}
-                className="flex items-start justify-between gap-3 rounded-[3px] border border-border bg-surface p-4"
+                className="cv-row flex items-start justify-between gap-3 rounded-[3px] border border-border bg-surface p-4"
               >
                 <div className="min-w-0">
                   <PreviewTrigger
@@ -319,13 +321,13 @@ export default async function DilemmaDetailPage({ params }: Props) {
         </p>
         <div className="mt-4 flex flex-wrap gap-2">
           {otherDilemmas.map((d) => (
-            <Link
+            <SmartLink
               key={d.id}
               href={`/dilemmas/${d.id}/`}
               className="rounded-[3px] border border-border bg-surface px-3 py-1.5 text-xs text-text-2 no-underline transition-colors hover:border-control hover:text-text"
             >
               {d.name}
-            </Link>
+            </SmartLink>
           ))}
         </div>
       </section>

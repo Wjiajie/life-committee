@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { IconDilemmaGroup } from "@/components/Icons";
 import { Mark } from "@/components/Mark";
+import { SmartLink } from "@/components/SmartLink";
 import { loadAuthors, loadDilemmas } from "@/lib/data";
 import { padIndex } from "@/lib/format";
 
@@ -59,7 +59,7 @@ export default async function DilemmasPage() {
                       y.article_count - x.article_count,
                   );
                 return (
-                  <Link
+                  <SmartLink
                     key={d.id}
                     href={`/dilemmas/${d.id}/`}
                     className="group flex flex-col justify-between rounded-[3px] border border-border bg-surface p-5 no-underline transition-colors hover:border-control"
@@ -95,7 +95,7 @@ export default async function DilemmasPage() {
                         进入 →
                       </span>
                     </div>
-                  </Link>
+                  </SmartLink>
                 );
               })}
             </div>

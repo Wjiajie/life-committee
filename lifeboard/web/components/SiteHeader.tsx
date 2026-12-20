@@ -3,10 +3,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { openCommandSearch } from "@/components/CommandSearch";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { MAX_ROUNDTABLE_SEATS } from "@/lib/cache-core";
-import { openBackupCenter, useUserCache } from "@/lib/user-cache";
+import {
+  openBackupCenter,
+  openCommandSearch,
+  useUserCache,
+} from "@/lib/user-cache";
 
 const NAV_ITEMS = [
   { href: "/", label: "探索" },

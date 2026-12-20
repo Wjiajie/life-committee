@@ -1,4 +1,4 @@
-"""CLI: python -m lifeboard export | check | fetch-avatars | inkify-avatars | rebuild-avatars"""
+"""CLI: python -m lifeboard export | check | fetch-avatars | inkify-avatars | rebuild-avatars | optimize-avatars"""
 
 from __future__ import annotations
 
@@ -26,6 +26,8 @@ def main() -> None:
     rebuild_p.add_argument("--workers", type=int, default=6)
     rebuild_p.add_argument("--no-clear", action="store_true")
     rebuild_p.add_argument("--missing-only", action="store_true")
+    opt_p = sub.add_parser("optimize-avatars", help="增量生成头像 128w/384w WebP 派生物")
+    opt_p.add_argument("--force", action="store_true")
 
     args = parser.parse_args()
     if args.command == "export":
@@ -63,6 +65,12 @@ def main() -> None:
             clear=not args.no_clear and not args.missing_only,
             missing_only=args.missing_only,
         )
+        print(json.dumps(stats, ensure_ascii=False, indent=2))
+        return
+    if args.command == "optimize-avatars":
+        from lifeboard.scripts.optimize_avatars import build_avatar_derivatives
+
+        stats = build_avatar_derivatives(force=args.force)
         print(json.dumps(stats, ensure_ascii=False, indent=2))
         return
 

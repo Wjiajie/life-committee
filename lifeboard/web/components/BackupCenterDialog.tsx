@@ -459,17 +459,28 @@ export function BackupCenterPanel({ embedded = false }: Props) {
   );
 }
 
-export function BackupCenterDialog() {
+export function BackupCenterDialog({
+  openOnMount = false,
+}: {
+  openOnMount?: boolean;
+} = {}) {
   const dialogRef = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
-    const onOpen = () => {
+    const openDialog = () => {
       const dlg = dialogRef.current;
       if (dlg && !dlg.open) dlg.showModal();
     };
-    window.addEventListener(OPEN_BACKUP_EVENT, onOpen);
-    return () => window.removeEventListener(OPEN_BACKUP_EVENT, onOpen);
-  }, []);
+    let rafId: number | null = null;
+    if (openOnMount) {
+      rafId = window.requestAnimationFrame(openDialog);
+    }
+    window.addEventListener(OPEN_BACKUP_EVENT, openDialog);
+    return () => {
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+      window.removeEventListener(OPEN_BACKUP_EVENT, openDialog);
+    };
+  }, [openOnMount]);
 
   // Safari 等暂不支持 <dialog closedby="any"> 的点击遮罩轻关闭兜底
   useEffect(() => {

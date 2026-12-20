@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
 import {
   IconArrowRight,
@@ -12,6 +11,7 @@ import {
 } from "@/components/Icons";
 import { Mark } from "@/components/Mark";
 import { PreviewTrigger } from "@/components/PreviewTrigger";
+import { SmartLink } from "@/components/SmartLink";
 import { MAX_ROUNDTABLE_SEATS } from "@/lib/cache-core";
 import type { MemberCardItem } from "@/lib/types";
 
@@ -280,6 +280,7 @@ export function RoundtableStage({
                   name={member.name}
                   variant="circle"
                   size={56}
+                  eager
                   className="!h-full !w-full !border-0"
                 />
                 <span className="font-mono-num pointer-events-none absolute -bottom-1 left-1/2 -translate-x-1/2 rounded-full border border-surface bg-accent px-1.5 py-[1px] text-[9.5px] font-bold leading-none text-accent-fg shadow-xs">
@@ -355,13 +356,13 @@ export function RoundtableStage({
             >
               <IconChevronRight size={13} />
             </button>
-            <Link
+            <SmartLink
               href={`/members/${selectedSeat.member.id}/`}
               className="inline-flex h-7 items-center gap-1 rounded-[2px] border border-border bg-surface px-2 text-[11px] text-text-2 no-underline hover:border-accent hover:text-accent"
             >
               <span>人物志</span>
               <IconArrowRight size={11} />
-            </Link>
+            </SmartLink>
             <button
               type="button"
               onClick={() => {

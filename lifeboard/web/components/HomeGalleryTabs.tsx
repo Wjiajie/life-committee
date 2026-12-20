@@ -2,11 +2,11 @@
 
 import { useState } from "react";
 import { MemberCard } from "@/components/MemberCard";
-import type { MemberCardItem } from "@/lib/types";
+import type { MemberMiniCard } from "@/lib/types";
 
 type Props = {
-  featured: MemberCardItem[];
-  oneEssayGems: MemberCardItem[];
+  featured: MemberMiniCard[];
+  oneEssayGems: MemberMiniCard[];
   dilemmaNames: Record<string, string>;
   oneEssayCount: number;
   totalAuthors: number;

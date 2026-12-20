@@ -1,3 +1,4 @@
+import { resolveAvatarWebp } from "@/lib/avatar-sources";
 import type { MarkDef } from "@/lib/types";
 
 type Props = {
@@ -10,7 +11,12 @@ type Props = {
   /** plate: 4:5 策展展板；square: 方形紧凑徽章；circle: 微型叠影圆标 */
   variant?: "plate" | "square" | "circle";
   size?: number;
+  /** 首屏可见图像可设为 true 跳过懒加载 */
   eager?: boolean;
+  /** 仅用于页面主 LCP 肖像，同时启用 eager 与 fetchPriority="high" */
+  priority?: boolean;
+  /** 可选覆盖 plate 变体的响应式 sizes 属性，避免小容器误判宽度 */
+  sizes?: string;
   className?: string;
 };
 
@@ -46,6 +52,51 @@ function MonogramGlyph({
   );
 }
 
+function PortraitImage({
+  avatar,
+  alt,
+  width,
+  height,
+  sizes,
+  className,
+  eager,
+  priority,
+}: {
+  avatar: string;
+  alt: string;
+  width: number;
+  height: number;
+  sizes: string;
+  className: string;
+  eager: boolean;
+  priority: boolean;
+}) {
+  const webp = resolveAvatarWebp(avatar);
+  const loading: "eager" | "lazy" = priority || eager ? "eager" : "lazy";
+  const imgEl = (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={avatar}
+      alt={alt}
+      width={width}
+      height={height}
+      className={className}
+      loading={loading}
+      decoding="async"
+      fetchPriority={priority ? "high" : undefined}
+    />
+  );
+
+  if (!webp) return imgEl;
+
+  return (
+    <picture className="block h-full w-full">
+      <source type="image/webp" srcSet={webp.srcSet} sizes={sizes} />
+      {imgEl}
+    </picture>
+  );
+}
+
 export function Mark({
   mark,
   avatar = null,
@@ -56,6 +107,8 @@ export function Mark({
   variant = "plate",
   size = 56,
   eager = false,
+  priority = false,
+  sizes,
   className = "",
 }: Props) {
   if (variant === "circle") {
@@ -67,15 +120,15 @@ export function Mark({
       >
         {avatar ? (
           <>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={avatar}
+            <PortraitImage
+              avatar={avatar}
               alt=""
               width={size}
               height={size}
+              sizes={`${size}px`}
               className="portrait-ink h-full w-full object-cover object-top"
-              loading="eager"
-              decoding="sync"
+              eager={eager}
+              priority={priority}
             />
             <span className="portrait-vignette pointer-events-none absolute inset-0 rounded-full" />
           </>
@@ -95,15 +148,15 @@ export function Mark({
       >
         {avatar ? (
           <>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={avatar}
+            <PortraitImage
+              avatar={avatar}
               alt=""
               width={size}
               height={size}
+              sizes={`${size}px`}
               className="portrait-ink h-full w-full object-cover object-top"
-              loading={eager ? "eager" : "lazy"}
-              decoding={eager ? "sync" : "async"}
+              eager={eager}
+              priority={priority}
             />
             <span className="portrait-vignette pointer-events-none absolute inset-0" />
           </>
@@ -133,13 +186,15 @@ export function Mark({
     >
       {avatar ? (
         <div className="relative h-full w-full overflow-hidden bg-[var(--portrait-mat)]">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={avatar}
+          <PortraitImage
+            avatar={avatar}
             alt={name ? `${name} 黑白肖像` : ""}
+            width={384}
+            height={384}
+            sizes={sizes ?? "(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 260px"}
             className="portrait-ink h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-            loading={eager ? "eager" : "lazy"}
-            decoding={eager ? "sync" : "async"}
+            eager={eager}
+            priority={priority}
           />
           <span className="portrait-vignette pointer-events-none absolute inset-0" />
         </div>

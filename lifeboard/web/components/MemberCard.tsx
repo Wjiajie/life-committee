@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { Mark } from "@/components/Mark";
 import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { RoundtableSeatButton } from "@/components/RoundtableSeatButton";
+import { SmartLink } from "@/components/SmartLink";
 import type { MemberMiniCard } from "@/lib/types";
 import { useUserCache } from "@/lib/user-cache";
 
@@ -12,6 +12,8 @@ type Props = {
   dilemmaNames?: Record<string, string>;
   badge?: string;
   showQuote?: boolean;
+  /** 首屏前排卡片不应用 content-visibility: auto 并提前加载肖像 */
+  aboveFold?: boolean;
 };
 
 export function MemberCard({
@@ -19,6 +21,7 @@ export function MemberCard({
   dilemmaNames,
   badge,
   showQuote = true,
+  aboveFold = false,
 }: Props) {
   const cache = useUserCache();
   const isSeated = cache.data.roundtableSeats.some((s) => s.id === member.id);
@@ -27,14 +30,14 @@ export function MemberCard({
 
   return (
     <article
-      className={`cv-card group relative flex flex-col rounded-[3px] border bg-surface transition-colors ${
+      className={`${aboveFold ? "" : "cv-card "}group relative flex flex-col rounded-[3px] border bg-surface transition-colors ${
         isSeated
           ? "border-accent/65"
           : "border-border hover:border-control"
       }`}
     >
       <div className="relative">
-        <Link
+        <SmartLink
           href={`/members/${member.id}/`}
           className="block no-underline"
           aria-label={`查看委员 ${member.name}`}
@@ -47,9 +50,10 @@ export function MemberCard({
             articleCount={member.article_count}
             saved={isSaved}
             variant="plate"
+            eager={aboveFold}
             className="rounded-b-none border-0 border-b border-border"
           />
-        </Link>
+        </SmartLink>
         {badge ? (
           <span className="pointer-events-none absolute left-2.5 top-2.5 z-10 rounded-[2px] border border-border bg-surface/92 px-2 py-0.5 text-xs leading-none text-text-2">
             {badge}
@@ -103,12 +107,12 @@ export function MemberCard({
         </div>
 
         <div className="mt-auto flex flex-wrap items-center justify-between gap-1.5 border-t border-border/70 pt-3">
-          <Link
+          <SmartLink
             href={`/members/${member.id}/`}
             className="text-xs font-medium text-text-2 no-underline hover:text-accent"
           >
             人物志 →
-          </Link>
+          </SmartLink>
           <RoundtableSeatButton
             authorId={member.id}
             authorName={member.name}

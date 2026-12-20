@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/build-web-data.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/build-web-data.mjs",
     "build": "next build",
     "postbuild": "node scripts/fix-export-segments.mjs",
     "start": "next start",

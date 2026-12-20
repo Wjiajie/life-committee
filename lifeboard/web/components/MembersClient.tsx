@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useCallback, useDeferredValue, useEffect, useMemo, useState } from "react";
 import {
   IconAtlas,
   IconBookmark,
@@ -16,12 +16,18 @@ import { Mark } from "@/components/Mark";
 import { MemberCard } from "@/components/MemberCard";
 import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { RoundtableSeatButton } from "@/components/RoundtableSeatButton";
+import { SmartLink } from "@/components/SmartLink";
 import { MAX_ROUNDTABLE_SEATS } from "@/lib/cache-core";
+import {
+  getCachedMembersIndex,
+  loadMembersIndexClient,
+} from "@/lib/client-catalog";
 import { useUserCache } from "@/lib/user-cache";
 import type { DilemmaGroup, MemberCardItem, TagDef } from "@/lib/types";
 
 type Props = {
-  authors: MemberCardItem[];
+  initialAuthors: MemberCardItem[];
+  totalAuthorCount: number;
   groups: DilemmaGroup[];
   tags: TagDef[];
   dilemmaNames: Record<string, string>;
@@ -32,9 +38,21 @@ type ViewMode = "gallery" | "index";
 
 const PAGE_SIZE = 48;
 
-export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
+export function MembersClient({
+  initialAuthors,
+  totalAuthorCount,
+  groups,
+  tags,
+  dilemmaNames,
+}: Props) {
   const cache = useUserCache();
+  const [fullAuthors, setFullAuthors] = useState<MemberCardItem[] | null>(
+    () => getCachedMembersIndex()?.memberCards ?? null,
+  );
+  const [fullLoadError, setFullLoadError] = useState<string | null>(null);
+  const authors = fullAuthors ?? initialAuthors;
   const [query, setQuery] = useState("");
+  const deferredQuery = useDeferredValue(query);
   const [dilemmaId, setDilemmaId] = useState<string>("all");
   const [tagId, setTagId] = useState<string>("all");
   const [onlyPortrait, setOnlyPortrait] = useState(false);
@@ -45,6 +63,80 @@ export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
   const [viewMode, setViewMode] = useState<ViewMode>("gallery");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [hoveredId, setHoveredId] = useState<string | null>(null);
+
+  const hasActiveFilters =
+    query.trim() !== "" ||
+    dilemmaId !== "all" ||
+    tagId !== "all" ||
+    onlyPortrait ||
+    onlySaved ||
+    onlySeated;
+  const needsFullNow =
+    hasActiveFilters || sortBy !== "featured" || visibleCount > PAGE_SIZE;
+
+  const ensureFullAuthors = useCallback(() => {
+    if (fullAuthors) return;
+    setFullLoadError(null);
+    loadMembersIndexClient()
+      .then((bundle) => {
+        setFullAuthors(bundle.memberCards);
+        setFullLoadError(null);
+      })
+      .catch(() => {
+        setFullLoadError("完整委员索引未能载入，当前仅显示首屏 48 位。");
+      });
+  }, [fullAuthors]);
+
+  // 有筛选/排序/翻页交互时立即加载全库；常态空闲时静默预载完整 382 位卡片索引
+  useEffect(() => {
+    if (fullAuthors) return;
+    let alive = true;
+    const load = () => {
+      loadMembersIndexClient()
+        .then((bundle) => {
+          if (!alive) return;
+          setFullAuthors(bundle.memberCards);
+          setFullLoadError(null);
+        })
+        .catch(() => {
+          if (alive) {
+            setFullLoadError("完整委员索引未能载入，当前仅显示首屏 48 位。");
+          }
+        });
+    };
+    if (needsFullNow) {
+      load();
+      return () => {
+        alive = false;
+      };
+    }
+    if (
+      typeof window !== "undefined" &&
+      typeof window.requestIdleCallback === "function"
+    ) {
+      const idleId = window.requestIdleCallback(load, { timeout: 600 });
+      return () => {
+        alive = false;
+        window.cancelIdleCallback(idleId);
+      };
+    }
+    const timer = globalThis.setTimeout(load, 80);
+    return () => {
+      alive = false;
+      globalThis.clearTimeout(timer);
+    };
+  }, [fullAuthors, needsFullNow]);
+
+  const searchHaystackMap = useMemo(() => {
+    const map = new Map<string, string>();
+    for (const a of authors) {
+      map.set(
+        a.id,
+        `${a.name} ${a.name_en || ""} ${a.id} ${a.role} ${a.quote_hook} ${a.when_to_consult} ${a.lens.join(" ")} ${a.catalog_no || ""}`.toLowerCase(),
+      );
+    }
+    return map;
+  }, [authors]);
 
   const savedSet = useMemo(
     () => new Set(cache.data.savedMembers.map((m) => m.id)),
@@ -71,7 +163,7 @@ export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
   }, [tags]);
 
   const filtered = useMemo(() => {
-    const needle = query.trim().toLowerCase();
+    const needle = deferredQuery.trim().toLowerCase();
     const list = authors.filter((a) => {
       if (dilemmaId !== "all" && !a.primary_dilemmas.includes(dilemmaId)) {
         return false;
@@ -83,19 +175,7 @@ export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
       if (onlySaved && !savedSet.has(a.id)) return false;
       if (onlySeated && !seatedSet.has(a.id)) return false;
       if (!needle) return true;
-      const hay = [
-        a.name,
-        a.name_en || "",
-        a.id,
-        a.role,
-        a.quote_hook,
-        a.when_to_consult,
-        a.lens.join(" "),
-        String(a.catalog_no || ""),
-      ]
-        .join(" ")
-        .toLowerCase();
-      return hay.includes(needle);
+      return (searchHaystackMap.get(a.id) ?? "").includes(needle);
     });
 
     const sorted = [...list];
@@ -138,12 +218,13 @@ export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
     return sorted;
   }, [
     authors,
+    deferredQuery,
     dilemmaId,
     onlyPortrait,
     onlySaved,
     onlySeated,
-    query,
     savedSet,
+    searchHaystackMap,
     seatedSet,
     shuffleSeed,
     sortBy,
@@ -156,13 +237,7 @@ export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
     visible[0] ??
     null;
 
-  const hasActiveFilters =
-    query.trim() !== "" ||
-    dilemmaId !== "all" ||
-    tagId !== "all" ||
-    onlyPortrait ||
-    onlySaved ||
-    onlySeated;
+  const isHydratingFull = !fullAuthors && !fullLoadError;
 
   function resetFilters() {
     setQuery("");
@@ -186,7 +261,9 @@ export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
               委员会图谱
             </h1>
             <span className="font-mono-num rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-xs text-text-2">
-              {filtered.length} / {authors.length}
+              {hasActiveFilters && isHydratingFull
+                ? `检索全库中… / ${totalAuthorCount}`
+                : `${hasActiveFilters || fullAuthors ? filtered.length : totalAuthorCount} / ${totalAuthorCount}`}
             </span>
           </div>
 
@@ -403,30 +480,59 @@ export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
         </div>
       </div>
 
-      {/* 结果区 */}
-      {!filtered.length ? (
-        <div className="py-16 text-center">
-          <p className="text-xl font-semibold text-text">
-            没有找到符合条件的委员
-          </p>
-          <p className="mt-2 text-sm text-text-2">
-            试试换一个关键词、英文名，或放宽困境、标签与收藏筛选。
-          </p>
+      {/* 全库索引加载失败提示（带一键重试） */}
+      {fullLoadError ? (
+        <div
+          role="status"
+          className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-[3px] border border-accent/45 bg-[var(--accent-soft)] px-4 py-2.5 text-xs"
+        >
+          <span className="text-text">{fullLoadError}</span>
           <button
             type="button"
-            onClick={resetFilters}
-            className="btn-ghost mt-6"
+            onClick={ensureFullAuthors}
+            className="font-medium text-accent underline underline-offset-4"
           >
-            查看全部 {authors.length} 位委员
+            重新载入全库 ({totalAuthorCount} 位)
           </button>
         </div>
+      ) : null}
+
+      {/* 结果区 */}
+      {!filtered.length ? (
+        hasActiveFilters && isHydratingFull ? (
+          <div className="py-16 text-center" aria-busy="true">
+            <p className="text-base font-medium text-text">
+              正在载入全部 {totalAuthorCount} 位委员索引以完成筛选……
+            </p>
+            <p className="mt-2 text-xs text-text-3">
+              首次打开后将缓存在浏览器内存中，后续站内切换即时响应。
+            </p>
+          </div>
+        ) : (
+          <div className="py-16 text-center">
+            <p className="text-xl font-semibold text-text">
+              没有找到符合条件的委员
+            </p>
+            <p className="mt-2 text-sm text-text-2">
+              试试换一个关键词、英文名，或放宽困境、标签与收藏筛选。
+            </p>
+            <button
+              type="button"
+              onClick={resetFilters}
+              className="btn-ghost mt-6"
+            >
+              查看全部 {totalAuthorCount} 位委员
+            </button>
+          </div>
+        )
       ) : viewMode === "gallery" ? (
         <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {visible.map((member) => (
+          {visible.map((member, idx) => (
             <MemberCard
               key={member.id}
               member={member}
               dilemmaNames={dilemmaNames}
+              aboveFold={idx < 4}
             />
           ))}
         </div>
@@ -451,7 +557,7 @@ export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
                         ? `NO.${String(member.catalog_no).padStart(3, "0")}`
                         : "—"}
                     </span>
-                    <Link
+                    <SmartLink
                       href={`/members/${member.id}/`}
                       className="shrink-0 no-underline"
                     >
@@ -463,7 +569,7 @@ export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
                         variant="square"
                         size={40}
                       />
-                    </Link>
+                    </SmartLink>
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-baseline gap-x-2">
                         <PreviewTrigger
@@ -503,7 +609,7 @@ export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
               aria-label="委员速览"
               className="hidden rounded-[3px] border border-border bg-surface p-5 lg:sticky lg:top-20 lg:block"
             >
-              <Link
+              <SmartLink
                 href={`/members/${previewMember.id}/`}
                 className="block no-underline"
               >
@@ -516,7 +622,7 @@ export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
                   saved={savedSet.has(previewMember.id)}
                   variant="plate"
                 />
-              </Link>
+              </SmartLink>
               <h2 className="mt-4 text-lg font-semibold leading-snug text-text">
                 {previewMember.name}
               </h2>
@@ -553,29 +659,48 @@ export function MembersClient({ authors, groups, tags, dilemmaNames }: Props) {
                   </span>
                 ))}
               </div>
-              <Link
+              <SmartLink
                 href={`/members/${previewMember.id}/`}
                 className="mt-4 inline-block text-xs font-medium text-accent no-underline hover:underline"
               >
                 翻开完整人物志 →
-              </Link>
+              </SmartLink>
             </aside>
           ) : null}
         </div>
       )}
 
-      {visible.length < filtered.length ? (
+      {visible.length < (hasActiveFilters || fullAuthors ? filtered.length : totalAuthorCount) ? (
         <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
           <button
             type="button"
-            onClick={() => setVisibleCount((n) => n + PAGE_SIZE)}
+            onClick={() => {
+              if (!fullAuthors) {
+                ensureFullAuthors();
+              }
+              setVisibleCount((n) => n + PAGE_SIZE);
+            }}
             className="btn-ghost"
           >
-            加载更多（已显示 {visible.length} / {filtered.length}）
+            加载更多（已显示 {visible.length} / {hasActiveFilters || fullAuthors ? filtered.length : totalAuthorCount}）
           </button>
           <button
             type="button"
-            onClick={() => setVisibleCount(filtered.length)}
+            onClick={() => {
+              if (!fullAuthors) {
+                setFullLoadError(null);
+                loadMembersIndexClient()
+                  .then((bundle) => {
+                    setFullAuthors(bundle.memberCards);
+                    setVisibleCount(bundle.memberCards.length);
+                  })
+                  .catch(() => {
+                    setFullLoadError("完整委员索引未能载入，当前仅显示首屏 48 位。");
+                  });
+              } else {
+                setVisibleCount(filtered.length);
+              }
+            }}
             className="min-h-10 px-3 text-xs text-text-3 underline hover:text-text"
           >
             展开全部

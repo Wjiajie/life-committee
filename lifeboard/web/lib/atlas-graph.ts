@@ -218,6 +218,24 @@ export function formatStarLabel(name: string, nameEn: string | null): string {
   return `${name.slice(0, 7)}…`;
 }
 
+const topologyCache = new WeakMap<
+  AtlasMemberNode[],
+  {
+    groups: DilemmaGroup[];
+    tags: TagDef[];
+    result: {
+      sectors: AtlasSector[];
+      zones: AtlasZone[];
+      memberSectorMap: Record<string, string[]>;
+    };
+  }
+>();
+
+const starfieldCache = new WeakMap<
+  AtlasMemberNode[],
+  Map<string, StarfieldPoint[]>
+>();
+
 /** 构建 6 大【星域】与 15 项【交战区】拓扑模型 */
 export function buildAtlasTopology(
   members: AtlasMemberNode[],
@@ -228,6 +246,10 @@ export function buildAtlasTopology(
   zones: AtlasZone[];
   memberSectorMap: Record<string, string[]>;
 } {
+  const cached = topologyCache.get(members);
+  if (cached && cached.groups === groups && cached.tags === tags) {
+    return cached.result;
+  }
   const categoryOrder = Array.from(new Set(tags.map((t) => t.category)));
   const tagToSectorId = new Map<string, string>();
   const sectors: AtlasSector[] = categoryOrder.map((category, idx) => {
@@ -310,7 +332,9 @@ export function buildAtlasTopology(
     }
   }
 
-  return { sectors, zones, memberSectorMap };
+  const result = { sectors, zones, memberSectorMap };
+  topologyCache.set(members, { groups, tags, result });
+  return result;
 }
 
 /** 计算内环核心节点坐标（6 大星域行星核 或 15 项交战区战术菱标） */
@@ -417,6 +441,11 @@ export function buildFullStarfield(
   cx = 500,
   cy = 360,
 ): StarfieldPoint[] {
+  const cacheKey = `${cx}:${cy}:${sectors.length}`;
+  let byKey = starfieldCache.get(members);
+  const hit = byKey?.get(cacheKey);
+  if (hit) return hit;
+
   const sectorCount = Math.max(1, sectors.length);
   const sectorIdxById = new Map(sectors.map((s, i) => [s.id, i]));
   const sectorSpan = (2 * Math.PI) / sectorCount;
@@ -502,7 +531,7 @@ export function buildFullStarfield(
   // 固定排序确保松弛遍历顺序与输入成员顺序无关，绝对可复现
   drafts.sort((a, b) => a.member.id.localeCompare(b.member.id));
 
-  // 18 轮确定性成对排斥松弛
+  // 18 轮确定性成对排斥松弛（22px 均匀空间网格加速，仅检查 3×3 邻域，结果逐位等价）
   const ITERATIONS = 18;
   const MIN_DIST = 22;
   const MIN_DIST_SQ = MIN_DIST * MIN_DIST;
@@ -510,14 +539,52 @@ export function buildFullStarfield(
   const n = drafts.length;
   const dispX = new Float64Array(n);
   const dispY = new Float64Array(n);
+  const GRID_W = 48;
+  const GRID_H = 36;
+  const buckets: number[][] = Array.from({ length: GRID_W * GRID_H }, () => []);
+  const touchedBuckets: number[] = [];
+  const candidateJs: number[] = [];
 
   for (let iter = 0; iter < ITERATIONS; iter++) {
     dispX.fill(0);
     dispY.fill(0);
+    touchedBuckets.length = 0;
+
+    for (let i = 0; i < n; i++) {
+      const gx = clamp(Math.floor(drafts[i].x / MIN_DIST), 0, GRID_W - 1);
+      const gy = clamp(Math.floor(drafts[i].y / MIN_DIST), 0, GRID_H - 1);
+      const bIdx = gy * GRID_W + gx;
+      const bucket = buckets[bIdx];
+      if (bucket.length === 0) touchedBuckets.push(bIdx);
+      bucket.push(i);
+    }
 
     for (let i = 0; i < n; i++) {
       const pi = drafts[i];
-      for (let j = i + 1; j < n; j++) {
+      const gx = clamp(Math.floor(pi.x / MIN_DIST), 0, GRID_W - 1);
+      const gy = clamp(Math.floor(pi.y / MIN_DIST), 0, GRID_H - 1);
+      candidateJs.length = 0;
+
+      const xMin = gx > 0 ? gx - 1 : 0;
+      const xMax = gx < GRID_W - 1 ? gx + 1 : GRID_W - 1;
+      const yMin = gy > 0 ? gy - 1 : 0;
+      const yMax = gy < GRID_H - 1 ? gy + 1 : GRID_H - 1;
+
+      for (let ny = yMin; ny <= yMax; ny++) {
+        const rowOff = ny * GRID_W;
+        for (let nx = xMin; nx <= xMax; nx++) {
+          const cell = buckets[rowOff + nx];
+          for (let c = 0; c < cell.length; c++) {
+            const j = cell[c];
+            if (j > i) candidateJs.push(j);
+          }
+        }
+      }
+
+      if (candidateJs.length > 1) candidateJs.sort((a, b) => a - b);
+
+      for (let c = 0; c < candidateJs.length; c++) {
+        const j = candidateJs[c];
         const pj = drafts[j];
         let dx = pj.x - pi.x;
         let dy = pj.y - pi.y;
@@ -538,6 +605,10 @@ export function buildFullStarfield(
         dispX[j] += ux * push;
         dispY[j] += uy * push;
       }
+    }
+
+    for (let t = 0; t < touchedBuckets.length; t++) {
+      buckets[touchedBuckets[t]].length = 0;
     }
 
     for (let i = 0; i < n; i++) {
@@ -583,9 +654,16 @@ export function buildFullStarfield(
     });
   }
 
-  return members
+  const result = members
     .map((m) => pointById.get(m.id))
     .filter((pt): pt is StarfieldPoint => Boolean(pt));
+
+  if (!byKey) {
+    byKey = new Map();
+    starfieldCache.set(members, byKey);
+  }
+  byKey.set(cacheKey, result);
+  return result;
 }
 
 function memberRankScore(
@@ -1007,6 +1085,11 @@ export function computeGalaxyFrame(params: {
   seatedSet: ReadonlySet<string>;
   cx?: number;
   cy?: number;
+  precomputed?: {
+    innerMap?: ReadonlyMap<string, OrbitalInnerNode>;
+    matchedIdSet?: Set<string>;
+    primaryZoneMemberSet?: Set<string>;
+  };
 }): GalaxyFrame {
   const {
     mode,
@@ -1020,15 +1103,21 @@ export function computeGalaxyFrame(params: {
     seatedSet,
     cx = 500,
     cy = 360,
+    precomputed,
   } = params;
 
-  const innerMap = new Map(innerNodes.map((n) => [n.id, n]));
-  const matchedIdSet = new Set(matchedMembers.map((m) => m.id));
-  const primaryZoneMemberSet = new Set<string>();
-  if (focus?.type === "zone") {
-    for (const m of matchedMembers) {
-      if (m.primary_dilemmas.includes(focus.id)) {
-        primaryZoneMemberSet.add(m.id);
+  const innerMap =
+    precomputed?.innerMap ?? new Map(innerNodes.map((n) => [n.id, n]));
+  const matchedIdSet =
+    precomputed?.matchedIdSet ?? new Set(matchedMembers.map((m) => m.id));
+  let primaryZoneMemberSet = precomputed?.primaryZoneMemberSet;
+  if (!primaryZoneMemberSet) {
+    primaryZoneMemberSet = new Set<string>();
+    if (focus?.type === "zone") {
+      for (const m of matchedMembers) {
+        if (m.primary_dilemmas.includes(focus.id)) {
+          primaryZoneMemberSet.add(m.id);
+        }
       }
     }
   }
@@ -1113,6 +1202,7 @@ export function computeGalaxyFrame(params: {
 
   // L1.5 预热相邻星（视窗上下各最多 2 颗）
   const prewarmStars: PrewarmStarSignal[] = [];
+  const prewarmMemberById = new Map<string, AtlasMemberNode>();
   for (const idx of win.prewarmIndices) {
     const m = matchedMembers[idx];
     if (!m || activeIdSet.has(m.id)) continue;
@@ -1125,6 +1215,7 @@ export function computeGalaxyFrame(params: {
       accentHex: pt.accentHex,
       archivalHex: pt.archivalHex,
     });
+    prewarmMemberById.set(m.id, m);
   }
 
   // 构建航线与点亮内环集合
@@ -1233,7 +1324,7 @@ export function computeGalaxyFrame(params: {
     } else if (focusedZoneId) {
       sourceId = focusedZoneId;
     } else {
-      const m = matchedMembers.find((x) => x.id === pw.id);
+      const m = prewarmMemberById.get(pw.id);
       sourceId = m?.primary_dilemmas[0] ?? m?.all_dilemmas[0];
     }
     if (sourceId) {

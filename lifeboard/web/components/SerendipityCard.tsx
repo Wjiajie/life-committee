@@ -1,20 +1,29 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo, useState } from "react";
 import { IconArrowRight, IconEye, IconShuffle } from "@/components/Icons";
 import { Mark } from "@/components/Mark";
 import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { RoundtableSeatButton } from "@/components/RoundtableSeatButton";
+import { SmartLink } from "@/components/SmartLink";
+import {
+  getCachedMembersIndex,
+  loadMembersIndexClient,
+} from "@/lib/client-catalog";
 import type { AtlasMemberNode } from "@/lib/types";
 import { useUserCache } from "@/lib/user-cache";
 
 type Props = {
-  pool: AtlasMemberNode[];
+  initialPool: AtlasMemberNode[];
   dilemmaNames: Record<string, string>;
 };
 
-export function SerendipityCard({ pool, dilemmaNames }: Props) {
+export function SerendipityCard({ initialPool, dilemmaNames }: Props) {
+  const [fullPool, setFullPool] = useState<AtlasMemberNode[] | null>(
+    () => getCachedMembersIndex()?.atlasMembers ?? null,
+  );
+  const pool = fullPool ?? initialPool;
+
   const orderedPool = useMemo(() => {
     const spotlight = pool.filter((a) => a.featured && a.avatar);
     const rest = pool.filter((a) => !(a.featured && a.avatar));
@@ -36,9 +45,23 @@ export function SerendipityCard({ pool, dilemmaNames }: Props) {
       : `${current.article_count} 篇`;
 
   function shuffle() {
-    if (orderedPool.length <= 1) return;
-    let next = Math.floor(Math.random() * orderedPool.length);
-    if (next === index) next = (index + 1) % orderedPool.length;
+    let activeOrdered = orderedPool;
+    if (!fullPool) {
+      const cached = getCachedMembersIndex()?.atlasMembers;
+      if (cached && cached.length > 0) {
+        setFullPool(cached);
+        const spotlight = cached.filter((a) => a.featured && a.avatar);
+        const rest = cached.filter((a) => !(a.featured && a.avatar));
+        activeOrdered = [...spotlight, ...rest];
+      } else {
+        loadMembersIndexClient()
+          .then((bundle) => setFullPool(bundle.atlasMembers))
+          .catch(() => {});
+      }
+    }
+    if (activeOrdered.length <= 1) return;
+    let next = Math.floor(Math.random() * activeOrdered.length);
+    if (next === index) next = (index + 1) % activeOrdered.length;
     setIndex(next);
     setPulseKey((k) => k + 1);
   }
@@ -61,7 +84,7 @@ export function SerendipityCard({ pool, dilemmaNames }: Props) {
 
       <div key={pulseKey} className="animate-plate mt-5">
         <div className="flex items-start gap-4">
-          <Link
+          <SmartLink
             href={`/members/${current.id}/`}
             className="w-24 shrink-0 no-underline sm:w-28"
           >
@@ -73,9 +96,10 @@ export function SerendipityCard({ pool, dilemmaNames }: Props) {
               articleCount={current.article_count}
               saved={isSaved}
               variant="plate"
-              eager
+              sizes="(max-width: 640px) 96px, 112px"
+              priority
             />
-          </Link>
+          </SmartLink>
           <div className="min-w-0 flex-1">
             <p className="font-mono-num text-xs text-text-3">
               收录 {current.article_count} 篇
@@ -136,24 +160,24 @@ export function SerendipityCard({ pool, dilemmaNames }: Props) {
 
         <div className="mt-4 flex flex-wrap gap-1.5">
           {current.primary_dilemmas.map((did) => (
-            <Link
+            <SmartLink
               key={did}
               href={`/dilemmas/${did}/`}
               className="rounded-[2px] bg-[var(--accent-soft)] px-2 py-0.5 text-xs text-accent-soft-text no-underline transition-opacity hover:opacity-85"
             >
               {dilemmaNames[did] || did}
-            </Link>
+            </SmartLink>
           ))}
         </div>
 
         <div className="mt-5 flex items-center justify-between gap-3 border-t border-border pt-4">
-          <Link
+          <SmartLink
             href={`/members/${current.id}/`}
             className="inline-flex items-center gap-1 text-xs font-medium text-text no-underline hover:text-accent"
           >
             <span>人物志</span>
             <IconArrowRight size={13} />
-          </Link>
+          </SmartLink>
           <RoundtableSeatButton
             authorId={current.id}
             authorName={current.name}

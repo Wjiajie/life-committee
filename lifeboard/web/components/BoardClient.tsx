@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { BackupCenterPanel } from "@/components/BackupCenterDialog";
 import {
   IconArrowRight,
@@ -24,6 +24,10 @@ import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { RoundtableStage } from "@/components/RoundtableStage";
 import { MAX_ROUNDTABLE_SEATS } from "@/lib/cache-core";
 import { formatArticleDate, readingMinutes } from "@/lib/format";
+import {
+  getCachedMembersIndex,
+  loadMembersIndexClient,
+} from "@/lib/client-catalog";
 import {
   getCachedPreviewCorpus,
   loadPreviewCorpus,
@@ -55,8 +59,8 @@ import {
 } from "@/lib/user-cache";
 
 type Props = {
-  authorsById: Record<string, MemberCardItem>;
   dilemmaNames: Record<string, string>;
+  totalAuthorCount: number;
 };
 
 const SAMPLE_TOPICS = [
@@ -79,7 +83,7 @@ const hashSubscribe = (cb: () => void) => {
   return () => window.removeEventListener("hashchange", cb);
 };
 
-export function BoardClient({ authorsById, dilemmaNames }: Props) {
+export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
   const cache = useUserCache();
   const mounted = useSyncExternalStore(
     emptySubscribe,
@@ -93,9 +97,17 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
   );
 
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const [authorsById, setAuthorsById] = useState<Record<string, MemberCardItem>>(
+    () => getCachedMembersIndex()?.byId ?? {},
+  );
+  const [indexLoaded, setIndexLoaded] = useState<boolean>(
+    () => Boolean(getCachedMembersIndex()),
+  );
+  const [indexError, setIndexError] = useState<string | null>(null);
   const [corpus, setCorpus] = useState<PreviewCorpus | null>(() =>
     getCachedPreviewCorpus(),
   );
+  const [corpusError, setCorpusError] = useState<string | null>(null);
   const [dismissedHash, setDismissedHash] = useState<string | null>(null);
   const [memberSearch, setMemberSearch] = useState("");
   const [confirmClearSeats, setConfirmClearSeats] = useState(false);
@@ -106,18 +118,70 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
     name: string;
   } | null>(null);
 
-  useEffect(() => {
-    if (getCachedPreviewCorpus()) return;
-    let alive = true;
-    loadPreviewCorpus()
-      .then((c) => {
-        if (alive) setCorpus(c);
+  const retryIndexLoad = useCallback(() => {
+    setIndexError(null);
+    loadMembersIndexClient()
+      .then((bundle) => {
+        setAuthorsById(bundle.byId);
+        setIndexLoaded(true);
       })
-      .catch(() => {});
+      .catch(() => {
+        setIndexError("委员索引未能载入，请检查网络连接后重试。");
+      });
+  }, []);
+
+  // 共享加载精简委员索引（若已在首页/星图/图谱载入则零网络请求）
+  useEffect(() => {
+    if (indexLoaded) return;
+    let alive = true;
+    loadMembersIndexClient()
+      .then((bundle) => {
+        if (!alive) return;
+        setAuthorsById(bundle.byId);
+        setIndexLoaded(true);
+        setIndexError(null);
+      })
+      .catch(() => {
+        if (alive) setIndexError("委员索引未能载入，请检查网络连接后重试。");
+      });
     return () => {
       alive = false;
     };
+  }, [indexLoaded]);
+
+  const needsFullCorpus =
+    cache.data.roundtableSeats.length > 0 ||
+    cache.data.wantToReadArticles.length > 0;
+
+  const retryCorpusLoad = useCallback(() => {
+    setCorpusError(null);
+    loadPreviewCorpus()
+      .then((c) => {
+        setCorpus(c);
+        setCorpusError(null);
+      })
+      .catch(() => {
+        setCorpusError("完整文章语料未能载入，请稍后重试。");
+      });
   }, []);
+
+  // 仅当存在已入席委员或待读文章时，再按需加载单包压缩 preview-corpus.json（节省空桌场景 1.2MB）
+  useEffect(() => {
+    if (!needsFullCorpus || getCachedPreviewCorpus()) return;
+    let alive = true;
+    loadPreviewCorpus()
+      .then((c) => {
+        if (!alive) return;
+        setCorpus(c);
+        setCorpusError(null);
+      })
+      .catch(() => {
+        if (alive) setCorpusError("完整文章语料未能载入，当前仅使用基础档案。");
+      });
+    return () => {
+      alive = false;
+    };
+  }, [needsFullCorpus]);
 
   useEffect(() => {
     if (!undoSeat) return;
@@ -285,7 +349,17 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
     }
   }
 
+  const isLoadingCorpusForPrompt =
+    validSeats.length > 0 &&
+    cache.preferences.includeArticleBriefs &&
+    !corpus &&
+    !corpusError;
+
   async function handleCopyPrompt() {
+    if (isLoadingCorpusForPrompt) {
+      emitToast("正在载入委员完整文章档案，请稍候片刻再复制。", "info");
+      return;
+    }
     setCopyFallback(null);
     try {
       await navigator.clipboard.writeText(debatePrompt);
@@ -297,6 +371,10 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
   }
 
   function handleDownloadPromptMd() {
+    if (isLoadingCorpusForPrompt) {
+      emitToast("正在载入委员完整文章档案，请稍候片刻再导出。", "info");
+      return;
+    }
     const blob = new Blob([debatePrompt], {
       type: "text/markdown;charset=utf-8",
     });
@@ -332,10 +410,25 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
     });
   }
 
-  if (!mounted) {
+  if (!mounted || !indexLoaded) {
     return (
-      <div className="mx-auto max-w-6xl px-5 py-20 text-center text-sm text-text-3">
-        加载中……
+      <div className="mx-auto max-w-6xl px-5 py-20 text-center text-sm">
+        {indexError ? (
+          <div className="mx-auto max-w-md space-y-3 rounded-[4px] border border-border bg-surface p-6">
+            <p className="text-accent">{indexError}</p>
+            <button
+              type="button"
+              onClick={retryIndexLoad}
+              className="btn-ghost text-xs"
+            >
+              重新载入委员索引
+            </button>
+          </div>
+        ) : (
+          <p className="text-text-3">
+            正在初始化圆桌席位与 {totalAuthorCount} 位委员索引……
+          </p>
+        )}
       </div>
     );
   }
@@ -717,22 +810,33 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
           <div className="no-print flex flex-wrap items-center gap-2.5">
             <button
               type="button"
-              disabled={validSeats.length === 0}
+              disabled={validSeats.length === 0 || isLoadingCorpusForPrompt}
               onClick={handleCopyPrompt}
               className="btn-primary gap-1.5 text-xs"
             >
               <IconCopy size={14} />
-              <span>复制 Prompt</span>
+              <span>
+                {isLoadingCorpusForPrompt ? "载入完整篇目中…" : "复制 Prompt"}
+              </span>
             </button>
             <button
               type="button"
-              disabled={validSeats.length === 0}
+              disabled={validSeats.length === 0 || isLoadingCorpusForPrompt}
               onClick={handleDownloadPromptMd}
               className="btn-ghost gap-1.5 text-xs"
             >
               <IconDownload size={14} />
               <span>导出 .md</span>
             </button>
+            {corpusError && validSeats.length > 0 ? (
+              <button
+                type="button"
+                onClick={retryCorpusLoad}
+                className="text-xs text-accent underline underline-offset-4"
+              >
+                重试载入完整文章摘要
+              </button>
+            ) : null}
           </div>
 
           {copyFallback ? (
@@ -851,9 +955,22 @@ export function BoardClient({ authorsById, dilemmaNames }: Props) {
           </div>
 
           {cache.data.wantToReadArticles.length > 0 && !corpus ? (
-            <p className="rounded-[3px] border border-border bg-surface p-4 text-xs text-text-3">
-              加载中……
-            </p>
+            corpusError ? (
+              <div className="flex flex-wrap items-center justify-between gap-2 rounded-[3px] border border-border bg-surface p-4 text-xs">
+                <span className="text-accent">{corpusError}</span>
+                <button
+                  type="button"
+                  onClick={retryCorpusLoad}
+                  className="text-accent underline underline-offset-4"
+                >
+                  重试
+                </button>
+              </div>
+            ) : (
+              <p className="rounded-[3px] border border-border bg-surface p-4 text-xs text-text-3">
+                正在载入待读篇目详情……
+              </p>
+            )
           ) : wantToReadItems.length === 0 ? (
             <p className="rounded-[3px] border border-border bg-surface p-4 text-xs text-text-3">
               待读为空

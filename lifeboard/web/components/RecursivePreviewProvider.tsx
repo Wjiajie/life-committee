@@ -1,5 +1,6 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { usePathname } from "next/navigation";
 import {
   createContext,
@@ -13,15 +14,26 @@ import {
   type ReactNode,
 } from "react";
 import {
-  PreviewCardHeader,
-  RecursivePreviewCardBody,
-} from "@/components/RecursivePreviewCardBody";
-import {
   getCachedPreviewCorpus,
   loadPreviewCorpus,
   type PreviewCorpus,
 } from "@/lib/preview-corpus";
 import { useUserCache } from "@/lib/user-cache";
+
+const LazyRecursivePreviewCardPanel = dynamic(
+  () =>
+    import("@/components/RecursivePreviewCardBody").then(
+      (m) => m.RecursivePreviewCardPanel,
+    ),
+  {
+    ssr: false,
+    loading: () => (
+      <p className="p-5 text-center text-xs text-text-3">
+        正在展开递归档案卡……
+      </p>
+    ),
+  },
+);
 
 export type PreviewTarget =
   | { kind: "article"; id: string }
@@ -471,21 +483,23 @@ export function RecursivePreviewProvider({
             aria-label="第 2 层递归预览"
             className="gwern-popover-card is-layer-2 no-print"
           >
-            <PreviewCardHeader
-              depth={2}
-              pinned
-              canStepBack={false}
-              onClose={() => setLayer2(null)}
-            />
-            <RecursivePreviewCardBody
-              target={layer2}
-              depth={2}
-              corpus={corpus}
-              loadingCorpus={loadingCorpus}
-              corpusError={corpusError}
-              cache={cache}
-              onDrill={drillFromLayer2}
-              onNavigateClose={closeAll}
+            <LazyRecursivePreviewCardPanel
+              header={{
+                depth: 2,
+                pinned: true,
+                canStepBack: false,
+                onClose: () => setLayer2(null),
+              }}
+              body={{
+                target: layer2,
+                depth: 2,
+                corpus,
+                loadingCorpus,
+                corpusError,
+                cache,
+                onDrill: drillFromLayer2,
+                onNavigateClose: closeAll,
+              }}
             />
           </div>
         </>
@@ -496,22 +510,24 @@ export function RecursivePreviewProvider({
           aria-label="第 1 层递归预览"
           className="gwern-popover-card no-print"
         >
-          <PreviewCardHeader
-            depth={1}
-            pinned={layer1.pinned}
-            canStepBack={history.length > 0}
-            onStepBack={stepBackHistory}
-            onClose={closeAll}
-          />
-          <RecursivePreviewCardBody
-            target={layer1.target}
-            depth={1}
-            corpus={corpus}
-            loadingCorpus={loadingCorpus}
-            corpusError={corpusError}
-            cache={cache}
-            onDrill={openLayer2}
-            onNavigateClose={closeAll}
+          <LazyRecursivePreviewCardPanel
+            header={{
+              depth: 1,
+              pinned: layer1.pinned,
+              canStepBack: history.length > 0,
+              onStepBack: stepBackHistory,
+              onClose: closeAll,
+            }}
+            body={{
+              target: layer1.target,
+              depth: 1,
+              corpus,
+              loadingCorpus,
+              corpusError,
+              cache,
+              onDrill: openLayer2,
+              onNavigateClose: closeAll,
+            }}
           />
         </div>
       )
@@ -534,25 +550,28 @@ export function RecursivePreviewProvider({
           }
           className="gwern-popover-card no-print"
         >
-          <PreviewCardHeader
-            depth={1}
-            pinned={layer1.pinned}
-            canStepBack={history.length > 0}
-            onTogglePin={() =>
-              setLayer1((cur) => (cur ? { ...cur, pinned: !cur.pinned } : cur))
-            }
-            onStepBack={stepBackHistory}
-            onClose={closeAll}
-          />
-          <RecursivePreviewCardBody
-            target={layer1.target}
-            depth={1}
-            corpus={corpus}
-            loadingCorpus={loadingCorpus}
-            corpusError={corpusError}
-            cache={cache}
-            onDrill={openLayer2}
-            onNavigateClose={closeAll}
+          <LazyRecursivePreviewCardPanel
+            header={{
+              depth: 1,
+              pinned: layer1.pinned,
+              canStepBack: history.length > 0,
+              onTogglePin: () =>
+                setLayer1((cur) =>
+                  cur ? { ...cur, pinned: !cur.pinned } : cur,
+                ),
+              onStepBack: stepBackHistory,
+              onClose: closeAll,
+            }}
+            body={{
+              target: layer1.target,
+              depth: 1,
+              corpus,
+              loadingCorpus,
+              corpusError,
+              cache,
+              onDrill: openLayer2,
+              onNavigateClose: closeAll,
+            }}
           />
         </div>
 
@@ -573,21 +592,23 @@ export function RecursivePreviewProvider({
             }
             className="gwern-popover-card is-layer-2 no-print"
           >
-            <PreviewCardHeader
-              depth={2}
-              pinned
-              canStepBack={false}
-              onClose={() => setLayer2(null)}
-            />
-            <RecursivePreviewCardBody
-              target={layer2}
-              depth={2}
-              corpus={corpus}
-              loadingCorpus={loadingCorpus}
-              corpusError={corpusError}
-              cache={cache}
-              onDrill={drillFromLayer2}
-              onNavigateClose={closeAll}
+            <LazyRecursivePreviewCardPanel
+              header={{
+                depth: 2,
+                pinned: true,
+                canStepBack: false,
+                onClose: () => setLayer2(null),
+              }}
+              body={{
+                target: layer2,
+                depth: 2,
+                corpus,
+                loadingCorpus,
+                corpusError,
+                cache,
+                onDrill: drillFromLayer2,
+                onNavigateClose: closeAll,
+              }}
             />
           </div>
         ) : null}

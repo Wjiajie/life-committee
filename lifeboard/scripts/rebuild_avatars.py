@@ -501,6 +501,9 @@ def run(
             time.sleep(0.08)
 
     _save(avatars)
+    from lifeboard.scripts.optimize_avatars import build_avatar_derivatives
+
+    stats["webp"] = build_avatar_derivatives()
     stats["ok"] = sum(1 for v in avatars.values() if v.get("status") == "ok")
     stats["not_found"] = sum(1 for v in avatars.values() if v.get("status") != "ok")
     stats["ok_total"] = stats["ok"]

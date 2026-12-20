@@ -9,6 +9,8 @@ import {
   loadTags,
 } from "@/lib/data";
 
+const INITIAL_SSR_ARTICLES = 40;
+
 export async function generateMetadata(): Promise<Metadata> {
   const articles = await loadArticleTimelineItems();
   return {
@@ -40,7 +42,8 @@ export default async function ArticlesPage() {
       }
     >
       <ArticlesTimelineClient
-        articles={articles}
+        initialArticles={articles.slice(0, INITIAL_SSR_ARTICLES)}
+        totalArticleCount={articles.length}
         groups={groups}
         tags={tags}
         authorNames={authorNames}

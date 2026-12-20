@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { BoardClient } from "@/components/BoardClient";
-import { loadAuthors, loadDilemmaMap, toMemberCard } from "@/lib/data";
+import { loadAuthors, loadDilemmaMap } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "董事会圆桌",
@@ -12,12 +12,14 @@ export default async function BoardPage() {
     loadAuthors(),
     loadDilemmaMap(),
   ]);
-  const authorsById = Object.fromEntries(
-    authors.map((a) => [a.id, toMemberCard(a)]),
-  );
   const dilemmaNames = Object.fromEntries(
     Object.entries(dilemmaMap).map(([id, d]) => [id, d.name]),
   );
 
-  return <BoardClient authorsById={authorsById} dilemmaNames={dilemmaNames} />;
+  return (
+    <BoardClient
+      dilemmaNames={dilemmaNames}
+      totalAuthorCount={authors.length}
+    />
+  );
 }

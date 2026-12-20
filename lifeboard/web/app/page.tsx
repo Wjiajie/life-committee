@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CopyBlock } from "@/components/CopyBlock";
 import { HomeGalleryTabs } from "@/components/HomeGalleryTabs";
+import { HomeStarAtlasSection } from "@/components/HomeStarAtlasSection";
 import {
   IconArrowRight,
   IconAtlas,
@@ -13,15 +14,15 @@ import { Mark } from "@/components/Mark";
 import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { ReadToggle } from "@/components/ReadToggle";
 import { SerendipityCard } from "@/components/SerendipityCard";
-import { StarAtlasClient } from "@/components/StarAtlasClient";
+import { SmartLink } from "@/components/SmartLink";
 import {
   loadArticleTimelineItems,
-  loadAtlasMembers,
   loadAuthors,
   loadDilemmaMap,
   loadDilemmas,
   loadTags,
-  toMemberCard,
+  toAtlasMemberNode,
+  toMemberMiniCard,
 } from "@/lib/data";
 import { formatArticleDate, padIndex, readingMinutes } from "@/lib/format";
 
@@ -30,15 +31,22 @@ const CLI_INSTALL = "npx skills add Wjiajie/life-committee --skill life-committe
 const HERO_QUICK_DILEMMAS = ["ai-shift", "deciding", "lost", "plateau", "venture"];
 
 export default async function HomePage() {
-  const [{ groups }, authors, atlasMembers, articles, dilemmaMap, tags] =
+  const [{ groups }, authors, articles, dilemmaMap, tags] =
     await Promise.all([
       loadDilemmas(),
       loadAuthors(),
-      loadAtlasMembers(),
       loadArticleTimelineItems(),
       loadDilemmaMap(),
       loadTags(),
     ]);
+
+  // 仅在首屏 SSR 序列化少量精选偶遇池（12 位），完整 382 位池由共享客户端索引按需复用
+  const serendipitySeedPool = [
+    ...authors.filter((a) => a.featured && a.avatar),
+    ...authors.filter((a) => !(a.featured && a.avatar)),
+  ]
+    .slice(0, 12)
+    .map(toAtlasMemberNode);
 
   const dilemmaNames = Object.fromEntries(
     Object.entries(dilemmaMap).map(([id, d]) => [id, d.name]),
@@ -71,14 +79,14 @@ export default async function HomePage() {
     .filter((a) => a.featured)
     .sort((a, b) => b.article_count - a.article_count || a.id.localeCompare(b.id))
     .slice(0, 8)
-    .map(toMemberCard);
+    .map(toMemberMiniCard);
 
   const oneEssayAuthors = authors.filter((a) => a.article_count === 1);
   const oneEssayGems = oneEssayAuthors
     .filter((a) => a.avatar && a.quote_hook)
     .sort((a, b) => a.id.localeCompare(b.id))
     .slice(0, 8)
-    .map(toMemberCard);
+    .map(toMemberMiniCard);
 
   const latestArticles = articles.slice(0, 6);
   const quickDilemmas = HERO_QUICK_DILEMMAS.map((id) => dilemmaMap[id]).filter(
@@ -106,14 +114,14 @@ export default async function HomePage() {
           {quickDilemmas.length ? (
             <div className="mt-5 flex flex-wrap items-center gap-2">
               {quickDilemmas.map((d) => (
-                <Link
+                <SmartLink
                   key={d.id}
                   href={`/atlas/?zone=${encodeURIComponent(d.id)}`}
                   className="inline-flex min-h-8 items-center gap-1.5 rounded-[3px] border border-border bg-surface px-2.5 py-1 text-xs font-medium text-text no-underline transition-colors hover:border-accent hover:text-accent"
                 >
                   <IconZone size={12} className="text-accent" />
                   <span>{d.name}</span>
-                </Link>
+                </SmartLink>
               ))}
             </div>
           ) : null}
@@ -138,7 +146,10 @@ export default async function HomePage() {
         </div>
 
         <div className="lg:col-span-5">
-          <SerendipityCard pool={atlasMembers} dilemmaNames={dilemmaNames} />
+          <SerendipityCard
+            initialPool={serendipitySeedPool}
+            dilemmaNames={dilemmaNames}
+          />
         </div>
       </section>
 
@@ -166,10 +177,10 @@ export default async function HomePage() {
           </Link>
         </div>
 
-        <StarAtlasClient
-          members={atlasMembers}
+        <HomeStarAtlasSection
           groups={groups}
           tags={tags}
+          totalMembers={authors.length}
         />
       </section>
 
@@ -322,7 +333,7 @@ export default async function HomePage() {
                 {group.dilemmas.map((d) => {
                   const info = dilemmaPreview.get(d.id);
                   return (
-                    <Link
+                    <SmartLink
                       key={d.id}
                       href={`/dilemmas/${d.id}/`}
                       className="group flex flex-col justify-between rounded-[3px] border border-border bg-surface p-4 no-underline transition-colors hover:border-accent"
@@ -360,7 +371,7 @@ export default async function HomePage() {
                           </span>
                         </div>
                       ) : null}
-                    </Link>
+                    </SmartLink>
                   );
                 })}
               </div>

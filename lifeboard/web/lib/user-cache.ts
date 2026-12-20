@@ -40,6 +40,7 @@ export const CACHE_CHANGE_EVENT = "lifeboard-cache-change";
 export const TOAST_EVENT = "lifeboard-toast";
 export const OPEN_BACKUP_EVENT = "lifeboard-open-backup";
 export const OPEN_TRAY_EVENT = "lifeboard-open-tray";
+export const OPEN_SEARCH_EVENT = "lifeboard-open-search";
 export const ATLAS_MODE_PREF_EVENT = "lifeboard-atlas-mode-pref";
 
 let memoryFallback: UserCacheState = EMPTY_USER_CACHE;
@@ -62,6 +63,11 @@ export function openBackupCenter(): void {
 export function openRoundtableTray(): void {
   if (typeof window === "undefined") return;
   window.dispatchEvent(new Event(OPEN_TRAY_EVENT));
+}
+
+export function openCommandSearch(): void {
+  if (typeof window === "undefined") return;
+  window.dispatchEvent(new Event(OPEN_SEARCH_EVENT));
 }
 
 export function canUseBrowserStorage(): boolean {

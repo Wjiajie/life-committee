@@ -7,6 +7,7 @@ import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { ReadToggle } from "@/components/ReadToggle";
 import { RoundtableSeatButton } from "@/components/RoundtableSeatButton";
 import { SaveButton } from "@/components/SaveButton";
+import { SmartLink } from "@/components/SmartLink";
 import {
   getAuthor,
   loadAuthors,
@@ -112,6 +113,7 @@ export default async function MemberPage({ params }: Props) {
             catalogNo={author.catalog_no}
             articleCount={author.article_count}
             variant="plate"
+            priority
           />
         </div>
 
@@ -200,13 +202,13 @@ export default async function MemberPage({ params }: Props) {
               <p className="text-xs text-text-3">TA 回应的困境：</p>
               <div className="mt-2 flex flex-wrap gap-2">
                 {author.primary_dilemmas.map((did) => (
-                  <Link
+                  <SmartLink
                     key={did}
                     href={`/dilemmas/${did}/`}
                     className="rounded-[2px] border border-border bg-bg px-2.5 py-1 text-xs text-text no-underline transition-colors hover:border-accent hover:text-accent"
                   >
                     {dilemmaMap[did]?.name || did} →
-                  </Link>
+                  </SmartLink>
                 ))}
               </div>
             </div>
@@ -367,13 +369,13 @@ export default async function MemberPage({ params }: Props) {
                         </PreviewTrigger>
                       ))}
                       {art.dilemmas.map((d) => (
-                        <Link
+                        <SmartLink
                           key={`${art.id}-${d.id}`}
                           href={`/dilemmas/${d.id}/`}
                           className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-xs text-text-2 no-underline hover:text-accent"
                         >
                           {dilemmaMap[d.id]?.name || d.id}
-                        </Link>
+                        </SmartLink>
                       ))}
                     </div>
                   ) : null}

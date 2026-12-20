@@ -1,27 +1,28 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { AtlasPageBridge } from "@/components/AtlasPageBridge";
+import { AtlasLoadingSkeleton } from "@/components/HomeStarAtlasSection";
 import {
   loadArticles,
-  loadAtlasMembers,
+  loadAuthors,
   loadDilemmas,
   loadTags,
 } from "@/lib/data";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const [members, articles] = await Promise.all([
-    loadAtlasMembers(),
+  const [authors, articles] = await Promise.all([
+    loadAuthors(),
     loadArticles(),
   ]);
   return {
     title: "思想星图 · 星域与交战区",
-    description: `以科幻星图交互浏览全部 ${members.length} 位思想委员与 ${articles.length} 篇长文：在【星域】追踪 6 大标签域联结，在【交战区】锁定 15 项具体现实困境的破局成员。`,
+    description: `以科幻星图交互浏览全部 ${authors.length} 位思想委员与 ${articles.length} 篇长文：在【星域】追踪 6 大标签域联结，在【交战区】锁定 15 项具体现实困境的破局成员。`,
   };
 }
 
 export default async function AtlasPage() {
-  const [members, { groups }, tags] = await Promise.all([
-    loadAtlasMembers(),
+  const [authors, { groups }, tags] = await Promise.all([
+    loadAuthors(),
     loadDilemmas(),
     loadTags(),
   ]);
@@ -31,7 +32,7 @@ export default async function AtlasPage() {
     <div className="mx-auto max-w-[1360px] px-4 pb-16 pt-8 sm:px-6">
       <header className="mb-6 border-b border-border pb-4">
         <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
-          STAR ATLAS · {members.length} · {dilemmaTotal} ZONES
+          STAR ATLAS · {authors.length} · {dilemmaTotal} ZONES
         </p>
         <h1 className="font-serif-display mt-1.5 text-3xl font-bold tracking-tight text-text sm:text-4xl">
           思想星图
@@ -40,12 +41,14 @@ export default async function AtlasPage() {
 
       <Suspense
         fallback={
-          <div className="rounded-[4px] border border-border bg-surface p-12 text-center text-sm text-text-3">
-            正在初始化深空星图坐标……
-          </div>
+          <AtlasLoadingSkeleton immersive totalMembers={authors.length} />
         }
       >
-        <AtlasPageBridge members={members} groups={groups} tags={tags} />
+        <AtlasPageBridge
+          groups={groups}
+          tags={tags}
+          totalMembers={authors.length}
+        />
       </Suspense>
     </div>
   );

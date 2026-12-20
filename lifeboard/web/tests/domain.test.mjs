@@ -27,6 +27,9 @@ module.registerHooks({
 const cacheCore = await import("../lib/cache-core.ts");
 const promptMod = await import("../lib/roundtable-prompt.ts");
 const atlasMod = await import("../lib/atlas-graph.ts");
+const avatarSourcesMod = await import("../lib/avatar-sources.ts");
+const previewCorpusMod = await import("../lib/preview-corpus.ts");
+const webDataBuildMod = await import("../scripts/build-web-data.mjs");
 const exportFixMod = await import("../scripts/fix-export-segments.mjs");
 
 const webRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -871,5 +874,193 @@ describe("fix-export-segments: 扁平化 Windows 静态导出异常 RSC 目录",
     } finally {
       fs.rmSync(tmp, { recursive: true, force: true });
     }
+  });
+});
+
+describe("performance assets: WebP 头像映射、预计算星图与客户端数据分包一致性", () => {
+  it("avatar-sources: 正确解析站内水墨 PNG 并在缺失/禁用/外链场景安全回退", () => {
+    const ok = avatarSourcesMod.resolveAvatarWebp("/avatars/paul-graham-ink.png", {
+      enabled: true,
+      missingSlugs: new Set(),
+    });
+    assert.deepEqual(ok, {
+      slug: "paul-graham",
+      src128: "/avatars-opt/paul-graham-128.webp",
+      src384: "/avatars-opt/paul-graham-384.webp",
+      srcSet:
+        "/avatars-opt/paul-graham-128.webp 128w, /avatars-opt/paul-graham-384.webp 384w",
+    });
+
+    assert.equal(
+      avatarSourcesMod.resolveAvatarWebp("/avatars/paul-graham-ink.png", {
+        enabled: true,
+        missingSlugs: new Set(["paul-graham"]),
+      }),
+      null,
+    );
+    assert.equal(
+      avatarSourcesMod.resolveAvatarWebp("/avatars/paul-graham-ink.png", {
+        enabled: false,
+        missingSlugs: new Set(),
+      }),
+      null,
+    );
+    assert.equal(
+      avatarSourcesMod.resolveAvatarWebp("https://example.com/a-ink.png", {
+        enabled: true,
+        missingSlugs: new Set(),
+      }),
+      null,
+    );
+    assert.equal(avatarSourcesMod.resolveAvatarWebp(null), null);
+    assert.equal(avatarSourcesMod.resolveAvatarWebp(""), null);
+  });
+
+  it("build-web-data + reconstructArticlesFromAuthors: 完整复原 589 篇文章且顺序与多作者 ID 零丢失", () => {
+    const stats = webDataBuildMod.buildWebClientAssets(webRoot);
+    assert.equal(stats.membersCount, 382);
+    assert.equal(stats.articlesCount, 589);
+    assert.equal(stats.webpMissingCount, 0);
+    assert.equal(stats.webpReadyCount, stats.avatarCount);
+
+    const corpusDoc = JSON.parse(
+      fs.readFileSync(
+        path.join(dataDir, "client", "preview-corpus.json"),
+        "utf8",
+      ),
+    );
+    const origArticles = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "articles.json"), "utf8"),
+    ).articles;
+
+    const { articles, articleById } =
+      previewCorpusMod.reconstructArticlesFromAuthors(
+        corpusDoc.authors,
+        corpusDoc.articleOrder,
+        corpusDoc.multiAuthorIds,
+      );
+
+    assert.equal(articles.length, origArticles.length);
+    assert.deepEqual(
+      articles.map((a) => a.id),
+      origArticles.map((a) => a.id),
+      "复原文章顺序必须与 articles.json 严格一致",
+    );
+
+    for (const orig of origArticles) {
+      const rec = articleById[orig.id];
+      assert.ok(rec, `缺失复原文章 ${orig.id}`);
+      assert.deepEqual(
+        rec.author_ids,
+        orig.author_ids,
+        `文章 ${orig.id} 多作者 author_ids 顺序与成员必须精确一致`,
+      );
+    }
+  });
+
+  it("computeGalaxyFrame: 传入 precomputed 索引与全量扫描输出完全一致", () => {
+    const rawAuthors = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "authors.json"), "utf8"),
+    ).authors;
+    const rawDilemmas = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "dilemmas.json"), "utf8"),
+    ).groups;
+    const rawTags = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "tags.json"), "utf8"),
+    ).tags;
+    const clientMembers = JSON.parse(
+      fs.readFileSync(
+        path.join(dataDir, "client", "members-index.json"),
+        "utf8",
+      ),
+    );
+    assert.equal(clientMembers.length, rawAuthors.length);
+
+    const atlasMembers = clientMembers.map((item) => ({
+      id: item.id,
+      catalog_no: item.catalog_no,
+      name: item.name,
+      name_en: item.name_en,
+      role: item.role,
+      mark: item.mark,
+      avatar: item.avatar ?? null,
+      featured: item.featured,
+      article_count: item.article_count,
+      primary_dilemmas: item.primary_dilemmas,
+      all_dilemmas: item.all_dilemmas,
+      tags: item.tags,
+      lens: item.lens,
+      when_to_consult: item.when_to_consult,
+      quote_hook: item.quote_hook,
+      sig_id: item.signature_article?.id ?? null,
+      sig_title: item.signature_article?.title ?? null,
+      sig_url: item.signature_article?.url ?? null,
+      sig_date: item.signature_article?.published_at ?? null,
+      sig_status: item.signature_article?.date_status ?? "undated",
+      sig_minutes: item.signature_article?.est_minutes ?? null,
+      sig_models: (item.signature_article?.mental_models || []).slice(0, 3),
+    }));
+
+    const { sectors, zones, memberSectorMap } = atlasMod.buildAtlasTopology(
+      atlasMembers,
+      rawDilemmas,
+      rawTags,
+    );
+    const starfield = atlasMod.buildFullStarfield(
+      atlasMembers,
+      sectors,
+      memberSectorMap,
+    );
+    const starById = new Map(starfield.map((st) => [st.id, st]));
+    const inners = atlasMod.buildInnerNodes("zones", sectors, zones);
+    const focus = { type: "zone", id: "ai-shift" };
+    const matched = atlasMod.filterAndSortAtlasMembers({
+      mode: "zones",
+      focus,
+      members: atlasMembers,
+      sectors,
+      zones,
+      memberSectorMap,
+      seatedIds: ["paul-graham"],
+    });
+    const win = atlasMod.computeVirtualWindow({
+      scrollTop: 5 * 112,
+      viewportHeight: 580,
+      itemHeight: 112,
+      totalCount: matched.length,
+    });
+    const seatedSet = new Set(["paul-graham"]);
+    const baseFrame = atlasMod.computeGalaxyFrame({
+      mode: "zones",
+      focus,
+      innerNodes: inners,
+      starById,
+      matchedMembers: matched,
+      window: win,
+      spotlightMemberId: null,
+      memberSectorMap,
+      seatedSet,
+    });
+    const fastFrame = atlasMod.computeGalaxyFrame({
+      mode: "zones",
+      focus,
+      innerNodes: inners,
+      starById,
+      matchedMembers: matched,
+      window: win,
+      spotlightMemberId: null,
+      memberSectorMap,
+      seatedSet,
+      precomputed: {
+        innerMap: new Map(inners.map((n) => [n.id, n])),
+        matchedIdSet: new Set(matched.map((m) => m.id)),
+        primaryZoneMemberSet: new Set(
+          matched
+            .filter((m) => m.primary_dilemmas.includes("ai-shift"))
+            .map((m) => m.id),
+        ),
+      },
+    });
+    assert.deepEqual(fastFrame, baseFrame);
   });
 });

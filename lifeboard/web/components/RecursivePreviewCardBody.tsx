@@ -1,7 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import { Mark } from "@/components/Mark";
+import { SmartLink } from "@/components/SmartLink";
 import { MAX_ROUNDTABLE_SEATS } from "@/lib/cache-core";
 import { formatArticleDate, helpLabel, readingMinutes } from "@/lib/format";
 import type { PreviewCorpus } from "@/lib/preview-corpus";
@@ -81,6 +81,21 @@ type BodyProps = {
   onDrill: (next: PreviewTarget) => void;
   onNavigateClose: () => void;
 };
+
+export function RecursivePreviewCardPanel({
+  header,
+  body,
+}: {
+  header: HeaderProps;
+  body: BodyProps;
+}) {
+  return (
+    <>
+      <PreviewCardHeader {...header} />
+      <RecursivePreviewCardBody {...body} />
+    </>
+  );
+}
 
 export function RecursivePreviewCardBody({
   target,
@@ -242,14 +257,14 @@ export function RecursivePreviewCardBody({
               </button>
             ))}
             {dilemmaIds.map((did) => (
-              <Link
+              <SmartLink
                 key={did}
                 href={`/dilemmas/${did}/`}
                 onClick={onNavigateClose}
                 className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-[11px] text-text-2 no-underline hover:text-accent"
               >
                 {corpus.dilemmas[did]?.name || did}
-              </Link>
+              </SmartLink>
             ))}
           </div>
         ) : null}
@@ -418,13 +433,13 @@ export function RecursivePreviewCardBody({
               ? `✓ 圆桌席 #${seatIdx + 1}`
               : `+ 入席圆桌 (${cache.data.roundtableSeats.length}/${MAX_ROUNDTABLE_SEATS})`}
           </button>
-          <Link
+          <SmartLink
             href={`/members/${a.id}/`}
             onClick={onNavigateClose}
             className="font-medium text-accent no-underline hover:underline"
           >
             完整人物志 →
-          </Link>
+          </SmartLink>
         </div>
       </div>
     );
@@ -525,13 +540,13 @@ export function RecursivePreviewCardBody({
           <span className="text-[11px] text-text-3">
             第 {depth} 层穿透 · 共找到 {exactMatches.length} 篇直接命中
           </span>
-          <Link
+          <SmartLink
             href={`/articles/?q=${encodeURIComponent(modelName)}`}
             onClick={onNavigateClose}
             className="font-medium text-accent no-underline hover:underline"
           >
             在时间线筛选 →
-          </Link>
+          </SmartLink>
         </div>
       </div>
     );
@@ -589,20 +604,20 @@ export function RecursivePreviewCardBody({
       </div>
 
       <div className="flex items-center justify-between border-t border-border pt-2.5">
-        <Link
+        <SmartLink
           href={`/atlas/?tag=${encodeURIComponent(tag.id)}`}
           onClick={onNavigateClose}
           className="text-text-2 no-underline hover:text-accent"
         >
           在思想星图点亮 →
-        </Link>
-        <Link
+        </SmartLink>
+        <SmartLink
           href={`/articles/?tag=${encodeURIComponent(tag.id)}`}
           onClick={onNavigateClose}
           className="font-medium text-accent no-underline hover:underline"
         >
           浏览全部 {tag.article_count} 篇 →
-        </Link>
+        </SmartLink>
       </div>
     </div>
   );

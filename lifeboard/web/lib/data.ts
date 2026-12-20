@@ -9,6 +9,7 @@ import type {
   Dilemma,
   DilemmasData,
   MemberCardItem,
+  MemberMiniCard,
   TagDef,
 } from "./types";
 
@@ -78,6 +79,22 @@ export async function loadDilemmaMap(): Promise<
 export async function loadTagMap(): Promise<Record<string, TagDef>> {
   const tags = await loadTags();
   return Object.fromEntries(tags.map((t) => [t.id, t]));
+}
+
+export function toMemberMiniCard(a: Author): MemberMiniCard {
+  return {
+    id: a.id,
+    catalog_no: a.catalog_no,
+    name: a.name,
+    name_en: a.name_en,
+    kind: a.kind,
+    article_count: a.article_count,
+    avatar: a.avatar ?? null,
+    mark: a.mark,
+    role: a.role,
+    quote_hook: a.quote_hook,
+    primary_dilemmas: a.primary_dilemmas,
+  };
 }
 
 export function toMemberCard(a: Author): MemberCardItem {

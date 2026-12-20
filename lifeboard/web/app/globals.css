@@ -457,6 +457,7 @@ dialog.cmd-dialog::backdrop {
 .star-atlas-viewport {
   position: relative;
   overflow: hidden;
+  contain: layout style paint;
   background:
     radial-gradient(ellipse 68% 54% at 24% 22%, rgba(56, 189, 248, 0.14), transparent 62%),
     radial-gradient(ellipse 58% 48% at 78% 76%, rgba(167, 139, 250, 0.14), transparent 62%),
@@ -641,7 +642,17 @@ dialog.cmd-dialog::backdrop {
 }
 
 .atlas-star-dot {
-  transition: opacity 220ms var(--ease), fill 220ms var(--ease);
+  transition: fill-opacity 220ms var(--ease), fill 220ms var(--ease);
+}
+
+/* 星图离屏、移动端折叠或标签页隐藏时暂停全部无限循环动效（Modern Web Guidance） */
+.star-atlas-viewport[data-atlas-paused="true"] .atlas-orbit-slow,
+.star-atlas-viewport[data-atlas-paused="true"] .atlas-orbit-rev,
+.star-atlas-viewport[data-atlas-paused="true"] .atlas-edge-flow,
+.star-atlas-viewport[data-atlas-paused="true"] .atlas-twinkle-a,
+.star-atlas-viewport[data-atlas-paused="true"] .atlas-twinkle-b,
+.star-atlas-viewport[data-atlas-paused="true"] .atlas-reticle-spin {
+  animation-play-state: paused !important;
 }
 
 @media (max-width: 1023px) {

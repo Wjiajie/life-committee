@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { BackupCenterDialog } from "@/components/BackupCenterDialog";
-import { CommandSearch } from "@/components/CommandSearch";
+import { GlobalOverlays } from "@/components/GlobalOverlays";
 import { RecursivePreviewProvider } from "@/components/RecursivePreviewProvider";
 import { RoundtableDeskTray } from "@/components/RoundtableDeskTray";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -63,13 +62,12 @@ export default async function RootLayout({
         </a>
         <RecursivePreviewProvider>
           <SiteHeader authorCount={authors.length} />
-          <CommandSearch
+          <GlobalOverlays
             memberCount={authors.length}
             articleCount={articles.length}
             dilemmaCount={dilemmaCount}
             tagCount={tags.length}
           />
-          <BackupCenterDialog />
           <main id="main-content" className="flex-1">
             {children}
           </main>

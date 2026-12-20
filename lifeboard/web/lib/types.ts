@@ -123,10 +123,10 @@ export type MemberCardItem = {
     url: string | null;
     published_at: string | null;
     date_status: DateStatus;
-    char_count: number | null;
+    char_count?: number | null;
     est_minutes: number | null;
     mental_models: string[];
-    summary: string;
+    summary?: string;
   } | null;
 };
 

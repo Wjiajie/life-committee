@@ -186,7 +186,15 @@ def run() -> dict:
             failed += 1
 
     META.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    return {"converted": converted, "failed": failed, "ok": sum(1 for v in meta["avatars"].values() if v.get("status") == "ok" and v.get("path"))}
+    from lifeboard.scripts.optimize_avatars import build_avatar_derivatives
+
+    webp_stats = build_avatar_derivatives()
+    return {
+        "converted": converted,
+        "failed": failed,
+        "ok": sum(1 for v in meta["avatars"].values() if v.get("status") == "ok" and v.get("path")),
+        "webp": webp_stats,
+    }
 
 
 if __name__ == "__main__":

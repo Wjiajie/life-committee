@@ -2,55 +2,17 @@
 
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  getCachedSearchIndex,
+  loadSearchIndex,
+  type SearchIndex,
+} from "@/lib/search-index";
+import {
+  OPEN_SEARCH_EVENT,
+  openCommandSearch,
+} from "@/lib/user-cache";
 
-export const OPEN_SEARCH_EVENT = "lifeboard-open-search";
-
-type SearchDilemma = {
-  id: string;
-  name: string;
-  example: string;
-  group: string;
-};
-
-type SearchTag = {
-  id: string;
-  name: string;
-  category: string;
-  dilemma_ids: string[];
-  n: number;
-};
-
-type SearchMember = {
-  id: string;
-  no: number;
-  name: string;
-  name_en: string;
-  role: string;
-  lens: string[];
-  dilemmas: string[];
-  tags?: string[];
-  n: number;
-};
-
-type SearchArticle = {
-  id: string;
-  title: string;
-  url: string | null;
-  published_at: string | null;
-  date_status: string;
-  est_minutes: number | null;
-  author_ids: string[];
-  tags: string[];
-  mental_models: string[];
-  dilemmas: string[];
-};
-
-type SearchIndex = {
-  dilemmas: SearchDilemma[];
-  tags?: SearchTag[];
-  members: SearchMember[];
-  articles?: SearchArticle[];
-};
+export { OPEN_SEARCH_EVENT, openCommandSearch };
 
 type ResultItem = {
   kind: "dilemma" | "tag" | "member" | "article";
@@ -66,50 +28,55 @@ type Props = {
   articleCount: number;
   dilemmaCount: number;
   tagCount: number;
+  openOnMount?: boolean;
+  onReady?: () => void;
 };
-
-let cachedIndex: SearchIndex | null = null;
-let pendingFetch: Promise<SearchIndex> | null = null;
-
-function loadIndex(): Promise<SearchIndex> {
-  if (cachedIndex) return Promise.resolve(cachedIndex);
-  if (!pendingFetch) {
-    pendingFetch = fetch("/data/search-index.json")
-      .then((res) => {
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        return res.json() as Promise<SearchIndex>;
-      })
-      .then((data) => {
-        cachedIndex = data;
-        return data;
-      })
-      .catch((err) => {
-        pendingFetch = null;
-        throw err;
-      });
-  }
-  return pendingFetch;
-}
-
-export function openCommandSearch() {
-  if (typeof window !== "undefined") {
-    window.dispatchEvent(new Event(OPEN_SEARCH_EVENT));
-  }
-}
 
 export function CommandSearch({
   memberCount,
   articleCount,
   dilemmaCount,
   tagCount,
+  openOnMount = false,
+  onReady,
 }: Props) {
   const router = useRouter();
   const dialogRef = useRef<HTMLDialogElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
-  const [index, setIndex] = useState<SearchIndex | null>(cachedIndex);
+  const prefetchedHrefsRef = useRef<Set<string>>(new Set());
+  const [index, setIndex] = useState<SearchIndex | null>(() =>
+    getCachedSearchIndex(),
+  );
   const [loadError, setLoadError] = useState<string | null>(null);
   const [query, setQuery] = useState("");
   const [activeIdx, setActiveIdx] = useState(0);
+  const isMountedRef = useRef(true);
+
+  useEffect(() => {
+    isMountedRef.current = true;
+    return () => {
+      isMountedRef.current = false;
+    };
+  }, []);
+
+  const fetchIndex = useCallback(() => {
+    setLoadError(null);
+    const cached = getCachedSearchIndex();
+    if (cached) {
+      setIndex(cached);
+      return;
+    }
+    loadSearchIndex()
+      .then((data) => {
+        if (!isMountedRef.current) return;
+        setIndex(data);
+        setLoadError(null);
+      })
+      .catch(() => {
+        if (!isMountedRef.current) return;
+        setLoadError("索引未能载入，请检查网络连接后重试。");
+      });
+  }, []);
 
   const openModal = useCallback(() => {
     const dlg = dialogRef.current;
@@ -119,16 +86,21 @@ export function CommandSearch({
     }
     setQuery("");
     setActiveIdx(0);
-    setLoadError(null);
-    if (!cachedIndex) {
-      loadIndex()
-        .then((data) => setIndex(data))
-        .catch(() => setLoadError("索引未能载入，请稍后重试。"));
-    }
+    fetchIndex();
     window.requestAnimationFrame(() => {
       inputRef.current?.focus();
     });
-  }, []);
+  }, [fetchIndex]);
+
+  useEffect(() => {
+    onReady?.();
+  }, [onReady]);
+
+  useEffect(() => {
+    if (!openOnMount) return;
+    const id = window.requestAnimationFrame(() => openModal());
+    return () => window.cancelAnimationFrame(id);
+  }, [openOnMount, openModal]);
 
   const closeModal = useCallback(() => {
     const dlg = dialogRef.current;
@@ -337,6 +309,16 @@ export function CommandSearch({
 
   const safeActive = results.length ? Math.min(activeIdx, results.length - 1) : 0;
 
+  // 对当前高亮候选结果主动预取目标路由，按 Enter 或点击时瞬时切换
+  useEffect(() => {
+    const activeItem = results[safeActive];
+    if (!activeItem) return;
+    const baseHref = activeItem.href.split("?")[0];
+    if (prefetchedHrefsRef.current.has(baseHref)) return;
+    prefetchedHrefsRef.current.add(baseHref);
+    router.prefetch(activeItem.href);
+  }, [results, router, safeActive]);
+
   function navigateTo(href: string) {
     closeModal();
     router.push(href);
@@ -413,7 +395,22 @@ export function CommandSearch({
 
       <div className="max-h-[58vh] overflow-y-auto p-2">
         {loadError ? (
-          <p className="px-3 py-8 text-center text-sm text-accent">{loadError}</p>
+          <div
+            role="alert"
+            className="flex flex-col items-center justify-center gap-3 px-3 py-8 text-center"
+          >
+            <p className="text-sm text-accent">{loadError}</p>
+            <button
+              type="button"
+              onClick={() => {
+                fetchIndex();
+                window.requestAnimationFrame(() => inputRef.current?.focus());
+              }}
+              className="btn-ghost min-h-8 px-3 py-1 text-xs"
+            >
+              重新载入索引
+            </button>
+          </div>
         ) : !index ? (
           <p className="px-3 py-8 text-center text-sm text-text-3">
             正在载入馆藏索引……
