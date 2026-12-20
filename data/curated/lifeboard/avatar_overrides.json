@@ -59,8 +59,11 @@
       "note": "curated direct"
     },
     "ray-dalio": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Web_Summit_2018_-_Forum_-_Day_2%2C_November_7_HM1_7481_%28cropped%29.jpg",
-      "note": "curated direct"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Web_Summit_2018_-_Forum_-_Day_2%2C_November_7_HM1_7481_%2844858045925%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Ray_Dalio",
+      "provider": "wikipedia",
+      "identity_evidence": "Wikipedia infobox portrait of Ray Dalio (founder of Bridgewater Associates, author of Principles)."
     },
     "andy-matuschak": {
       "url": "https://yt3.googleusercontent.com/ytc/AIdro_ntQDpSGwULcxe9RL9IAYEBmMgnu93OWm5t65G_loShwWc=s900-c-k-c0x00ffffff-no-rj",
@@ -79,16 +82,22 @@
       "note": "Wikimedia Commons"
     },
     "ted-chiang": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiang,_Ted_(Portrait_by_Arturo_Villarrubia).jpg?width=500",
-      "note": "Wikimedia Commons"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Ted_Chiang_at_World_Fantasy_Convention_2026.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Ted_Chiang",
+      "provider": "wikipedia",
+      "identity_evidence": "Wikipedia infobox portrait of Ted Chiang (Chinese: 姜峯楠, Hugo/Nebula sci-fi author of Exhalation / Stories of Your Life)."
     },
     "eliezer-yudkowsky": {
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eliezer_Yudkowsky,_Stanford_2006_(square_crop).jpg?width=500",
       "note": "Wikimedia Commons"
     },
     "michael-nielsen": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Nielsen_at_Science_Online_London_2010.jpg?width=500",
-      "note": "Wikimedia Commons"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Michael_Nielsen_%28cropped%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Michael_Nielsen",
+      "provider": "wikipedia",
+      "identity_evidence": "Wikipedia biography of Michael Aaron Nielsen (quantum physicist, author of Reinventing Discovery), visually matches michaelnotebook.com/assets/self.jpg."
     },
     "henrik-karlsson": {
       "url": "https://substackcdn.com/image/fetch/$s_!2luH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b6389ea-5a21-4e94-afec-3499b3e30390_1180x1180.jpeg",
@@ -100,7 +109,1717 @@
     },
     "adam-mastroianni": {
       "url": "https://images.squarespace-cdn.com/content/v1/53b44b72e4b056a5b67a4fa1/434997cb-1dba-4be1-9fb2-1fdf42952714/mastroianni_headshot.JPG",
-      "note": "Experimental History author headshot"
+      "note": "Experimental History author headshot",
+      "source_page": "https://www.experimental-history.com/",
+      "provider": "override",
+      "identity_evidence": "Existing curated Experimental History headshot (mastroianni_headshot.JPG); Haar failed on glasses/portrait so explicit crop_box supplied.",
+      "crop_box": [
+        700,
+        560,
+        1020,
+        1020
+      ]
+    },
+    "lawrence-yeo": {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/f76ab401-1c87-48cb-a01b-9f190aad4ba1_1496x1496.jpeg",
+      "note": "More To That Substack author profile photo",
+      "source_page": "https://substack.com/@moretothat",
+      "provider": "website",
+      "identity_evidence": "Author profile on substack.com/@moretothat linked to More To That (moretothat.com), matches Lawrence Yeo's videos/book author portrait."
+    },
+    "cedric-chin": {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/3c2da23c-31d4-448b-8ccc-efe85cf9d56e_3024x3024.jpeg",
+      "note": "Commoncog Substack author profile photo",
+      "source_page": "https://substack.com/@cedchin",
+      "provider": "website",
+      "identity_evidence": "Author avatar on substack.com/@cedchin linked to Commoncog (commoncog.com) by Cedric Chin."
+    },
+    "tiago-forte": {
+      "url": "https://fortelabs.com/wp-content/uploads/2022/04/Tiago_Forte_00014-1-1024x683.jpg",
+      "note": "Forte Labs official author portrait",
+      "source_page": "https://fortelabs.com/",
+      "provider": "website",
+      "identity_evidence": "Hosted on fortelabs.com (Tiago Forte's official primary_site) and matches Tiago Forte's Building a Second Brain author likeness."
+    },
+    "cate-hall": {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/e7cf5ecc-aba6-4863-a6fe-f7265863ec01_3072x3072.jpeg",
+      "note": "Useful Fictions Substack author portrait",
+      "source_page": "https://usefulfictions.substack.com/about",
+      "provider": "website",
+      "identity_evidence": "Author headshot on usefulfictions.substack.com/about (Cate Hall's primary_site), visually matches Wikimedia Commons Cate Hall portrait."
+    },
+    "chip-huyen": {
+      "url": "https://avatars.githubusercontent.com/u/11997567?v=4",
+      "note": "Official GitHub profile headshot (linked from huyenchip.com)",
+      "source_page": "https://github.com/chiphuyen",
+      "provider": "website",
+      "identity_evidence": "GitHub profile avatar (github.com/chiphuyen) linked from Chip Huyen's official homepage huyenchip.com."
+    },
+    "jerry-neumann": {
+      "url": "https://signal-api.nfx.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNVBRQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--58f135ee01a6711314db860e70393900741483d7/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2hxY0djNkUzSmxjMmw2WlY5MGIxOW1hV3hzV3dkcEFsZ0NhUUpZQWc9PSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--f8e22238db523e6e5e5a8ae643921849c4b207bd/0",
+      "note": "NFX Signal investor portrait",
+      "source_page": "https://signal.nfx.com/investors/jerry-neumann",
+      "provider": "website",
+      "identity_evidence": "Investor profile for Jerry Neumann (Neu Venture Capital / Columbia adjunct / Reaction Wheel author) on NFX Signal."
+    },
+    "morgan-housel": {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/2dcd7352-4774-4053-9358-c20d0d7f687e_1000x1000.webp",
+      "note": "Morgan Housel Substack author portrait",
+      "source_page": "https://substack.com/@morganhousel",
+      "provider": "website",
+      "identity_evidence": "Official Substack profile portrait (@morganhousel, author of The Psychology of Money and Collaborative Fund partner), matches Harriman House contributor photo."
+    },
+    "xiang-biao": {
+      "url": "https://www.mpg.de/14960799/original-1648451210.jpg",
+      "note": "Max Planck Institute official portrait",
+      "source_page": "https://www.eth.mpg.de/xiang",
+      "provider": "institution",
+      "identity_evidence": "Official Max Planck Society (mpg.de) portrait for Prof. Biao Xiang, Director at Max Planck Institute for Social Anthropology (eth.mpg.de/xiang)."
+    },
+    "agnes-callard": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/2023_Agnes_Callard_%28sq_cropped%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Agnes_Callard",
+      "provider": "wikipedia",
+      "identity_evidence": "Wikipedia portrait of Agnes Callard (University of Chicago associate professor of philosophy, ancient philosophy & ethics)."
+    },
+    "alex-soojung-kim-pang": {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/0b004258-b187-40cc-ba46-44f862996954_3024x3024.jpeg",
+      "note": "Substack @askpang author portrait",
+      "source_page": "https://substack.com/@askpang",
+      "provider": "website",
+      "identity_evidence": "Official Substack profile photo for Alex Soojung-Kim Pang (@askpang, matching askpang.com and author of Rest / Shorter); Haar failed on close-up glasses portrait so explicit crop_box supplied.",
+      "crop_box": [
+        600,
+        700,
+        1800,
+        1800
+      ]
+    },
+    "allen-zhang": {
+      "url": "https://www.tencent.com/wp-content/uploads/2022/12/5.jpeg",
+      "note": "Tencent official executive portrait",
+      "source_page": "https://www.tencent.com/zh-cn/team/zhang-xiaolong-allen-zhang/",
+      "provider": "institution",
+      "identity_evidence": "Official Tencent management team page (tencent.com/zh-cn/team/zhang-xiaolong-allen-zhang/) portrait of Zhang Xiaolong (Allen Zhang, creator of WeChat)."
+    },
+    "andrew-abbott": {
+      "url": "https://sociology.uchicago.edu/sites/default/files/2023-07/aajul2019_0.jpg",
+      "note": "University of Chicago Sociology faculty headshot",
+      "source_page": "https://sociology.uchicago.edu/directory/andrew-abbott",
+      "provider": "institution",
+      "identity_evidence": "University of Chicago Department of Sociology directory portrait for Prof. Andrew Abbott (matching home.uchicago.edu/aabbott and Aims of Education 2002)."
+    },
+    "christopher-alexander": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/ChristopherAlexander2012_cropped.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Christopher_Alexander",
+      "provider": "wikipedia",
+      "identity_evidence": "Wikipedia portrait of Christopher Alexander (architect & design theorist, UC Berkeley professor, author of A Pattern Language)."
+    },
+    "craig-mod": {
+      "url": "https://craigmod.com/images/about/craigmod-headshot-2025-720.jpg",
+      "note": "Craig Mod official site headshot",
+      "source_page": "https://craigmod.com/about/",
+      "provider": "website",
+      "identity_evidence": "Official 2025 headshot hosted on craigmod.com (Craig Mod's primary_site, author of Things Become Other Things)."
+    },
+    "dan-wang": {
+      "url": "https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/styles/410x410/public/content/fellows/2026-10/dan-wang-2026.jpg?h=08bf9f6c&itok=j-yr9PU9",
+      "note": "Hoover Institution fellow portrait",
+      "source_page": "https://www.hoover.org/profiles/dan-wang",
+      "provider": "institution",
+      "identity_evidence": "Official Hoover Institution research fellow profile (hoover.org/profiles/dan-wang) for Dan Wang, author of Breakneck and danwang.co."
+    },
+    "david-brooks": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/David-Brooks-2022_%28cropped%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://commons.wikimedia.org/wiki/File:David-Brooks-2022_(cropped).jpg",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikimedia Commons portrait of American journalist/columnist David Brooks (The Atlantic / NYT, author of The Road to Character)."
+    },
+    "donella-meadows": {
+      "url": "https://donellameadows.org/wp-content/uploads/Meadows3.jpg",
+      "note": "Donella Meadows Project official portrait",
+      "source_page": "https://donellameadows.org/about-donella-meadows/",
+      "provider": "website",
+      "identity_evidence": "Official portrait on donellameadows.org (Donella Meadows Project archive, matching primary_site and Thinking in Systems author)."
+    },
+    "dylan-field": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Dylan_Field_TechCrunch_Disrupt_2022_1435088567_%28cropped%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Dylan_Field",
+      "provider": "wikipedia",
+      "identity_evidence": "Wikipedia portrait of Dylan Field (co-founder and CEO of Figma, TechCrunch Disrupt 2022)."
+    },
+    "gurwinder-bhogal": {
+      "url": "https://substackcdn.com/image/fetch/$s_!pUuN!,w_400,h_400,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6738a48-4109-4452-aa15-603075581b3a_400x400.jpeg",
+      "note": "Substack @gurwinder personal portrait",
+      "source_page": "https://substack.com/@gurwinder",
+      "provider": "website",
+      "identity_evidence": "Author profile photo on substack.com/@gurwinder linked directly to The Prism (gurwinder.blog) by Gurwinder Bhogal."
+    },
+    "jordan-hall": {
+      "url": "https://www.ucl.ac.uk/social-historical-sciences/sites/social_historical_sciences/files/styles/wysiwyg_mobile/public/jordan_hall.jpg.jpg?itok=wTjZEYeG",
+      "note": "UCL speaker portrait",
+      "source_page": "https://www.ucl.ac.uk/bartlett/public-purpose/events/2018/may/jordan-greenhall-making-sense-global-politics",
+      "provider": "institution",
+      "identity_evidence": "University College London event speaker portrait for Jordan Hall (Jordan Greenhall, Deep Code / Game B), visually matching Geoship advisor portrait."
+    },
+    "julian-shapiro": {
+      "url": "https://cdn.prod.website-files.com/68d2bbfbd3790554803cc8fe/68d2bbfbd3790554803cc978_shapiro-min.webp",
+      "note": "Julian Capital official founder portrait",
+      "source_page": "https://www.julian.capital/",
+      "provider": "website",
+      "identity_evidence": "Official team portrait (shapiro-min.webp) on Julian Shapiro's Julian Capital site (julian.capital), matching Demand Curve / julian.com founder."
+    },
+    "li-xiang": {
+      "url": "https://specials-images.forbesimg.com/imageserve/690244afaad412c86852849f/416x416.jpg",
+      "note": "Forbes executive profile portrait",
+      "source_page": "https://www.forbes.com/profile/li-xiang/",
+      "provider": "publisher",
+      "identity_evidence": "Official Forbes profile portrait (forbes.com/profile/li-xiang/) of Li Xiang (李想), founder and CEO of Li Auto (理想汽车)."
+    },
+    "luis-von-ahn": {
+      "url": "https://www.cmu.edu/sites/default/files/cmu-engage-site-files/images/luis-von-ahn-800x800.jpg",
+      "note": "Carnegie Mellon University alumni headshot",
+      "source_page": "https://www.cmu.edu/",
+      "provider": "institution",
+      "identity_evidence": "Official CMU Engage Alumni Award headshot of Luis von Ahn (CMU PhD, creator of CAPTCHA/reCAPTCHA and Duolingo CEO)."
+    },
+    "nabeel-qureshi": {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/8a47c299-86f1-4f15-9378-ec1b2dd8f2f3_380x346.jpeg",
+      "note": "Substack @nabeelqu author portrait",
+      "source_page": "https://substack.com/@nabeelqu",
+      "provider": "website",
+      "identity_evidence": "Author profile photo on substack.com/@nabeelqu linked directly to nabeelqu.substack.com (Nabeel S. Qureshi, Principles / Understanding)."
+    },
+    "packy-mccormick": {
+      "url": "https://www.datocms-assets.com/115132/1745696519-2025_blog_packy-mccormick-hero_4672x7008.jpg?w=1200",
+      "note": "Mercury Meridian editorial portrait",
+      "source_page": "https://mercury.com/blog/packy-mccormick-one-man-show",
+      "provider": "publisher",
+      "identity_evidence": "Editorial portrait of Packy McCormick (founder of Not Boring newsletter at notboring.co and Not Boring Capital) in Mercury's profile feature."
+    },
+    "randy-pausch": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/RandyPausch_Wiki_2.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Randy_Pausch",
+      "provider": "wikipedia",
+      "identity_evidence": "Wikipedia portrait of Randy Pausch (Carnegie Mellon University CS/HCI professor, The Last Lecture speaker)."
+    },
+    "richard-feynman": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/42/Richard_Feynman_Nobel.jpg",
+      "note": "Wikipedia Nobel portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Richard_Feynman",
+      "provider": "wikipedia",
+      "identity_evidence": "Wikipedia portrait of Richard Feynman (theoretical physicist, 1965 Nobel Prize in Physics)."
+    },
+    "richard-hamming": {
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming/Hamming.jpeg",
+      "note": "MacTutor History of Mathematics portrait",
+      "source_page": "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming/",
+      "provider": "institution",
+      "identity_evidence": "University of St Andrews MacTutor biography portrait of Richard Wesley Hamming (Bell Labs / NPS mathematician, You and Your Research)."
+    },
+    "sam-altman": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Meeting_with_Masayoshi_Son_and_Sam_Altman_%28February_3%2C_2025%29_%283x4_cropped_on_Altman%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Sam_Altman",
+      "provider": "wikipedia",
+      "identity_evidence": "Wikipedia infobox portrait of Sam Altman (OpenAI CEO, former Y Combinator president)."
+    },
+    "scott-young": {
+      "url": "https://www.scotthyoung.com/index-assets/img/scott-hero.jpg",
+      "note": "scotthyoung.com official portrait",
+      "source_page": "https://www.scotthyoung.com/",
+      "provider": "website",
+      "identity_evidence": "Official hero portrait on scotthyoung.com (Scott H. Young, author of Ultralearning and MIT Challenge)."
+    },
+    "seth-godin": {
+      "url": "https://www.sethgodin.com/img/headshot-hero.jpg",
+      "note": "sethgodin.com official headshot",
+      "source_page": "https://www.sethgodin.com/",
+      "provider": "website",
+      "identity_evidence": "Official studio headshot on sethgodin.com (Seth Godin, author of Purple Cow and seths.blog)."
+    },
+    "shawn-wang": {
+      "url": "https://swyx.io/about-photos/headshot-alternate.webp",
+      "note": "swyx.io official headshot",
+      "source_page": "https://swyx.io/about",
+      "provider": "website",
+      "identity_evidence": "Official headshot from 'Headshots & avatars' section on swyx.io/about (Shawn Wang / swyx, author of The Coding Career Handbook & Learn in Public)."
+    },
+    "stephen-wolfram": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Stephen_Wolfram_PR_%28cropped%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Stephen_Wolfram",
+      "provider": "wikipedia",
+      "identity_evidence": "Wikipedia infobox portrait of Stephen Wolfram (founder/CEO of Wolfram Research, author of A New Kind of Science)."
+    },
+    "steven-pinker": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Steven_Pinker_in_2023.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Steven_Pinker",
+      "provider": "wikipedia",
+      "identity_evidence": "Wikipedia infobox portrait of Steven Pinker (Harvard psychology professor, author of The Language Instinct)."
+    },
+    "stewart-butterfield": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Web_Summit_2017_-_Day_1_CG1_6591_%2838187890026%29.jpg/960px-Web_Summit_2017_-_Day_1_CG1_6591_%2838187890026%29.jpg",
+      "note": "Wikimedia Commons (Web Summit 2017 portrait)",
+      "source_page": "https://en.wikipedia.org/wiki/Stewart_Butterfield",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Stewart Butterfield (Canadian entrepreneur, Slack & Flickr co-founder), matches role 'Slack 联合创始人与产品思考者'."
+    },
+    "william-deresiewicz": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Deresiewicz_Headshot.jpg/960px-Deresiewicz_Headshot.jpg",
+      "note": "Wikimedia Commons author headshot",
+      "source_page": "https://en.wikipedia.org/wiki/William_Deresiewicz",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia William Deresiewicz (author of Excellent Sheep, former Yale English professor), matches bio '《优秀的绵羊》（Excellent Sheep）' and '作家 / 教育与领导力评论者'."
+    },
+    "zhang-yiming": {
+      "url": "https://imageio.forbes.com/specials-images/imageserve/618e91e427fcd6441f93c0c6/0x0.jpg?format=jpg&crop=1067%2C1066%2Cx227%2Cy14%2Csafe&fit=bounds",
+      "note": "Forbes profile portrait",
+      "source_page": "https://www.forbes.com/profile/zhang-yiming/",
+      "provider": "publisher",
+      "identity_evidence": "Forbes profile Zhang Yiming (ByteDance founder), matches bio '字节跳动创始人' and name '张一鸣'."
+    },
+    "aaron-swartz": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Aaron_Swartz_in_2011.jpg/960px-Aaron_Swartz_in_2011.jpg",
+      "note": "Wikimedia Commons (Aaron Swartz in 2011)",
+      "source_page": "https://en.wikipedia.org/wiki/Aaron_Swartz",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Aaron Swartz (1986-2013, RSS/Markdown/Reddit co-creator), matches bio '参与制定 RSS 初版协议、联合发明 Markdown 并参与创办 Reddit'."
+    },
+    "abram-demski": {
+      "url": "https://princint.ai/wp-content/uploads/2025/10/Abram-Demski.jpg",
+      "note": "Principles of Intelligence (PIBBSS) Mentor portrait",
+      "source_page": "https://princint.ai/about/fellows-alumni/",
+      "provider": "institution",
+      "identity_evidence": "Abram Demski, AI agent foundations researcher (former MIRI, LessWrong author 'abramdemski'), matches role 'LessWrong 写作者' and bio."
+    },
+    "adam-garfinkle": {
+      "url": "https://www.the-american-interest.com/wp-content/uploads/2017/10/garfinkle-1.jpg",
+      "note": "The American Interest founding editor portrait",
+      "source_page": "https://www.the-american-interest.com/",
+      "provider": "publisher",
+      "identity_evidence": "Adam M. Garfinkle, founding editor of The American Interest & historian, matches bio '曾任《美国利益》杂志编辑并撰写过越南战争史研究著作'.",
+      "crop_box": [
+        160,
+        140,
+        260,
+        280
+      ]
+    },
+    "adam-grant": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Adam_Grant_at_the_2023_World_Economic_Forum_%2852693537938%29.jpg/960px-Adam_Grant_at_the_2023_World_Economic_Forum_%2852693537938%29.jpg",
+      "note": "Wikimedia Commons (WEF 2023 portrait)",
+      "source_page": "https://en.wikipedia.org/wiki/Adam_Grant",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Adam Grant (organizational psychologist, Wharton School professor, author of Give and Take), matches role '组织心理学家与沃顿商学院教授'."
+    },
+    "alan-jacobs": {
+      "url": "https://honors.baylor.edu/sites/g/files/ecbvkj1696/files/styles/xl/public/2023-05/Alan%20Jacobs.jpg",
+      "note": "Baylor University Honors College faculty portrait",
+      "source_page": "https://honors.baylor.edu/",
+      "provider": "institution",
+      "identity_evidence": "Alan Jacobs, Distinguished Professor in Honors College at Baylor University & author of The Pleasures of Reading in an Age of Distraction, matches bio '贝勒大学荣誉学院学者，著有《分心时代的阅读乐趣》'."
+    },
+    "alex-mccann": {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/4076049c-1f26-41b2-a9cc-c57f5a10dba9_662x637.jpeg",
+      "note": "Still Wandering Substack About page portrait",
+      "source_page": "https://thestillwandering.substack.com/about",
+      "provider": "website",
+      "identity_evidence": "Author portrait directly on primary_site https://thestillwandering.substack.com/about ('Still Wandering' by Alex McCann), matches bio '个人通讯 Still Wandering 的作者'."
+    },
+    "alex-murrell": {
+      "url": "https://events.ipa.co.uk/media/nprkblii/alex-murrell-resized.jpeg?width=500&height=500",
+      "note": "IPA UK speaker portrait (uncropped square)",
+      "source_page": "https://ipa.co.uk/",
+      "provider": "institution",
+      "identity_evidence": "Official IPA UK event headshot matching Alex Murrell (Strategy Director at Epoch / alexmurrell.co.uk), uncropped without circular cutout corners."
+    },
+    "alexandra-schwartz": {
+      "url": "https://media.muckrack.com/profile/images/271614/alexandra-schwartz.jpeg",
+      "note": "Muck Rack journalist profile portrait",
+      "source_page": "https://muckrack.com/alexandra-schwartz",
+      "provider": "publisher",
+      "identity_evidence": "Alexandra Schwartz, staff writer at The New Yorker covering books and culture, matches role '《纽约客》撰稿人 / 文化评论记者'.",
+      "crop_box": [
+        140,
+        55,
+        100,
+        110
+      ]
+    },
+    "alisa-cohn": {
+      "url": "https://instituteofcoaching.org/sites/default/files/Alisa%20Cohn%20square.jpg",
+      "note": "Institute of Coaching official square headshot",
+      "source_page": "https://instituteofcoaching.org/",
+      "provider": "institution",
+      "identity_evidence": "Alisa Cohn, executive coach and author of From Start-Up to Grown-Up, matches role '高管与创业CEO教练' and bio."
+    },
+    "alkjash": {
+      "url": "https://alkjash.github.io/images/profile.png",
+      "note": "Personal academic homepage (Xiaoyu He / alkjash)",
+      "source_page": "https://alkjash.github.io/",
+      "provider": "website",
+      "identity_evidence": "alkjash.github.io ('Xiaoyu He (何晓羽)', Assistant Professor at Georgia Tech) explicitly links to primary_site https://radimentary.wordpress.com and https://www.lesswrong.com/users/alkjash."
+    },
+    "amy-hoy": {
+      "url": "https://cdn.bsky.app/img/avatar/plain/did:plc:iyz5zf463ic52vqbonyu2ebu/bafkreieguvoqap225nmjjxqebb7poqfqng7jeoi73g7uli2lu62i3brxea",
+      "note": "Official Bluesky profile portrait (@amyhoy.bsky.social)",
+      "source_page": "https://bsky.app/profile/amyhoy.bsky.social",
+      "provider": "website",
+      "identity_evidence": "Amy Hoy (Stacking the Bricks & 30x500 co-creator, co-author of Just F*cking Ship), verified via Bluesky bio ('OG web - design - hci - reading - writing - saas biz - edu biz')."
+    },
+    "andrew-mcluhan": {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/a0f29caa-b0b5-41d6-ada4-88c9a639f0bc_3618x3618.jpeg",
+      "note": "The McLuhan Newsletter Substack author portrait",
+      "source_page": "https://mcluhan.substack.com/about",
+      "provider": "website",
+      "identity_evidence": "Author headshot directly on primary_site https://mcluhan.substack.com/about ('The McLuhan Newsletter' by Andrew McLuhan, director of The McLuhan Institute)."
+    },
+    "andrew-solomon": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Andrew_Solomon_2015.jpg",
+      "note": "Wikimedia Commons (2015 portrait)",
+      "source_page": "https://en.wikipedia.org/wiki/Andrew_Solomon",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Andrew Solomon (American writer on psychology, author of The Noonday Demon / 《走出抑郁》), matches bio & TED talk."
+    },
+    "andy-masley": {
+      "url": "https://andymasley.com/images/headshot.jpg",
+      "note": "Personal website headshot (andymasley.com)",
+      "source_page": "https://andymasley.com/",
+      "provider": "website",
+      "identity_evidence": "Andy Masley personal site headshot linked with primary_site andymasley.substack.com (blog.andymasley.com)."
+    },
+    "anne-laure-le-cunff": {
+      "url": "https://usesthis.com/images/interviews/anne-laure.le.cunff/portrait.jpg",
+      "note": "Uses This interview portrait",
+      "source_page": "https://usesthis.com/interviews/anne-laure.le.cunff/",
+      "provider": "publisher",
+      "identity_evidence": "Anne-Laure Le Cunff (neuroscientist, founder of Ness Labs, author of Tiny Experiments), matches role 'Ness Labs 创办人' and bio."
+    },
+    "anne-marie-slaughter": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Anne-Marie_Slaughter_%2832913863097%29_%28cropped%29.jpg/960px-Anne-Marie_Slaughter_%2832913863097%29_%28cropped%29.jpg",
+      "note": "Wikimedia Commons portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Anne-Marie_Slaughter",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Anne-Marie Slaughter (former Princeton dean & US State Dept Director of Policy Planning, author of 'Why Women Still Can't Have It All'), matches bio & articles."
+    },
+    "anne-raimondi": {
+      "url": "https://review.firstround.com/content/images/2056/firstround/03qonuemtpefko31urdg_anne-raimondi_018rt.jpg",
+      "note": "First Round Review author feature portrait",
+      "source_page": "https://review.firstround.com/use-this-equation-to-determine-diagnose-and-repair-trust/",
+      "provider": "publisher",
+      "identity_evidence": "Official First Round Review portrait directly on her article URL (trust equation article, Asana COO / Zendesk executive), matches bio & articles."
+    },
+    "arnold-bennett": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Picture_of_Arnold_Bennett.jpg?width=800",
+      "note": "Wikimedia Commons (The Bookman, c.1911)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Picture_of_Arnold_Bennett.jpg",
+      "provider": "wikimedia",
+      "identity_evidence": "Sharp archival portrait of English novelist Arnold Bennett published in The Bookman, without blown highlights."
+    },
+    "arthur-schopenhauer": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Arthur_Schopenhauer_by_J_Sch%C3%A4fer%2C_1859b.jpg/960px-Arthur_Schopenhauer_by_J_Sch%C3%A4fer%2C_1859b.jpg",
+      "note": "Wikimedia Commons (1859 portrait by J. Schafer)",
+      "source_page": "https://en.wikipedia.org/wiki/Arthur_Schopenhauer",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Arthur Schopenhauer (1788-1860, German philosopher, author of The World as Will and Representation), matches bio."
+    },
+    "barry-schwartz": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Barry_Schwartz.jpg/960px-Barry_Schwartz.jpg",
+      "note": "Wikimedia Commons portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Barry_Schwartz_(psychologist)",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Barry Schwartz (psychologist, Swarthmore College professor, author of The Paradox of Choice), matches bio '斯沃斯莫尔学院心理学学者，著有《选择的悖论》'."
+    },
+    "ben-horowitz": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/TechCrunch_Disrupt_San_Francisco_2018_-_day_2_%2842713740520%29_%28cropped%29.jpg/960px-TechCrunch_Disrupt_San_Francisco_2018_-_day_2_%2842713740520%29_%28cropped%29.jpg",
+      "note": "Wikimedia Commons (TechCrunch Disrupt 2018 portrait)",
+      "source_page": "https://en.wikipedia.org/wiki/Ben_Horowitz",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Ben Horowitz (co-founder of Andreessen Horowitz / a16z, author of The Hard Thing About Hard Things), matches bio."
+    },
+    "benjamin-hardy": {
+      "url": "https://images.randomhouse.com/author/2195704",
+      "note": "Penguin Random House official author portrait",
+      "source_page": "https://www.penguinrandomhouse.ca/authors/2195704/benjamin-hardy",
+      "provider": "publisher",
+      "identity_evidence": "Penguin Random House author page for Dr. Benjamin Hardy (organizational psychologist & author of 10x Is Easier Than 2x / Willpower Doesn't Work), matches primary_site benjaminhardy.com."
+    },
+    "blaise-pascal": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Blaise_Pascal_Versailles%2C_circa_1690.JPG/960px-Blaise_Pascal_Versailles%2C_circa_1690.JPG",
+      "note": "Wikimedia Commons (Versailles portrait circa 1690)",
+      "source_page": "https://en.wikipedia.org/wiki/Blaise_Pascal",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Blaise Pascal (1623-1662, French mathematician, physicist & philosopher, author of Pensees), matches bio '《思想录》'."
+    },
+    "bowen-h-mccoy": {
+      "url": "https://news.stanford.edu/__data/assets/image/0023/184640/Buzz-McCoy-Photo.jpg",
+      "note": "Stanford University News archival portrait",
+      "source_page": "https://news.stanford.edu/stories/2026/02/stanford-remembers-bowen-h-buzz-mccoy",
+      "provider": "institution",
+      "identity_evidence": "Stanford University tribute for Bowen H. 'Buzz' McCoy (Morgan Stanley managing director, author of 'The Parable of the Sadhu' in HBR), matches bio & article."
+    },
+    "bret-victor": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bret_Victor.png",
+      "note": "Wikimedia Commons portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Bret_Victor",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Bret Victor (American interface designer & computer scientist, 'Inventing on Principle' speaker), matches bio & article."
+    },
+    "brian-eno": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Brian_Eno_2015.png",
+      "note": "Wikimedia Commons (2015 portrait)",
+      "source_page": "https://en.wikipedia.org/wiki/Brian_Eno",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Brian Eno (English musician, record producer, ambient music pioneer), matches role '英国音乐制作人 / 氛围音乐先驱'."
+    },
+    "brie-wolfson": {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/40140322-095d-46f6-a79b-87b434ba8601_800x800.jpeg",
+      "note": "Brie Wolfson Substack profile portrait",
+      "source_page": "https://substack.com/@briewolfson",
+      "provider": "website",
+      "identity_evidence": "Brie Wolfson (founder of The Kool-Aid Factory, former Stripe/Figma, author of 'Notes on Taste'), matches bio & article."
+    },
+    "bronwyn-fryer": {
+      "url": "https://images-cdn.reedsy.com/avatar/355778/6ea8039e5059a4e3cc49bfdf46ad148cbac463b9.jpg",
+      "note": "Reedsy author & editor profile portrait",
+      "source_page": "https://reedsy.com/bronwyn-fryer",
+      "provider": "publisher",
+      "identity_evidence": "Bronwyn Fryer on Reedsy (former senior editor at Harvard Business Review, collaborative writer, bronwynfryer.com), matches role '《哈佛商业评论》前资深编辑'."
+    },
+    "carl-rogers": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Carl_R._Rogers_%28Becoming_partners_marriage_and_its_alternatives%2C_1972%29.jpg/960px-Carl_R._Rogers_%28Becoming_partners_marriage_and_its_alternatives%2C_1972%29.jpg",
+      "note": "Wikimedia Commons (1972 portrait)",
+      "source_page": "https://en.wikipedia.org/wiki/Carl_Rogers",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Carl Rogers (1902-1987, founder of humanistic psychology, author of On Becoming a Person), matches bio '人本主义心理学先驱，代表作《成为一个人》'."
+    },
+    "celine-nguyen": {
+      "url": "https://www.harvardreview.org/wp-content/uploads/2025/05/celinenguyen-headshot.jpg",
+      "note": "Harvard Review contributor headshot",
+      "source_page": "https://www.harvardreview.org/contributor/celine-nguyen/",
+      "provider": "publisher",
+      "identity_evidence": "Harvard Review contributor bio for Celine Nguyen (writer, software designer, author of Substack 'personal canon'), matches primary_site personalcanon.com."
+    },
+    "chen-jiaying": {
+      "url": "https://image.thepaper.cn/depository/image/24/24/501.jpg",
+      "note": "澎湃新闻陈嘉映专访肖像",
+      "source_page": "https://www.thepaper.cn/newsDetail_forward_3847232",
+      "provider": "publisher",
+      "identity_evidence": "澎湃新闻人物专访《专访丨陈嘉映：还没有读完《存在与时间》，这也很正常》所配陈嘉映单人肖像，与学者身份及《何为良好生活》作者背景一致。"
+    },
+    "chip-wilson": {
+      "url": "https://imageio.forbes.com/specials-images/imageserve/67c88163df46513c03549695/0x0.jpg?format=jpg&crop=1496%2C1497%2Cx617%2Cy1152%2Csafe&fit=bounds",
+      "note": "Forbes billionaire profile portrait",
+      "source_page": "https://www.forbes.com/profile/chip-wilson/",
+      "provider": "publisher",
+      "identity_evidence": "Forbes profile for Chip Wilson (founder of lululemon athletica, Amer Sports investor), matches role 'lululemon 创始人' and bio.",
+      "crop_box": [
+        380,
+        280,
+        520,
+        600
+      ]
+    },
+    "dan-shipper": {
+      "url": "https://danshipper.com/dan-shipper.jpg",
+      "note": "Personal website portrait (danshipper.com)",
+      "source_page": "https://danshipper.com/",
+      "provider": "website",
+      "identity_evidence": "Official portrait directly on primary_site https://danshipper.com/ (Dan Shipper, writer & co-author of 'Chain of Thought' / Every)."
+    },
+    "daniel-duane": {
+      "url": "https://images.squarespace-cdn.com/content/v1/6802b2569418934a3e86515c/7399705e-f8b9-40ae-99eb-7b9da849b756/41562892-62B7-46B0-BA1A-F0D8E7F1CFA4_1_105_c.jpeg",
+      "note": "Official personal practice portrait (danielduanetherapy.com)",
+      "source_page": "https://www.danielduanetherapy.com/",
+      "provider": "website",
+      "identity_evidence": "Daniel Duane (author of Caught Inside and Men's Journal / HuffPost essays on male friendship, later trained as psychotherapist in SF), confirmed via bio & journalism credits on danielduanetherapy.com."
+    },
+    "daniel-f-chambliss": {
+      "url": "https://s3.amazonaws.com/mediacdn.hamilton.edu/images/4:3/400/121212hmlchambliss041jpgjpg.jpg",
+      "note": "Hamilton College faculty directory portrait",
+      "source_page": "https://www.hamilton.edu/faculty/directory/profile/daniel-chambliss",
+      "provider": "institution",
+      "identity_evidence": "Hamilton College faculty profile for Daniel F. Chambliss (Sociology professor, author of 'The Mundanity of Excellence' / 《卓越的平凡》), matches primary_site people.hamilton.edu/daniel-chambliss/bio.",
+      "crop_box": [
+        105,
+        80,
+        130,
+        140
+      ]
+    },
+    "daniel-goleman": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Daniel_Goleman_-_World_Economic_Forum_Annual_Meeting_2011.jpg/960px-Daniel_Goleman_-_World_Economic_Forum_Annual_Meeting_2011.jpg",
+      "note": "Wikimedia Commons (WEF 2011 portrait)",
+      "source_page": "https://en.wikipedia.org/wiki/Daniel_Goleman",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Daniel Goleman (psychologist, author of Emotional Intelligence / 《情商》 & HBR contributor), matches bio & articles."
+    },
+    "daniel-kahneman": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Daniel_Kahneman_%283283955327%29_%28cropped%29.jpg",
+      "note": "Wikimedia Commons portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Daniel_Kahneman",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Daniel Kahneman (Nobel laureate psychologist, author of Thinking, Fast and Slow and Noise), matches bio."
+    },
+    "david-chapman": {
+      "url": "https://yt3.googleusercontent.com/ytc/AIdro_kO0p2vJbnBo70JQZFg6wrJyvF_zsjidDo1qsxJ6W0DaA=s900-c-k-c0x00ffffff-no-rj",
+      "note": "Official Meaningness YouTube channel portrait",
+      "source_page": "https://www.youtube.com/@meaningness",
+      "provider": "youtube",
+      "identity_evidence": "Official @meaningness YouTube channel linked from David Chapman's Meaningness project; matches name, role (Meaningness blogger), and primary_site."
+    },
+    "david-dunning": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/David_Dunning_at_LiliCon_2026.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/David_Dunning",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia biography confirms David Alan Dunning (born 1960), University of Michigan social psychologist; matches name, role, and bio.",
+      "crop_box": [
+        1150,
+        290,
+        660,
+        680
+      ]
+    },
+    "david-manheim": {
+      "url": "https://cdn.sanity.io/images/ojczcuyw/master/7d82350fcac8bc6cdbf041226c8b6e96b4da1e69-571x692.png",
+      "note": "Pivotal Research team headshot",
+      "source_page": "https://www.pivotal-research.org/",
+      "provider": "institution",
+      "identity_evidence": "Pivotal Research official team profile for Dr. David Manheim, complex systems and Goodhart's law researcher; matches name, role, and bio."
+    },
+    "david-robson": {
+      "url": "https://davidrobson.me/wp-content/uploads/2021/10/David-Robson-Author-Photo-1-copy.jpg",
+      "note": "Official author portrait on davidrobson.me",
+      "source_page": "https://davidrobson.me/about/",
+      "provider": "website",
+      "identity_evidence": "Official author photo hosted on primary_site davidrobson.me for science writer David Robson (author of The Intelligence Trap / The Laws of Connection); matches name, primary_site, and bio."
+    },
+    "debbie-sorensen": {
+      "url": "https://images.squarespace-cdn.com/content/v1/678ecf57de53c810604990db/046a752c-334a-4a1a-af15-6293a41acbcb/about_debbie+sorensen+headshot.png",
+      "note": "Official website headshot",
+      "source_page": "https://www.drdebbiesorensen.com/about",
+      "provider": "website",
+      "identity_evidence": "Official website drdebbiesorensen.com/about of clinical psychologist Dr. Debbie Sorensen, author of ACT for Burnout; matches name, role, and bio."
+    },
+    "deborah-m-gordon": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Deborah_Gordon.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Deborah_M._Gordon",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia biography confirms Stanford University biologist Deborah M. Gordon researching ant colonies and collective behavior; matches name, primary_site (web.stanford.edu/~dmgordon/), and bio."
+    },
+    "delian-asparouhov": {
+      "url": "https://foundersfund.com/wp-content/uploads/2019/07/Delian.jpg",
+      "note": "Founders Fund official team portrait",
+      "source_page": "https://foundersfund.com/team/delian-asparouhov/",
+      "provider": "institution",
+      "identity_evidence": "Official Founders Fund partner bio page for Delian Asparouhov, linked with delian.io; matches name and primary_site."
+    },
+    "devin-kelly": {
+      "url": "https://s26162.pcdn.co/wp-content/uploads/2017/06/DK-Headshot-2.jpg",
+      "note": "Lit Hub author headshot",
+      "source_page": "https://lithub.com/author/devin-kelly/",
+      "provider": "publisher",
+      "identity_evidence": "Literary Hub author page for American poet and essayist Devin Kelly; matches name, role, and bio."
+    },
+    "douglas-r-hofstadter": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Douglas_Hofstadter%2C_Stanford_2006_%28crop%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Douglas_Hofstadter,_Stanford_2006_(crop).jpg",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikimedia Commons portrait of cognitive scientist Douglas Hofstadter, author of Godel, Escher, Bach; matches name, role, and bio."
+    },
+    "drew-austin": {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/dc62af03-6d1a-4108-b6f1-187ae3135cd0_2080x2080.jpeg",
+      "note": "Official Substack author portrait",
+      "source_page": "https://substack.com/@drewaustin",
+      "provider": "website",
+      "identity_evidence": "Substack profile @drewaustin for urbanist writer Drew Austin, author of Kneeling Bus newsletter; matches name, role, and bio."
+    },
+    "drew-houston": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Drew_Houston_at_Web_Summit_%28cropped%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Drew_Houston",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia biography confirms Andrew W. 'Drew' Houston, Dropbox co-founder and MIT graduate; matches name, role, bio, and MIT commencement article."
+    },
+    "duan-yongping": {
+      "url": "https://coverfigure.com/figures/acf_duan-yongping.jpg",
+      "note": "Cover Figure interview portrait",
+      "source_page": "https://coverfigure.com/",
+      "provider": "website",
+      "identity_evidence": "Verified interview portrait of entrepreneur and value investor Duan Yongping (段永平, founder of BBK); matches name and bio."
+    },
+    "e-m-forster": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/E._M._Forster%28cropped%29.jpg",
+      "note": "Wikimedia Commons (Anefo 1954 CC0)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:E._M._Forster(cropped).jpg",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikimedia Commons 1954 Anefo photograph of English novelist E. M. Forster, author of A Passage to India and The Machine Stops; matches name, role, and bio."
+    },
+    "edward-jay-epstein": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Edward_Jay_Epstein_%2832802723452%29_%28cropped%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Edward_Jay_Epstein",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia biography confirms investigative journalist Edward Jay Epstein, author of The Rise and Fall of Diamonds; matches name, role, and bio."
+    },
+    "elna-schutz": {
+      "url": "https://elnaschutz.com/wp-content/uploads/2022/01/1640186317625-Copy-683x1024.jpg",
+      "note": "Official website portrait on elnaschutz.com",
+      "source_page": "https://elnaschutz.com/",
+      "provider": "website",
+      "identity_evidence": "Official site elnaschutz.com of freelance writer Elna Schutz (same headshot used on her psyche.co/authors/elna-schutz author page); matches name, primary_site, and role."
+    },
+    "ephrat-livni": {
+      "url": "https://www.bu.edu/com/files/2025/10/comtalk-ephrat-livni.jpg",
+      "note": "Boston University COM alumni portrait",
+      "source_page": "https://www.bu.edu/com/articles/covering-the-world/",
+      "provider": "institution",
+      "identity_evidence": "Boston University College of Communication feature on journalist Ephrat Livni (formerly Quartz and The New York Times); matches name, role, and bio."
+    },
+    "erich-fromm": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Erich_Fromm_1974_%28cropped%29.jpg",
+      "note": "Wikimedia Commons (1974 portrait)",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Erich_Fromm_1974_(cropped).jpg",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikimedia Commons 1974 portrait of psychologist and social philosopher Erich Fromm, author of The Art of Loving and Escape from Freedom; matches name, role, and bio."
+    },
+    "ethan-evans": {
+      "url": "https://cdn.prod.website-files.com/65dbe0bf854c3a7926a66959/65f10b293a07925e550630ad_ethan-headshot-blue.jpg",
+      "note": "Official website headshot on ethanevans.com",
+      "source_page": "https://www.ethanevans.com/",
+      "provider": "website",
+      "identity_evidence": "Official site ethanevans.com of retired Amazon VP and Level Up newsletter author Ethan Evans; matches name, role, and bio."
+    },
+    "ezra-klein": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ezra_Klein_2026-01-28.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ezra_Klein_2026-01-28.jpg",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikimedia Commons portrait of NYT columnist and podcast host Ezra Klein, author of Why We're Polarized; matches name, role, and bio."
+    },
+    "fred-kofman": {
+      "url": "https://images.randomhouse.com/author/2148453",
+      "note": "Penguin Random House author headshot",
+      "source_page": "https://www.penguinrandomhouse.ca/",
+      "provider": "publisher",
+      "identity_evidence": "Official Penguin Random House author headshot for Fred Kofman, author of Conscious Business; matches name, role, and bio."
+    },
+    "frederic-laloux": {
+      "url": "https://www.reinventingorganizations.com/uploads/2/1/9/8/21988088/freunde-von-freunden-frederic-laloux-2701-1_orig.jpg",
+      "note": "Official Reinventing Organizations press photo",
+      "source_page": "https://www.reinventingorganizations.com/photos--bio.html",
+      "provider": "website",
+      "identity_evidence": "Official photos & bio page on reinventingorganizations.com for Frederic Laloux, author of Reinventing Organizations; matches name, role, and bio."
+    },
+    "frederick-wiseman": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Frederick_Wiseman_1971.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Frederick_Wiseman",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia biography confirms American documentary filmmaker Frederick Wiseman; matches name, role, and bio."
+    },
+    "friedrich-hayek": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Friedrich_Hayek_portrait.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Friedrich_Hayek",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia biography confirms Austrian economist Friedrich Hayek, author of The Road to Serfdom; matches name, role, and bio."
+    },
+    "fu-sheng": {
+      "url": "https://2021.beyondexpo.com/wp-content/uploads/2021/01/Fu-Sheng_OrionStar.jpg",
+      "note": "BEYOND Expo official speaker portrait",
+      "source_page": "https://2021.beyondexpo.com/",
+      "provider": "institution",
+      "identity_evidence": "Official BEYOND Expo speaker portrait of Fu Sheng (傅盛), Chairman of Cheetah Mobile and founder of OrionStar; matches name, role, and bio."
+    },
+    "gareth-jones": {
+      "url": "https://www.theiaom.org/wp-content/uploads/2020/08/Gareth.jpg",
+      "note": "International Academy of Management Fellow portrait",
+      "source_page": "https://www.theiaom.org/",
+      "provider": "institution",
+      "identity_evidence": "IAOM Fellow bio confirms organizational theorist Gareth Jones (IE Business School, LBS, co-author with Rob Goffee of Why Should Anyone Be Led by You?); matches role, bio, and articles."
+    },
+    "george-kedenburg": {
+      "url": "https://substackcdn.com/image/fetch/$s_!BbT0!,w_1000,h_1000,c_fill,f_jpeg,q_auto:best/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F1faee2ab-b350-48b1-b716-e53c9f354e7a_1166x1166.jpeg",
+      "note": "Official Substack profile photo",
+      "source_page": "https://substack.com/@gk3fyi",
+      "provider": "website",
+      "identity_evidence": "Substack profile @gk3fyi of digital product designer George Kedenburg III (author of The Cost of Craft on gk3fyi.substack.com); matches primary_site, role, and articles."
+    },
+    "george-r-r-martin": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/George_R._R._Martin_%2854743316729%29_%28cropped%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/George_R._R._Martin",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia biography confirms American fantasy author George R. R. Martin (A Song of Ice and Fire); matches name, role, and bio.",
+      "crop_box": [
+        980,
+        960,
+        1250,
+        1250
+      ]
+    },
+    "george-soros": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/George_Soros%2C_Founder_and_Chairman_of_the_Open_Society_Foundations%2C_visits_the_EC_%283x4_cropped%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/George_Soros",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia biography confirms investor and philanthropist George Soros; matches name, role, and bio."
+    },
+    "georges-perec": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/7/78/Georges_Perec.jpg",
+      "note": "English Wikipedia portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Georges_Perec",
+      "provider": "wikipedia",
+      "identity_evidence": "Wikipedia biography confirms French experimental writer and Oulipo member Georges Perec; matches name, role, and bio."
+    },
+    "harry-frankfurt": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Harry_Frankfurt_at_2017_ACLS_Annual_Meeting.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Harry_Frankfurt",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia biography confirms Princeton philosopher Harry G. Frankfurt, author of On Bullshit; matches name, role, and bio."
+    },
+    "howard-h-stevenson": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HOWARD_20230109-19.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Howard_H._Stevenson",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia biography confirms Harvard Business School Professor Emeritus Howard H. Stevenson; matches name, role, primary_site (hbs.edu), and bio."
+    },
+    "howard-marks": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Howard_Marks_2.17.12_%28cropped%29.jpg",
+      "note": "Wikimedia Commons",
+      "source_page": "https://en.wikipedia.org/wiki/Howard_Marks_(investor)",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia biography confirms Howard Stanley Marks, Oaktree Capital Management co-founder; matches role, primary_site (oaktreecapital.com), and bio."
+    },
+    "howard-raiffa": {
+      "url": "https://news.harvard.edu/wp-content/uploads/2016/07/haroldraiffa_2_605.jpg",
+      "note": "Harvard Gazette obituary portrait",
+      "source_page": "https://news.harvard.edu/gazette/story/2016/07/harvard-remembers-howard-raiffa/",
+      "provider": "institution",
+      "identity_evidence": "Harvard Gazette memorial article ('Harvard remembers Howard Raiffa') for HBS/HKS Professor Emeritus Howard Raiffa; matches name, role, and bio.",
+      "crop_box": [
+        305,
+        50,
+        125,
+        125
+      ]
+    },
+    "howard-schubiner": {
+      "url": "https://images1.penguinrandomhouse.com/author/2341011",
+      "note": "Penguin Random House author portrait",
+      "source_page": "https://www.penguinrandomhouse.com/",
+      "provider": "publisher",
+      "identity_evidence": "Penguin Random House author portrait for Dr. Howard Schubiner, chronic pain physician and author of Unlearn Your Pain; matches name, role, and bio."
+    },
+    "isaiah-berlin": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaiah_Berlin_British_Information_Services_card_(cropped).jpg?width=800",
+      "note": "Wikimedia Commons British Information Services portrait",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Isaiah_Berlin_British_Information_Services_card_(cropped).jpg",
+      "provider": "wikimedia",
+      "identity_evidence": "Solo archival British Information Services ID portrait of Sir Isaiah Berlin (no second person, unclipped)."
+    },
+    "italo-calvino": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Italo-Calvino.jpg",
+      "note": "Wikimedia Commons portrait of Italian writer Italo Calvino",
+      "source_page": "https://en.wikipedia.org/wiki/Italo_Calvino",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Italo_Calvino matches 20th-century Italian novelist, author of Invisible Cities and Why Read the Classics?",
+      "crop_box": [
+        75,
+        45,
+        170,
+        195
+      ]
+    },
+    "ivan-zhao": {
+      "url": "https://avatars.githubusercontent.com/u/43022200?v=4&s=400",
+      "note": "GitHub profile portrait of Ivan Zhao (zhaovan)",
+      "source_page": "https://github.com/zhaovan",
+      "provider": "website",
+      "identity_evidence": "GitHub profile zhaovan (Ivan Zhao, San Francisco, Notion co-founder) matches Notion long-essay author bio and X handle @ivanhzhao"
+    },
+    "j-b-s-haldane": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Haldane-desk.jpg",
+      "note": "Wikimedia Commons archival portrait of J. B. S. Haldane at his desk",
+      "source_page": "https://en.wikipedia.org/wiki/J._B._S._Haldane",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia J._B._S._Haldane matches British-born scientist & polymath, author of On Being the Right Size (1926) and Possible Worlds",
+      "crop_box": [
+        110,
+        20,
+        140,
+        165
+      ]
+    },
+    "james-altucher": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/James-0144.jpg",
+      "note": "Wikimedia Commons portrait of James Altucher",
+      "source_page": "https://en.wikipedia.org/wiki/James_Altucher",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia James_Altucher matches American entrepreneur, podcaster & author of Choose Yourself"
+    },
+    "james-currier": {
+      "url": "https://content.nfx.com/wp-content/uploads/2019/07/James-2.jpg",
+      "note": "Official NFX team bio portrait of James Currier",
+      "source_page": "https://www.nfx.com/team/james-currier",
+      "provider": "website",
+      "identity_evidence": "primary_site nfx.com/team/james-currier directly matches NFX co-founder, five-time founder, and author of network effects essay"
+    },
+    "james-fallows": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/James-Fallows-%28edit%29.jpg",
+      "note": "Wikimedia Commons portrait of journalist James Fallows",
+      "source_page": "https://en.wikipedia.org/wiki/James_Fallows",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia James_Fallows matches former Atlantic correspondent, East Asia reporter, author of Looking at the Sun & Substack fallows.substack.com"
+    },
+    "james-somers": {
+      "url": "https://cdn.theatlantic.com/thumbor/beXJ-j2gT9LecxVx2Pr8zDUavEo=/32x556:3000x3524/400x400/media/None/headshot-15/original.jpg",
+      "note": "The Atlantic contributor headshot of James Somers",
+      "source_page": "https://www.theatlantic.com/author/james-somers/",
+      "provider": "publisher",
+      "identity_evidence": "The Atlantic author page for James Somers (New Yorker & Atlantic writer, programmer based in NYC, jsomers.net) matches bio & role"
+    },
+    "jason-ho": {
+      "url": "https://www.clockspot.com/_next/static/media/jason-ho.36wmg09z2uxuj.webp",
+      "note": "Official Clockspot /about founder headshot of Jason Ho",
+      "source_page": "https://www.clockspot.com/about",
+      "provider": "website",
+      "identity_evidence": "Jason Ho founded both Qaboom.com (primary_site) and Clockspot (verified via Tim Ferriss & Ribbonfarm archive linking his Nov 2012 essay Cultivating a Jiu-Jitsu Mindset on qaboom.com)"
+    },
+    "javier-grillo-marxuach": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Javier_Grillo-Marxuach_by_Gage_Skidmore.jpg/1280px-Javier_Grillo-Marxuach_by_Gage_Skidmore.jpg",
+      "note": "Wikimedia Commons portrait by Gage Skidmore",
+      "source_page": "https://en.wikipedia.org/wiki/Javier_Grillo-Marxuach",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Javier_Grillo-Marxuach matches TV screenwriter & producer on Lost and The Dark Crystal: Age of Resistance, author of 11 Laws of Showrunning"
+    },
+    "jeremy-bernstein": {
+      "url": "https://aspenphys.org/assets/2023/07/Jeremy-Bernstein_sm.jpg",
+      "note": "Aspen Center for Physics archival portrait of Jeremy Bernstein",
+      "source_page": "https://aspenphys.org/people/jeremy-bernstein/",
+      "provider": "institution",
+      "identity_evidence": "Aspen Center for Physics bio & Wikipedia match theoretical physicist and long-time New Yorker staff writer (1961-1995) who interviewed Stanley Kubrick in 1966",
+      "crop_box": [
+        65,
+        65,
+        150,
+        175
+      ]
+    },
+    "jerry-chen": {
+      "url": "https://cdn.sanity.io/images/uz672vkd/production/604fda9dd2f63ccbeb84c0338976bcbac2203c5f-1440x1186.jpg",
+      "note": "Official Greylock team profile portrait of Jerry Chen",
+      "source_page": "https://greylock.com/team/jerry-chen/",
+      "provider": "institution",
+      "identity_evidence": "primary_site greylock.com/team/jerry-chen/ matches Greylock enterprise AI partner and author of The New New Moats (2023)"
+    },
+    "jessica-livingston": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Jessica_Livingston_in_2007.jpg",
+      "note": "Wikimedia Commons 2007 portrait of Jessica Livingston",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_Livingston_in_2007.jpg",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia & Wikimedia Commons match Y Combinator co-founder and author of Founders at Work"
+    },
+    "jim-dethmer": {
+      "url": "https://media.getapeptalk.com/images/jim-dethmer-speaker.webp",
+      "note": "Official speaker portrait of Jim Dethmer",
+      "source_page": "https://conscious.is/about/jim-dethmer/",
+      "provider": "website",
+      "identity_evidence": "Conscious Leadership Group co-founder & co-author of The 15 Commitments of Conscious Leadership matches bio and primary_site conscious.is"
+    },
+    "jimmy-soni": {
+      "url": "https://images.aeonmedia.co/avatars/49ff1040-ae99-4853-9f3c-350f4eb165a0/headshot-js-_1.jpg",
+      "note": "Aeon author profile headshot of Jimmy Soni",
+      "source_page": "https://aeon.co/users/jimmy-soni",
+      "provider": "publisher",
+      "identity_evidence": "Aeon contributor profile (matches article on aeon.co) & author of Claude Shannon biography A Mind at Play"
+    },
+    "joe-zadeh": {
+      "url": "https://www.rollingstone.co.uk/wp-content/uploads/sites/2/2022/07/ChrisBethell_JoeZadeh-2-1-e1657717806200.jpg",
+      "note": "Rolling Stone UK contributor portrait of Joe Zadeh (photo by Chris Bethell)",
+      "source_page": "https://www.rollingstone.co.uk/contributor/joe-zadeh/",
+      "provider": "publisher",
+      "identity_evidence": "Joe Zadeh (joezadeh.com/about) is the UK-based writer for Noema Magazine (author of The Tyranny of Time, 2021), The Guardian, and Rolling Stone UK"
+    },
+    "joel-mokyr": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Professor_Joel_Mokyr.jpg",
+      "note": "Wikimedia Commons portrait of Professor Joel Mokyr",
+      "source_page": "https://en.wikipedia.org/wiki/Joel_Mokyr",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Joel_Mokyr matches Northwestern University economic historian, 2025 Nobel Economics laureate, and author of A Culture of Growth"
+    },
+    "john-brockman": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/John_Brockman_at_DLD_%28cropped%29.jpg",
+      "note": "Wikimedia Commons portrait of John Brockman at DLD",
+      "source_page": "https://en.wikipedia.org/wiki/John_Brockman_(literary_agent)",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia John_Brockman_(literary_agent) matches Edge.org / Edge Foundation founder and literary agent"
+    },
+    "john-gardner": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/John_W._Gardner%2C_U.S._Secretary_of_Health%2C_Education%2C_and_Welfare.jpg",
+      "note": "Wikimedia Commons official portrait of John W. Gardner",
+      "source_page": "https://en.wikipedia.org/wiki/John_W._Gardner",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia John_W._Gardner matches author of Self-Renewal and former US Secretary of HEW (archived on pbs.org/johngardner)"
+    },
+    "john-odonohue": {
+      "url": "https://www.harpercollins.com/cdn/shop/articles/7250_fb218869-f260-482b-bcf2-3b921084e3d5_1200x1200.jpg?v=1796991632",
+      "note": "HarperCollins official author portrait of John O'Donohue",
+      "source_page": "https://www.harpercollins.com/blogs/authors/john-odonohue-880000015367",
+      "provider": "publisher",
+      "identity_evidence": "HarperCollins author profile matches Irish poet, priest, Hegelian philosopher, and author of Anam Cara (featured on On Being)",
+      "crop_box": [
+        48,
+        70,
+        190,
+        220
+      ]
+    },
+    "john-p-kotter": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/John_Kotter.JPG/1280px-John_Kotter.JPG",
+      "note": "Wikimedia Commons portrait of John P. Kotter",
+      "source_page": "https://en.wikipedia.org/wiki/John_Kotter",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia John_Kotter matches HBS Emeritus Professor, author of Leading Change, and co-author of Managing Your Boss"
+    },
+    "john-r-boyd": {
+      "url": "https://veterantributes.org/Photos/JohnRBoyd.jpg",
+      "note": "Veteran Tributes official USAF portrait of Col. John R. Boyd",
+      "source_page": "https://veterantributes.org/TributeDetail.php?recordID=1646",
+      "provider": "institution",
+      "identity_evidence": "Veteran Tributes USAF portrait matches US Air Force fighter pilot & military strategist, creator of OODA loop and author of Destruction and Creation (1976)"
+    },
+    "john-rosengren": {
+      "url": "https://johnrosengren.net/wp-content/uploads/2023/01/john-rosengren-crop.jpg",
+      "note": "Official author bio portrait on johnrosengren.net/john/",
+      "source_page": "https://johnrosengren.net/john/",
+      "provider": "website",
+      "identity_evidence": "primary_site johnrosengren.net/john/ directly matches journalist & author of Hank Greenberg and gambling addiction feature",
+      "crop_box": [
+        115,
+        78,
+        100,
+        115
+      ]
+    },
+    "john-salvatier": {
+      "url": "http://johnsalvatier.org/profile2.jpeg",
+      "note": "Official personal website portrait on johnsalvatier.org",
+      "source_page": "http://johnsalvatier.org/",
+      "provider": "website",
+      "identity_evidence": "primary_site johnsalvatier.org directly matches software engineer & author of Reality has a surprising amount of detail (2017)"
+    },
+    "john-tierney": {
+      "url": "https://assets.manhattan.institute/image/upload/wp-content/uploads/john-tierney-2023-web-scholars.jpg",
+      "note": "City Journal / Manhattan Institute official bio portrait of John Tierney",
+      "source_page": "https://www.city-journal.org/person/john-tierney",
+      "provider": "publisher",
+      "identity_evidence": "primary_site city-journal.org/person/john-tierney directly matches science journalist, NYT contributor, and Willpower co-author"
+    },
+    "jonathan-rowson": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Rowson_jonathan_20081120_olympiade_dresden.jpg/1280px-Rowson_jonathan_20081120_olympiade_dresden.jpg",
+      "note": "Wikimedia Commons portrait of Chess Grandmaster Jonathan Rowson",
+      "source_page": "https://en.wikipedia.org/wiki/Jonathan_Rowson",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Jonathan_Rowson matches Scottish chess grandmaster, author of The Moves That Matter and Aeon essay on concentration"
+    },
+    "jordan-fisher-smith": {
+      "url": "https://www.climateone.org/files/images/person/JordanFSmith.jpg",
+      "note": "Climate One speaker portrait of Jordan Fisher Smith",
+      "source_page": "https://www.climateone.org/people/jordan-fisher-smith",
+      "provider": "institution",
+      "identity_evidence": "Climate One & Penguin Random House profiles match former 21-year park ranger and author of Nature Noir & Engineering Eden"
+    },
+    "joseph-brodsky": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Joseph_Brodsky_1988.jpg/1280px-Joseph_Brodsky_1988.jpg",
+      "note": "Wikimedia Commons 1988 portrait of Joseph Brodsky",
+      "source_page": "https://en.wikipedia.org/wiki/Joseph_Brodsky",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Joseph_Brodsky matches Russian-American poet, essayist (Less Than One), and 1987 Nobel Prize in Literature laureate"
+    },
+    "joseph-henrich": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Joseph_Henrich_at_Mercatus_Center.jpg",
+      "note": "Wikimedia Commons portrait of Joseph Henrich at Mercatus Center",
+      "source_page": "https://en.wikipedia.org/wiki/Joseph_Henrich",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Joseph_Henrich matches Harvard evolutionary biologist, author of The Secret of Our Success and The WEIRDest People in the World"
+    },
+    "joshua-rothman": {
+      "url": "https://goldlabfoundation.org/wp-content/uploads/2025/05/JR-Headshot-scaled.jpg",
+      "note": "GoldLab Foundation official speaker headshot of Joshua Rothman",
+      "source_page": "https://goldlabfoundation.org/presenters/joshua-rothman/",
+      "provider": "institution",
+      "identity_evidence": "GoldLab Foundation presenter bio directly matches New Yorker staff writer and Open Questions columnist"
+    },
+    "joshua-wolf-shenk": {
+      "url": "https://images.squarespace-cdn.com/content/v1/535ae376e4b0164422393cf1/1537653098440-ZV60PSTS9H21HQ5MY3N1/Shenk.jpg",
+      "note": "Official website portrait on shenk.net",
+      "source_page": "https://www.shenk.net/",
+      "provider": "website",
+      "identity_evidence": "primary_site shenk.net directly matches nonfiction author of Lincoln's Melancholy, Powers of Two, and The Atlantic Harvard Grant Study essay"
+    },
+    "julian-lehr": {
+      "url": "https://framerusercontent.com/images/8H2mWV8fYTI37RArj8nMV1J8iiU.png?width=1920&height=1080",
+      "note": "Dive Club podcast feature portrait of Julian Lehr (cropped to headshot without overlay text)",
+      "source_page": "https://www.dive.club/deep-dives/julian-lehr",
+      "provider": "website",
+      "identity_evidence": "Dive Club & julian.digital confirm Julian Lehr (author of Signaling as a Service, Storytelling Lead at Linear)",
+      "crop_box": [
+        1285,
+        340,
+        310,
+        310
+      ]
+    },
+    "julie-beck": {
+      "url": "https://cdn.theatlantic.com/thumbor/mbMSLfsUHBucsQDFyk3cOk8HD0k=/608x0:3040x2432/400x400/media/None/headshot_bw/original.jpg",
+      "note": "The Atlantic official contributor headshot of Julie Beck",
+      "source_page": "https://www.theatlantic.com/author/julie-beck/",
+      "provider": "publisher",
+      "identity_evidence": "The Atlantic contributor profile matches Julie Beck (The Atlantic writer, beehiiv newsletter julieebeck.beehiiv.com, narrative psychology article)"
+    },
+    "jurgen-schmidhuber": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/J%C3%BCrgen_Schmidhuber%2C_2017_%28cropped%29.jpg/1280px-J%C3%BCrgen_Schmidhuber%2C_2017_%28cropped%29.jpg",
+      "note": "Wikimedia Commons 2017 portrait of Jürgen Schmidhuber",
+      "source_page": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Schmidhuber",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia matches German computer scientist, IDSIA / Nnaisense AI pioneer, author of Driven by Compression Progress"
+    },
+    "karri-saarinen": {
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/2b378446-b636-4932-8505-e90569cc9f70_4950x3300.jpeg",
+      "note": "Lenny's Newsletter official interview portrait of Linear CEO Karri Saarinen",
+      "source_page": "https://www.lennysnewsletter.com/p/how-linear-builds-product",
+      "provider": "publisher",
+      "identity_evidence": "Lenny's Newsletter feature How Linear builds product (linked directly in articles) matches Linear co-founder & CEO Karri Saarinen",
+      "crop_box": [
+        2165,
+        806,
+        506,
+        506
+      ]
+    },
+    "kazuo-inamori": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Kazuo_Inamori_2011_Heritage_Day_HD2011-71.JPG",
+      "note": "Wikimedia Commons 2011 Heritage Day portrait of Kazuo Inamori",
+      "source_page": "https://en.wikipedia.org/wiki/Kazuo_Inamori",
+      "provider": "wikimedia",
+      "identity_evidence": "Wikipedia Kazuo_Inamori matches Kyocera & KDDI founder and Seiwa Juku leader"
+    },
+    "kurt-armstrong": {
+      "url": "https://comment.org/wp-content/uploads/2022/04/kurt-armstrong.jpg",
+      "note": "Comment Magazine official author bio portrait of Kurt Armstrong",
+      "source_page": "https://comment.org/repair-and-remain/",
+      "provider": "publisher",
+      "identity_evidence": "Comment Magazine essay Repair and Remain (directly matching article URL & primary_site comment.org) author bio portrait",
+      "crop_box": [
+        360,
+        420,
+        650,
+        740
+      ]
+    },
+    "lars-doucet": {
+      "url": "https://rootsofprogress.org/wp-content/uploads/2026/07/d1cb5d1c-c3d2-4726-ab87-978e58c0460c.jpg",
+      "note": "Roots of Progress Institute official fellow portrait of Lars Doucet",
+      "source_page": "https://rootsofprogress.org/fellow/lars-doucet/",
+      "provider": "institution",
+      "identity_evidence": "Roots of Progress fellow profile matches author of Land Is a Big Deal and ACX Progress & Poverty book review"
+    },
+    "lee-fischman": {
+      "url": "https://adplist-bucket.s3.amazonaws.com/media/profile_photos/6ff814675fb64d3299a87ccc346dfc3cwhW5v.webp",
+      "note": "ADPList mentor profile portrait of Lee Fischman",
+      "source_page": "https://adplist.org/mentors/lee-fischman",
+      "provider": "website",
+      "identity_evidence": "ADPList & Medium/Product Coalition profiles match digital product management executive & UX writer of On the nature of elegance (uxdesign.cc)"
+    },
+    "lenny-rachitsky": {
+      "url": "https://substackcdn.com/image/fetch/$s_!-SHe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fafba5161-65bb-4d99-8d6b-cce660917fa1_1540x1540.png",
+      "note": "Official Substack headshot of Lenny Rachitsky",
+      "source_page": "https://substack.com/@lennyrachitsky",
+      "provider": "website",
+      "identity_evidence": "Substack profile @lennyrachitsky matches Lenny's Newsletter & Podcast host (lennyrachitsky.com)"
+    },
+    "leonard-e-read": {
+      "url": "https://fee.org/wp-content/uploads/2025/10/screen-shot-2015-10-15-at-13558-pm.small_.jpg",
+      "note": "FEE (Foundation for Economic Education) official author portrait",
+      "source_page": "https://fee.org/people/leonard-e-read/",
+      "provider": "website",
+      "identity_evidence": "Leonard E. Read on fee.org/people/leonard-e-read/ (matching primary_site and author of I, Pencil on fee.org)."
+    },
+    "lera-boroditsky": {
+      "url": "https://cogsci.ucsd.edu/_images/faculty/lera-boroditsky.jpg",
+      "note": "UCSD Cognitive Science official faculty headshot",
+      "source_page": "https://cogsci.ucsd.edu/people/faculty/lera-boroditsky.html",
+      "provider": "institution",
+      "identity_evidence": "Dr. Lera Boroditsky, UCSD Cognitive Science professor researching language and cognition (matching role & bio)."
+    },
+    "li-ka-shing": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Li_Ka_Shing.jpg",
+      "note": "Wikimedia Commons portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Li_Ka-shing",
+      "provider": "wikimedia",
+      "identity_evidence": "Sir Ka-shing Li (李嘉誠), Hong Kong business magnate and CK Hutchison / CK Asset founder (matching role & bio)."
+    },
+    "malcolm-ocean": {
+      "url": "https://cdn.intend.do/static/img/gci-photos/malcolmocean.b64c29ab.jpg",
+      "note": "Intend (formerly Complice) official founder portrait",
+      "source_page": "https://intend.do/about",
+      "provider": "website",
+      "identity_evidence": "Malcolm Ocean, founder of Intend/Complice and writer on intentionality/reflection tools and Ribbonfarm (matching role & bio)."
+    },
+    "maria-konnikova": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sxsw-20230311-konnikova-PORTRAIT.jpg/960px-Sxsw-20230311-konnikova-PORTRAIT.jpg",
+      "note": "Wikimedia Commons SXSW 2023 portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Maria_Konnikova",
+      "provider": "wikimedia",
+      "identity_evidence": "Maria Konnikova, psychology PhD writer and author of Mastermind: How to Think Like Sherlock Holmes & The Biggest Bluff (matching role & bio)."
+    },
+    "mario-gabriele": {
+      "url": "https://substackcdn.com/image/fetch/$s_!3Emg!,w_1200,h_1200,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5007322-b272-4faa-9489-8f159a07e65a_1205x1297.jpeg",
+      "note": "The Generalist Substack author avatar",
+      "source_page": "https://www.generalist.com/about",
+      "provider": "website",
+      "identity_evidence": "Mario Gabriele, founder and author of The Generalist Substack (matching primary_site and bio)."
+    },
+    "mark-monmonier": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mark_Monmonier.jpg/960px-Mark_Monmonier.jpg",
+      "note": "Wikimedia Commons portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Mark_Monmonier",
+      "provider": "wikimedia",
+      "identity_evidence": "Mark Monmonier, Distinguished Professor of Geography at Syracuse University Maxwell School and author of How to Lie with Maps (matching role & bio)."
+    },
+    "matthew-b-crawford": {
+      "url": "https://cagspeakers.com/wp-content/uploads/2015/05/crawford-matthew.png",
+      "note": "Author portrait in motorcycle workshop (CAG Speakers)",
+      "source_page": "https://cagspeakers.com/matthew-crawford/",
+      "provider": "website",
+      "identity_evidence": "Matthew B. Crawford, philosopher and motorcycle mechanic, author of Shop Class as Soulcraft (matching role & bio).",
+      "crop_box": [
+        135,
+        58,
+        92,
+        92
+      ]
+    },
+    "mencius": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_%28%E5%AD%9F%E8%BB%BB%29.jpg",
+      "note": "Yuan-dynasty Palace Museum portrait of Mencius (analogous to Plato bust)",
+      "source_page": "https://en.wikipedia.org/wiki/Mencius",
+      "provider": "wikimedia",
+      "identity_evidence": "Mencius (孟子 / 孟軻), Warring States Confucian philosopher, canonical National Palace Museum Taipei portrait (matching bio).",
+      "crop_box": [
+        460,
+        670,
+        340,
+        360
+      ]
+    },
+    "michael-grothaus": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Michael_Grothaus_book_signing.jpg/960px-Michael_Grothaus_book_signing.jpg",
+      "note": "Wikimedia Commons author photo at book signing",
+      "source_page": "https://en.wikipedia.org/wiki/Michael_Grothaus",
+      "provider": "wikimedia",
+      "identity_evidence": "Michael Grothaus, journalist and novelist (Fast Company contributor, author of Beautiful Shining People and Trust No One) matching role & bio.",
+      "crop_box": [
+        500,
+        85,
+        175,
+        175
+      ]
+    },
+    "michael-j-prietula": {
+      "url": "https://goizueta.emory.edu/sites/default/files/styles/1_1_l_360_x_360/public/imports/777d71e90fa289988eaee3a53a351af41628109594_o.png.webp?h=a41f9f4&itok=fkTIsizl",
+      "note": "Emory Goizueta Business School official faculty headshot",
+      "source_page": "https://goizueta.emory.edu/faculty/profiles/michael-prietula",
+      "provider": "institution",
+      "identity_evidence": "Dr. Michael J. Prietula, Emory Goizueta Business School faculty profile (exact primary_site match)."
+    },
+    "michael-manapat": {
+      "url": "https://framerusercontent.com/images/4fnvi446ViyUS5SRHiS8toBLGY.jpg?width=1200",
+      "note": "Sequoia Capital portrait of Michael Manapat",
+      "source_page": "https://www.sequoiacap.com/",
+      "provider": "website",
+      "identity_evidence": "Michael Manapat, former CPTO / Head of Product at Notion (featured on Lenny's Newsletter, matching role & bio)."
+    },
+    "michael-mauboussin": {
+      "url": "https://www.michaelmauboussin.com/assets/headshot.webp",
+      "note": "Official personal website headshot",
+      "source_page": "https://www.michaelmauboussin.com/",
+      "provider": "website",
+      "identity_evidence": "Michael J. Mauboussin on michaelmauboussin.com (exact primary_site, Columbia Business School adjunct professor & author of The Success Equation)."
+    },
+    "michael-porter": {
+      "url": "https://cloudinary.hbs.edu/hbsit/image/fetch/q_auto/c_limit,w_1000/f_webp/https%3A%2F%2Fwww.hbs.edu%2Fapi%2Fheadshot%2F6532%3Fv%3D2026-09-11",
+      "note": "Harvard Business School official faculty headshot",
+      "source_page": "https://www.hbs.edu/faculty/Pages/profile.aspx?facId=6532",
+      "provider": "institution",
+      "identity_evidence": "Michael E. Porter, Harvard Business School professor facId=6532 (exact primary_site and HBR Competitive Strategy author)."
+    },
+    "michele-gelfand": {
+      "url": "https://www.gsb.stanford.edu/sites/default/files/styles/faculty_profile_image_463/public/photo-faculty-gelfand-michele_0.jpg.webp?itok=h55Cwfqf",
+      "note": "Stanford GSB official faculty headshot",
+      "source_page": "https://www.gsb.stanford.edu/faculty-research/faculty/michele-j-gelfand",
+      "provider": "institution",
+      "identity_evidence": "Michele J. Gelfand, cultural psychologist, author of Rule Makers, Rule Breakers and tightness-looseness theory (matching bio & role)."
+    },
+    "mihir-a-desai": {
+      "url": "https://cloudinary.hbs.edu/hbsit/image/fetch/q_auto,c_fill,ar_1:1/f_webp/https%3A%2F%2Fwww.hbs.edu%2Fapi%2Fheadshot%2F6585%3F2025-02-03",
+      "note": "Harvard Business School official faculty headshot",
+      "source_page": "https://www.hbs.edu/faculty/Pages/profile.aspx?facId=6585",
+      "provider": "institution",
+      "identity_evidence": "Mihir A. Desai, Harvard Business School Professor of Finance and author of The Wisdom of Finance (matching role & bio)."
+    },
+    "mike-travers": {
+      "url": "https://avatars.githubusercontent.com/u/19027?v=4&s=400",
+      "note": "GitHub profile portrait linked from hyperphor.com",
+      "source_page": "https://github.com/mtravers",
+      "provider": "website",
+      "identity_evidence": "Mike Travers (mtravers), MIT Media Lab PhD & Hyperphor/Ribbonfarm writer on computational systems and agency (linked from hyperphor.com)."
+    },
+    "milan-cvitkovic": {
+      "url": "https://milan.cvitkovic.net/about/milan_cvitkovic.jpg",
+      "note": "Official personal site portrait",
+      "source_page": "https://milan.cvitkovic.net/",
+      "provider": "website",
+      "identity_evidence": "Milan Cvitkovic on milan.cvitkovic.net (exact primary_site and author of Things You're Allowed To Do)."
+    },
+    "morris-chang": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/11.21_2020_APEC%E6%9A%A8%E7%B6%93%E6%BF%9F%E9%A0%98%E8%A2%96%E6%9C%83%E8%AD%B0%E6%9C%83%E5%BE%8C%E8%A8%98%E8%80%85%E6%9C%83_%2850628253717%29_%28cropped2%29.jpg",
+      "note": "Wikimedia Commons APEC 2020 portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Morris_Chang",
+      "provider": "wikimedia",
+      "identity_evidence": "Morris Chang (張忠謀), founder of TSMC (Taiwan Semiconductor Manufacturing Company), matching role & bio.",
+      "crop_box": [
+        190,
+        160,
+        360,
+        380
+      ]
+    },
+    "mortimer-j-adler": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mortimer_Adler.jpg",
+      "note": "Wikimedia Commons portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Mortimer_J._Adler",
+      "provider": "wikimedia",
+      "identity_evidence": "Mortimer J. Adler, American philosopher and author of How to Read a Book (matching role & bio)."
+    },
+    "murray-gell-mann": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Murray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012_%28cropped%29.jpg/960px-Murray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012_%28cropped%29.jpg",
+      "note": "Wikimedia Commons WEF 2012 portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Murray_Gell-Mann",
+      "provider": "wikimedia",
+      "identity_evidence": "Murray Gell-Mann, Nobel physicist who proposed quarks and co-founded the Santa Fe Institute (matching role & bio).",
+      "crop_box": [
+        200,
+        240,
+        460,
+        480
+      ]
+    },
+    "n-gregory-mankiw": {
+      "url": "https://www.brookings.edu/wp-content/uploads/2016/06/mankiw500wide-1.jpg",
+      "note": "Brookings Institution headshot",
+      "source_page": "https://www.brookings.edu/",
+      "provider": "institution",
+      "identity_evidence": "N. Gregory Mankiw, Harvard Professor of Economics and author of Principles of Economics (matching role & bio)."
+    },
+    "nadia-asparouhova": {
+      "url": "https://i0.wp.com/perell.com/wp-content/uploads/2020/08/Nadia1.jpeg?w=750&quality=89&ssl=1",
+      "note": "Author portrait (formerly Nadia Eghbal)",
+      "source_page": "https://perell.com/podcast/nadia-eghbal-open-source-software/",
+      "provider": "website",
+      "identity_evidence": "Nadia Asparouhova (Nadia Eghbal), author of Working in Public and nadia.xyz (matching bio & primary_site)."
+    },
+    "nassim-taleb": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Taleb_mug.JPG",
+      "note": "Wikimedia Commons portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb",
+      "provider": "wikimedia",
+      "identity_evidence": "Nassim Nicholas Taleb, risk scholar and author of The Black Swan and Antifragile (matching role & bio)."
+    },
+    "nate-soares": {
+      "url": "https://ifanyonebuildsit.com/private/author-photos/Nate%20Soares/Nate%20profile%20Square%20cropped%20bright%202025.png",
+      "note": "Official book media kit author headshot (2025)",
+      "source_page": "https://ifanyonebuildsit.com/media-kit/",
+      "provider": "publisher",
+      "identity_evidence": "Nate Soares, MIRI president, AI alignment researcher, and author of Minding Our Way (matching role & bio)."
+    },
+    "nathan-barry": {
+      "url": "https://nathanbarry.com/wp-content/uploads/2026/10/author-portrait.webp",
+      "note": "Official personal website author portrait",
+      "source_page": "https://nathanbarry.com/",
+      "provider": "website",
+      "identity_evidence": "Nathan Barry on nathanbarry.com (exact primary_site, founder & CEO of Kit/ConvertKit)."
+    },
+    "neil-kakkar": {
+      "url": "https://neilkakkar.com/assets/images/Neil.jpg",
+      "note": "Official personal site About page portrait",
+      "source_page": "https://neilkakkar.com/about/",
+      "provider": "website",
+      "identity_evidence": "Neil Kakkar on neilkakkar.com/about/ (exact primary_site, software engineer & cascades essayist)."
+    },
+    "neil-postman": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/5/5f/Neil_Postman.jpg",
+      "note": "Wikipedia portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Neil_Postman",
+      "provider": "wikipedia",
+      "identity_evidence": "Neil Postman, NYU media theorist and author of Amusing Ourselves to Death & Technopoly (matching role & bio)."
+    },
+    "nintil": {
+      "url": "https://cdn.bsky.app/img/avatar/plain/did:plc:swkhiopodi2hocsmp5lzeuxf/bafkreicyhpetyhgyv4u5sib46egxpv4c2scacbx346kowwv3xdct2egdye",
+      "note": "Bluesky portrait of José Luis Ricón (Nintil / @ArtirKel)",
+      "source_page": "https://bsky.app/profile/artirkel.bsky.social",
+      "provider": "website",
+      "identity_evidence": "José Luis Ricón Fernández de la Puente, author of Nintil.com (linked via ricon.xyz -> @ArtirKel, matching bio)."
+    },
+    "nir-eyal": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nir_Eyal.jpg?width=600",
+      "note": "Wikimedia Commons portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Nir_Eyal",
+      "provider": "wikimedia",
+      "identity_evidence": "Nir Eyal, behavioral author of Hooked and Indistractable (matching role & bio)."
+    },
+    "oliver-burkeman": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Brainwash_Festival_2015_-_Oliver_Burkeman_%284%29.jpg/960px-Brainwash_Festival_2015_-_Oliver_Burkeman_%284%29.jpg",
+      "note": "Wikimedia Commons Brainwash Festival portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Oliver_Burkeman",
+      "provider": "wikimedia",
+      "identity_evidence": "Oliver Burkeman, British journalist (The Guardian) and author of Four Thousand Weeks (matching role, bio & article)."
+    },
+    "paras-chopra": {
+      "url": "https://invertedpassion.com/wp-content/uploads/2021/04/USL4LS-V_400x400.jpg",
+      "note": "Inverted Passion personal site headshot",
+      "source_page": "https://invertedpassion.com/about/",
+      "provider": "website",
+      "identity_evidence": "Paras Chopra on invertedpassion.com/about/ (exact primary_site, Wingify/Lossfunk founder)."
+    },
+    "patrick-ewers": {
+      "url": "https://mindmaven.com/wp-content/uploads/2023/06/team_patrick.webp",
+      "note": "Mindmaven official team headshot",
+      "source_page": "https://mindmaven.com/about/team/",
+      "provider": "website",
+      "identity_evidence": "Patrick Ewers, Founder & CEO of Mindmaven (exact primary_site match)."
+    },
+    "patrick-oshaughnessy": {
+      "url": "https://cdn.prod.website-files.com/619cc3c677e47ac4fe1c9c84/671fbba4e7a1f09fdedeea32_632485538e495c0d7ce6cea3_PWOS%2520Headshot.jpeg",
+      "note": "Official headshot (PWOS)",
+      "source_page": "https://www.compoundplanning.com/",
+      "provider": "website",
+      "identity_evidence": "Patrick O'Shaughnessy, founder of Colossus and host of Invest Like the Best (matching role & bio)."
+    },
+    "rahul-vohra": {
+      "url": "https://cdn.prod.website-files.com/6400f5db669916305f63913b/65c1ef2610469db26e8910ff_Rahul%20Vohra%20Headshot.jpeg",
+      "note": "Founder headshot (Superhuman)",
+      "source_page": "https://www.boringbusinessnerd.com/",
+      "provider": "website",
+      "identity_evidence": "Rahul Vohra, founder & CEO of Superhuman Mail and creator of the PMF engine (matching role, bio & article)."
+    },
+    "ralph-l-keeney": {
+      "url": "https://spe-brightspot.s3.us-east-2.amazonaws.com/77/3e/78b839c9f52f19333b0e1e215589/keeney-ralph.jpg",
+      "note": "SPE author headshot of Ralph L. Keeney",
+      "source_page": "https://www.spe.org/",
+      "provider": "institution",
+      "identity_evidence": "Ralph L. Keeney, decision scientist & operations research scholar (Smart Choices, Decisions with Multiple Objectives), Society of Petroleum Engineers / Duke Fuqua profile headshot"
+    },
+    "ramit-sethi": {
+      "url": "https://www.iwillteachyoutoberich.com/wp-content/uploads/2023/03/cropped-RS-1_Credit-Chris-Newhard-Booklight-scaled.jpg",
+      "note": "Official portrait on iwillteachyoutoberich.com",
+      "source_page": "https://www.iwillteachyoutoberich.com/",
+      "provider": "website",
+      "identity_evidence": "Ramit Sethi, author of I Will Teach You To Be Rich, official portrait hosted on primary_site iwillteachyoutoberich.com",
+      "crop_box": [
+        1138,
+        214,
+        422,
+        422
+      ]
+    },
+    "renee-mauborgne": {
+      "url": "https://www.blueoceanstrategy.com/wp-content/uploads/2021/10/indv-bio-prof-mauborgne.jpeg",
+      "note": "Official Blue Ocean Strategy author profile headshot",
+      "source_page": "https://www.blueoceanstrategy.com/authors/renee-mauborgne/",
+      "provider": "website",
+      "identity_evidence": "Renée Mauborgne, INSEAD professor & Blue Ocean Strategy co-author, official portrait on primary_site blueoceanstrategy.com/authors/renee-mauborgne/"
+    },
+    "richard-i-cook": {
+      "url": "https://devopsdays.org/events/2020-chicago/speakers/richard-cook_hu_a678450ed1629656.webp",
+      "note": "DevOpsDays Chicago 2020 speaker portrait",
+      "source_page": "https://devopsdays.org/events/2020-chicago/speakers/richard-cook/",
+      "provider": "website",
+      "identity_evidence": "Richard I. Cook, MD (1953-2022), physician & complex systems resilience researcher (How Complex Systems Fail), DevOpsDays Chicago 2020 speaker portrait"
+    },
+    "richard-schwartz": {
+      "url": "https://cdn.prod.website-files.com/602d8561ae2fe6ec8347c903/602d8561ae2fe637eb47d674_Richard-Schwartz-RG.jpeg",
+      "note": "Esalen Institute faculty portrait of Richard C. Schwartz",
+      "source_page": "https://www.esalen.org/",
+      "provider": "institution",
+      "identity_evidence": "Richard C. Schwartz, PhD, founder of Internal Family Systems (IFS) & author of No Bad Parts, Esalen Institute faculty portrait"
+    },
+    "rob-goodman": {
+      "url": "https://www.torontomu.ca/content/dam/politics/people/faculty/Goodman%20Headshot.jpg",
+      "note": "Toronto Metropolitan University faculty headshot",
+      "source_page": "https://www.torontomu.ca/politics/about-us/faculty-and-staff/faculty/goodman-rob/",
+      "provider": "institution",
+      "identity_evidence": "Rob Goodman, scholar & co-author of A Mind at Play (Claude Shannon biography), Toronto Metropolitan University Politics faculty portrait"
+    },
+    "robert-breedlove": {
+      "url": "https://cdn.moneyshow.com/mscache/spk-images/1125827SPK_350x350.jpg?v=2",
+      "note": "MoneyShow official speaker headshot",
+      "source_page": "https://www.moneyshow.com/",
+      "provider": "website",
+      "identity_evidence": "Robert Breedlove, host of The What is Money? Show & author of The Freedom Analects, MoneyShow speaker profile portrait"
+    },
+    "robert-cialdini": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Robert_Cialdini.jpg/1280px-Robert_Cialdini.jpg",
+      "note": "Wikimedia Commons File:Robert_Cialdini.jpg",
+      "source_page": "https://en.wikipedia.org/wiki/Robert_Cialdini",
+      "provider": "wikimedia",
+      "identity_evidence": "Robert B. Cialdini, social psychologist & author of Influence, Wikipedia / Wikimedia Commons portrait"
+    },
+    "robert-goffee": {
+      "url": "https://images.london.edu/hxo16fanegqh/93cc763f-8788-424d-82a3-f8b6d104ac29-asset/2c78cfbb7c862b79215c53df7275288a/goffee-large.jpg",
+      "note": "London Business School official faculty headshot",
+      "source_page": "https://www.london.edu/faculty-and-research/faculty-profiles/g/goffee-r",
+      "provider": "institution",
+      "identity_evidence": "Robert Goffee, Emeritus Professor of Organisational Behaviour at London Business School & co-author of Why Should Anyone Be Led by You?, primary_site faculty portrait"
+    },
+    "robin-sloan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Robin_Sloan_Close-up.jpg/1280px-Robin_Sloan_Close-up.jpg",
+      "note": "Wikimedia Commons File:Robin_Sloan_Close-up.jpg",
+      "source_page": "https://en.wikipedia.org/wiki/Robin_Sloan",
+      "provider": "wikimedia",
+      "identity_evidence": "Robin Sloan, American novelist (Mr. Penumbra's 24-Hour Bookstore) & Snarkmarket author, Wikipedia / Wikimedia Commons portrait",
+      "crop_box": [
+        450,
+        200,
+        520,
+        520
+      ]
+    },
+    "ronald-w-dworkin": {
+      "url": "https://www.hudson.org/sites/default/files/experts/profile/105/dworkin_ronald2.jpg",
+      "note": "Hudson Institute full-res official expert headshot",
+      "source_page": "https://www.hudson.org/experts/105-ronald-w-dworkin",
+      "provider": "institution",
+      "identity_evidence": "Full-resolution 1534x1534 official Hudson Institute profile photo of Ronald W. Dworkin."
+    },
+    "rosie-spinks": {
+      "url": "https://www.rojospinks.com/assets/images/image02.jpg?v=23da27cc",
+      "note": "Official personal website rojospinks.com portrait",
+      "source_page": "https://www.rojospinks.com/",
+      "provider": "website",
+      "identity_evidence": "Rosie Spinks, journalist & author of What Do We Do Now That We're Here? (rojospinks.substack.com), official portfolio rojospinks.com portrait"
+    },
+    "ryan-holiday": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/RyanHoliday_%28cropped%29.jpg/1280px-RyanHoliday_%28cropped%29.jpg",
+      "note": "Wikimedia Commons File:RyanHoliday_(cropped).jpg",
+      "source_page": "https://en.wikipedia.org/wiki/Ryan_Holiday",
+      "provider": "wikimedia",
+      "identity_evidence": "Ryan Holiday, author of The Obstacle Is the Way & The Daily Stoic (ryanholiday.net), Wikipedia / Wikimedia Commons portrait"
+    },
+    "samuel-h-scudder": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Samuel_Hubbard_Scudder_1837-1911.jpg",
+      "note": "Wikimedia Commons File:Samuel_Hubbard_Scudder_1837-1911.jpg",
+      "source_page": "https://en.wikipedia.org/wiki/Samuel_Hubbard_Scudder",
+      "provider": "wikimedia",
+      "identity_evidence": "Samuel Hubbard Scudder (1837-1911), American entomologist & student of Louis Agassiz, Wikipedia / Wikimedia Commons archival portrait"
+    },
+    "sarah-cooper": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Sarah_Cooper.png",
+      "note": "Wikimedia Commons File:Sarah_Cooper.png",
+      "source_page": "https://en.wikipedia.org/wiki/Sarah_Cooper",
+      "provider": "wikimedia",
+      "identity_evidence": "Sarah Cooper, author of 100 Tricks to Appear Smart in Meetings & comedian, Wikipedia / Wikimedia Commons portrait"
+    },
+    "sascha-fast": {
+      "url": "https://zettelkasten.de/authors/sascha/sascha-leini-profile.jpg",
+      "note": "Zettelkasten.de official author profile photo",
+      "source_page": "https://zettelkasten.de/authors/sascha/",
+      "provider": "website",
+      "identity_evidence": "Official author portrait on zettelkasten.de/authors/sascha/ replacing joke rain-meme image."
+    },
+    "scott-aaronson": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Scott_Aaronson_retouched.jpg",
+      "note": "Wikimedia Commons File:Scott_Aaronson_retouched.jpg",
+      "source_page": "https://en.wikipedia.org/wiki/Scott_Aaronson",
+      "provider": "wikimedia",
+      "identity_evidence": "Scott Aaronson, theoretical computer scientist, quantum computing researcher & Shtetl-Optimized author (scottaaronson.com), Wikipedia / Wikimedia portrait"
+    },
+    "stanley-kubrick": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Stanley_Kubrick_in_Dr._Strangelove_Trailer_%284%29_Cropped.jpg",
+      "note": "Wikimedia Commons Stanley Kubrick portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+      "provider": "wikimedia",
+      "identity_evidence": "Stanley Kubrick (1928-1999), American film director, Wikipedia / Wikimedia Commons portrait"
+    },
+    "steve-pavlina": {
+      "url": "https://yt3.googleusercontent.com/uOxzu1biIb7CHrLNbT8ZgZfRDzDAFmx99ZWv0muEj7M9mehluCQ7D_Ed_IEViueIbMEmucPEkg=s900-c-k-c0x00ffffff-no-rj",
+      "note": "Official Steve Pavlina YouTube channel portrait",
+      "source_page": "https://www.youtube.com/@stevepavlinadotcom",
+      "provider": "website",
+      "identity_evidence": "Steve Pavlina, personal development author (stevepavlina.com, Personal Development for Smart People), official YouTube channel portrait"
+    },
+    "stewart-brand": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Stewart_brand_in_2022_01.jpg/1280px-Stewart_brand_in_2022_01.jpg",
+      "note": "Wikimedia Commons File:Stewart_brand_in_2022_01.jpg",
+      "source_page": "https://en.wikipedia.org/wiki/Stewart_Brand",
+      "provider": "wikimedia",
+      "identity_evidence": "Stewart Brand, Whole Earth Catalog founder & pace layering theorist, Wikipedia / Wikimedia Commons portrait"
+    },
+    "teppo-felin": {
+      "url": "https://huntsman.usu.edu/directory/directoryimages/Felin_Teppo.jpg",
+      "note": "Utah State University Huntsman School official faculty headshot",
+      "source_page": "https://huntsman.usu.edu/",
+      "provider": "institution",
+      "identity_evidence": "Teppo Felin, strategy & cognition scholar (Oxford Saïd / Utah) and Aeon essayist, official university directory portrait"
+    },
+    "thom-hartmann": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Thom_Hartmann_at_2010_Chicago_Green_Fest_%28cropped%29.jpg",
+      "note": "Wikimedia Commons File:Thom_Hartmann_at_2010_Chicago_Green_Fest_(cropped).jpg",
+      "source_page": "https://en.wikipedia.org/wiki/Thom_Hartmann",
+      "provider": "wikimedia",
+      "identity_evidence": "Thom Hartmann, author of ADHD: A Hunter in a Farmer's World, Wikipedia / Wikimedia Commons portrait"
+    },
+    "tim-brown": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Interview_with_IDEO_CEO_Tim_Brown_about_innovating_together_%28Drucker_Forum_2018%29_3-5_screenshot.png/1280px-Interview_with_IDEO_CEO_Tim_Brown_about_innovating_together_%28Drucker_Forum_2018%29_3-5_screenshot.png",
+      "note": "Wikimedia Commons Drucker Forum 2018 Tim Brown portrait",
+      "source_page": "https://en.wikipedia.org/wiki/Tim_Brown_(designer)",
+      "provider": "wikimedia",
+      "identity_evidence": "Tim Brown, IDEO Chair/former CEO & design thinking author (Change by Design), Wikipedia / Wikimedia Commons portrait",
+      "crop_box": [
+        340,
+        140,
+        440,
+        440
+      ]
+    },
+    "tim-cahill": {
+      "url": "https://outsidebozeman.com/sites/default/files/styles/max_width_770px/public/legacy/TimCahillProfile.jpg.webp",
+      "note": "Outside Bozeman author profile portrait",
+      "source_page": "https://outsidebozeman.com/",
+      "provider": "website",
+      "identity_evidence": "Tim Cahill, Rolling Stone writer, Outside co-founder & author of Jaguars Ripped My Flesh (visible on book spines in photo), Outside Bozeman profile portrait",
+      "crop_box": [
+        399,
+        227,
+        190,
+        190
+      ]
+    },
+    "tim-francis": {
+      "url": "https://profitfactory.com/assets/img/tim-francis.jpg",
+      "note": "Profit Factory official bio headshot",
+      "source_page": "https://profitfactory.com/about/timfrancis/",
+      "provider": "website",
+      "identity_evidence": "Tim Francis, Profit Factory founder & 360 Delegation creator, official portrait on primary_site profitfactory.com/about/timfrancis/"
+    },
+    "tim-ingold": {
+      "url": "https://images.squarespace-cdn.com/content/v1/620e84bec02a053a037ccddc/d9cf2bc3-d691-42ce-8f63-11a0c27ac81f/%28c%29+Caroline+Dear",
+      "note": "Official website timingold.com portrait (photo by Caroline Dear)",
+      "source_page": "https://www.timingold.com/",
+      "provider": "website",
+      "identity_evidence": "Tim Ingold, British anthropologist & University of Aberdeen professor, official website timingold.com portrait",
+      "crop_box": [
+        1111,
+        351,
+        380,
+        380
+      ]
+    },
+    "tobi-lutke": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/NYC-Commerce-Tobi-L%C3%BCtki-561.jpg/1280px-NYC-Commerce-Tobi-L%C3%BCtki-561.jpg",
+      "note": "Wikimedia Commons File:NYC-Commerce-Tobi-Lütki-561.jpg",
+      "source_page": "https://en.wikipedia.org/wiki/Tobias_L%C3%BCtke",
+      "provider": "wikimedia",
+      "identity_evidence": "Tobi Lütke (Tobias Lütke), founder & CEO of Shopify, Wikipedia / Wikimedia Commons portrait"
+    },
+    "tom-morgan": {
+      "url": "https://substackcdn.com/image/fetch/$s_!MYWO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbdbfaa7b-c73a-4349-a8f9-773d67ad6287_1204x1206.png",
+      "note": "Substack author portrait from newsletter.theleading-edge.org",
+      "source_page": "https://newsletter.theleading-edge.org/",
+      "provider": "website",
+      "identity_evidence": "Tom Morgan, writer & creator of The Leading Edge newsletter & podcast (primary_site newsletter.theleading-edge.org), Substack author photo"
+    },
+    "tomas-pueyo": {
+      "url": "https://www.harrywalker.com/media/19393556/pueyo_tomas-photofredericneema-headshot1.jpg",
+      "note": "Harry Walker Agency official speaker headshot",
+      "source_page": "https://www.harrywalker.com/speakers/tomas-pueyo",
+      "provider": "website",
+      "identity_evidence": "Tomas Pueyo, author of Uncharted Territories Substack (unchartedterritories.tomaspueyo.com), Harry Walker Agency speaker portrait"
+    },
+    "utsav-mamoria": {
+      "url": "https://substackcdn.com/image/fetch/$s_!AtPG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0dfbeba2-93da-4587-b0f7-133df4df6807_3072x4080.jpeg",
+      "note": "Substack author portrait from utsavmamoria.substack.com",
+      "source_page": "https://utsavmamoria.substack.com/",
+      "provider": "website",
+      "identity_evidence": "Utsav Mamoria, author of Tumse Na Ho Paayega on utsavmamoria.substack.com (primary_site), Substack author photo",
+      "crop_box": [
+        1407,
+        1391,
+        994,
+        994
+      ]
+    },
+    "visakan-veerasamy": {
+      "url": "https://secure.gravatar.com/avatar/eb0258044c14d754c4ec19351286486b5cb4b0dbed3927a8e318a3da693d7ea3?s=500&d=identicon&r=g",
+      "note": "Gravatar portrait linked from visakanv.com",
+      "source_page": "https://visakanv.com/",
+      "provider": "website",
+      "identity_evidence": "Visakan Veerasamy, Singaporean independent writer & author of Friendly Ambitious Nerd (visakanv.com / visakanv.substack.com), Gravatar portrait"
+    },
+    "w-chan-kim": {
+      "url": "https://www.blueoceanstrategy.com/wp-content/uploads/2021/08/indv-bio-prof-kim.jpeg",
+      "note": "Official Blue Ocean Strategy author profile headshot",
+      "source_page": "https://www.blueoceanstrategy.com/authors/w-chan-kim/",
+      "provider": "website",
+      "identity_evidence": "W. Chan Kim, INSEAD strategy professor & Blue Ocean Strategy co-author, official portrait on primary_site blueoceanstrategy.com/authors/w-chan-kim/"
+    },
+    "wang-xing": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Wang_Xing_in_2009.jpg",
+      "note": "Wikimedia Commons File:Wang_Xing_in_2009.jpg",
+      "source_page": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%85%B4_(%E7%BE%8E%E5%9B%A2)",
+      "provider": "wikimedia",
+      "identity_evidence": "王兴 (Wang Xing), founder & CEO of Meituan (Xiaonei/Hainei/Fanfou), Wikipedia / Wikimedia Commons portrait"
+    },
+    "william-james": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/William_James_b1842c.jpg/1280px-William_James_b1842c.jpg",
+      "note": "Wikimedia Commons File:William_James_b1842c.jpg",
+      "source_page": "https://en.wikipedia.org/wiki/William_James",
+      "provider": "wikimedia",
+      "identity_evidence": "William James (1842-1910), American philosopher & psychologist (Pragmatism), Wikipedia / Wikimedia Commons portrait"
+    },
+    "wu-guosheng": {
+      "url": "https://wjx.seu.edu.cn/_upload/article/images/a9/29/c0246d034515b94beb776befbf52/39aafefa-b4c3-4181-a350-f575b1fc603b.png",
+      "note": "Southeast University Chien-Shiung Wu College lecture portrait of Prof. Wu Guosheng",
+      "source_page": "https://wjx.seu.edu.cn/",
+      "provider": "institution",
+      "identity_evidence": "吴国盛 (Wu Guosheng), historian of science & Tsinghua/PKU philosophy professor, Southeast University official lecture portrait"
+    },
+    "yi-fu-tuan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Yi-Fu_Tuan-Festival_international_de_g%C3%A9ographie_2012_%282%29_%28cropped%29.jpg/1280px-Yi-Fu_Tuan-Festival_international_de_g%C3%A9ographie_2012_%282%29_%28cropped%29.jpg",
+      "note": "Wikimedia Commons File:Yi-Fu_Tuan-Festival_international_de_géographie_2012_(2)_(cropped).jpg",
+      "source_page": "https://en.wikipedia.org/wiki/Yi-Fu_Tuan",
+      "provider": "wikimedia",
+      "identity_evidence": "段义孚 (Yi-Fu Tuan, 1930-2022), humanist geographer & author of Space and Place, Wikipedia / Wikimedia Commons portrait",
+      "crop_box": [
+        240,
+        140,
+        620,
+        620
+      ]
     }
   }
 }

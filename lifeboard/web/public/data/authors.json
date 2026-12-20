@@ -43,11 +43,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "bill-gates",
+          "id": "stephen-wolfram",
           "relation": "同题共鸣"
         },
         {
-          "id": "stephen-wolfram",
+          "id": "bill-gates",
           "relation": "同题共鸣"
         },
         {
@@ -55,11 +55,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "j-robert-oppenheimer",
+          "id": "joshua-wolf-shenk",
           "relation": "视角对照"
         },
         {
-          "id": "joshua-wolf-shenk",
+          "id": "karri-saarinen",
           "relation": "视角对照"
         }
       ],
@@ -1003,11 +1003,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "steve-jobs",
+          "id": "stewart-butterfield",
           "relation": "同题共鸣"
         },
         {
-          "id": "stewart-butterfield",
+          "id": "steve-jobs",
           "relation": "同题共鸣"
         },
         {
@@ -1019,7 +1019,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "jeff-bezos",
+          "id": "sam-altman",
           "relation": "视角对照"
         }
       ],
@@ -1789,15 +1789,15 @@
       "featured": false,
       "related": [
         {
+          "id": "lera-boroditsky",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "helen-pluckrose",
           "relation": "同题共鸣"
         },
         {
-          "id": "alex-danco",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "lera-boroditsky",
+          "id": "tim-ingold",
           "relation": "同题共鸣"
         },
         {
@@ -2655,15 +2655,15 @@
       "featured": true,
       "related": [
         {
-          "id": "warren-buffett",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "chip-wilson",
           "relation": "同题共鸣"
         },
         {
-          "id": "bill-gates",
+          "id": "warren-buffett",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "howard-marks",
           "relation": "同题共鸣"
         },
         {
@@ -2675,7 +2675,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "mark-zuckerberg",
+          "id": "sam-altman",
           "relation": "视角对照"
         }
       ],
@@ -3049,7 +3049,7 @@
       "name_en": "Packy McCormick",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/packy-mccormick-ink.png",
       "mark": {
         "glyph": "PM",
         "kind": "person",
@@ -3081,27 +3081,27 @@
       "featured": false,
       "related": [
         {
+          "id": "richard-feynman",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "wang-xing",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "jessica-livingston",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "bertrand-russell",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "kevin-kelly",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "haseeb-qureshi",
-          "relation": "同题共鸣"
+          "relation": "视角对照"
         },
         {
           "id": "jeff-bezos",
           "relation": "方法互补"
         },
         {
-          "id": "ben-thompson",
-          "relation": "方法互补"
-        },
-        {
-          "id": "daniel-jeffries",
+          "id": "kevin-kelly",
           "relation": "方法互补"
         }
       ],
@@ -3238,11 +3238,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "tyler-cowen",
+          "id": "jeremy-bernstein",
           "relation": "同题共鸣"
         },
         {
-          "id": "jeremy-bernstein",
+          "id": "shawn-wang",
           "relation": "同题共鸣"
         },
         {
@@ -3514,7 +3514,7 @@
       "name_en": "Lawrence Yeo",
       "kind": "person",
       "article_count": 8,
-      "avatar": null,
+      "avatar": "/avatars/lawrence-yeo-ink.png",
       "mark": {
         "glyph": "LY",
         "kind": "person",
@@ -3566,7 +3566,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "steve-jobs",
+          "id": "jeremy-bernstein",
           "relation": "视角对照"
         }
       ],
@@ -3938,27 +3938,27 @@
       "featured": true,
       "related": [
         {
+          "id": "joseph-brodsky",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "mencius",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "andrew-abbott",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "mark-manson",
           "relation": "同题共鸣"
         },
         {
-          "id": "joan-didion",
+          "id": "james-currier",
           "relation": "同题共鸣"
         },
         {
-          "id": "warren-buffett",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "luke-burgis",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "peter-drucker",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "jacob-falkovich",
+          "id": "patrick-oshaughnessy",
           "relation": "同题共鸣"
         }
       ],
@@ -4254,11 +4254,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "sven-schnieders",
+          "id": "howard-marks",
           "relation": "同题共鸣"
         },
         {
-          "id": "howard-marks",
+          "id": "sven-schnieders",
           "relation": "同题共鸣"
         },
         {
@@ -4535,11 +4535,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-simler",
+          "id": "friedrich-hayek",
           "relation": "同题共鸣"
         },
         {
-          "id": "andy-matuschak",
+          "id": "shawn-wang",
           "relation": "同题共鸣"
         },
         {
@@ -4551,7 +4551,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "patrick-collison",
+          "id": "andy-matuschak",
           "relation": "视角对照"
         }
       ],
@@ -4925,7 +4925,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alan-kay",
+          "id": "benjamin-hardy",
           "relation": "同题共鸣"
         },
         {
@@ -4933,11 +4933,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "naval-ravikant",
+          "id": "randy-pausch",
           "relation": "视角对照"
         },
         {
-          "id": "j-robert-oppenheimer",
+          "id": "bowen-h-mccoy",
           "relation": "视角对照"
         }
       ],
@@ -5168,7 +5168,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "dwarkesh-patel",
+          "id": "tim-cahill",
           "relation": "视角对照"
         }
       ],
@@ -5382,7 +5382,7 @@
       "name_en": "Tiago Forte",
       "kind": "person",
       "article_count": 5,
-      "avatar": null,
+      "avatar": "/avatars/tiago-forte-ink.png",
       "mark": {
         "glyph": "TF",
         "kind": "person",
@@ -5414,15 +5414,15 @@
       "featured": false,
       "related": [
         {
-          "id": "simon-willison",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "samuel-h-scudder",
           "relation": "同题共鸣"
         },
         {
           "id": "ronald-w-dworkin",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "luis-von-ahn",
           "relation": "同题共鸣"
         },
         {
@@ -6140,7 +6140,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "mark-zuckerberg",
+          "id": "sam-altman",
           "relation": "同题共鸣"
         },
         {
@@ -6367,11 +6367,11 @@
       "featured": true,
       "related": [
         {
-          "id": "ev-williams",
+          "id": "julian-lehr",
           "relation": "同题共鸣"
         },
         {
-          "id": "julian-lehr",
+          "id": "ev-williams",
           "relation": "同题共鸣"
         },
         {
@@ -6566,7 +6566,7 @@
       "name_en": "Adam Mastroianni",
       "kind": "person",
       "article_count": 5,
-      "avatar": null,
+      "avatar": "/avatars/adam-mastroianni-ink.png",
       "mark": {
         "glyph": "AM",
         "kind": "person",
@@ -6872,8 +6872,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "taylor-pearson",
+          "id": "john-r-boyd",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "taylor-pearson",
+          "relation": "方法互补"
         },
         {
           "id": "ben-thompson",
@@ -6881,10 +6885,6 @@
         },
         {
           "id": "charlie-munger",
-          "relation": "方法互补"
-        },
-        {
-          "id": "dan-silvestre",
           "relation": "方法互补"
         }
       ],
@@ -7214,7 +7214,7 @@
       "name_en": "Cedric Chin",
       "kind": "person",
       "article_count": 5,
-      "avatar": null,
+      "avatar": "/avatars/cedric-chin-ink.png",
       "mark": {
         "glyph": "CC",
         "kind": "person",
@@ -7515,11 +7515,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "taylor-pearson",
+          "id": "lee-fischman",
           "relation": "同题共鸣"
         },
         {
-          "id": "john-s-hammond",
+          "id": "michael-mauboussin",
           "relation": "同题共鸣"
         },
         {
@@ -7703,7 +7703,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "michael-simmons",
+          "id": "friedrich-hayek",
           "relation": "同题共鸣"
         },
         {
@@ -7715,7 +7715,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "ethan-mollick",
+          "id": "blaise-pascal",
           "relation": "视角对照"
         }
       ],
@@ -7857,7 +7857,7 @@
       "name_en": "Jerry Neumann",
       "kind": "person",
       "article_count": 3,
-      "avatar": null,
+      "avatar": "/avatars/jerry-neumann-ink.png",
       "mark": {
         "glyph": "JN",
         "kind": "person",
@@ -7889,15 +7889,15 @@
       "featured": false,
       "related": [
         {
+          "id": "wang-xing",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "li-xiang",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "jeff-bezos",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "j-robert-oppenheimer",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "melanie-perkins",
           "relation": "同题共鸣"
         },
         {
@@ -8046,7 +8046,7 @@
       "name_en": "Morgan Housel",
       "kind": "person",
       "article_count": 3,
-      "avatar": null,
+      "avatar": "/avatars/morgan-housel-ink.png",
       "mark": {
         "glyph": "MH",
         "kind": "person",
@@ -8082,11 +8082,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-kelly",
+          "id": "ephrat-livni",
           "relation": "同题共鸣"
         },
         {
-          "id": "ephrat-livni",
+          "id": "david-brooks",
           "relation": "同题共鸣"
         },
         {
@@ -8452,11 +8452,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "joan-didion",
+          "id": "malcolm-ocean",
           "relation": "同题共鸣"
         },
         {
-          "id": "taylor-pearson",
+          "id": "joan-didion",
           "relation": "同题共鸣"
         },
         {
@@ -8464,12 +8464,12 @@
           "relation": "方法互补"
         },
         {
-          "id": "alan-watts",
-          "relation": "视角对照"
+          "id": "taylor-pearson",
+          "relation": "方法互补"
         },
         {
-          "id": "paul-graham",
-          "relation": "方法互补"
+          "id": "alan-watts",
+          "relation": "视角对照"
         }
       ],
       "articles": [
@@ -8758,7 +8758,7 @@
       "name_en": "Ted Chiang",
       "kind": "person",
       "article_count": 3,
-      "avatar": null,
+      "avatar": "/avatars/ted-chiang-ink.png",
       "mark": {
         "glyph": "TC",
         "kind": "person",
@@ -8959,7 +8959,7 @@
       "name_en": "Xiang Biao",
       "kind": "person",
       "article_count": 3,
-      "avatar": null,
+      "avatar": "/avatars/xiang-biao-ink.png",
       "mark": {
         "glyph": "项",
         "kind": "person",
@@ -8999,7 +8999,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "joan-didion",
+          "id": "neil-kakkar",
           "relation": "同题共鸣"
         },
         {
@@ -9152,7 +9152,7 @@
       "name_en": "Zhang Yiming",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/zhang-yiming-ink.png",
       "mark": {
         "glyph": "张",
         "kind": "person",
@@ -9184,15 +9184,15 @@
       "featured": false,
       "related": [
         {
+          "id": "karri-saarinen",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "alexander-rose",
           "relation": "同题共鸣"
         },
         {
-          "id": "marc-randolph",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "patrick-collison",
+          "id": "li-xiang",
           "relation": "同题共鸣"
         },
         {
@@ -9204,7 +9204,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "alan-watts",
+          "id": "patrick-collison",
           "relation": "视角对照"
         }
       ],
@@ -9298,7 +9298,7 @@
       "name_en": "Agnes Callard",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/agnes-callard-ink.png",
       "mark": {
         "glyph": "AC",
         "kind": "person",
@@ -9338,7 +9338,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-simler",
+          "id": "ephrat-livni",
           "relation": "同题共鸣"
         },
         {
@@ -9480,11 +9480,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "helen-pluckrose",
+          "id": "tim-ingold",
           "relation": "同题共鸣"
         },
         {
-          "id": "tim-ingold",
+          "id": "lera-boroditsky",
           "relation": "同题共鸣"
         },
         {
@@ -9595,7 +9595,7 @@
       "name_en": "Alex Soojung-Kim Pang",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/alex-soojung-kim-pang-ink.png",
       "mark": {
         "glyph": "AP",
         "kind": "person",
@@ -9630,11 +9630,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-ek",
+          "id": "oliver-burkeman",
           "relation": "同题共鸣"
         },
         {
-          "id": "oliver-burkeman",
+          "id": "daniel-ek",
           "relation": "同题共鸣"
         },
         {
@@ -9742,7 +9742,7 @@
       "name_en": "Allen Zhang",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/allen-zhang-ink.png",
       "mark": {
         "glyph": "张",
         "kind": "person",
@@ -9890,7 +9890,7 @@
       "name_en": "Andrew Abbott",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/andrew-abbott-ink.png",
       "mark": {
         "glyph": "阿",
         "kind": "person",
@@ -9926,11 +9926,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "ronald-siegel",
+          "id": "jessica-livingston",
           "relation": "同题共鸣"
         },
         {
-          "id": "morgan-shipley",
+          "id": "ephrat-livni",
           "relation": "同题共鸣"
         },
         {
@@ -10070,15 +10070,15 @@
       "featured": false,
       "related": [
         {
-          "id": "patrick-collison",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "tyler-cowen",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "david-brooks",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "stephen-wolfram",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "richard-feynman",
           "relation": "同题共鸣"
         },
         {
@@ -10223,15 +10223,15 @@
       "featured": true,
       "related": [
         {
-          "id": "j-robert-oppenheimer",
+          "id": "li-xiang",
           "relation": "同题共鸣"
         },
         {
-          "id": "rory-sutherland",
+          "id": "j-b-s-haldane",
           "relation": "同题共鸣"
         },
         {
-          "id": "derek-sivers",
+          "id": "joel-mokyr",
           "relation": "同题共鸣"
         },
         {
@@ -10329,15 +10329,15 @@
       "featured": false,
       "related": [
         {
-          "id": "jeff-bezos",
+          "id": "john-tierney",
           "relation": "同题共鸣"
         },
         {
-          "id": "peter-drucker",
+          "id": "michael-j-prietula",
           "relation": "同题共鸣"
         },
         {
-          "id": "melanie-perkins",
+          "id": "richard-i-cook",
           "relation": "同题共鸣"
         },
         {
@@ -10475,15 +10475,15 @@
       "featured": true,
       "related": [
         {
-          "id": "jacob-falkovich",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "michele-gelfand",
           "relation": "同题共鸣"
         },
         {
-          "id": "mike-cannon-brookes",
+          "id": "jacob-falkovich",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "william-deresiewicz",
           "relation": "同题共鸣"
         },
         {
@@ -10596,7 +10596,7 @@
       "name_en": "Brian Eno",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/brian-eno-ink.png",
       "mark": {
         "glyph": "BE",
         "kind": "person",
@@ -10628,15 +10628,15 @@
       "featured": false,
       "related": [
         {
+          "id": "fred-kofman",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "maggie-appleton",
           "relation": "同题共鸣"
         },
         {
-          "id": "russell-ackoff",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "paul-graham",
+          "id": "john-salvatier",
           "relation": "同题共鸣"
         },
         {
@@ -10644,11 +10644,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "brene-brown",
+          "id": "paul-graham",
           "relation": "视角对照"
         },
         {
-          "id": "patrick-collison",
+          "id": "brene-brown",
           "relation": "视角对照"
         }
       ],
@@ -10734,15 +10734,15 @@
       "featured": false,
       "related": [
         {
-          "id": "elon-musk",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "joan-didion",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "blaise-pascal",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "david-robson",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "friedrich-hayek",
           "relation": "同题共鸣"
         },
         {
@@ -10852,7 +10852,7 @@
       "name_en": "Christopher Alexander",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/christopher-alexander-ink.png",
       "mark": {
         "glyph": "亚",
         "kind": "person",
@@ -11031,15 +11031,15 @@
       "featured": false,
       "related": [
         {
+          "id": "tobi-lutke",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "brandon-chu",
           "relation": "同题共鸣"
         },
         {
-          "id": "atul-gawande",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "daniel-ek",
+          "id": "tim-francis",
           "relation": "同题共鸣"
         },
         {
@@ -11183,11 +11183,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "andrew-huberman",
+          "id": "alan-jacobs",
           "relation": "同题共鸣"
         },
         {
-          "id": "james-clear",
+          "id": "randy-pausch",
           "relation": "同题共鸣"
         },
         {
@@ -11195,11 +11195,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "andrew-huberman",
           "relation": "视角对照"
         },
         {
-          "id": "jeff-bezos",
+          "id": "daniel-jeffries",
           "relation": "视角对照"
         }
       ],
@@ -11295,7 +11295,7 @@
       "name_en": "Dan Wang",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/dan-wang-ink.png",
       "mark": {
         "glyph": "DW",
         "kind": "person",
@@ -11327,15 +11327,15 @@
       "featured": false,
       "related": [
         {
+          "id": "david-brooks",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "ethan-evans",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "david-perell",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "chris-anderson",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "atul-gawande",
           "relation": "同题共鸣"
         },
         {
@@ -11485,15 +11485,15 @@
       "featured": true,
       "related": [
         {
+          "id": "joseph-brodsky",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "alan-watts",
           "relation": "同题共鸣"
         },
         {
-          "id": "laura-nash",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "joseph-brodsky",
+          "id": "patrick-oshaughnessy",
           "relation": "同题共鸣"
         },
         {
@@ -11599,7 +11599,7 @@
       "name_en": "David Brooks",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/david-brooks-ink.png",
       "mark": {
         "glyph": "DB",
         "kind": "person",
@@ -11632,11 +11632,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "david-perell",
+          "id": "richard-feynman",
           "relation": "同题共鸣"
         },
         {
-          "id": "tyler-cowen",
+          "id": "tim-cahill",
           "relation": "同题共鸣"
         },
         {
@@ -11853,7 +11853,7 @@
       "name_en": "Donella Meadows",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/donella-meadows-ink.png",
       "mark": {
         "glyph": "梅",
         "kind": "person",
@@ -12004,7 +12004,7 @@
       "name_en": "Dylan Field",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/dylan-field-ink.png",
       "mark": {
         "glyph": "DF",
         "kind": "person",
@@ -12040,11 +12040,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "brian-armstrong",
+          "id": "morris-chang",
           "relation": "同题共鸣"
         },
         {
-          "id": "jeff-bezos",
+          "id": "sam-altman",
           "relation": "同题共鸣"
         },
         {
@@ -12183,11 +12183,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "zhang-kaifu",
+          "id": "stewart-butterfield",
           "relation": "同题共鸣"
         },
         {
-          "id": "stewart-butterfield",
+          "id": "karri-saarinen",
           "relation": "同题共鸣"
         },
         {
@@ -12331,11 +12331,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "paul-graham",
+          "id": "jerry-neumann",
           "relation": "同题共鸣"
         },
         {
-          "id": "ben-thompson",
+          "id": "paul-graham",
           "relation": "同题共鸣"
         },
         {
@@ -12347,8 +12347,8 @@
           "relation": "视角对照"
         },
         {
-          "id": "bertrand-russell",
-          "relation": "视角对照"
+          "id": "ben-thompson",
+          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -12481,7 +12481,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "joan-didion",
+          "id": "ronald-w-dworkin",
           "relation": "同题共鸣"
         },
         {
@@ -12591,7 +12591,7 @@
       "name_en": "Georges Perec",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/georges-perec-ink.png",
       "mark": {
         "glyph": "GP",
         "kind": "person",
@@ -12726,15 +12726,15 @@
       "featured": false,
       "related": [
         {
-          "id": "mike-cannon-brookes",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "brene-brown",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "adam-grant",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "li-ka-shing",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "william-deresiewicz",
           "relation": "同题共鸣"
         },
         {
@@ -12842,7 +12842,7 @@
       "name_en": "Gurwinder Bhogal",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/gurwinder-bhogal-ink.png",
       "mark": {
         "glyph": "GB",
         "kind": "person",
@@ -12882,7 +12882,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "tim-urban",
+          "id": "nir-eyal",
           "relation": "同题共鸣"
         },
         {
@@ -12890,11 +12890,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "ethan-mollick",
+          "id": "tim-urban",
           "relation": "方法互补"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "ethan-mollick",
           "relation": "方法互补"
         }
       ],
@@ -13030,7 +13030,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "j-robert-oppenheimer",
+          "id": "malcolm-ocean",
           "relation": "同题共鸣"
         },
         {
@@ -13133,11 +13133,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "david-perell",
+          "id": "abram-demski",
           "relation": "同题共鸣"
         },
         {
-          "id": "haseeb-qureshi",
+          "id": "andy-masley",
           "relation": "同题共鸣"
         },
         {
@@ -13290,7 +13290,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alison-gopnik",
+          "id": "blaise-pascal",
           "relation": "同题共鸣"
         },
         {
@@ -13396,7 +13396,7 @@
       "name_en": "Joel Mokyr",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/joel-mokyr-ink.png",
       "mark": {
         "glyph": "JM",
         "kind": "person",
@@ -13432,11 +13432,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-kelly",
+          "id": "cate-hall",
           "relation": "同题共鸣"
         },
         {
-          "id": "atul-gawande",
+          "id": "kevin-kelly",
           "relation": "同题共鸣"
         },
         {
@@ -13502,7 +13502,7 @@
       "name_en": "Jordan Hall",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/jordan-hall-ink.png",
       "mark": {
         "glyph": "JH",
         "kind": "person",
@@ -13535,11 +13535,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "evan-thompson",
+          "id": "ezra-klein",
           "relation": "同题共鸣"
         },
         {
-          "id": "ezra-klein",
+          "id": "evan-thompson",
           "relation": "同题共鸣"
         },
         {
@@ -13645,7 +13645,7 @@
       "name_en": "Julian Shapiro",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/julian-shapiro-ink.png",
       "mark": {
         "glyph": "JS",
         "kind": "person",
@@ -13791,7 +13791,7 @@
       "name_en": "Li Xiang",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/li-xiang-ink.png",
       "mark": {
         "glyph": "李",
         "kind": "person",
@@ -13823,15 +13823,15 @@
       "featured": false,
       "related": [
         {
+          "id": "dylan-field",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "brian-armstrong",
           "relation": "同题共鸣"
         },
         {
           "id": "jeff-bezos",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "dylan-field",
           "relation": "同题共鸣"
         },
         {
@@ -13937,7 +13937,7 @@
       "name_en": "Luis von Ahn",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/luis-von-ahn-ink.png",
       "mark": {
         "glyph": "LA",
         "kind": "person",
@@ -13977,7 +13977,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "simon-willison",
+          "id": "fu-sheng",
           "relation": "同题共鸣"
         },
         {
@@ -14280,15 +14280,15 @@
       "featured": false,
       "related": [
         {
+          "id": "sam-altman",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "brian-armstrong",
           "relation": "同题共鸣"
         },
         {
-          "id": "jeff-bezos",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "sam-altman",
+          "id": "dylan-field",
           "relation": "同题共鸣"
         },
         {
@@ -14394,7 +14394,7 @@
       "name_en": "Michael Nielsen",
       "kind": "person",
       "article_count": 3,
-      "avatar": null,
+      "avatar": "/avatars/michael-nielsen-ink.png",
       "mark": {
         "glyph": "MN",
         "kind": "person",
@@ -14774,15 +14774,15 @@
       "featured": false,
       "related": [
         {
+          "id": "wang-xing",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "ethan-mollick",
           "relation": "同题共鸣"
         },
         {
           "id": "jeff-bezos",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "tim-urban",
           "relation": "同题共鸣"
         },
         {
@@ -14890,7 +14890,7 @@
       "name_en": "Randy Pausch",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/randy-pausch-ink.png",
       "mark": {
         "glyph": "波",
         "kind": "person",
@@ -14930,7 +14930,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "nate-soares",
           "relation": "同题共鸣"
         },
         {
@@ -14942,7 +14942,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "richard-dawkins",
+          "id": "daniel-jeffries",
           "relation": "视角对照"
         }
       ],
@@ -15038,7 +15038,7 @@
       "name_en": "Ray Dalio",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/ray-dalio-ink.png",
       "mark": {
         "glyph": "达",
         "kind": "person",
@@ -15074,11 +15074,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-kelly",
+          "id": "david-brooks",
           "relation": "同题共鸣"
         },
         {
-          "id": "david-brooks",
+          "id": "kevin-kelly",
           "relation": "同题共鸣"
         },
         {
@@ -15186,7 +15186,7 @@
       "name_en": "Richard Feynman",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/richard-feynman-ink.png",
       "mark": {
         "glyph": "费",
         "kind": "person",
@@ -15222,11 +15222,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "bertrand-russell",
+          "id": "stephen-wolfram",
           "relation": "同题共鸣"
         },
         {
-          "id": "atul-gawande",
+          "id": "bertrand-russell",
           "relation": "同题共鸣"
         },
         {
@@ -15332,7 +15332,7 @@
       "name_en": "Richard Hamming",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/richard-hamming-ink.png",
       "mark": {
         "glyph": "汉",
         "kind": "person",
@@ -15372,7 +15372,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "warren-buffett",
+          "id": "jimmy-soni",
           "relation": "同题共鸣"
         },
         {
@@ -15483,7 +15483,7 @@
       "name_en": "Sam Altman",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/sam-altman-ink.png",
       "mark": {
         "glyph": "SA",
         "kind": "person",
@@ -15515,15 +15515,15 @@
       "featured": false,
       "related": [
         {
-          "id": "frank-slootman",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "dylan-field",
           "relation": "同题共鸣"
         },
         {
-          "id": "mark-zuckerberg",
+          "id": "frank-slootman",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "morris-chang",
           "relation": "同题共鸣"
         },
         {
@@ -15634,7 +15634,7 @@
       "name_en": "Scott H. Young",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/scott-young-ink.png",
       "mark": {
         "glyph": "SY",
         "kind": "person",
@@ -15780,7 +15780,7 @@
       "name_en": "Seth Godin",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/seth-godin-ink.png",
       "mark": {
         "glyph": "SG",
         "kind": "person",
@@ -15966,7 +15966,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "david-perell",
+          "id": "abram-demski",
           "relation": "同题共鸣"
         },
         {
@@ -16072,7 +16072,7 @@
       "name_en": "Stephen Wolfram",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/stephen-wolfram-ink.png",
       "mark": {
         "glyph": "SW",
         "kind": "person",
@@ -16104,15 +16104,15 @@
       "featured": false,
       "related": [
         {
-          "id": "andy-matuschak",
+          "id": "ted-chiang",
           "relation": "同题共鸣"
         },
         {
-          "id": "david-perell",
+          "id": "ephrat-livni",
           "relation": "同题共鸣"
         },
         {
-          "id": "venkatesh-rao",
+          "id": "david-brooks",
           "relation": "同题共鸣"
         },
         {
@@ -16261,11 +16261,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "paul-graham",
+          "id": "morris-chang",
           "relation": "同题共鸣"
         },
         {
-          "id": "jeff-bezos",
+          "id": "tim-francis",
           "relation": "同题共鸣"
         },
         {
@@ -16277,7 +16277,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "taylor-pearson",
+          "id": "paul-graham",
           "relation": "方法互补"
         }
       ],
@@ -16376,7 +16376,7 @@
       "name_en": "Steven Pinker",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/steven-pinker-ink.png",
       "mark": {
         "glyph": "平",
         "kind": "person",
@@ -16412,11 +16412,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alison-gopnik",
+          "id": "blaise-pascal",
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-simler",
+          "id": "alison-gopnik",
           "relation": "同题共鸣"
         },
         {
@@ -16522,7 +16522,7 @@
       "name_en": "Stewart Butterfield",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/stewart-butterfield-ink.png",
       "mark": {
         "glyph": "SB",
         "kind": "person",
@@ -16555,11 +16555,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "ronald-coase",
+          "id": "li-ka-shing",
           "relation": "同题共鸣"
         },
         {
-          "id": "brian-chesky",
+          "id": "kazuo-inamori",
           "relation": "同题共鸣"
         },
         {
@@ -16665,7 +16665,7 @@
       "name_en": "William Deresiewicz",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/william-deresiewicz-ink.png",
       "mark": {
         "glyph": "WD",
         "kind": "person",
@@ -16701,11 +16701,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "brene-brown",
+          "id": "john-odonohue",
           "relation": "同题共鸣"
         },
         {
-          "id": "simon-sinek",
+          "id": "adam-mastroianni",
           "relation": "同题共鸣"
         },
         {
@@ -16925,7 +16925,7 @@
       "name_en": "Aaron Swartz",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/aaron-swartz-ink.png",
       "mark": {
         "glyph": "AS",
         "kind": "person",
@@ -16957,15 +16957,15 @@
       "featured": false,
       "related": [
         {
-          "id": "steve-jobs",
+          "id": "karri-saarinen",
           "relation": "同题共鸣"
         },
         {
-          "id": "glenna-gerard",
+          "id": "john-p-kotter",
           "relation": "同题共鸣"
         },
         {
-          "id": "chris-anderson",
+          "id": "javier-grillo-marxuach",
           "relation": "同题共鸣"
         },
         {
@@ -17037,7 +17037,7 @@
       "name_en": "Abram Demski",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/abram-demski-ink.png",
       "mark": {
         "glyph": "AD",
         "kind": "person",
@@ -17066,11 +17066,11 @@
       "featured": false,
       "related": [
         {
-          "id": "santiago-ramon-y-cajal",
+          "id": "brie-wolfson",
           "relation": "同题共鸣"
         },
         {
-          "id": "brie-wolfson",
+          "id": "santiago-ramon-y-cajal",
           "relation": "同题共鸣"
         },
         {
@@ -17177,15 +17177,15 @@
       "featured": false,
       "related": [
         {
+          "id": "jonathan-rowson",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "kaj-sotala",
           "relation": "同题共鸣"
         },
         {
           "id": "ronald-siegel",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "dai-jinhua",
           "relation": "同题共鸣"
         },
         {
@@ -17362,7 +17362,7 @@
       "name_en": "Adam Garfinkle",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/adam-garfinkle-ink.png",
       "mark": {
         "glyph": "AG",
         "kind": "person",
@@ -17401,7 +17401,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "atul-gawande",
+          "id": "rob-goodman",
           "relation": "同题共鸣"
         },
         {
@@ -17467,7 +17467,7 @@
       "name_en": "Adam Grant",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/adam-grant-ink.png",
       "mark": {
         "glyph": "AG",
         "kind": "person",
@@ -17499,15 +17499,15 @@
       "featured": false,
       "related": [
         {
-          "id": "glenna-gerard",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "bronwyn-fryer",
           "relation": "同题共鸣"
         },
         {
           "id": "anne-raimondi",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "daniel-goleman",
           "relation": "同题共鸣"
         },
         {
@@ -17573,7 +17573,7 @@
       "name_en": "Alan Jacobs",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/alan-jacobs-ink.png",
       "mark": {
         "glyph": "AJ",
         "kind": "person",
@@ -17605,15 +17605,15 @@
       "featured": false,
       "related": [
         {
+          "id": "debbie-sorensen",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "oliver-burkeman",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "andrew-huberman",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "tulika-bahadur",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "sarah-perry",
           "relation": "同题共鸣"
         },
         {
@@ -17685,7 +17685,7 @@
       "name_en": "Alex McCann",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/alex-mccann-ink.png",
       "mark": {
         "glyph": "AM",
         "kind": "person",
@@ -17721,12 +17721,16 @@
           "relation": "同题共鸣"
         },
         {
+          "id": "elna-schutz",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "morgan-shipley",
           "relation": "同题共鸣"
         },
         {
           "id": "alan-watts",
-          "relation": "同题共鸣"
+          "relation": "视角对照"
         },
         {
           "id": "tim-urban",
@@ -17735,10 +17739,6 @@
         {
           "id": "bertrand-russell",
           "relation": "视角对照"
-        },
-        {
-          "id": "ethan-mollick",
-          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -17791,7 +17791,7 @@
       "name_en": "Alex Murrell",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/alex-murrell-ink.png",
       "mark": {
         "glyph": "AM",
         "kind": "person",
@@ -17827,11 +17827,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "haseeb-qureshi",
+          "id": "richard-feynman",
           "relation": "同题共鸣"
         },
         {
-          "id": "zhang-kaifu",
+          "id": "haseeb-qureshi",
           "relation": "同题共鸣"
         },
         {
@@ -18008,7 +18008,7 @@
       "name_en": "Alexandra Schwartz",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/alexandra-schwartz-ink.png",
       "mark": {
         "glyph": "AS",
         "kind": "person",
@@ -18037,15 +18037,15 @@
       "featured": false,
       "related": [
         {
-          "id": "ronald-siegel",
+          "id": "david-brooks",
           "relation": "同题共鸣"
         },
         {
-          "id": "tulika-bahadur",
+          "id": "elna-schutz",
           "relation": "同题共鸣"
         },
         {
-          "id": "david-foster-wallace",
+          "id": "howard-schubiner",
           "relation": "同题共鸣"
         },
         {
@@ -18116,7 +18116,7 @@
       "name_en": "Alisa Cohn",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/alisa-cohn-ink.png",
       "mark": {
         "glyph": "AC",
         "kind": "person",
@@ -18252,11 +18252,11 @@
       "featured": false,
       "related": [
         {
-          "id": "kaj-sotala",
+          "id": "julie-beck",
           "relation": "同题共鸣"
         },
         {
-          "id": "julie-beck",
+          "id": "kaj-sotala",
           "relation": "同题共鸣"
         },
         {
@@ -18331,7 +18331,7 @@
       "name_en": "alkjash",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/alkjash-ink.png",
       "mark": {
         "glyph": "AL",
         "kind": "person",
@@ -18363,15 +18363,15 @@
       "featured": false,
       "related": [
         {
+          "id": "malcolm-ocean",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "tulika-bahadur",
           "relation": "同题共鸣"
         },
         {
-          "id": "morgan-shipley",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "david-foster-wallace",
+          "id": "oliver-burkeman",
           "relation": "同题共鸣"
         },
         {
@@ -18437,7 +18437,7 @@
       "name_en": "Amy Hoy",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/amy-hoy-ink.png",
       "mark": {
         "glyph": "AH",
         "kind": "person",
@@ -18477,7 +18477,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "derek-sivers",
+          "id": "cate-hall",
           "relation": "同题共鸣"
         },
         {
@@ -18549,7 +18549,7 @@
       "name_en": "Andrew McLuhan",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/andrew-mcluhan-ink.png",
       "mark": {
         "glyph": "AM",
         "kind": "person",
@@ -18584,11 +18584,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-simler",
+          "id": "neil-kakkar",
           "relation": "同题共鸣"
         },
         {
-          "id": "zhang-kaifu",
+          "id": "ted-chiang",
           "relation": "同题共鸣"
         },
         {
@@ -18660,7 +18660,7 @@
       "name_en": "Andrew Solomon",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/andrew-solomon-ink.png",
       "mark": {
         "glyph": "所",
         "kind": "person",
@@ -18695,11 +18695,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jacob-falkovich",
+          "id": "richard-schwartz",
           "relation": "同题共鸣"
         },
         {
-          "id": "richard-schwartz",
+          "id": "david-robson",
           "relation": "同题共鸣"
         },
         {
@@ -18766,7 +18766,7 @@
       "name_en": "Andy Masley",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/andy-masley-ink.png",
       "mark": {
         "glyph": "AM",
         "kind": "person",
@@ -18910,11 +18910,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "herbert-simon",
+          "id": "jimmy-soni",
           "relation": "同题共鸣"
         },
         {
-          "id": "jimmy-soni",
+          "id": "herbert-simon",
           "relation": "同题共鸣"
         },
         {
@@ -18922,11 +18922,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "dwarkesh-patel",
+          "id": "tim-cahill",
           "relation": "视角对照"
         },
         {
-          "id": "tyler-cowen",
+          "id": "samuel-h-scudder",
           "relation": "视角对照"
         }
       ],
@@ -19382,7 +19382,7 @@
       "name_en": "Anne Raimondi",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/anne-raimondi-ink.png",
       "mark": {
         "glyph": "AR",
         "kind": "person",
@@ -19422,7 +19422,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "john-j-gabarro",
+          "id": "daniel-goleman",
           "relation": "同题共鸣"
         },
         {
@@ -19493,7 +19493,7 @@
       "name_en": "Anne-Laure Le Cunff",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/anne-laure-le-cunff-ink.png",
       "mark": {
         "glyph": "AC",
         "kind": "person",
@@ -19525,15 +19525,15 @@
       "featured": false,
       "related": [
         {
+          "id": "kurt-armstrong",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "tyler-cowen",
           "relation": "同题共鸣"
         },
         {
-          "id": "jason-pargin",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "simon-willison",
+          "id": "michael-nielsen",
           "relation": "同题共鸣"
         },
         {
@@ -19604,7 +19604,7 @@
       "name_en": "Anne-Marie Slaughter",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/anne-marie-slaughter-ink.png",
       "mark": {
         "glyph": "AS",
         "kind": "person",
@@ -19636,15 +19636,15 @@
       "featured": false,
       "related": [
         {
-          "id": "clay-christensen",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "glenna-gerard",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "david-robson",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "javier-grillo-marxuach",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "michael-j-prietula",
           "relation": "同题共鸣"
         },
         {
@@ -19755,8 +19755,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "naval-ravikant",
+          "id": "dylan-field",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "naval-ravikant",
+          "relation": "方法互补"
         },
         {
           "id": "patrick-collison",
@@ -19764,10 +19768,6 @@
         },
         {
           "id": "james-clear",
-          "relation": "方法互补"
-        },
-        {
-          "id": "taylor-pearson",
           "relation": "方法互补"
         }
       ],
@@ -19826,7 +19826,7 @@
       "name_en": "Arnold Bennett",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/arnold-bennett-ink.png",
       "mark": {
         "glyph": "AB",
         "kind": "person",
@@ -19857,11 +19857,11 @@
       "featured": false,
       "related": [
         {
-          "id": "marc-randolph",
+          "id": "malcolm-ocean",
           "relation": "同题共鸣"
         },
         {
-          "id": "malcolm-ocean",
+          "id": "marc-randolph",
           "relation": "同题共鸣"
         },
         {
@@ -19930,7 +19930,7 @@
       "name_en": "Arthur Schopenhauer",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/arthur-schopenhauer-ink.png",
       "mark": {
         "glyph": "叔",
         "kind": "person",
@@ -20066,15 +20066,15 @@
       "featured": false,
       "related": [
         {
-          "id": "adam-elkus",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "mihir-a-desai",
           "relation": "同题共鸣"
         },
         {
-          "id": "clay-christensen",
+          "id": "adam-elkus",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "julian-shapiro",
           "relation": "同题共鸣"
         },
         {
@@ -20145,7 +20145,7 @@
       "name_en": "Barry Schwartz",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/barry-schwartz-ink.png",
       "mark": {
         "glyph": "BS",
         "kind": "person",
@@ -20256,7 +20256,7 @@
       "name_en": "Ben Horowitz",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/ben-horowitz-ink.png",
       "mark": {
         "glyph": "BH",
         "kind": "person",
@@ -20363,7 +20363,7 @@
       "name_en": "Benjamin Hardy",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/benjamin-hardy-ink.png",
       "mark": {
         "glyph": "BH",
         "kind": "person",
@@ -20403,7 +20403,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "james-clear",
+          "id": "alan-jacobs",
           "relation": "同题共鸣"
         },
         {
@@ -20411,11 +20411,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "simon-willison",
+          "id": "james-clear",
           "relation": "视角对照"
         },
         {
-          "id": "paul-graham",
+          "id": "simon-willison",
           "relation": "视角对照"
         }
       ],
@@ -20511,11 +20511,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "venkatesh-rao",
+          "id": "cedric-chin",
           "relation": "同题共鸣"
         },
         {
-          "id": "ben-thompson",
+          "id": "venkatesh-rao",
           "relation": "同题共鸣"
         },
         {
@@ -20619,15 +20619,15 @@
       "featured": false,
       "related": [
         {
-          "id": "peter-drucker",
+          "id": "alex-mccann",
           "relation": "同题共鸣"
         },
         {
-          "id": "james-carse",
+          "id": "adam-grant",
           "relation": "同题共鸣"
         },
         {
-          "id": "ethan-mollick",
+          "id": "karri-saarinen",
           "relation": "同题共鸣"
         },
         {
@@ -20693,7 +20693,7 @@
       "name_en": "Blaise Pascal",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/blaise-pascal-ink.png",
       "mark": {
         "glyph": "帕",
         "kind": "person",
@@ -20725,15 +20725,15 @@
       "featured": false,
       "related": [
         {
+          "id": "julie-beck",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "kaj-sotala",
           "relation": "同题共鸣"
         },
         {
           "id": "joan-didion",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "julie-beck",
           "relation": "同题共鸣"
         },
         {
@@ -20799,7 +20799,7 @@
       "name_en": "Bowen H. McCoy",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/bowen-h-mccoy-ink.png",
       "mark": {
         "glyph": "BM",
         "kind": "person",
@@ -20836,7 +20836,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "brian-armstrong",
+          "id": "john-p-kotter",
           "relation": "同题共鸣"
         },
         {
@@ -20907,7 +20907,7 @@
       "name_en": "Bret Victor",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/bret-victor-ink.png",
       "mark": {
         "glyph": "BV",
         "kind": "person",
@@ -20938,15 +20938,15 @@
       "featured": false,
       "related": [
         {
+          "id": "chip-huyen",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "simon-sinek",
           "relation": "同题共鸣"
         },
         {
           "id": "haseeb-qureshi",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "henrik-werdelin",
           "relation": "同题共鸣"
         },
         {
@@ -21044,15 +21044,15 @@
       "featured": false,
       "related": [
         {
+          "id": "dylan-field",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "jeff-bezos",
           "relation": "同题共鸣"
         },
         {
-          "id": "mark-zuckerberg",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "dylan-field",
+          "id": "li-xiang",
           "relation": "同题共鸣"
         },
         {
@@ -21154,15 +21154,15 @@
       "featured": false,
       "related": [
         {
+          "id": "tim-francis",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "frank-slootman",
           "relation": "同题共鸣"
         },
         {
           "id": "steve-jobs",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "mark-zuckerberg",
           "relation": "同题共鸣"
         },
         {
@@ -21228,7 +21228,7 @@
       "name_en": "Brie Wolfson",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/brie-wolfson-ink.png",
       "mark": {
         "glyph": "BW",
         "kind": "person",
@@ -21268,7 +21268,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "santiago-ramon-y-cajal",
+          "id": "nabeel-qureshi",
           "relation": "同题共鸣"
         },
         {
@@ -21339,7 +21339,7 @@
       "name_en": "Bronwyn Fryer",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/bronwyn-fryer-ink.png",
       "mark": {
         "glyph": "BF",
         "kind": "person",
@@ -21375,11 +21375,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "glenna-gerard",
+          "id": "daniel-goleman",
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-goleman",
+          "id": "anne-raimondi",
           "relation": "同题共鸣"
         },
         {
@@ -21476,15 +21476,15 @@
       "featured": false,
       "related": [
         {
-          "id": "marshall-mcluhan",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "scott-aaronson",
           "relation": "同题共鸣"
         },
         {
           "id": "douglas-r-hofstadter",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "marshall-mcluhan",
           "relation": "同题共鸣"
         },
         {
@@ -21556,7 +21556,7 @@
       "name_en": "Carl Rogers",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/carl-rogers-ink.png",
       "mark": {
         "glyph": "罗",
         "kind": "person",
@@ -21595,7 +21595,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "morgan-shipley",
+          "id": "randy-pausch",
           "relation": "同题共鸣"
         },
         {
@@ -21662,7 +21662,7 @@
       "name_en": "Cate Hall",
       "kind": "person",
       "article_count": 3,
-      "avatar": null,
+      "avatar": "/avatars/cate-hall-ink.png",
       "mark": {
         "glyph": "CH",
         "kind": "person",
@@ -21694,15 +21694,15 @@
       "featured": false,
       "related": [
         {
+          "id": "stanley-kubrick",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "steve-jobs",
           "relation": "同题共鸣"
         },
         {
           "id": "patrick-collison",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "stanley-kubrick",
           "relation": "同题共鸣"
         },
         {
@@ -21714,7 +21714,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "mark-zuckerberg",
+          "id": "li-xiang",
           "relation": "视角对照"
         }
       ],
@@ -21885,15 +21885,15 @@
       "featured": false,
       "related": [
         {
-          "id": "tulika-bahadur",
+          "id": "john-tierney",
           "relation": "同题共鸣"
         },
         {
-          "id": "andrew-huberman",
+          "id": "joe-zadeh",
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-ek",
+          "id": "oliver-burkeman",
           "relation": "同题共鸣"
         },
         {
@@ -21905,7 +21905,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "simon-willison",
+          "id": "andrew-huberman",
           "relation": "视角对照"
         }
       ],
@@ -21958,7 +21958,7 @@
       "name_en": "Celine Nguyen",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/celine-nguyen-ink.png",
       "mark": {
         "glyph": "CN",
         "kind": "person",
@@ -21989,15 +21989,15 @@
       "featured": false,
       "related": [
         {
+          "id": "tobi-lutke",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "alex-soojung-kim-pang",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "catherine-mccarthy",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "tony-schwartz",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "daniel-ek",
           "relation": "同题共鸣"
         },
         {
@@ -22064,7 +22064,7 @@
       "name_en": "Chen Jiaying",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/chen-jiaying-ink.png",
       "mark": {
         "glyph": "陈",
         "kind": "person",
@@ -22175,7 +22175,7 @@
       "name_en": "Chip Huyen",
       "kind": "person",
       "article_count": 3,
-      "avatar": null,
+      "avatar": "/avatars/chip-huyen-ink.png",
       "mark": {
         "glyph": "CH",
         "kind": "person",
@@ -22207,15 +22207,15 @@
       "featured": false,
       "related": [
         {
-          "id": "ethan-mollick",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "packy-mccormick",
           "relation": "同题共鸣"
         },
         {
-          "id": "marc-andreessen",
+          "id": "ethan-mollick",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "lawrence-yeo",
           "relation": "同题共鸣"
         },
         {
@@ -22361,7 +22361,7 @@
       "name_en": "Chip Wilson",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/chip-wilson-ink.png",
       "mark": {
         "glyph": "CW",
         "kind": "person",
@@ -22393,15 +22393,15 @@
       "featured": false,
       "related": [
         {
-          "id": "applied-divinity-studies",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "duan-yongping",
           "relation": "同题共鸣"
         },
         {
-          "id": "ev-williams",
+          "id": "applied-divinity-studies",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "nassim-taleb",
           "relation": "同题共鸣"
         },
         {
@@ -22504,7 +22504,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "russell-ackoff",
+          "id": "michael-j-prietula",
           "relation": "同题共鸣"
         },
         {
@@ -22602,11 +22602,11 @@
       "featured": false,
       "related": [
         {
-          "id": "santiago-ramon-y-cajal",
+          "id": "brie-wolfson",
           "relation": "同题共鸣"
         },
         {
-          "id": "brie-wolfson",
+          "id": "santiago-ramon-y-cajal",
           "relation": "同题共鸣"
         },
         {
@@ -22716,7 +22716,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jacob-falkovich",
+          "id": "anne-marie-slaughter",
           "relation": "同题共鸣"
         },
         {
@@ -22819,15 +22819,15 @@
       "featured": false,
       "related": [
         {
-          "id": "dai-jinhua",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "rosie-spinks",
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-simler",
+          "id": "dai-jinhua",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "yi-fu-tuan",
           "relation": "同题共鸣"
         },
         {
@@ -22933,8 +22933,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "jonathan-rowson",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "daniel-jeffries",
+          "relation": "视角对照"
         },
         {
           "id": "richard-dawkins",
@@ -22942,10 +22946,6 @@
         },
         {
           "id": "ethan-mollick",
-          "relation": "视角对照"
-        },
-        {
-          "id": "andrew-huberman",
           "relation": "视角对照"
         }
       ],
@@ -23004,7 +23004,7 @@
       "name_en": "Craig Mod",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/craig-mod-ink.png",
       "mark": {
         "glyph": "CM",
         "kind": "person",
@@ -23409,11 +23409,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "simon-willison",
+          "id": "ted-chiang",
           "relation": "同题共鸣"
         },
         {
-          "id": "henrik-karlsson",
+          "id": "simon-willison",
           "relation": "同题共鸣"
         },
         {
@@ -23560,7 +23560,7 @@
       "name_en": "Dan Shipper",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/dan-shipper-ink.png",
       "mark": {
         "glyph": "DS",
         "kind": "person",
@@ -23595,11 +23595,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "henrik-werdelin",
+          "id": "randy-pausch",
           "relation": "同题共鸣"
         },
         {
-          "id": "randy-pausch",
+          "id": "italo-calvino",
           "relation": "同题共鸣"
         },
         {
@@ -23666,7 +23666,7 @@
       "name_en": "Daniel Duane",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/daniel-duane-ink.png",
       "mark": {
         "glyph": "DD",
         "kind": "person",
@@ -23702,12 +23702,16 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alan-watts",
+          "id": "joshua-wolf-shenk",
           "relation": "同题共鸣"
         },
         {
-          "id": "morgan-shipley",
+          "id": "adam-mastroianni",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "alan-watts",
+          "relation": "视角对照"
         },
         {
           "id": "tim-urban",
@@ -23715,10 +23719,6 @@
         },
         {
           "id": "andrew-huberman",
-          "relation": "方法互补"
-        },
-        {
-          "id": "ethan-mollick",
           "relation": "方法互补"
         }
       ],
@@ -23885,7 +23885,7 @@
       "name_en": "Daniel F. Chambliss",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/daniel-f-chambliss-ink.png",
       "mark": {
         "glyph": "DC",
         "kind": "person",
@@ -23916,15 +23916,15 @@
       "featured": false,
       "related": [
         {
-          "id": "jason-pargin",
+          "id": "michael-nielsen",
           "relation": "同题共鸣"
         },
         {
-          "id": "santiago-ramon-y-cajal",
+          "id": "brie-wolfson",
           "relation": "同题共鸣"
         },
         {
-          "id": "david-perell",
+          "id": "cate-hall",
           "relation": "同题共鸣"
         },
         {
@@ -23990,7 +23990,7 @@
       "name_en": "Daniel Goleman",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/daniel-goleman-ink.png",
       "mark": {
         "glyph": "DG",
         "kind": "person",
@@ -24026,11 +24026,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "john-j-gabarro",
+          "id": "javier-grillo-marxuach",
           "relation": "同题共鸣"
         },
         {
-          "id": "glenna-gerard",
+          "id": "bronwyn-fryer",
           "relation": "同题共鸣"
         },
         {
@@ -24101,7 +24101,7 @@
       "name_en": "Daniel Kahneman",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/daniel-kahneman-ink.png",
       "mark": {
         "glyph": "卡",
         "kind": "person",
@@ -24212,7 +24212,7 @@
       "name_en": "David Chapman",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/david-chapman-ink.png",
       "mark": {
         "glyph": "DC",
         "kind": "person",
@@ -24244,15 +24244,15 @@
       "featured": false,
       "related": [
         {
+          "id": "robert-cialdini",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
-          "id": "ben-thompson",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "dai-jinhua",
+          "id": "yi-fu-tuan",
           "relation": "同题共鸣"
         },
         {
@@ -24264,7 +24264,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "venkatesh-rao",
+          "id": "ben-thompson",
           "relation": "方法互补"
         }
       ],
@@ -24318,7 +24318,7 @@
       "name_en": "David Dunning",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/david-dunning-ink.png",
       "mark": {
         "glyph": "DD",
         "kind": "person",
@@ -24350,15 +24350,15 @@
       "featured": false,
       "related": [
         {
-          "id": "taylor-pearson",
+          "id": "ralph-l-keeney",
           "relation": "同题共鸣"
         },
         {
-          "id": "j-robert-oppenheimer",
+          "id": "abram-demski",
           "relation": "同题共鸣"
         },
         {
-          "id": "henrik-karlsson",
+          "id": "n-gregory-mankiw",
           "relation": "同题共鸣"
         },
         {
@@ -24454,15 +24454,15 @@
       "featured": false,
       "related": [
         {
+          "id": "alexandra-schwartz",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "ronald-siegel",
           "relation": "同题共鸣"
         },
         {
-          "id": "morgan-shipley",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "andrew-huberman",
+          "id": "debbie-sorensen",
           "relation": "同题共鸣"
         },
         {
@@ -24470,12 +24470,12 @@
           "relation": "方法互补"
         },
         {
-          "id": "alan-watts",
-          "relation": "视角对照"
+          "id": "andrew-huberman",
+          "relation": "方法互补"
         },
         {
-          "id": "dan-silvestre",
-          "relation": "方法互补"
+          "id": "alan-watts",
+          "relation": "视角对照"
         }
       ],
       "articles": [
@@ -24559,15 +24559,15 @@
       "featured": false,
       "related": [
         {
+          "id": "mark-monmonier",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "zhang-kaifu",
           "relation": "同题共鸣"
         },
         {
           "id": "kevin-simler",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "j-robert-oppenheimer",
           "relation": "同题共鸣"
         },
         {
@@ -24633,7 +24633,7 @@
       "name_en": "David Manheim",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/david-manheim-ink.png",
       "mark": {
         "glyph": "DM",
         "kind": "person",
@@ -24665,15 +24665,15 @@
       "featured": false,
       "related": [
         {
+          "id": "ted-chiang",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "atul-gawande",
           "relation": "同题共鸣"
         },
         {
-          "id": "john-s-hammond",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "zhang-kaifu",
+          "id": "mark-monmonier",
           "relation": "同题共鸣"
         },
         {
@@ -24744,7 +24744,7 @@
       "name_en": "David Robson",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/david-robson-ink.png",
       "mark": {
         "glyph": "DR",
         "kind": "person",
@@ -24784,7 +24784,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "brene-brown",
+          "id": "anne-marie-slaughter",
           "relation": "同题共鸣"
         },
         {
@@ -24849,7 +24849,7 @@
       "name_en": "Debbie Sorensen",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/debbie-sorensen-ink.png",
       "mark": {
         "glyph": "DS",
         "kind": "person",
@@ -24881,15 +24881,15 @@
       "featured": false,
       "related": [
         {
+          "id": "oliver-burkeman",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "andrew-huberman",
           "relation": "同题共鸣"
         },
         {
           "id": "tulika-bahadur",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "oliver-burkeman",
           "relation": "同题共鸣"
         },
         {
@@ -24956,7 +24956,7 @@
       "name_en": "Deborah M Gordon",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/deborah-m-gordon-ink.png",
       "mark": {
         "glyph": "DG",
         "kind": "person",
@@ -24991,11 +24991,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alexander-rose",
+          "id": "john-brockman",
           "relation": "同题共鸣"
         },
         {
-          "id": "ronald-coase",
+          "id": "leonard-e-read",
           "relation": "同题共鸣"
         },
         {
@@ -25062,7 +25062,7 @@
       "name_en": "Delian Asparouhov",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/delian-asparouhov-ink.png",
       "mark": {
         "glyph": "DA",
         "kind": "person",
@@ -25168,7 +25168,7 @@
       "name_en": "Devin Kelly",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/devin-kelly-ink.png",
       "mark": {
         "glyph": "DK",
         "kind": "person",
@@ -25204,11 +25204,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alan-watts",
+          "id": "debbie-sorensen",
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "frederick-wiseman",
           "relation": "同题共鸣"
         },
         {
@@ -25308,11 +25308,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-ek",
+          "id": "aaron-swartz",
           "relation": "同题共鸣"
         },
         {
-          "id": "cyril-northcote-parkinson",
+          "id": "daniel-ek",
           "relation": "同题共鸣"
         },
         {
@@ -25409,15 +25409,15 @@
       "featured": false,
       "related": [
         {
-          "id": "patrick-collison",
+          "id": "li-xiang",
           "relation": "同题共鸣"
         },
         {
-          "id": "mark-zuckerberg",
+          "id": "morris-chang",
           "relation": "同题共鸣"
         },
         {
-          "id": "frank-slootman",
+          "id": "zhang-yiming",
           "relation": "同题共鸣"
         },
         {
@@ -25425,11 +25425,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "brene-brown",
-          "relation": "方法互补"
+          "id": "patrick-collison",
+          "relation": "视角对照"
         },
         {
-          "id": "ben-thompson",
+          "id": "brene-brown",
           "relation": "方法互补"
         }
       ],
@@ -25489,7 +25489,7 @@
       "name_en": "Douglas R. Hofstadter",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/douglas-r-hofstadter-ink.png",
       "mark": {
         "glyph": "DH",
         "kind": "person",
@@ -25521,15 +25521,15 @@
       "featured": false,
       "related": [
         {
+          "id": "scott-aaronson",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "c-thi-nguyen",
           "relation": "同题共鸣"
         },
         {
           "id": "marshall-mcluhan",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "scott-aaronson",
           "relation": "同题共鸣"
         },
         {
@@ -25595,7 +25595,7 @@
       "name_en": "Drew Austin",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/drew-austin-ink.png",
       "mark": {
         "glyph": "DA",
         "kind": "person",
@@ -25634,7 +25634,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "sarah-perry",
+          "id": "neil-kakkar",
           "relation": "同题共鸣"
         },
         {
@@ -25700,7 +25700,7 @@
       "name_en": "Drew Houston",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/drew-houston-ink.png",
       "mark": {
         "glyph": "休",
         "kind": "person",
@@ -25811,7 +25811,7 @@
       "name_en": "Duan Yongping",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/duan-yongping-ink.png",
       "mark": {
         "glyph": "段",
         "kind": "person",
@@ -25946,6 +25946,10 @@
       "featured": false,
       "related": [
         {
+          "id": "adam-grant",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "elon-musk",
           "relation": "同题共鸣"
         },
@@ -25955,7 +25959,7 @@
         },
         {
           "id": "alex-danco",
-          "relation": "同题共鸣"
+          "relation": "视角对照"
         },
         {
           "id": "charlie-munger",
@@ -25963,10 +25967,6 @@
         },
         {
           "id": "brene-brown",
-          "relation": "视角对照"
-        },
-        {
-          "id": "paul-graham",
           "relation": "视角对照"
         }
       ],
@@ -26131,7 +26131,7 @@
       "name_en": "E. M. Forster",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/e-m-forster-ink.png",
       "mark": {
         "glyph": "福",
         "kind": "person",
@@ -26166,11 +26166,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-simler",
+          "id": "joshua-wolf-shenk",
           "relation": "同题共鸣"
         },
         {
-          "id": "joshua-wolf-shenk",
+          "id": "yi-fu-tuan",
           "relation": "同题共鸣"
         },
         {
@@ -26241,7 +26241,7 @@
       "name_en": "Edward Jay Epstein",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/edward-jay-epstein-ink.png",
       "mark": {
         "glyph": "EE",
         "kind": "person",
@@ -26273,11 +26273,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "russell-roberts",
+          "id": "john-rosengren",
           "relation": "同题共鸣"
         },
         {
-          "id": "michael-hudson",
+          "id": "russell-roberts",
           "relation": "同题共鸣"
         },
         {
@@ -26374,15 +26374,15 @@
       "featured": false,
       "related": [
         {
+          "id": "ted-chiang",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "mark-monmonier",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "kevin-simler",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "zhang-kaifu",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "j-robert-oppenheimer",
           "relation": "同题共鸣"
         },
         {
@@ -26448,7 +26448,7 @@
       "name_en": "Elna Schütz",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/elna-schutz-ink.png",
       "mark": {
         "glyph": "ET",
         "kind": "person",
@@ -26484,11 +26484,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "ronald-siegel",
+          "id": "joseph-brodsky",
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "ronald-siegel",
           "relation": "同题共鸣"
         },
         {
@@ -26553,7 +26553,7 @@
       "name_en": "Ephrat Livni",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/ephrat-livni-ink.png",
       "mark": {
         "glyph": "EL",
         "kind": "person",
@@ -26589,11 +26589,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "tyler-cowen",
+          "id": "alan-jacobs",
           "relation": "同题共鸣"
         },
         {
-          "id": "atul-gawande",
+          "id": "tyler-cowen",
           "relation": "同题共鸣"
         },
         {
@@ -26691,15 +26691,15 @@
       "featured": false,
       "related": [
         {
+          "id": "nabeel-qureshi",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "taylor-pearson",
           "relation": "同题共鸣"
         },
         {
-          "id": "isaac-asimov",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "santiago-ramon-y-cajal",
+          "id": "abram-demski",
           "relation": "同题共鸣"
         },
         {
@@ -26766,7 +26766,7 @@
       "name_en": "Erich Fromm",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/erich-fromm-ink.png",
       "mark": {
         "glyph": "弗",
         "kind": "person",
@@ -26798,11 +26798,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "clay-christensen",
+          "id": "patrick-ewers",
           "relation": "同题共鸣"
         },
         {
-          "id": "patrick-ewers",
+          "id": "yi-fu-tuan",
           "relation": "同题共鸣"
         },
         {
@@ -26814,7 +26814,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "tim-urban",
+          "id": "daniel-goleman",
           "relation": "方法互补"
         }
       ],
@@ -26869,7 +26869,7 @@
       "name_en": "Ethan Evans",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/ethan-evans-ink.png",
       "mark": {
         "glyph": "EE",
         "kind": "person",
@@ -26905,11 +26905,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "russell-ackoff",
+          "id": "adam-grant",
           "relation": "同题共鸣"
         },
         {
-          "id": "patrick-collison",
+          "id": "richard-i-cook",
           "relation": "同题共鸣"
         },
         {
@@ -26921,7 +26921,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "herbert-simon",
+          "id": "patrick-collison",
           "relation": "视角对照"
         }
       ],
@@ -27011,11 +27011,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "warren-buffett",
+          "id": "mencius",
           "relation": "同题共鸣"
         },
         {
-          "id": "tim-urban",
+          "id": "drew-houston",
           "relation": "同题共鸣"
         },
         {
@@ -27220,15 +27220,15 @@
       "featured": false,
       "related": [
         {
-          "id": "plato",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "ezra-klein",
           "relation": "同题共鸣"
         },
         {
           "id": "mike-travers",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "william-james",
           "relation": "同题共鸣"
         },
         {
@@ -27294,7 +27294,7 @@
       "name_en": "Ezra Klein",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/ezra-klein-ink.png",
       "mark": {
         "glyph": "EK",
         "kind": "person",
@@ -27327,11 +27327,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "evan-thompson",
+          "id": "mike-travers",
           "relation": "同题共鸣"
         },
         {
-          "id": "plato",
+          "id": "jordan-hall",
           "relation": "同题共鸣"
         },
         {
@@ -27510,7 +27510,7 @@
       "name_en": "Fred Kofman",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/fred-kofman-ink.png",
       "mark": {
         "glyph": "FK",
         "kind": "person",
@@ -27546,11 +27546,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "chris-anderson",
+          "id": "daniel-goleman",
           "relation": "同题共鸣"
         },
         {
-          "id": "john-s-hammond",
+          "id": "javier-grillo-marxuach",
           "relation": "同题共鸣"
         },
         {
@@ -27617,7 +27617,7 @@
       "name_en": "Frederic Laloux",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/frederic-laloux-ink.png",
       "mark": {
         "glyph": "FL",
         "kind": "person",
@@ -27648,15 +27648,15 @@
       "featured": false,
       "related": [
         {
-          "id": "chris-anderson",
+          "id": "alisa-cohn",
           "relation": "同题共鸣"
         },
         {
-          "id": "bill-george",
+          "id": "delian-asparouhov",
           "relation": "同题共鸣"
         },
         {
-          "id": "glenna-gerard",
+          "id": "anne-raimondi",
           "relation": "同题共鸣"
         },
         {
@@ -27722,7 +27722,7 @@
       "name_en": "Frederick Wiseman",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/frederick-wiseman-ink.png",
       "mark": {
         "glyph": "FW",
         "kind": "person",
@@ -27863,11 +27863,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "andy-matuschak",
+          "id": "richard-feynman",
           "relation": "同题共鸣"
         },
         {
-          "id": "tyler-cowen",
+          "id": "andy-matuschak",
           "relation": "同题共鸣"
         },
         {
@@ -27938,7 +27938,7 @@
       "name_en": "Friedrich Hayek",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/friedrich-hayek-ink.png",
       "mark": {
         "glyph": "哈",
         "kind": "person",
@@ -27974,11 +27974,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "russell-ackoff",
+          "id": "david-brooks",
           "relation": "同题共鸣"
         },
         {
-          "id": "c-thi-nguyen",
+          "id": "fu-sheng",
           "relation": "同题共鸣"
         },
         {
@@ -28080,11 +28080,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "tyler-cowen",
+          "id": "richard-feynman",
           "relation": "同题共鸣"
         },
         {
-          "id": "bertrand-russell",
+          "id": "tyler-cowen",
           "relation": "同题共鸣"
         },
         {
@@ -28151,7 +28151,7 @@
       "name_en": "Fu Sheng",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/fu-sheng-ink.png",
       "mark": {
         "glyph": "傅",
         "kind": "person",
@@ -28187,11 +28187,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "michael-simmons",
+          "id": "friedrich-hayek",
           "relation": "同题共鸣"
         },
         {
-          "id": "claude-shannon",
+          "id": "jerry-neumann",
           "relation": "同题共鸣"
         },
         {
@@ -28258,7 +28258,7 @@
       "name_en": "Gareth Jones",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/gareth-jones-ink.png",
       "mark": {
         "glyph": "GJ",
         "kind": "person",
@@ -28294,11 +28294,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "glenna-gerard",
+          "id": "bronwyn-fryer",
           "relation": "同题共鸣"
         },
         {
-          "id": "bronwyn-fryer",
+          "id": "glenna-gerard",
           "relation": "同题共鸣"
         },
         {
@@ -28365,7 +28365,7 @@
       "name_en": "George Kedenburg III",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/george-kedenburg-ink.png",
       "mark": {
         "glyph": "GI",
         "kind": "person",
@@ -28503,15 +28503,15 @@
       "featured": false,
       "related": [
         {
-          "id": "jason-pargin",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "michael-nielsen",
           "relation": "同题共鸣"
         },
         {
-          "id": "richard-dawkins",
+          "id": "lawrence-yeo",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "jason-pargin",
           "relation": "同题共鸣"
         },
         {
@@ -28578,7 +28578,7 @@
       "name_en": "George R. R. Martin",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/george-r-r-martin-ink.png",
       "mark": {
         "glyph": "GM",
         "kind": "person",
@@ -28609,15 +28609,15 @@
       "featured": false,
       "related": [
         {
-          "id": "taylor-pearson",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "james-clear",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "jason-ho",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "w-chan-kim",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "nassim-taleb",
           "relation": "同题共鸣"
         },
         {
@@ -28629,7 +28629,7 @@
           "relation": "方法互补"
         },
         {
-          "id": "paul-graham",
+          "id": "taylor-pearson",
           "relation": "方法互补"
         }
       ],
@@ -28683,7 +28683,7 @@
       "name_en": "George Soros",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/george-soros-ink.png",
       "mark": {
         "glyph": "索",
         "kind": "person",
@@ -28723,7 +28723,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "j-robert-oppenheimer",
+          "id": "ted-chiang",
           "relation": "同题共鸣"
         },
         {
@@ -28830,11 +28830,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "john-j-gabarro",
+          "id": "javier-grillo-marxuach",
           "relation": "同题共鸣"
         },
         {
-          "id": "javier-grillo-marxuach",
+          "id": "bronwyn-fryer",
           "relation": "同题共鸣"
         },
         {
@@ -28936,11 +28936,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "j-robert-oppenheimer",
+          "id": "john-r-boyd",
           "relation": "同题共鸣"
         },
         {
-          "id": "james-clear",
+          "id": "mark-monmonier",
           "relation": "同题共鸣"
         },
         {
@@ -29038,15 +29038,15 @@
       "featured": false,
       "related": [
         {
-          "id": "david-graeber",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "alex-mccann",
           "relation": "同题共鸣"
         },
         {
           "id": "anne-marie-slaughter",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "michael-j-prietula",
           "relation": "同题共鸣"
         },
         {
@@ -29250,11 +29250,11 @@
       "featured": false,
       "related": [
         {
-          "id": "dai-jinhua",
+          "id": "yi-fu-tuan",
           "relation": "同题共鸣"
         },
         {
-          "id": "yi-fu-tuan",
+          "id": "dai-jinhua",
           "relation": "同题共鸣"
         },
         {
@@ -29323,7 +29323,7 @@
       "name_en": "Harry Frankfurt",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/harry-frankfurt-ink.png",
       "mark": {
         "glyph": "HF",
         "kind": "person",
@@ -29463,11 +29463,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "dai-jinhua",
+          "id": "yi-fu-tuan",
           "relation": "同题共鸣"
         },
         {
-          "id": "yi-fu-tuan",
+          "id": "rosie-spinks",
           "relation": "同题共鸣"
         },
         {
@@ -29565,15 +29565,15 @@
       "featured": false,
       "related": [
         {
+          "id": "jim-dethmer",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "joel-mokyr",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "freeman-dyson",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "patrick-collison",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "mark-manson",
           "relation": "同题共鸣"
         },
         {
@@ -29672,11 +29672,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alex-danco",
+          "id": "lera-boroditsky",
           "relation": "同题共鸣"
         },
         {
-          "id": "lera-boroditsky",
+          "id": "alex-danco",
           "relation": "同题共鸣"
         },
         {
@@ -29782,7 +29782,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "derek-sivers",
+          "id": "jessica-livingston",
           "relation": "同题共鸣"
         },
         {
@@ -29849,7 +29849,7 @@
       "name_en": "Howard H. Stevenson",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/howard-h-stevenson-ink.png",
       "mark": {
         "glyph": "HS",
         "kind": "person",
@@ -29884,11 +29884,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "luke-burgis",
+          "id": "drew-houston",
           "relation": "同题共鸣"
         },
         {
-          "id": "clay-christensen",
+          "id": "luke-burgis",
           "relation": "同题共鸣"
         },
         {
@@ -29955,7 +29955,7 @@
       "name_en": "Howard Marks",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/howard-marks-ink.png",
       "mark": {
         "glyph": "HM",
         "kind": "person",
@@ -30062,7 +30062,7 @@
       "name_en": "Howard Raiffa",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/howard-raiffa-ink.png",
       "mark": {
         "glyph": "HR",
         "kind": "person",
@@ -30090,15 +30090,15 @@
       "featured": false,
       "related": [
         {
-          "id": "j-robert-oppenheimer",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "gwern",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "donella-meadows",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "howard-marks",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "michael-mauboussin",
           "relation": "同题共鸣"
         },
         {
@@ -30164,7 +30164,7 @@
       "name_en": "Howard Schubiner",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/howard-schubiner-ink.png",
       "mark": {
         "glyph": "HS",
         "kind": "person",
@@ -30195,6 +30195,10 @@
       "featured": false,
       "related": [
         {
+          "id": "joseph-brodsky",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "andrew-huberman",
           "relation": "同题共鸣"
         },
@@ -30204,7 +30208,7 @@
         },
         {
           "id": "alan-watts",
-          "relation": "同题共鸣"
+          "relation": "视角对照"
         },
         {
           "id": "tim-urban",
@@ -30212,10 +30216,6 @@
         },
         {
           "id": "brene-brown",
-          "relation": "视角对照"
-        },
-        {
-          "id": "daniel-jeffries",
           "relation": "视角对照"
         }
       ],
@@ -30270,7 +30270,7 @@
       "name_en": "Isaiah Berlin",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/isaiah-berlin-ink.png",
       "mark": {
         "glyph": "伯",
         "kind": "person",
@@ -30377,7 +30377,7 @@
       "name_en": "Italo Calvino",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/italo-calvino-ink.png",
       "mark": {
         "glyph": "卡",
         "kind": "person",
@@ -30408,15 +30408,15 @@
       "featured": false,
       "related": [
         {
-          "id": "henrik-werdelin",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "randy-pausch",
           "relation": "同题共鸣"
         },
         {
           "id": "dan-shipper",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "henrik-werdelin",
           "relation": "同题共鸣"
         },
         {
@@ -30483,7 +30483,7 @@
       "name_en": "Ivan Zhao",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/ivan-zhao-ink.png",
       "mark": {
         "glyph": "IZ",
         "kind": "person",
@@ -30516,11 +30516,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alexander-rose",
+          "id": "john-brockman",
           "relation": "同题共鸣"
         },
         {
-          "id": "john-brockman",
+          "id": "alexander-rose",
           "relation": "同题共鸣"
         },
         {
@@ -30627,11 +30627,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "david-perell",
+          "id": "cate-hall",
           "relation": "同题共鸣"
         },
         {
-          "id": "jason-pargin",
+          "id": "david-perell",
           "relation": "同题共鸣"
         },
         {
@@ -30697,7 +30697,7 @@
       "name_en": "J. B. S. Haldane",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/j-b-s-haldane-ink.png",
       "mark": {
         "glyph": "JH",
         "kind": "person",
@@ -30726,15 +30726,15 @@
       "featured": false,
       "related": [
         {
-          "id": "alexander-rose",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "john-brockman",
           "relation": "同题共鸣"
         },
         {
-          "id": "ronald-coase",
+          "id": "alexander-rose",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "ivan-zhao",
           "relation": "同题共鸣"
         },
         {
@@ -30845,8 +30845,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "taylor-pearson",
+          "id": "howard-marks",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "taylor-pearson",
+          "relation": "方法互补"
         },
         {
           "id": "dan-silvestre",
@@ -30854,10 +30858,6 @@
         },
         {
           "id": "venkatesh-rao",
-          "relation": "方法互补"
-        },
-        {
-          "id": "kevin-kelly",
           "relation": "方法互补"
         }
       ],
@@ -30947,11 +30947,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "morgan-shipley",
+          "id": "joshua-wolf-shenk",
           "relation": "同题共鸣"
         },
         {
-          "id": "alan-watts",
+          "id": "jessica-livingston",
           "relation": "同题共鸣"
         },
         {
@@ -30963,8 +30963,8 @@
           "relation": "方法互补"
         },
         {
-          "id": "daniel-jeffries",
-          "relation": "方法互补"
+          "id": "alan-watts",
+          "relation": "视角对照"
         }
       ],
       "articles": [
@@ -31051,11 +31051,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "marshall-mcluhan",
+          "id": "douglas-r-hofstadter",
           "relation": "同题共鸣"
         },
         {
-          "id": "herbert-simon",
+          "id": "jimmy-soni",
           "relation": "同题共鸣"
         },
         {
@@ -31063,11 +31063,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "simon-willison",
+          "id": "herbert-simon",
           "relation": "视角对照"
         },
         {
-          "id": "charlie-munger",
+          "id": "simon-willison",
           "relation": "视角对照"
         }
       ],
@@ -31156,11 +31156,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "j-robert-oppenheimer",
+          "id": "ted-chiang",
           "relation": "同题共鸣"
         },
         {
-          "id": "zhang-kaifu",
+          "id": "neil-kakkar",
           "relation": "同题共鸣"
         },
         {
@@ -31226,7 +31226,7 @@
       "name_en": "James Altucher",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/james-altucher-ink.png",
       "mark": {
         "glyph": "JA",
         "kind": "person",
@@ -31442,7 +31442,7 @@
       "name_en": "James Currier",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/james-currier-ink.png",
       "mark": {
         "glyph": "JC",
         "kind": "person",
@@ -31548,7 +31548,7 @@
       "name_en": "James Fallows",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/james-fallows-ink.png",
       "mark": {
         "glyph": "JF",
         "kind": "person",
@@ -31587,7 +31587,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-simler",
+          "id": "neil-kakkar",
           "relation": "同题共鸣"
         },
         {
@@ -31654,7 +31654,7 @@
       "name_en": "James Somers",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/james-somers-ink.png",
       "mark": {
         "glyph": "JS",
         "kind": "person",
@@ -31795,11 +31795,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-simler",
+          "id": "rosie-spinks",
           "relation": "同题共鸣"
         },
         {
-          "id": "rosie-spinks",
+          "id": "yi-fu-tuan",
           "relation": "同题共鸣"
         },
         {
@@ -31866,7 +31866,7 @@
       "name_en": "Jason Ho",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/jason-ho-ink.png",
       "mark": {
         "glyph": "JH",
         "kind": "person",
@@ -31902,11 +31902,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "derek-sivers",
+          "id": "mihir-a-desai",
           "relation": "同题共鸣"
         },
         {
-          "id": "alan-kay",
+          "id": "john-tierney",
           "relation": "同题共鸣"
         },
         {
@@ -31972,7 +31972,7 @@
       "name_en": "Javier Grillo-Marxuach",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/javier-grillo-marxuach-ink.png",
       "mark": {
         "glyph": "JM",
         "kind": "person",
@@ -32008,11 +32008,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "glenna-gerard",
+          "id": "gareth-jones",
           "relation": "同题共鸣"
         },
         {
-          "id": "gareth-jones",
+          "id": "anne-raimondi",
           "relation": "同题共鸣"
         },
         {
@@ -32083,7 +32083,7 @@
       "name_en": "Jeremy Bernstein",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/jeremy-bernstein-ink.png",
       "mark": {
         "glyph": "JB",
         "kind": "person",
@@ -32116,11 +32116,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "santiago-ramon-y-cajal",
+          "id": "nabeel-qureshi",
           "relation": "同题共鸣"
         },
         {
-          "id": "david-perell",
+          "id": "daniel-f-chambliss",
           "relation": "同题共鸣"
         },
         {
@@ -32186,7 +32186,7 @@
       "name_en": "Jerry Chen",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/jerry-chen-ink.png",
       "mark": {
         "glyph": "JC",
         "kind": "person",
@@ -32298,7 +32298,7 @@
       "name_en": "Jessica Livingston",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/jessica-livingston-ink.png",
       "mark": {
         "glyph": "JL",
         "kind": "person",
@@ -32405,7 +32405,7 @@
       "name_en": "Jim Dethmer",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/jim-dethmer-ink.png",
       "mark": {
         "glyph": "JD",
         "kind": "person",
@@ -32444,7 +32444,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "tyler-cowen",
+          "id": "michael-nielsen",
           "relation": "同题共鸣"
         },
         {
@@ -32509,7 +32509,7 @@
       "name_en": "Jimmy Soni",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/jimmy-soni-ink.png",
       "mark": {
         "glyph": "JS",
         "kind": "person",
@@ -32546,7 +32546,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "michael-simmons",
+          "id": "milan-cvitkovic",
           "relation": "同题共鸣"
         },
         {
@@ -32613,7 +32613,7 @@
       "name_en": "Joe Zadeh",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/joe-zadeh-ink.png",
       "mark": {
         "glyph": "JZ",
         "kind": "person",
@@ -32645,15 +32645,15 @@
       "featured": false,
       "related": [
         {
-          "id": "andrew-huberman",
+          "id": "alex-soojung-kim-pang",
           "relation": "同题共鸣"
         },
         {
-          "id": "tulika-bahadur",
+          "id": "neil-kakkar",
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-ek",
+          "id": "debbie-sorensen",
           "relation": "同题共鸣"
         },
         {
@@ -32661,11 +32661,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "kevin-kelly",
+          "id": "andrew-huberman",
           "relation": "方法互补"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "kevin-kelly",
           "relation": "方法互补"
         }
       ],
@@ -32724,7 +32724,7 @@
       "name_en": "John Brockman",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/john-brockman-ink.png",
       "mark": {
         "glyph": "JB",
         "kind": "person",
@@ -32756,15 +32756,15 @@
       "featured": false,
       "related": [
         {
-          "id": "alexander-rose",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "j-b-s-haldane",
           "relation": "同题共鸣"
         },
         {
-          "id": "ronald-coase",
+          "id": "alexander-rose",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "ivan-zhao",
           "relation": "同题共鸣"
         },
         {
@@ -32881,7 +32881,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "andrew-huberman",
+          "id": "mario-gabriele",
           "relation": "视角对照"
         }
       ],
@@ -32968,11 +32968,11 @@
       "featured": false,
       "related": [
         {
-          "id": "glenna-gerard",
+          "id": "adam-grant",
           "relation": "同题共鸣"
         },
         {
-          "id": "adam-grant",
+          "id": "glenna-gerard",
           "relation": "同题共鸣"
         },
         {
@@ -33043,7 +33043,7 @@
       "name_en": "John O’Donohue",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/john-odonohue-ink.png",
       "mark": {
         "glyph": "JD",
         "kind": "person",
@@ -33079,11 +33079,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alan-watts",
+          "id": "joseph-brodsky",
           "relation": "同题共鸣"
         },
         {
-          "id": "harry-f-harlow",
+          "id": "alan-watts",
           "relation": "同题共鸣"
         },
         {
@@ -33155,7 +33155,7 @@
       "name_en": "John P. Kotter",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/john-p-kotter-ink.png",
       "mark": {
         "glyph": "JK",
         "kind": "person",
@@ -33261,7 +33261,7 @@
       "name_en": "John R. Boyd",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/john-r-boyd-ink.png",
       "mark": {
         "glyph": "JB",
         "kind": "person",
@@ -33301,8 +33301,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "james-clear",
+          "id": "michael-mauboussin",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "james-clear",
+          "relation": "视角对照"
         },
         {
           "id": "richard-dawkins",
@@ -33310,10 +33314,6 @@
         },
         {
           "id": "herbert-simon",
-          "relation": "视角对照"
-        },
-        {
-          "id": "andy-matuschak",
           "relation": "视角对照"
         }
       ],
@@ -33367,7 +33367,7 @@
       "name_en": "John Rosengren",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/john-rosengren-ink.png",
       "mark": {
         "glyph": "JR",
         "kind": "person",
@@ -33584,7 +33584,7 @@
       "name_en": "John Salvatier",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/john-salvatier-ink.png",
       "mark": {
         "glyph": "JS",
         "kind": "person",
@@ -33695,7 +33695,7 @@
       "name_en": "John Tierney",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/john-tierney-ink.png",
       "mark": {
         "glyph": "JT",
         "kind": "person",
@@ -33735,7 +33735,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "brandon-chu",
+          "id": "tobi-lutke",
           "relation": "同题共鸣"
         },
         {
@@ -33806,7 +33806,7 @@
       "name_en": "John W. Gardner",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/john-gardner-ink.png",
       "mark": {
         "glyph": "JG",
         "kind": "person",
@@ -33837,15 +33837,15 @@
       "featured": false,
       "related": [
         {
-          "id": "tyler-cowen",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "haseeb-qureshi",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "milan-cvitkovic",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "michael-nielsen",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "tyler-cowen",
           "relation": "同题共鸣"
         },
         {
@@ -33948,11 +33948,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "andrew-huberman",
+          "id": "georges-perec",
           "relation": "同题共鸣"
         },
         {
-          "id": "tulika-bahadur",
+          "id": "andrew-huberman",
           "relation": "同题共鸣"
         },
         {
@@ -34018,7 +34018,7 @@
       "name_en": "Jonathan Rowson",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/jonathan-rowson-ink.png",
       "mark": {
         "glyph": "JR",
         "kind": "person",
@@ -34054,11 +34054,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jacob-falkovich",
+          "id": "jimmy-soni",
           "relation": "同题共鸣"
         },
         {
-          "id": "joan-didion",
+          "id": "jacob-falkovich",
           "relation": "同题共鸣"
         },
         {
@@ -34129,7 +34129,7 @@
       "name_en": "Jordan Fisher Smith",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/jordan-fisher-smith-ink.png",
       "mark": {
         "glyph": "JS",
         "kind": "person",
@@ -34165,11 +34165,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jason-pargin",
+          "id": "alexandra-schwartz",
           "relation": "同题共鸣"
         },
         {
-          "id": "james-carse",
+          "id": "jason-pargin",
           "relation": "同题共鸣"
         },
         {
@@ -34234,7 +34234,7 @@
       "name_en": "Joseph Brodsky",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/joseph-brodsky-ink.png",
       "mark": {
         "glyph": "JB",
         "kind": "person",
@@ -34270,11 +34270,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "elna-schutz",
           "relation": "同题共鸣"
         },
         {
-          "id": "alan-watts",
+          "id": "daniel-jeffries",
           "relation": "同题共鸣"
         },
         {
@@ -34346,7 +34346,7 @@
       "name_en": "Joseph Henrich",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/joseph-henrich-ink.png",
       "mark": {
         "glyph": "JH",
         "kind": "person",
@@ -34377,15 +34377,15 @@
       "featured": false,
       "related": [
         {
-          "id": "atul-gawande",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "david-perell",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "tim-cahill",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "richard-feynman",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "atul-gawande",
           "relation": "同题共鸣"
         },
         {
@@ -34452,7 +34452,7 @@
       "name_en": "Joshua Rothman",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/joshua-rothman-ink.png",
       "mark": {
         "glyph": "JR",
         "kind": "person",
@@ -34488,7 +34488,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "matt-mochary",
+          "id": "barry-schwartz",
           "relation": "同题共鸣"
         },
         {
@@ -34555,7 +34555,7 @@
       "name_en": "Joshua Wolf Shenk",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/joshua-wolf-shenk-ink.png",
       "mark": {
         "glyph": "JS",
         "kind": "person",
@@ -34662,7 +34662,7 @@
       "name_en": "Julian Lehr",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/julian-lehr-ink.png",
       "mark": {
         "glyph": "JL",
         "kind": "person",
@@ -34702,7 +34702,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "zhang-kaifu",
+          "id": "packy-mccormick",
           "relation": "同题共鸣"
         },
         {
@@ -34773,7 +34773,7 @@
       "name_en": "Julie Beck",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/julie-beck-ink.png",
       "mark": {
         "glyph": "JB",
         "kind": "person",
@@ -34879,7 +34879,7 @@
       "name_en": "Jürgen Schmidhuber",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/jurgen-schmidhuber-ink.png",
       "mark": {
         "glyph": "JS",
         "kind": "person",
@@ -34914,11 +34914,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "david-perell",
+          "id": "ephrat-livni",
           "relation": "同题共鸣"
         },
         {
-          "id": "ephrat-livni",
+          "id": "richard-feynman",
           "relation": "同题共鸣"
         },
         {
@@ -35016,15 +35016,15 @@
       "featured": false,
       "related": [
         {
+          "id": "julie-beck",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "alison-gopnik",
           "relation": "同题共鸣"
         },
         {
           "id": "joan-didion",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "julie-beck",
           "relation": "同题共鸣"
         },
         {
@@ -35090,7 +35090,7 @@
       "name_en": "Karri Saarinen",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/karri-saarinen-ink.png",
       "mark": {
         "glyph": "KS",
         "kind": "person",
@@ -35130,7 +35130,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "frank-slootman",
+          "id": "adam-grant",
           "relation": "同题共鸣"
         },
         {
@@ -35196,7 +35196,7 @@
       "name_en": "Kazuo Inamori",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/kazuo-inamori-ink.png",
       "mark": {
         "glyph": "稻",
         "kind": "person",
@@ -35405,7 +35405,7 @@
       "name_en": "Kurt Armstrong",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/kurt-armstrong-ink.png",
       "mark": {
         "glyph": "KA",
         "kind": "person",
@@ -35437,15 +35437,15 @@
       "featured": false,
       "related": [
         {
+          "id": "jimmy-soni",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "thomas-waschenfelder",
           "relation": "同题共鸣"
         },
         {
-          "id": "haseeb-qureshi",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "tyler-cowen",
+          "id": "richard-feynman",
           "relation": "同题共鸣"
         },
         {
@@ -35511,7 +35511,7 @@
       "name_en": "Lars Doucet",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/lars-doucet-ink.png",
       "mark": {
         "glyph": "LD",
         "kind": "person",
@@ -35837,7 +35837,7 @@
       "name_en": "Lee Fischman",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/lee-fischman-ink.png",
       "mark": {
         "glyph": "LF",
         "kind": "person",
@@ -35877,7 +35877,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "paul-graham",
+          "id": "malcolm-ocean",
           "relation": "同题共鸣"
         },
         {
@@ -35885,11 +35885,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "naval-ravikant",
+          "id": "paul-graham",
           "relation": "方法互补"
         },
         {
-          "id": "tim-urban",
+          "id": "naval-ravikant",
           "relation": "方法互补"
         }
       ],
@@ -35944,7 +35944,7 @@
       "name_en": "Lenny Rachitsky",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/lenny-rachitsky-ink.png",
       "mark": {
         "glyph": "LR",
         "kind": "person",
@@ -35975,15 +35975,15 @@
       "featured": false,
       "related": [
         {
-          "id": "marilyn-paul",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "ben-horowitz",
           "relation": "同题共鸣"
         },
         {
           "id": "frederic-laloux",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "aaron-swartz",
           "relation": "同题共鸣"
         },
         {
@@ -36048,7 +36048,7 @@
       "name_en": "Leonard E. Read",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/leonard-e-read-ink.png",
       "mark": {
         "glyph": "LR",
         "kind": "person",
@@ -36083,11 +36083,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "ronald-coase",
+          "id": "ivan-zhao",
           "relation": "同题共鸣"
         },
         {
-          "id": "clay-shirky",
+          "id": "david-manheim",
           "relation": "同题共鸣"
         },
         {
@@ -36153,7 +36153,7 @@
       "name_en": "Lera Boroditsky",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/lera-boroditsky-ink.png",
       "mark": {
         "glyph": "LB",
         "kind": "person",
@@ -36300,11 +36300,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "elon-musk",
+          "id": "robert-cialdini",
           "relation": "同题共鸣"
         },
         {
-          "id": "robert-cialdini",
+          "id": "nathan-barry",
           "relation": "同题共鸣"
         },
         {
@@ -36375,7 +36375,7 @@
       "name_en": "Li Ka-shing",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/li-ka-shing-ink.png",
       "mark": {
         "glyph": "李",
         "kind": "person",
@@ -36407,15 +36407,15 @@
       "featured": false,
       "related": [
         {
+          "id": "chip-wilson",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "graham-duncan",
           "relation": "同题共鸣"
         },
         {
-          "id": "melanie-perkins",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "brian-armstrong",
+          "id": "zhang-yiming",
           "relation": "同题共鸣"
         },
         {
@@ -36517,15 +36517,15 @@
       "featured": false,
       "related": [
         {
+          "id": "adam-grant",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "brene-brown",
           "relation": "同题共鸣"
         },
         {
-          "id": "mike-cannon-brookes",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "adam-grant",
+          "id": "michele-gelfand",
           "relation": "同题共鸣"
         },
         {
@@ -36622,15 +36622,15 @@
       "featured": false,
       "related": [
         {
-          "id": "mark-manson",
+          "id": "drew-houston",
           "relation": "同题共鸣"
         },
         {
-          "id": "warren-buffett",
+          "id": "howard-h-stevenson",
           "relation": "同题共鸣"
         },
         {
-          "id": "peter-drucker",
+          "id": "james-currier",
           "relation": "同题共鸣"
         },
         {
@@ -36696,7 +36696,7 @@
       "name_en": "Malcolm Ocean",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/malcolm-ocean-ink.png",
       "mark": {
         "glyph": "MO",
         "kind": "person",
@@ -36736,7 +36736,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "isaac-asimov",
+          "id": "thom-hartmann",
           "relation": "同题共鸣"
         },
         {
@@ -36839,15 +36839,15 @@
       "featured": false,
       "related": [
         {
-          "id": "steve-jobs",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "jessica-livingston",
           "relation": "同题共鸣"
         },
         {
-          "id": "paul-graham",
+          "id": "arnold-bennett",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "michael-grothaus",
           "relation": "同题共鸣"
         },
         {
@@ -36913,7 +36913,7 @@
       "name_en": "Maria Konnikova",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/maria-konnikova-ink.png",
       "mark": {
         "glyph": "MK",
         "kind": "person",
@@ -36945,15 +36945,15 @@
       "featured": false,
       "related": [
         {
-          "id": "andrew-huberman",
+          "id": "nir-eyal",
           "relation": "同题共鸣"
         },
         {
-          "id": "tulika-bahadur",
+          "id": "randy-pausch",
           "relation": "同题共鸣"
         },
         {
-          "id": "dan-silvestre",
+          "id": "benjamin-hardy",
           "relation": "同题共鸣"
         },
         {
@@ -37060,11 +37060,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "johnny-uzan",
+          "id": "david-brooks",
           "relation": "同题共鸣"
         },
         {
-          "id": "david-brooks",
+          "id": "andrew-abbott",
           "relation": "同题共鸣"
         },
         {
@@ -37162,15 +37162,15 @@
       "featured": false,
       "related": [
         {
-          "id": "glenna-gerard",
+          "id": "john-p-kotter",
           "relation": "同题共鸣"
         },
         {
-          "id": "bill-george",
+          "id": "gareth-jones",
           "relation": "同题共鸣"
         },
         {
-          "id": "chris-anderson",
+          "id": "daniel-goleman",
           "relation": "同题共鸣"
         },
         {
@@ -37237,7 +37237,7 @@
       "name_en": "Mario Gabriele",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/mario-gabriele-ink.png",
       "mark": {
         "glyph": "MG",
         "kind": "person",
@@ -37383,7 +37383,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alex-danco",
+          "id": "arthur-schopenhauer",
           "relation": "同题共鸣"
         },
         {
@@ -37556,7 +37556,7 @@
       "name_en": "Mark Monmonier",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/mark-monmonier-ink.png",
       "mark": {
         "glyph": "MM",
         "kind": "person",
@@ -37596,7 +37596,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "helen-pluckrose",
+          "id": "john-rosengren",
           "relation": "同题共鸣"
         },
         {
@@ -37698,11 +37698,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "brian-armstrong",
+          "id": "li-xiang",
           "relation": "同题共鸣"
         },
         {
-          "id": "li-xiang",
+          "id": "sam-altman",
           "relation": "同题共鸣"
         },
         {
@@ -37800,15 +37800,15 @@
       "featured": false,
       "related": [
         {
-          "id": "c-thi-nguyen",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "scott-aaronson",
           "relation": "同题共鸣"
         },
         {
           "id": "douglas-r-hofstadter",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "c-thi-nguyen",
           "relation": "同题共鸣"
         },
         {
@@ -37905,15 +37905,15 @@
       "featured": false,
       "related": [
         {
-          "id": "tim-urban",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "barry-schwartz",
           "relation": "同题共鸣"
         },
         {
           "id": "joshua-rothman",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "tim-urban",
           "relation": "同题共鸣"
         },
         {
@@ -37979,7 +37979,7 @@
       "name_en": "Matthew B. Crawford",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/matthew-b-crawford-ink.png",
       "mark": {
         "glyph": "MC",
         "kind": "person",
@@ -38019,7 +38019,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "yi-fu-tuan",
           "relation": "同题共鸣"
         },
         {
@@ -38090,7 +38090,7 @@
       "name_en": "Mencius",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/mencius-ink.png",
       "mark": {
         "glyph": "孟",
         "kind": "person",
@@ -38130,7 +38130,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "tim-urban",
+          "id": "julian-shapiro",
           "relation": "同题共鸣"
         },
         {
@@ -38138,11 +38138,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "ben-thompson",
+          "id": "tim-urban",
           "relation": "方法互补"
         },
         {
-          "id": "charlie-munger",
+          "id": "ben-thompson",
           "relation": "方法互补"
         }
       ],
@@ -38195,7 +38195,7 @@
       "name_en": "Michael Grothaus",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/michael-grothaus-ink.png",
       "mark": {
         "glyph": "MG",
         "kind": "person",
@@ -38230,11 +38230,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "steve-jobs",
+          "id": "mario-gabriele",
           "relation": "同题共鸣"
         },
         {
-          "id": "marc-randolph",
+          "id": "steve-jobs",
           "relation": "同题共鸣"
         },
         {
@@ -38340,7 +38340,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "ev-williams",
+          "id": "george-soros",
           "relation": "同题共鸣"
         },
         {
@@ -38407,7 +38407,7 @@
       "name_en": "Michael J. Prietula",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/michael-j-prietula-ink.png",
       "mark": {
         "glyph": "MP",
         "kind": "person",
@@ -38447,7 +38447,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "peter-drucker",
+          "id": "karri-saarinen",
           "relation": "同题共鸣"
         },
         {
@@ -38519,7 +38519,7 @@
       "name_en": "Michael Manapat",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/michael-manapat-ink.png",
       "mark": {
         "glyph": "MM",
         "kind": "person",
@@ -38554,11 +38554,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jeff-bezos",
+          "id": "john-brockman",
           "relation": "同题共鸣"
         },
         {
-          "id": "alexander-rose",
+          "id": "jeff-bezos",
           "relation": "同题共鸣"
         },
         {
@@ -38625,7 +38625,7 @@
       "name_en": "Michael Mauboussin",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/michael-mauboussin-ink.png",
       "mark": {
         "glyph": "MM",
         "kind": "person",
@@ -38661,11 +38661,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "sven-schnieders",
+          "id": "howard-marks",
           "relation": "同题共鸣"
         },
         {
-          "id": "howard-marks",
+          "id": "sven-schnieders",
           "relation": "同题共鸣"
         },
         {
@@ -38737,7 +38737,7 @@
       "name_en": "Michael Porter",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/michael-porter-ink.png",
       "mark": {
         "glyph": "波",
         "kind": "person",
@@ -38776,7 +38776,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "mark-zuckerberg",
+          "id": "duan-yongping",
           "relation": "同题共鸣"
         },
         {
@@ -38875,15 +38875,15 @@
       "featured": false,
       "related": [
         {
-          "id": "marshall-mcluhan",
+          "id": "brie-wolfson",
           "relation": "同题共鸣"
         },
         {
-          "id": "santiago-ramon-y-cajal",
+          "id": "douglas-r-hofstadter",
           "relation": "同题共鸣"
         },
         {
-          "id": "c-thi-nguyen",
+          "id": "georges-perec",
           "relation": "同题共鸣"
         },
         {
@@ -38949,7 +38949,7 @@
       "name_en": "Michele Gelfand",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/michele-gelfand-ink.png",
       "mark": {
         "glyph": "MG",
         "kind": "person",
@@ -38989,7 +38989,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "atul-gawande",
+          "id": "javier-grillo-marxuach",
           "relation": "同题共鸣"
         },
         {
@@ -39060,7 +39060,7 @@
       "name_en": "Mihir A. Desai",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/mihir-a-desai-ink.png",
       "mark": {
         "glyph": "MD",
         "kind": "person",
@@ -39198,15 +39198,15 @@
       "featured": false,
       "related": [
         {
+          "id": "daniel-duane",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "glenna-gerard",
           "relation": "同题共鸣"
         },
         {
           "id": "brene-brown",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "james-carse",
           "relation": "同题共鸣"
         },
         {
@@ -39309,11 +39309,11 @@
       "featured": false,
       "related": [
         {
-          "id": "sarah-perry",
+          "id": "neil-kakkar",
           "relation": "同题共鸣"
         },
         {
-          "id": "neil-kakkar",
+          "id": "sarah-perry",
           "relation": "同题共鸣"
         },
         {
@@ -39388,7 +39388,7 @@
       "name_en": "Mike Travers",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/mike-travers-ink.png",
       "mark": {
         "glyph": "MT",
         "kind": "person",
@@ -39420,15 +39420,15 @@
       "featured": false,
       "related": [
         {
-          "id": "plato",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "evan-thompson",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "ezra-klein",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "william-james",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "plato",
           "relation": "同题共鸣"
         },
         {
@@ -39494,7 +39494,7 @@
       "name_en": "Milan Cvitkovic",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/milan-cvitkovic-ink.png",
       "mark": {
         "glyph": "MC",
         "kind": "person",
@@ -39529,11 +39529,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jason-pargin",
+          "id": "andrew-abbott",
           "relation": "同题共鸣"
         },
         {
-          "id": "tyler-cowen",
+          "id": "kurt-armstrong",
           "relation": "同题共鸣"
         },
         {
@@ -39630,15 +39630,15 @@
       "featured": false,
       "related": [
         {
-          "id": "daniel-jeffries",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "alan-watts",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "patrick-oshaughnessy",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "joseph-brodsky",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "daniel-jeffries",
           "relation": "同题共鸣"
         },
         {
@@ -39703,7 +39703,7 @@
       "name_en": "Morris Chang",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/morris-chang-ink.png",
       "mark": {
         "glyph": "张",
         "kind": "person",
@@ -39735,15 +39735,15 @@
       "featured": false,
       "related": [
         {
-          "id": "jeff-bezos",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "sam-altman",
           "relation": "同题共鸣"
         },
         {
-          "id": "melanie-perkins",
+          "id": "jeff-bezos",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "li-xiang",
           "relation": "同题共鸣"
         },
         {
@@ -39815,7 +39815,7 @@
       "name_en": "Mortimer J. Adler",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/mortimer-j-adler-ink.png",
       "mark": {
         "glyph": "MA",
         "kind": "person",
@@ -39846,15 +39846,15 @@
       "featured": false,
       "related": [
         {
-          "id": "david-perell",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "jason-pargin",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "michael-nielsen",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "georges-perec",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "tim-cahill",
           "relation": "同题共鸣"
         },
         {
@@ -39957,7 +39957,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "henrik-karlsson",
+          "id": "tim-brown",
           "relation": "同题共鸣"
         },
         {
@@ -40024,7 +40024,7 @@
       "name_en": "Murray Gell-Mann",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/murray-gell-mann-ink.png",
       "mark": {
         "glyph": "MM",
         "kind": "person",
@@ -40055,15 +40055,15 @@
       "featured": false,
       "related": [
         {
+          "id": "mark-monmonier",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "zhang-kaifu",
           "relation": "同题共鸣"
         },
         {
-          "id": "scott-alexander",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "j-robert-oppenheimer",
+          "id": "neil-kakkar",
           "relation": "同题共鸣"
         },
         {
@@ -40130,7 +40130,7 @@
       "name_en": "N. Gregory Mankiw",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/n-gregory-mankiw-ink.png",
       "mark": {
         "glyph": "NM",
         "kind": "person",
@@ -40158,15 +40158,15 @@
       "featured": false,
       "related": [
         {
-          "id": "mark-manson",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "james-currier",
           "relation": "同题共鸣"
         },
         {
-          "id": "theodore-levitt",
+          "id": "mark-manson",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "cedric-chin",
           "relation": "同题共鸣"
         },
         {
@@ -40233,7 +40233,7 @@
       "name_en": "Nabeel S. Qureshi",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/nabeel-qureshi-ink.png",
       "mark": {
         "glyph": "NQ",
         "kind": "person",
@@ -40269,11 +40269,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "claude-shannon",
+          "id": "brie-wolfson",
           "relation": "同题共鸣"
         },
         {
-          "id": "brie-wolfson",
+          "id": "claude-shannon",
           "relation": "同题共鸣"
         },
         {
@@ -40379,7 +40379,7 @@
       "name_en": "Nadia Asparouhova",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/nadia-asparouhova-ink.png",
       "mark": {
         "glyph": "NA",
         "kind": "person",
@@ -40410,15 +40410,15 @@
       "featured": false,
       "related": [
         {
+          "id": "neil-kakkar",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "kevin-simler",
           "relation": "同题共鸣"
         },
         {
-          "id": "j-robert-oppenheimer",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "neil-kakkar",
+          "id": "mark-monmonier",
           "relation": "同题共鸣"
         },
         {
@@ -40484,7 +40484,7 @@
       "name_en": "Nassim Nicholas Taleb",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/nassim-taleb-ink.png",
       "mark": {
         "glyph": "塔",
         "kind": "person",
@@ -40520,11 +40520,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jeff-bezos",
+          "id": "duan-yongping",
           "relation": "同题共鸣"
         },
         {
-          "id": "marc-randolph",
+          "id": "mihir-a-desai",
           "relation": "同题共鸣"
         },
         {
@@ -40532,11 +40532,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "tim-urban",
+          "id": "jeff-bezos",
           "relation": "视角对照"
         },
         {
-          "id": "maggie-appleton",
+          "id": "tim-urban",
           "relation": "视角对照"
         }
       ],
@@ -40595,7 +40595,7 @@
       "name_en": "Nate Soares",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/nate-soares-ink.png",
       "mark": {
         "glyph": "NS",
         "kind": "person",
@@ -40635,7 +40635,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "john-cleese",
+          "id": "randy-pausch",
           "relation": "同题共鸣"
         },
         {
@@ -40706,7 +40706,7 @@
       "name_en": "Nathan Barry",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/nathan-barry-ink.png",
       "mark": {
         "glyph": "NB",
         "kind": "person",
@@ -40738,15 +40738,15 @@
       "featured": false,
       "related": [
         {
-          "id": "li-jin",
+          "id": "joel-mokyr",
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-kelly",
+          "id": "fu-sheng",
           "relation": "同题共鸣"
         },
         {
-          "id": "ev-williams",
+          "id": "cate-hall",
           "relation": "同题共鸣"
         },
         {
@@ -40817,7 +40817,7 @@
       "name_en": "Neil Kakkar",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/neil-kakkar-ink.png",
       "mark": {
         "glyph": "NK",
         "kind": "person",
@@ -40922,7 +40922,7 @@
       "name_en": "Neil Postman",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/neil-postman-ink.png",
       "mark": {
         "glyph": "NP",
         "kind": "person",
@@ -40961,7 +40961,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "atul-gawande",
+          "id": "ephrat-livni",
           "relation": "同题共鸣"
         },
         {
@@ -41027,7 +41027,7 @@
       "name_en": "Nintil",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/nintil-ink.png",
       "mark": {
         "glyph": "NI",
         "kind": "person",
@@ -41058,15 +41058,15 @@
       "featured": false,
       "related": [
         {
-          "id": "santiago-ramon-y-cajal",
+          "id": "tim-cahill",
           "relation": "同题共鸣"
         },
         {
-          "id": "david-perell",
+          "id": "stanley-kubrick",
           "relation": "同题共鸣"
         },
         {
-          "id": "jason-pargin",
+          "id": "brie-wolfson",
           "relation": "同题共鸣"
         },
         {
@@ -41131,7 +41131,7 @@
       "name_en": "Nir Eyal",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/nir-eyal-ink.png",
       "mark": {
         "glyph": "NE",
         "kind": "person",
@@ -41171,7 +41171,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "andrew-huberman",
+          "id": "georges-perec",
           "relation": "同题共鸣"
         },
         {
@@ -41183,7 +41183,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "alan-watts",
+          "id": "andrew-huberman",
           "relation": "视角对照"
         }
       ],
@@ -41237,7 +41237,7 @@
       "name_en": "Oliver Burkeman",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/oliver-burkeman-ink.png",
       "mark": {
         "glyph": "OB",
         "kind": "person",
@@ -41273,11 +41273,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "unreal",
+          "id": "debbie-sorensen",
           "relation": "同题共鸣"
         },
         {
-          "id": "debbie-sorensen",
+          "id": "unreal",
           "relation": "同题共鸣"
         },
         {
@@ -41343,7 +41343,7 @@
       "name_en": "Paras Chopra",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/paras-chopra-ink.png",
       "mark": {
         "glyph": "PC",
         "kind": "person",
@@ -41382,7 +41382,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "michael-hudson",
+          "id": "robert-breedlove",
           "relation": "同题共鸣"
         },
         {
@@ -41449,7 +41449,7 @@
       "name_en": "Patrick Ewers",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/patrick-ewers-ink.png",
       "mark": {
         "glyph": "PE",
         "kind": "person",
@@ -41480,15 +41480,15 @@
       "featured": false,
       "related": [
         {
-          "id": "jacob-falkovich",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "harry-f-harlow",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "adam-mastroianni",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "erich-fromm",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "john-odonohue",
           "relation": "同题共鸣"
         },
         {
@@ -41555,7 +41555,7 @@
       "name_en": "Patrick O'Shaughnessy",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/patrick-oshaughnessy-ink.png",
       "mark": {
         "glyph": "PS",
         "kind": "person",
@@ -41591,11 +41591,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "morgan-shipley",
+          "id": "elna-schutz",
           "relation": "同题共鸣"
         },
         {
-          "id": "ronald-siegel",
+          "id": "morgan-shipley",
           "relation": "同题共鸣"
         },
         {
@@ -41690,15 +41690,15 @@
       "featured": false,
       "related": [
         {
+          "id": "drew-houston",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "melanie-perkins",
           "relation": "同题共鸣"
         },
         {
-          "id": "mark-zuckerberg",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "jeff-bezos",
+          "id": "li-xiang",
           "relation": "同题共鸣"
         },
         {
@@ -41801,11 +41801,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "john-s-hammond",
+          "id": "daniel-kahneman",
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-kahneman",
+          "id": "john-s-hammond",
           "relation": "同题共鸣"
         },
         {
@@ -41908,15 +41908,15 @@
       "featured": false,
       "related": [
         {
-          "id": "andrew-huberman",
+          "id": "alex-soojung-kim-pang",
           "relation": "同题共鸣"
         },
         {
-          "id": "simon-willison",
+          "id": "stanley-kubrick",
           "relation": "同题共鸣"
         },
         {
-          "id": "tulika-bahadur",
+          "id": "celine-nguyen",
           "relation": "同题共鸣"
         },
         {
@@ -41924,11 +41924,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "bertrand-russell",
+          "id": "andrew-huberman",
           "relation": "视角对照"
         },
         {
-          "id": "daniel-jeffries",
+          "id": "bertrand-russell",
           "relation": "视角对照"
         }
       ],
@@ -42014,15 +42014,15 @@
       "featured": false,
       "related": [
         {
-          "id": "evan-thompson",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "mike-travers",
           "relation": "同题共鸣"
         },
         {
           "id": "jordan-hall",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "evan-thompson",
           "relation": "同题共鸣"
         },
         {
@@ -42128,8 +42128,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "tim-urban",
+          "id": "joshua-wolf-shenk",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "tim-urban",
+          "relation": "视角对照"
         },
         {
           "id": "alan-watts",
@@ -42137,10 +42141,6 @@
         },
         {
           "id": "daniel-jeffries",
-          "relation": "视角对照"
-        },
-        {
-          "id": "naval-ravikant",
           "relation": "视角对照"
         }
       ],
@@ -42194,7 +42194,7 @@
       "name_en": "Rahul Vohra",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/rahul-vohra-ink.png",
       "mark": {
         "glyph": "RV",
         "kind": "person",
@@ -42225,15 +42225,15 @@
       "featured": false,
       "related": [
         {
-          "id": "derek-sivers",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "melanie-perkins",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "sam-altman",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "dylan-field",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "derek-sivers",
           "relation": "同题共鸣"
         },
         {
@@ -42299,7 +42299,7 @@
       "name_en": "Ralph L. Keeney",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/ralph-l-keeney-ink.png",
       "mark": {
         "glyph": "RK",
         "kind": "person",
@@ -42335,11 +42335,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "peter-drucker",
+          "id": "chen-jiaying",
           "relation": "同题共鸣"
         },
         {
-          "id": "mark-manson",
+          "id": "julie-beck",
           "relation": "同题共鸣"
         },
         {
@@ -42405,7 +42405,7 @@
       "name_en": "Ramit Sethi",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/ramit-sethi-ink.png",
       "mark": {
         "glyph": "RS",
         "kind": "person",
@@ -42437,15 +42437,15 @@
       "featured": false,
       "related": [
         {
+          "id": "oliver-burkeman",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "andrew-huberman",
           "relation": "同题共鸣"
         },
         {
-          "id": "tulika-bahadur",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "oliver-burkeman",
+          "id": "maria-konnikova",
           "relation": "同题共鸣"
         },
         {
@@ -42516,7 +42516,7 @@
       "name_en": "Renée Mauborgne",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/renee-mauborgne-ink.png",
       "mark": {
         "glyph": "RM",
         "kind": "person",
@@ -42551,11 +42551,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jeff-bezos",
+          "id": "li-xiang",
           "relation": "同题共鸣"
         },
         {
-          "id": "derek-sivers",
+          "id": "jeff-bezos",
           "relation": "同题共鸣"
         },
         {
@@ -42621,7 +42621,7 @@
       "name_en": "Richard I. Cook",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/richard-i-cook-ink.png",
       "mark": {
         "glyph": "RC",
         "kind": "person",
@@ -42661,7 +42661,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "john-s-hammond",
+          "id": "daniel-goleman",
           "relation": "同题共鸣"
         },
         {
@@ -42765,15 +42765,15 @@
       "featured": false,
       "related": [
         {
+          "id": "gareth-jones",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "dai-jinhua",
           "relation": "同题共鸣"
         },
         {
-          "id": "venkatesh-rao",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "dwarkesh-patel",
+          "id": "anne-raimondi",
           "relation": "同题共鸣"
         },
         {
@@ -42781,11 +42781,11 @@
           "relation": "方法互补"
         },
         {
-          "id": "ben-thompson",
+          "id": "venkatesh-rao",
           "relation": "方法互补"
         },
         {
-          "id": "brene-brown",
+          "id": "ben-thompson",
           "relation": "方法互补"
         }
       ],
@@ -42870,15 +42870,15 @@
       "featured": false,
       "related": [
         {
+          "id": "shawn-wang",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "david-perell",
           "relation": "同题共鸣"
         },
         {
-          "id": "jason-pargin",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "shawn-wang",
+          "id": "michael-nielsen",
           "relation": "同题共鸣"
         },
         {
@@ -42945,7 +42945,7 @@
       "name_en": "Richard Schwartz",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/richard-schwartz-ink.png",
       "mark": {
         "glyph": "RS",
         "kind": "person",
@@ -42985,8 +42985,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alan-watts",
+          "id": "alkjash",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "alan-watts",
+          "relation": "视角对照"
         },
         {
           "id": "brene-brown",
@@ -42994,10 +42998,6 @@
         },
         {
           "id": "bertrand-russell",
-          "relation": "视角对照"
-        },
-        {
-          "id": "daniel-jeffries",
           "relation": "视角对照"
         }
       ],
@@ -43052,7 +43052,7 @@
       "name_en": "Rob Goodman",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/rob-goodman-ink.png",
       "mark": {
         "glyph": "RG",
         "kind": "person",
@@ -43080,15 +43080,15 @@
       "featured": false,
       "related": [
         {
-          "id": "c-thi-nguyen",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "adam-garfinkle",
           "relation": "同题共鸣"
         },
         {
           "id": "david-brooks",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "jurgen-schmidhuber",
           "relation": "同题共鸣"
         },
         {
@@ -43155,7 +43155,7 @@
       "name_en": "Robert B. Cialdini",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/robert-cialdini-ink.png",
       "mark": {
         "glyph": "西",
         "kind": "person",
@@ -43187,15 +43187,15 @@
       "featured": false,
       "related": [
         {
+          "id": "george-kedenburg",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "elon-musk",
           "relation": "同题共鸣"
         },
         {
-          "id": "li-jin",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "george-kedenburg",
+          "id": "ben-horowitz",
           "relation": "同题共鸣"
         },
         {
@@ -43267,7 +43267,7 @@
       "name_en": "Robert Breedlove",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/robert-breedlove-ink.png",
       "mark": {
         "glyph": "RB",
         "kind": "person",
@@ -43302,11 +43302,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "ev-williams",
+          "id": "julian-lehr",
           "relation": "同题共鸣"
         },
         {
-          "id": "michael-hudson",
+          "id": "ev-williams",
           "relation": "同题共鸣"
         },
         {
@@ -43373,7 +43373,7 @@
       "name_en": "Robert Goffee",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/robert-goffee-ink.png",
       "mark": {
         "glyph": "RG",
         "kind": "person",
@@ -43479,7 +43479,7 @@
       "name_en": "Robin Sloan",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/robin-sloan-ink.png",
       "mark": {
         "glyph": "RS",
         "kind": "person",
@@ -43732,11 +43732,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alan-watts",
+          "id": "elna-schutz",
           "relation": "同题共鸣"
         },
         {
-          "id": "elna-schutz",
+          "id": "joseph-brodsky",
           "relation": "同题共鸣"
         },
         {
@@ -43803,7 +43803,7 @@
       "name_en": "Ronald W. Dworkin",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/ronald-w-dworkin-ink.png",
       "mark": {
         "glyph": "德",
         "kind": "person",
@@ -43839,11 +43839,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "c-s-lewis",
+          "id": "tiago-forte",
           "relation": "同题共鸣"
         },
         {
-          "id": "tiago-forte",
+          "id": "ephrat-livni",
           "relation": "同题共鸣"
         },
         {
@@ -43941,15 +43941,15 @@
       "featured": false,
       "related": [
         {
-          "id": "kevin-simler",
+          "id": "rosie-spinks",
           "relation": "同题共鸣"
         },
         {
-          "id": "j-robert-oppenheimer",
+          "id": "mark-monmonier",
           "relation": "同题共鸣"
         },
         {
-          "id": "clay-christensen",
+          "id": "yi-fu-tuan",
           "relation": "同题共鸣"
         },
         {
@@ -44020,7 +44020,7 @@
       "name_en": "Rosie Spinks",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/rosie-spinks-ink.png",
       "mark": {
         "glyph": "RS",
         "kind": "person",
@@ -44267,11 +44267,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "ev-williams",
+          "id": "robert-breedlove",
           "relation": "同题共鸣"
         },
         {
-          "id": "robert-breedlove",
+          "id": "edward-jay-epstein",
           "relation": "同题共鸣"
         },
         {
@@ -44337,7 +44337,7 @@
       "name_en": "Ryan Holiday",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/ryan-holiday-ink.png",
       "mark": {
         "glyph": "RH",
         "kind": "person",
@@ -44368,15 +44368,15 @@
       "featured": false,
       "related": [
         {
+          "id": "michael-nielsen",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "georges-perec",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "jason-pargin",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "santiago-ramon-y-cajal",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "david-perell",
           "relation": "同题共鸣"
         },
         {
@@ -44442,7 +44442,7 @@
       "name_en": "Samuel H. Scudder",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/samuel-h-scudder-ink.png",
       "mark": {
         "glyph": "SS",
         "kind": "person",
@@ -44473,15 +44473,15 @@
       "featured": false,
       "related": [
         {
+          "id": "anne-laure-le-cunff",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "simon-willison",
           "relation": "同题共鸣"
         },
         {
           "id": "michael-simmons",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "anne-laure-le-cunff",
           "relation": "同题共鸣"
         },
         {
@@ -44652,7 +44652,7 @@
       "name_en": "Sarah Cooper",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/sarah-cooper-ink.png",
       "mark": {
         "glyph": "SC",
         "kind": "person",
@@ -44689,8 +44689,12 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "james-clear",
+          "id": "craig-mod",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "james-clear",
+          "relation": "方法互补"
         },
         {
           "id": "simon-willison",
@@ -44699,10 +44703,6 @@
         {
           "id": "richard-dawkins",
           "relation": "视角对照"
-        },
-        {
-          "id": "tim-urban",
-          "relation": "方法互补"
         }
       ],
       "articles": [
@@ -44761,7 +44761,7 @@
       "name_en": "Sascha Fast",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/sascha-fast-ink.png",
       "mark": {
         "glyph": "SF",
         "kind": "person",
@@ -44903,11 +44903,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "farnam-street",
+          "id": "nir-eyal",
           "relation": "同题共鸣"
         },
         {
-          "id": "nir-eyal",
+          "id": "ronald-w-dworkin",
           "relation": "同题共鸣"
         },
         {
@@ -44974,7 +44974,7 @@
       "name_en": "Scott Aaronson",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/scott-aaronson-ink.png",
       "mark": {
         "glyph": "SA",
         "kind": "person",
@@ -45117,7 +45117,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "piotr-wozniak",
+          "id": "stanley-kubrick",
           "relation": "同题共鸣"
         },
         {
@@ -45184,7 +45184,7 @@
       "name_en": "Shawn Wang",
       "kind": "person",
       "article_count": 2,
-      "avatar": null,
+      "avatar": "/avatars/shawn-wang-ink.png",
       "mark": {
         "glyph": "SW",
         "kind": "person",
@@ -45216,15 +45216,15 @@
       "featured": false,
       "related": [
         {
+          "id": "jeremy-bernstein",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "tim-cahill",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "santiago-ramon-y-cajal",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "henrik-karlsson",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "jason-pargin",
           "relation": "同题共鸣"
         },
         {
@@ -45362,15 +45362,15 @@
       "featured": false,
       "related": [
         {
+          "id": "chip-huyen",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "sam-altman",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "mark-zuckerberg",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "brian-chesky",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "ronald-coase",
           "relation": "同题共鸣"
         },
         {
@@ -45480,7 +45480,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-kelly",
+          "id": "packy-mccormick",
           "relation": "同题共鸣"
         },
         {
@@ -45546,7 +45546,7 @@
       "name_en": "Stanley Kubrick",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/stanley-kubrick-ink.png",
       "mark": {
         "glyph": "库",
         "kind": "person",
@@ -45579,11 +45579,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jason-pargin",
+          "id": "daniel-f-chambliss",
           "relation": "同题共鸣"
         },
         {
-          "id": "santiago-ramon-y-cajal",
+          "id": "ryan-holiday",
           "relation": "同题共鸣"
         },
         {
@@ -45685,12 +45685,16 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "taylor-pearson",
+          "id": "jerry-neumann",
           "relation": "同题共鸣"
         },
         {
-          "id": "claude-shannon",
+          "id": "john-r-boyd",
           "relation": "同题共鸣"
+        },
+        {
+          "id": "taylor-pearson",
+          "relation": "方法互补"
         },
         {
           "id": "andy-matuschak",
@@ -45699,10 +45703,6 @@
         {
           "id": "kevin-kelly",
           "relation": "方法互补"
-        },
-        {
-          "id": "patrick-collison",
-          "relation": "视角对照"
         }
       ],
       "articles": [
@@ -45755,7 +45755,7 @@
       "name_en": "Steve Pavlina",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/steve-pavlina-ink.png",
       "mark": {
         "glyph": "SP",
         "kind": "person",
@@ -45794,7 +45794,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "henrik-werdelin",
+          "id": "italo-calvino",
           "relation": "同题共鸣"
         },
         {
@@ -45860,7 +45860,7 @@
       "name_en": "Stewart Brand",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/stewart-brand-ink.png",
       "mark": {
         "glyph": "SB",
         "kind": "person",
@@ -45895,11 +45895,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "j-robert-oppenheimer",
+          "id": "mark-monmonier",
           "relation": "同题共鸣"
         },
         {
-          "id": "rory-sutherland",
+          "id": "j-robert-oppenheimer",
           "relation": "同题共鸣"
         },
         {
@@ -46072,7 +46072,7 @@
       "name_en": "Teppo Felin",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/teppo-felin-ink.png",
       "mark": {
         "glyph": "TF",
         "kind": "person",
@@ -46107,11 +46107,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "sarah-perry",
+          "id": "neil-kakkar",
           "relation": "同题共鸣"
         },
         {
-          "id": "neil-kakkar",
+          "id": "sarah-perry",
           "relation": "同题共鸣"
         },
         {
@@ -46207,15 +46207,15 @@
       "featured": false,
       "related": [
         {
-          "id": "patrick-collison",
+          "id": "rahul-vohra",
           "relation": "同题共鸣"
         },
         {
-          "id": "frank-slootman",
+          "id": "li-xiang",
           "relation": "同题共鸣"
         },
         {
-          "id": "haseeb-qureshi",
+          "id": "jerry-neumann",
           "relation": "同题共鸣"
         },
         {
@@ -46282,7 +46282,7 @@
       "name_en": "Thom Hartmann",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/thom-hartmann-ink.png",
       "mark": {
         "glyph": "TH",
         "kind": "person",
@@ -46317,11 +46317,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "alison-gopnik",
+          "id": "friedrich-hayek",
           "relation": "同题共鸣"
         },
         {
-          "id": "joan-didion",
+          "id": "alison-gopnik",
           "relation": "同题共鸣"
         },
         {
@@ -46420,15 +46420,15 @@
       "featured": false,
       "related": [
         {
+          "id": "howard-marks",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "david-dunning",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "warren-buffett",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "charlie-munger",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "mark-manson",
           "relation": "同题共鸣"
         },
         {
@@ -46436,11 +46436,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "james-clear",
+          "id": "charlie-munger",
           "relation": "视角对照"
         },
         {
-          "id": "jeff-bezos",
+          "id": "james-clear",
           "relation": "视角对照"
         }
       ],
@@ -46494,7 +46494,7 @@
       "name_en": "Tim Brown",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/tim-brown-ink.png",
       "mark": {
         "glyph": "TB",
         "kind": "person",
@@ -46534,7 +46534,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "santiago-ramon-y-cajal",
+          "id": "scott-aaronson",
           "relation": "同题共鸣"
         },
         {
@@ -46600,7 +46600,7 @@
       "name_en": "Tim Cahill",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/tim-cahill-ink.png",
       "mark": {
         "glyph": "TC",
         "kind": "person",
@@ -46636,11 +46636,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "santiago-ramon-y-cajal",
+          "id": "ryan-holiday",
           "relation": "同题共鸣"
         },
         {
-          "id": "ivaylo-durmonski",
+          "id": "mortimer-j-adler",
           "relation": "同题共鸣"
         },
         {
@@ -46706,7 +46706,7 @@
       "name_en": "Tim Francis",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/tim-francis-ink.png",
       "mark": {
         "glyph": "TF",
         "kind": "person",
@@ -46738,15 +46738,15 @@
       "featured": false,
       "related": [
         {
+          "id": "ivan-zhao",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "steve-jobs",
           "relation": "同题共鸣"
         },
         {
-          "id": "jeff-bezos",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "melanie-perkins",
+          "id": "j-b-s-haldane",
           "relation": "同题共鸣"
         },
         {
@@ -46754,11 +46754,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "paul-graham",
+          "id": "jeff-bezos",
           "relation": "视角对照"
         },
         {
-          "id": "patrick-collison",
+          "id": "paul-graham",
           "relation": "视角对照"
         }
       ],
@@ -46812,7 +46812,7 @@
       "name_en": "Tim Ingold",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/tim-ingold-ink.png",
       "mark": {
         "glyph": "TI",
         "kind": "person",
@@ -46918,7 +46918,7 @@
       "name_en": "Tobi Lütke",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/tobi-lutke-ink.png",
       "mark": {
         "glyph": "TT",
         "kind": "person",
@@ -46958,7 +46958,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "james-carse",
+          "id": "joe-zadeh",
           "relation": "同题共鸣"
         },
         {
@@ -47024,7 +47024,7 @@
       "name_en": "Tom Morgan",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/tom-morgan-ink.png",
       "mark": {
         "glyph": "TM",
         "kind": "person",
@@ -47128,7 +47128,7 @@
       "name_en": "Tomas Pueyo",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/tomas-pueyo-ink.png",
       "mark": {
         "glyph": "TP",
         "kind": "person",
@@ -47159,15 +47159,15 @@
       "featured": false,
       "related": [
         {
-          "id": "j-robert-oppenheimer",
+          "id": "ted-chiang",
           "relation": "同题共鸣"
         },
         {
-          "id": "zhang-kaifu",
+          "id": "neil-kakkar",
           "relation": "同题共鸣"
         },
         {
-          "id": "kevin-simler",
+          "id": "mark-monmonier",
           "relation": "同题共鸣"
         },
         {
@@ -47263,15 +47263,15 @@
       "featured": false,
       "related": [
         {
+          "id": "celine-nguyen",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "daniel-ek",
           "relation": "同题共鸣"
         },
         {
-          "id": "andrew-huberman",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "celine-nguyen",
+          "id": "alex-soojung-kim-pang",
           "relation": "同题共鸣"
         },
         {
@@ -47283,7 +47283,7 @@
           "relation": "视角对照"
         },
         {
-          "id": "simon-willison",
+          "id": "andrew-huberman",
           "relation": "视角对照"
         }
       ],
@@ -47368,15 +47368,15 @@
       "featured": false,
       "related": [
         {
+          "id": "debbie-sorensen",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "andrew-huberman",
           "relation": "同题共鸣"
         },
         {
           "id": "unreal",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "debbie-sorensen",
           "relation": "同题共鸣"
         },
         {
@@ -47478,11 +47478,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "ada-palmer",
+          "id": "utsav-mamoria",
           "relation": "同题共鸣"
         },
         {
-          "id": "friedrich-nietzsche",
+          "id": "mencius",
           "relation": "同题共鸣"
         },
         {
@@ -47578,15 +47578,15 @@
       "featured": false,
       "related": [
         {
+          "id": "oliver-burkeman",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "tulika-bahadur",
           "relation": "同题共鸣"
         },
         {
           "id": "andrew-huberman",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "oliver-burkeman",
           "relation": "同题共鸣"
         },
         {
@@ -47653,7 +47653,7 @@
       "name_en": "Utsav Mamoria",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/utsav-mamoria-ink.png",
       "mark": {
         "glyph": "UM",
         "kind": "person",
@@ -47684,15 +47684,15 @@
       "featured": false,
       "related": [
         {
-          "id": "haseeb-qureshi",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "richard-feynman",
           "relation": "同题共鸣"
         },
         {
           "id": "jimmy-soni",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "anne-laure-le-cunff",
           "relation": "同题共鸣"
         },
         {
@@ -47791,11 +47791,11 @@
       "featured": false,
       "related": [
         {
-          "id": "sarah-perry",
+          "id": "neil-kakkar",
           "relation": "同题共鸣"
         },
         {
-          "id": "neil-kakkar",
+          "id": "sarah-perry",
           "relation": "同题共鸣"
         },
         {
@@ -47871,7 +47871,7 @@
       "name_en": "Visakan Veerasamy",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/visakan-veerasamy-ink.png",
       "mark": {
         "glyph": "VV",
         "kind": "person",
@@ -47906,11 +47906,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "friedrich-nietzsche",
+          "id": "michael-nielsen",
           "relation": "同题共鸣"
         },
         {
-          "id": "michael-nielsen",
+          "id": "friedrich-nietzsche",
           "relation": "同题共鸣"
         },
         {
@@ -47977,7 +47977,7 @@
       "name_en": "W. Chan Kim",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/w-chan-kim-ink.png",
       "mark": {
         "glyph": "WK",
         "kind": "person",
@@ -48017,7 +48017,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "jeff-bezos",
+          "id": "jerry-neumann",
           "relation": "同题共鸣"
         },
         {
@@ -48025,11 +48025,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "maggie-appleton",
+          "id": "jeff-bezos",
           "relation": "视角对照"
         },
         {
-          "id": "charlie-munger",
+          "id": "maggie-appleton",
           "relation": "视角对照"
         }
       ],
@@ -48083,7 +48083,7 @@
       "name_en": "Wang Xing",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/wang-xing-ink.png",
       "mark": {
         "glyph": "王",
         "kind": "person",
@@ -48119,11 +48119,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "haseeb-qureshi",
+          "id": "nassim-taleb",
           "relation": "同题共鸣"
         },
         {
-          "id": "clay-christensen",
+          "id": "jerry-neumann",
           "relation": "同题共鸣"
         },
         {
@@ -48226,15 +48226,15 @@
       "featured": false,
       "related": [
         {
+          "id": "ralph-l-keeney",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "luke-burgis",
           "relation": "同题共鸣"
         },
         {
           "id": "clay-christensen",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "naval-ravikant",
           "relation": "同题共鸣"
         },
         {
@@ -48305,7 +48305,7 @@
       "name_en": "William James",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/william-james-ink.png",
       "mark": {
         "glyph": "WJ",
         "kind": "person",
@@ -48337,15 +48337,15 @@
       "featured": false,
       "related": [
         {
-          "id": "plato",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "mike-travers",
           "relation": "同题共鸣"
         },
         {
-          "id": "evan-thompson",
+          "id": "plato",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "ezra-klein",
           "relation": "同题共鸣"
         },
         {
@@ -48444,11 +48444,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "daniel-ek",
+          "id": "richard-i-cook",
           "relation": "同题共鸣"
         },
         {
-          "id": "cyril-northcote-parkinson",
+          "id": "aaron-swartz",
           "relation": "同题共鸣"
         },
         {
@@ -48514,7 +48514,7 @@
       "name_en": "Wu Guosheng",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/wu-guosheng-ink.png",
       "mark": {
         "glyph": "吴",
         "kind": "person",
@@ -48545,15 +48545,15 @@
       "featured": false,
       "related": [
         {
-          "id": "bertrand-russell",
+          "id": "yi-fu-tuan",
           "relation": "同题共鸣"
         },
         {
-          "id": "dai-jinhua",
+          "id": "packy-mccormick",
           "relation": "同题共鸣"
         },
         {
-          "id": "tyler-cowen",
+          "id": "joshua-wolf-shenk",
           "relation": "同题共鸣"
         },
         {
@@ -48624,7 +48624,7 @@
       "name_en": "Yi-Fu Tuan",
       "kind": "person",
       "article_count": 1,
-      "avatar": null,
+      "avatar": "/avatars/yi-fu-tuan-ink.png",
       "mark": {
         "glyph": "段",
         "kind": "person",
@@ -48765,11 +48765,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "paul-graham",
+          "id": "stewart-butterfield",
           "relation": "同题共鸣"
         },
         {
-          "id": "helen-pluckrose",
+          "id": "douglas-r-hofstadter",
           "relation": "同题共鸣"
         },
         {
@@ -48777,11 +48777,11 @@
           "relation": "视角对照"
         },
         {
-          "id": "jeff-bezos",
+          "id": "paul-graham",
           "relation": "视角对照"
         },
         {
-          "id": "patrick-collison",
+          "id": "jeff-bezos",
           "relation": "视角对照"
         }
       ],
@@ -48868,15 +48868,15 @@
       "featured": true,
       "related": [
         {
+          "id": "lawrence-yeo",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "bill-george",
           "relation": "同题共鸣"
         },
         {
           "id": "simon-sinek",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "james-carse",
           "relation": "同题共鸣"
         },
         {
@@ -49054,15 +49054,15 @@
       "featured": true,
       "related": [
         {
-          "id": "andy-matuschak",
-          "relation": "同题共鸣"
-        },
-        {
           "id": "luis-von-ahn",
           "relation": "同题共鸣"
         },
         {
           "id": "samuel-h-scudder",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "andy-matuschak",
           "relation": "同题共鸣"
         },
         {
@@ -49244,11 +49244,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "cyril-northcote-parkinson",
+          "id": "ted-chiang",
           "relation": "同题共鸣"
         },
         {
-          "id": "richard-lewis",
+          "id": "stephen-wolfram",
           "relation": "同题共鸣"
         },
         {
@@ -49430,11 +49430,11 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "eric-norden",
+          "id": "lawrence-yeo",
           "relation": "同题共鸣"
         },
         {
-          "id": "andy-matuschak",
+          "id": "eric-norden",
           "relation": "同题共鸣"
         },
         {
@@ -49612,15 +49612,15 @@
       "featured": false,
       "related": [
         {
+          "id": "luis-von-ahn",
+          "relation": "同题共鸣"
+        },
+        {
+          "id": "drew-houston",
+          "relation": "同题共鸣"
+        },
+        {
           "id": "melanie-perkins",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "mark-zuckerberg",
-          "relation": "同题共鸣"
-        },
-        {
-          "id": "jeff-bezos",
           "relation": "同题共鸣"
         },
         {
@@ -49807,7 +49807,7 @@
           "relation": "同题共鸣"
         },
         {
-          "id": "naval-ravikant",
+          "id": "ted-chiang",
           "relation": "同题共鸣"
         },
         {

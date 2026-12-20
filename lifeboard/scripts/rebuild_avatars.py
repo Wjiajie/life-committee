@@ -310,8 +310,12 @@ def _site_image_candidates(author: dict[str, Any]) -> list[str]:
         site = src.get("site") or ""
         if (src.get("type") or "") == "website" and u.startswith("http"):
             base_urls.append(u)
-        if site and not any(x in site for x in ("wikipedia.org", "notion.so", "amazon.", "goodreads", "twitter.com", "x.com", "youtube.com")):
-            root_u = f"https://{site.removeprefix('www.')}/"
+        if (
+            site
+            and re.fullmatch(r"[A-Za-z0-9.-]+\.[A-Za-z]{2,}", site.strip())
+            and not any(x in site for x in ("wikipedia.org", "notion.so", "amazon.", "goodreads", "twitter.com", "x.com", "youtube.com"))
+        ):
+            root_u = f"https://{site.strip().removeprefix('www.')}/"
             base_urls.append(root_u)
             base_urls.append(f"{root_u}about/")
 

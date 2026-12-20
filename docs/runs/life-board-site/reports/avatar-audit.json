@@ -39,10 +39,10 @@
     },
     {
       "id": "packy-mccormick",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "publisher",
       "title": null,
-      "path": null
+      "path": "/avatars/packy-mccormick-ink.png"
     },
     {
       "id": "david-perell",
@@ -53,10 +53,10 @@
     },
     {
       "id": "lawrence-yeo",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "website",
       "title": null,
-      "path": null
+      "path": "/avatars/lawrence-yeo-ink.png"
     },
     {
       "id": "tim-urban",
@@ -130,10 +130,10 @@
     },
     {
       "id": "adam-mastroianni",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "override",
       "title": null,
-      "path": null
+      "path": "/avatars/adam-mastroianni-ink.png"
     },
     {
       "id": "alan-kay",
@@ -151,10 +151,10 @@
     },
     {
       "id": "cedric-chin",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "website",
       "title": null,
-      "path": null
+      "path": "/avatars/cedric-chin-ink.png"
     },
     {
       "id": "eliezer-yudkowsky",
@@ -172,17 +172,17 @@
     },
     {
       "id": "jerry-neumann",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "website",
       "title": null,
-      "path": null
+      "path": "/avatars/jerry-neumann-ink.png"
     },
     {
       "id": "morgan-housel",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "website",
       "title": null,
-      "path": null
+      "path": "/avatars/morgan-housel-ink.png"
     },
     {
       "id": "patrick-collison",
@@ -207,31 +207,31 @@
     },
     {
       "id": "ted-chiang",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "wikipedia",
       "title": null,
-      "path": null
+      "path": "/avatars/ted-chiang-ink.png"
     },
     {
       "id": "xiang-biao",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "institution",
       "title": null,
-      "path": null
+      "path": "/avatars/xiang-biao-ink.png"
     },
     {
       "id": "zhang-yiming",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "publisher",
       "title": null,
-      "path": null
+      "path": "/avatars/zhang-yiming-ink.png"
     },
     {
       "id": "agnes-callard",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "wikipedia",
       "title": null,
-      "path": null
+      "path": "/avatars/agnes-callard-ink.png"
     },
     {
       "id": "alex-danco",
@@ -242,24 +242,24 @@
     },
     {
       "id": "alex-soojung-kim-pang",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "website",
       "title": null,
-      "path": null
+      "path": "/avatars/alex-soojung-kim-pang-ink.png"
     },
     {
       "id": "allen-zhang",
-      "status": "error",
-      "provider": null,
+      "status": "ok",
+      "provider": "institution",
       "title": null,
-      "path": null
+      "path": "/avatars/allen-zhang-ink.png"
     },
     {
       "id": "andrew-abbott",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "institution",
       "title": null,
-      "path": null
+      "path": "/avatars/andrew-abbott-ink.png"
     },
     {
       "id": "atul-gawande",
@@ -291,10 +291,10 @@
     },
     {
       "id": "brian-eno",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "wikimedia",
       "title": null,
-      "path": null
+      "path": "/avatars/brian-eno-ink.png"
     },
     {
       "id": "c-s-lewis",
@@ -305,10 +305,10 @@
     },
     {
       "id": "christopher-alexander",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "wikipedia",
       "title": null,
-      "path": null
+      "path": "/avatars/christopher-alexander-ink.png"
     },
     {
       "id": "clay-shirky",
@@ -326,10 +326,10 @@
     },
     {
       "id": "dan-wang",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "institution",
       "title": null,
-      "path": null
+      "path": "/avatars/dan-wang-ink.png"
     },
     {
       "id": "daniel-jeffries",
@@ -340,10 +340,10 @@
     },
     {
       "id": "david-brooks",
-      "status": "not_found",
-      "provider": null,
+      "status": "ok",
+      "provider": "wikimedia",
       "title": null,
-      "path": null
+      "path": "/avatars/david-brooks-ink.png"
     },
     {
       "id": "david-graeber",

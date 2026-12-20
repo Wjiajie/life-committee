@@ -11,6 +11,8 @@ from PIL import Image, ImageEnhance, ImageFilter, ImageOps
 
 _CASCADE = None
 _CASCADE_ALT2 = None
+_RASTER_FORMATS = frozenset({"PNG", "JPEG", "WEBP", "GIF", "BMP", "TIFF"})
+_NON_RASTER_PREFIXES = (b"<svg", b"<!doctype", b"<html", b"<?xml", b"<head", b"<body")
 
 
 def _cascade():
@@ -29,9 +31,37 @@ def _cascade_alt2():
     return _CASCADE_ALT2
 
 
+def load_rgb_image(raw: bytes) -> Image.Image | None:
+    """校验非伪装栅格图像字节，应用 EXIF 方向并将透明底合成为纯白 RGB。"""
+    if not raw or len(raw) < 16:
+        return None
+    head = raw.lstrip(b"\xef\xbb\xbf \t\r\n")[:256].lower()
+    if any(head.startswith(p) for p in _NON_RASTER_PREFIXES) or b"<svg" in head:
+        return None
+    try:
+        with Image.open(BytesIO(raw)) as im:
+            if (im.format or "").upper() not in _RASTER_FORMATS:
+                return None
+            im.load()
+            im = ImageOps.exif_transpose(im)
+            has_alpha = im.mode in {"RGBA", "LA", "PA"} or (
+                im.mode == "P" and "transparency" in im.info
+            )
+            if has_alpha:
+                rgba = im.convert("RGBA")
+                bg = Image.new("RGB", rgba.size, (255, 255, 255))
+                bg.paste(rgba, mask=rgba.getchannel("A"))
+                return bg
+            return im.convert("RGB")
+    except Exception:
+        return None
+
+
 def load_bgr_bytes(raw: bytes):
-    data = np.frombuffer(raw, dtype=np.uint8)
-    return cv2.imdecode(data, cv2.IMREAD_COLOR)
+    rgb = load_rgb_image(raw)
+    if rgb is None:
+        return None
+    return cv2.cvtColor(np.array(rgb), cv2.COLOR_RGB2BGR)
 
 
 def face_boxes(bgr, *, strict: bool = False) -> list[tuple[int, int, int, int]]:
@@ -77,7 +107,7 @@ def is_portrait_bytes(
     x, y, fw, fh = faces[0]
     area_ratio = (fw * fh) / float(h * w)
     min_area = 0.05 if strict else 0.03
-    if area_ratio < min_area:
+    if area_ratio < min_area and (strict or fw < 90):
         return False, "face_too_small", None
     # 脸应大致居中（非严格来源允许三分法偏构图），排除边角误检
     cx, cy = x + fw / 2, y + fh / 2
@@ -106,7 +136,7 @@ def crop_to_face_square(raw: bytes, box: tuple[int, int, int, int], out_size: in
     x, y, fw, fh = box
     cx, cy = x + fw / 2, y + fh / 2
     side = max(fw, fh) * 2.2
-    side = max(side, min(h, w) * 0.55)
+    side = max(side, min(min(h, w) * 0.55, 360.0))
     side = min(side, float(min(h, w)))
     left = int(max(0, min(w - side, cx - side / 2)))
     top = int(max(0, min(h - side, cy - side / 2 - fh * 0.15)))
@@ -123,7 +153,9 @@ def crop_to_face_square(raw: bytes, box: tuple[int, int, int, int], out_size: in
 
 def soft_ink_png(raw_square_png: bytes) -> bytes | None:
     """保留辨识度的轻墨色处理。"""
-    im = Image.open(BytesIO(raw_square_png)).convert("RGB")
+    im = load_rgb_image(raw_square_png)
+    if im is None:
+        return None
     g_im = ImageOps.grayscale(im)
     g_im = ImageOps.autocontrast(g_im, cutoff=1)
     g_im = ImageEnhance.Contrast(g_im).enhance(1.18)
