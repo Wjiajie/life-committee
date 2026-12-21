@@ -29,6 +29,7 @@ const promptMod = await import("../lib/roundtable-prompt.ts");
 const atlasMod = await import("../lib/atlas-graph.ts");
 const avatarSourcesMod = await import("../lib/avatar-sources.ts");
 const previewCorpusMod = await import("../lib/preview-corpus.ts");
+const homeShowcaseMod = await import("../lib/home-showcase.ts");
 const webDataBuildMod = await import("../scripts/build-web-data.mjs");
 const exportFixMod = await import("../scripts/fix-export-segments.mjs");
 
@@ -1133,5 +1134,69 @@ describe("performance assets: WebP 头像映射、预计算星图与客户端数
       updated.every((pt) => pt.sectorId === reversedSectors[0].id),
       "所有星点应映射到更新后的主星域",
     );
+  });
+});
+
+describe("home-showcase: 首页 5 幕产品叙事数据与真实委员引用校验", () => {
+  it("从真实 JSON 构建 5 个情景预设、背景星幕、肖像画廊带与 15 项交战区", () => {
+    const authors = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "authors.json"), "utf8"),
+    ).authors;
+    const articles = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "articles.json"), "utf8"),
+    ).articles;
+    const groups = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "dilemmas.json"), "utf8"),
+    ).groups;
+    const tags = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "tags.json"), "utf8"),
+    ).tags;
+
+    const showcase = homeShowcaseMod.buildHomeShowcaseData({
+      authors,
+      groups,
+      articleCount: articles.length,
+      tagCount: tags.length,
+    });
+
+    assert.equal(showcase.scenarios.length, 5);
+    const authorById = new Map(authors.map((a) => [a.id, a]));
+    const dilemmaIds = new Set(groups.flatMap((g) => g.dilemmas.map((d) => d.id)));
+
+    for (const s of showcase.scenarios) {
+      assert.ok(dilemmaIds.has(s.dilemmaId), `情景困境 ID 必须真实存在: ${s.dilemmaId}`);
+      assert.equal(s.seats.length, 5, `${s.id} 必须恰好包含 5 个席位`);
+      const seatIdSet = new Set(s.seats.map((m) => m.id));
+      assert.equal(seatIdSet.size, 5, `${s.id} 席位不得重复`);
+      for (const m of s.seats) {
+        const raw = authorById.get(m.id);
+        assert.ok(raw, `委员必须存在于 authors.json: ${m.id}`);
+        assert.ok(m.name && m.name.trim().length > 0, `${m.id} 姓名不得为空`);
+        assert.ok(Boolean(m.avatar), `${m.id} 应具备 verified 头像`);
+        assert.ok(m.quote_hook && m.quote_hook.trim().length > 0, `${m.id} quote_hook 不得为空`);
+      }
+      assert.ok(seatIdSet.has(s.campA.member.id), `${s.id} campA 必须在席位中`);
+      assert.ok(seatIdSet.has(s.campB.member.id), `${s.id} campB 必须在席位中`);
+      assert.notEqual(s.campA.member.id, s.campB.member.id, `${s.id} 两派代表不应为同一人`);
+    }
+
+    assert.equal(showcase.heroBackdropMembers.length, 10);
+    assert.equal(new Set(showcase.heroBackdropMembers.map((m) => m.id)).size, 10);
+
+    assert.equal(showcase.highlightPortraitSamples.length, 8);
+    assert.equal(new Set(showcase.highlightPortraitSamples.map((m) => m.id)).size, 8);
+
+    assert.equal(showcase.portraitRibbonMembers.length, 18);
+    assert.equal(new Set(showcase.portraitRibbonMembers.map((m) => m.id)).size, 18);
+    assert.ok(showcase.portraitRibbonMembers.every((m) => Boolean(m.avatar)));
+
+    assert.equal(showcase.dilemmaGroups.length, 4);
+    assert.equal(
+      showcase.dilemmaGroups.reduce((sum, g) => sum + g.dilemmas.length, 0),
+      15,
+    );
+    assert.equal(showcase.stats.authorCount, authors.length);
+    assert.equal(showcase.stats.articleCount, articles.length);
+    assert.equal(showcase.stats.tagCount, tags.length);
   });
 });

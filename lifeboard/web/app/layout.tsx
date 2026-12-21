@@ -31,7 +31,7 @@ export async function generateMetadata(): Promise<Metadata> {
       default: "人生董事会 · Life Committee",
       template: "%s · 人生董事会",
     },
-    description: `收录 ${authors.length} 位高半衰期思想者与 ${articles.length} 篇深度长文，覆盖 ${dilemmaCount} 项人生与 AI 时代核心交战区困境。集成科幻思想星图（星域/交战区）、7 席圆桌辩论 Prompt 生成、两层递归预览与纯本地数据备份。`,
+    description: `收录 ${authors.length} 位跨领域思想者与 ${articles.length} 篇经得起时间检验的深度长文，覆盖 ${dilemmaCount} 项人生与 AI 时代核心交战区困境。集成科幻思想星图（星域/交战区）、7 席圆桌辩论 Prompt 生成、两层递归预览与纯本地数据备份。`,
   };
 }
 

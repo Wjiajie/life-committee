@@ -269,6 +269,23 @@ export function IconChevronRight({ size = 14, className = "" }: IconProps) {
   );
 }
 
+export function IconPlay({ size = 14, className = "" }: IconProps) {
+  return (
+    <svg {...baseProps(size, className)}>
+      <polygon points="7 5 19 12 7 19 7 5" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+export function IconPause({ size = 14, className = "" }: IconProps) {
+  return (
+    <svg {...baseProps(size, className)}>
+      <rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor" stroke="none" />
+      <rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
 export function IconDilemmaGroup({
   groupId,
   size = 15,

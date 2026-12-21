@@ -16,9 +16,15 @@ import { useUserCache } from "@/lib/user-cache";
 type Props = {
   initialPool: AtlasMemberNode[];
   dilemmaNames: Record<string, string>;
+  /** 仅当组件位于首屏 LCP 区域时设为 true */
+  priority?: boolean;
 };
 
-export function SerendipityCard({ initialPool, dilemmaNames }: Props) {
+export function SerendipityCard({
+  initialPool,
+  dilemmaNames,
+  priority = false,
+}: Props) {
   const [fullPool, setFullPool] = useState<AtlasMemberNode[] | null>(
     () => getCachedMembersIndex()?.atlasMembers ?? null,
   );
@@ -82,7 +88,7 @@ export function SerendipityCard({ initialPool, dilemmaNames }: Props) {
         </button>
       </div>
 
-      <div key={pulseKey} className="animate-plate mt-5">
+      <div key={pulseKey} className="spring-swap mt-5">
         <div className="flex items-start gap-4">
           <SmartLink
             href={`/members/${current.id}/`}
@@ -97,7 +103,7 @@ export function SerendipityCard({ initialPool, dilemmaNames }: Props) {
               saved={isSaved}
               variant="plate"
               sizes="(max-width: 640px) 96px, 112px"
-              priority
+              priority={priority}
             />
           </SmartLink>
           <div className="min-w-0 flex-1">

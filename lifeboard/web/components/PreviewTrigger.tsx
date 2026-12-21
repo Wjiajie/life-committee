@@ -11,6 +11,7 @@ type Props = {
   children: ReactNode;
   className?: string;
   title?: string;
+  ariaLabel?: string;
   /** 是否以独立小胶囊按钮形式渲染（例如紧跟外链旁的「速览」按钮） */
   asChip?: boolean;
 };
@@ -25,6 +26,7 @@ export function PreviewTrigger({
   children,
   className = "",
   title = "预览详情",
+  ariaLabel,
   asChip = false,
 }: Props) {
   const { openPreview, scheduleHoverPreview, cancelHoverPreview } =
@@ -35,6 +37,7 @@ export function PreviewTrigger({
       type="button"
       data-preview-trigger="true"
       title={title}
+      aria-label={ariaLabel}
       onMouseEnter={(e) => scheduleHoverPreview(target, e.currentTarget)}
       onMouseLeave={cancelHoverPreview}
       onClick={(e) => {

@@ -28,9 +28,9 @@ export function HomeGalleryTabs({
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-border pb-4">
         <div>
           <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
-            04 / SELECTED THINKERS
+            SELECTED THINKERS · 人物卷宗
           </p>
-          <h2 className="mt-1 inline-flex items-baseline gap-2.5 text-2xl font-semibold tracking-tight text-text sm:text-3xl">
+          <h2 className="font-serif-display mt-1 inline-flex items-baseline gap-2.5 text-2xl font-bold tracking-tight text-text sm:text-3xl">
             <span>{tab === "featured" ? "精选人物" : "一文封神"}</span>
             <span className="font-mono-num rounded-[2px] bg-surface-2 px-2 py-0.5 text-xs font-normal text-text-3">
               {tab === "featured" ? featured.length : `${oneEssayCount} · ${pct}%`}

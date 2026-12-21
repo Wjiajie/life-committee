@@ -773,8 +773,198 @@ dialog.cmd-dialog::backdrop {
   transition: stroke-dasharray 320ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/* ============== 首页 5 幕式产品叙事动效（2026 原生 CSS） ============== */
+.home-cosmos-band {
+  position: relative;
+  background:
+    radial-gradient(ellipse 68% 48% at 18% 12%, rgba(56, 189, 248, 0.12), transparent 60%),
+    radial-gradient(ellipse 56% 42% at 84% 88%, rgba(226, 184, 107, 0.1), transparent 58%),
+    linear-gradient(180deg, #070b14 0%, #090e1c 50%, #060912 100%);
+  border-top: 1px solid rgba(148, 163, 184, 0.2);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.home-reel-track {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  touch-action: manipulation;
+  scrollbar-width: none;
+  padding-inline: 0.25rem;
+  padding-bottom: 0.5rem;
+}
+
+.home-reel-track::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-reel-track {
+    scroll-behavior: smooth;
+  }
+}
+
+.home-aap-pill {
+  position: sticky;
+  bottom: 4.35rem;
+  z-index: 20;
+  background: color-mix(in oklab, var(--surface) 78%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.24);
+}
+
+@keyframes home-dot-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.home-aap-dot-progress {
+  transform-origin: left center;
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-aap-dot-progress[data-active="true"] {
+    animation: home-dot-fill 6000ms linear both;
+  }
+  .home-aap-dot-progress[data-paused="true"] {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes spring-enter {
+  from {
+    opacity: 0;
+    translate: 0 10px;
+    scale: 0.97;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+    scale: 1;
+  }
+}
+
+.spring-swap {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .spring-swap {
+    animation: spring-enter 380ms ease-out both;
+    animation: spring-enter 440ms linear(0, 0.45 15%, 1.06 38%, 0.98 62%, 1.01 82%, 1) both;
+  }
+}
+
+.lab-accordion-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 280ms var(--ease);
+}
+
+.lab-accordion-body[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+
+.lab-accordion-inner {
+  overflow: hidden;
+}
+
+@keyframes marquee-left {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-right {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.portrait-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .portrait-marquee-track[data-dir="left"] {
+    animation: marquee-left 52s linear infinite;
+  }
+  .portrait-marquee-track[data-dir="right"] {
+    animation: marquee-right 56s linear infinite;
+  }
+}
+
+.portrait-marquee-host[data-paused="true"] .portrait-marquee-track,
+.portrait-marquee-host:hover .portrait-marquee-track,
+.portrait-marquee-host:focus-within .portrait-marquee-track {
+  animation-play-state: paused;
+}
+
+/* 仅对非首屏标题与段落做轻柔入画，避免把内层粘性控件或大卡片置于持续合成位移中 */
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @keyframes reveal-rise {
+      from {
+        opacity: 0.25;
+        translate: 0 22px;
+      }
+      to {
+        opacity: 1;
+        translate: 0 0;
+      }
+    }
+
+    .reveal-on-scroll {
+      animation: reveal-rise auto linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 20%;
+    }
+  }
+
+  @supports ((animation-timeline: scroll()) and (animation-range: 0% 100%)) {
+    @keyframes hero-drift-out {
+      from {
+        translate: 0 0;
+        opacity: 1;
+      }
+      to {
+        translate: 0 -56px;
+        opacity: 0.25;
+      }
+    }
+
+    .hero-parallax-backdrop {
+      animation: hero-drift-out auto linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0% 24%;
+    }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-plate,
+  .spring-swap,
+  .reveal-on-scroll,
+  .hero-parallax-backdrop,
+  .home-aap-dot-progress,
+  .portrait-marquee-track,
+  .lab-accordion-body,
   .site-header,
   .atlas-orbit-slow,
   .atlas-orbit-rev,
