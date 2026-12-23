@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "audited_at": "2026-12-19T16:09:32+00:00",
+  "audited_at": "2026-12-23T16:10:00+00:00",
   "summary_counts": {
     "total_catalog_site_authors": 438,
     "kept": 376,
@@ -693,7 +693,7 @@
       "name": "赫伯特·西蒙",
       "decision": "keep",
       "reason_code": "keep_active_thinker",
-      "reason": "名下保留 3 篇高半衰期文章（淘汰 0 篇），视角与思维框架契合定位",
+      "reason": "名下保留 2 篇高半衰期文章（R1 链接核查淘汰 1 篇无有效出处文章），视角与思维框架契合定位",
       "scores": {
         "relevance": 3,
         "thinking": 3,
@@ -701,10 +701,11 @@
       },
       "kept_article_ids": [
         "vol0018-c07",
-        "vol0025-c06",
+        "vol0025-c06"
+      ],
+      "deleted_article_ids": [
         "vol0119-c01"
       ],
-      "deleted_article_ids": [],
       "source_check": {
         "primary_site": "https://www.cs.cmu.edu/simon/bio.html",
         "status": "unreachable",
@@ -1710,17 +1711,18 @@
       "name": "Julian Shapiro",
       "decision": "keep",
       "reason_code": "keep_active_thinker",
-      "reason": "名下保留 2 篇高半衰期文章（淘汰 0 篇），视角与思维框架契合定位",
+      "reason": "名下保留 1 篇高半衰期文章（R1 链接核查淘汰 1 篇无有效出处文章），视角与思维框架契合定位",
       "scores": {
         "relevance": 2,
         "thinking": 2,
         "half_life": 2
       },
       "kept_article_ids": [
-        "vol0003-c04",
+        "vol0003-c04"
+      ],
+      "deleted_article_ids": [
         "vol0029-c04"
       ],
-      "deleted_article_ids": [],
       "source_check": {
         "primary_site": "https://www.julian.com/",
         "status": "reachable",

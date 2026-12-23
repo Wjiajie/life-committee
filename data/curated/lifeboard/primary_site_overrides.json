@@ -77,6 +77,56 @@
     "derek-sivers": {
       "url": "https://sive.rs",
       "label": "sive.rs"
-    }
+    },
+    "brandon-chu": {
+      "url": "https://brandonmchu.com",
+      "label": "brandonmchu.com"
+    },
+    "george-soros": {
+      "url": "https://www.georgesoros.com",
+      "label": "georgesoros.com"
+    },
+    "javier-grillo-marxuach": {
+      "url": "https://www.screenlifementor.com",
+      "label": "screenlifementor.com"
+    },
+    "bill-george": {
+      "url": "https://billgeorge.org",
+      "label": "billgeorge.org"
+    },
+    "michael-hudson": {
+      "url": "https://michael-hudson.com",
+      "label": "michael-hudson.com"
+    },
+    "helen-pluckrose": {
+      "url": "https://www.hpluckrose.com",
+      "label": "hpluckrose.com"
+    },
+    "jimmy-soni": {
+      "url": "https://jimmysoni.substack.com",
+      "label": "jimmysoni.substack.com"
+    },
+    "n-gregory-mankiw": {
+      "url": "https://gregmankiw.blogspot.com",
+      "label": "gregmankiw.blogspot.com"
+    },
+    "paul-buchheit": {
+      "url": "https://paulbuchheit.blogspot.com",
+      "label": "paulbuchheit.blogspot.com"
+    },
+    "sarah-cooper": {
+      "url": "https://sarahcpr.substack.com",
+      "label": "sarahcpr.substack.com"
+    },
+    "dai-jinhua": null,
+    "kazuo-inamori": null,
+    "peter-kaufman": null,
+    "jason-ho": null,
+    "cyril-northcote-parkinson": null,
+    "harry-frankfurt": null,
+    "isaiah-berlin": null,
+    "lee-bressler": null,
+    "mencius": null,
+    "freeman-dyson": null
   }
 }

@@ -7,7 +7,7 @@ const INK_SUFFIX = "-ink.png";
 /**
  * 从 public/data/{authors,articles,tags,dilemmas}.json 生成精简压缩的客户端按需静态分包：
  * - public/data/client/members-index.json   （星图 + 委员会图谱 + 圆桌 + 托盘共享单包）
- * - public/data/client/articles-timeline.json（文章时间线 589 篇精简索引）
+ * - public/data/client/articles-timeline.json（文章时间线 632 篇精简索引）
  * - public/data/client/preview-corpus.json   （单请求合并语料，去除 articles 冗余副本）
  * 同时扫描 public/avatars-opt/ 写出 lib/generated-avatar-manifest.ts，避免缺失 WebP 时 404。
  */
@@ -126,7 +126,7 @@ export function buildWebClientAssets(webRoot) {
     };
   });
 
-  // 3. 单请求合并预览语料（authors 内已含全部 589 篇文章元数据，附 articleOrder 与多作者精确顺序）
+  // 3. 单请求合并预览语料（authors 内已含全部 632 篇文章元数据，附 articleOrder 与多作者精确顺序）
   const multiAuthorIds = {};
   for (const art of articles) {
     if (Array.isArray(art.author_ids) && art.author_ids.length > 1) {

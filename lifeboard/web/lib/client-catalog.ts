@@ -103,7 +103,7 @@ export function getCachedArticlesTimeline(): ArticleTimelineItem[] | null {
 }
 
 /**
- * 文章时间线 589 篇精简索引，配合首屏 40 篇 SSR 渐进水合全库筛选能力。
+ * 文章时间线 632 篇精简索引，配合首屏 40 篇 SSR 渐进水合全库筛选能力。
  */
 export function loadArticlesTimelineClient(): Promise<ArticleTimelineItem[]> {
   if (cachedArticlesTimeline) return Promise.resolve(cachedArticlesTimeline);

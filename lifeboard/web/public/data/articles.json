@@ -2,6 +2,132 @@
   "version": 2,
   "articles": [
     {
+      "id": "sup-sascha-fast-1",
+      "title": "You Cannot Avoid the Strain When You Want Good Notes",
+      "author_ids": [
+        "sascha-fast"
+      ],
+      "year": "2026",
+      "published_at": "2026-12-18",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (time_tag)",
+      "char_count": null,
+      "est_minutes": 7,
+      "topic": "AI 时代为何记笔记要吃力",
+      "url": "https://zettelkasten.de/posts/strain-of-writing-good-notes/",
+      "summary": "直面 AI 代写笔记的诱惑，以力量训练类比说明「写笔记时的吃力感正是大脑重塑的信号」，区分囤积信息与建构知识。",
+      "help": "method",
+      "mental_models": [
+        "认知阻力适应",
+        "信息与知识之别",
+        "重写即思考"
+      ],
+      "decision_scenarios": [
+        "收集了海量 AI 摘要和他人卡片盒却仍觉得毫无长进",
+        "因自己整理笔记耗时费力而怀疑学习方法有误"
+      ],
+      "tags": [
+        "deep-learning",
+        "protecting-human-agency",
+        "information-diet"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "plateau",
+            "weight": "primary",
+            "reason": "点破零阻力囤积笔记的无效幻觉，用刻意重写把信息真正炼成理解"
+          },
+          {
+            "id": "ai-shift",
+            "weight": "secondary",
+            "reason": "说明为什么能外包给大模型的是检索，唯独思考摩擦无法代劳"
+          }
+        ],
+        "help": "method",
+        "summary": "直面 AI 代写笔记的诱惑，以力量训练类比说明「写笔记时的吃力感正是大脑重塑的信号」，区分囤积信息与建构知识。",
+        "mental_models": [
+          "认知阻力适应",
+          "信息与知识之别",
+          "重写即思考"
+        ],
+        "decision_scenarios": [
+          "收集了海量 AI 摘要和他人卡片盒却仍觉得毫无长进",
+          "因自己整理笔记耗时费力而怀疑学习方法有误"
+        ],
+        "tags": [
+          "deep-learning",
+          "protecting-human-agency",
+          "information-diet"
+        ],
+        "reason": "点破零阻力囤积笔记的无效幻觉，用刻意重写把信息真正炼成理解"
+      }
+    },
+    {
+      "id": "sup-nintil-1",
+      "title": "How to figure it out",
+      "author_ids": [
+        "nintil"
+      ],
+      "year": "2026",
+      "published_at": "2026-12-08",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 4,
+      "topic": "独立弄懂一件事的启发法",
+      "url": "https://nintil.com/how-to-figure-it-out/",
+      "summary": "提炼先绘全局地图、多源三角测量校准智识锚点、追求「更接近正确」而非「少犯错」的独立研究启发法，并提醒莫陷强迫求真。",
+      "help": "method",
+      "mental_models": [
+        "全局地图优先",
+        "智识锚点三角测量",
+        "趋近正确导向"
+      ],
+      "decision_scenarios": [
+        "快速切入一个完全陌生领域并建立可靠判断框架",
+        "在争议专家之间筛选值得长期信任的一手信源"
+      ],
+      "tags": [
+        "deep-learning",
+        "mental-calibration",
+        "information-diet"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "muddled",
+            "weight": "primary",
+            "reason": "给出一套从宏观地图到交叉验证的实战工具，减少在二手观点里打转"
+          },
+          {
+            "id": "plateau",
+            "weight": "secondary",
+            "reason": "用「更接近正确」替代「害怕出错」，把研究从被动防御变成主动探索"
+          }
+        ],
+        "help": "method",
+        "summary": "提炼先绘全局地图、多源三角测量校准智识锚点、追求「更接近正确」而非「少犯错」的独立研究启发法，并提醒莫陷强迫求真。",
+        "mental_models": [
+          "全局地图优先",
+          "智识锚点三角测量",
+          "趋近正确导向"
+        ],
+        "decision_scenarios": [
+          "快速切入一个完全陌生领域并建立可靠判断框架",
+          "在争议专家之间筛选值得长期信任的一手信源"
+        ],
+        "tags": [
+          "deep-learning",
+          "mental-calibration",
+          "information-diet"
+        ],
+        "reason": "给出一套从宏观地图到交叉验证的实战工具，减少在二手观点里打转"
+      }
+    },
+    {
       "id": "sup-ethan-mollick-1",
       "title": "The Organizational AI Gap",
       "author_ids": [
@@ -695,6 +821,69 @@
       }
     },
     {
+      "id": "sup-nintil-2",
+      "title": "Therapy is like dating: how to know if it's working",
+      "author_ids": [
+        "nintil"
+      ],
+      "year": "2026",
+      "published_at": "2026-09-17",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 15,
+      "topic": "理性派如何挑选心理咨询",
+      "url": "https://nintil.com/therapy-howto/",
+      "summary": "提出「选咨询师如同约会而非看标准化医生」，结合记忆再巩固与试错实验思路，帮助理性思考者评估流派契合度与真实疗效。",
+      "help": "method",
+      "mental_models": [
+        "咨询即约会匹配",
+        "治疗联盟优先",
+        "情绪体验再巩固"
+      ],
+      "decision_scenarios": [
+        "尝试过常见认知疗法却收效甚微、怀疑咨询是否有效",
+        "准备寻找心理支持前评估不同流派与自身气质的适配度"
+      ],
+      "tags": [
+        "action-over-analysis",
+        "mental-calibration",
+        "relationships-and-empathy"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "anxious",
+            "weight": "primary",
+            "reason": "打破对「循证标准答案」的迷信，用低成本试错找到真正起效的疗愈关系"
+          },
+          {
+            "id": "people",
+            "weight": "secondary",
+            "reason": "看清高理性人群在咨询中用分析回避真实感受的常见盲区"
+          }
+        ],
+        "help": "method",
+        "summary": "提出「选咨询师如同约会而非看标准化医生」，结合记忆再巩固与试错实验思路，帮助理性思考者评估流派契合度与真实疗效。",
+        "mental_models": [
+          "咨询即约会匹配",
+          "治疗联盟优先",
+          "情绪体验再巩固"
+        ],
+        "decision_scenarios": [
+          "尝试过常见认知疗法却收效甚微、怀疑咨询是否有效",
+          "准备寻找心理支持前评估不同流派与自身气质的适配度"
+        ],
+        "tags": [
+          "action-over-analysis",
+          "mental-calibration",
+          "relationships-and-empathy"
+        ],
+        "reason": "打破对「循证标准答案」的迷信，用低成本试错找到真正起效的疗愈关系"
+      }
+    },
+    {
       "id": "sup-cedric-chin-2",
       "title": "How to Handle Disruptive Change",
       "author_ids": [
@@ -1073,6 +1262,69 @@
       }
     },
     {
+      "id": "sup-utsav-mamoria-1",
+      "title": "Friction is the answer to the human desire for meaning",
+      "author_ids": [
+        "utsav-mamoria"
+      ],
+      "year": "2026",
+      "published_at": "2026-08-02",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 34,
+      "topic": "算法时代的建设性摩擦",
+      "url": "https://utsavmamoria.substack.com/p/friction-is-the-answer-to-the-human",
+      "summary": "借麦金泰尔「内在善与外在善」区分及卡里科的坚守，反思无摩擦便利与 AI 代劳如何掏空人的自主性与意义感。",
+      "help": "perspective",
+      "mental_models": [
+        "内在善与外在善",
+        "建设性摩擦",
+        "算法驯化警惕"
+      ],
+      "decision_scenarios": [
+        "沉迷即时满足与算法投喂后感到空虚疲惫",
+        "纠结哪些高难度练习不该交给 AI 一键代劳"
+      ],
+      "tags": [
+        "protecting-human-agency",
+        "deep-learning",
+        "attention-and-energy"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "ai-shift",
+            "weight": "primary",
+            "reason": "揭示无摩擦工具对人类专注力与自主性的隐性侵蚀，提醒保留刻意挣扎"
+          },
+          {
+            "id": "lost",
+            "weight": "secondary",
+            "reason": "把注意力从外部炫耀指标拉回技艺本身的习得过程，重建持久意义感"
+          }
+        ],
+        "help": "perspective",
+        "summary": "借麦金泰尔「内在善与外在善」区分及卡里科的坚守，反思无摩擦便利与 AI 代劳如何掏空人的自主性与意义感。",
+        "mental_models": [
+          "内在善与外在善",
+          "建设性摩擦",
+          "算法驯化警惕"
+        ],
+        "decision_scenarios": [
+          "沉迷即时满足与算法投喂后感到空虚疲惫",
+          "纠结哪些高难度练习不该交给 AI 一键代劳"
+        ],
+        "tags": [
+          "protecting-human-agency",
+          "deep-learning",
+          "attention-and-energy"
+        ],
+        "reason": "揭示无摩擦工具对人类专注力与自主性的隐性侵蚀，提醒保留刻意挣扎"
+      }
+    },
+    {
       "id": "vol0017-c04",
       "title": "比免费更好的",
       "author_ids": [
@@ -1196,6 +1448,69 @@
           "long-term-compass"
         ],
         "reason": "教你在变化加速期少看滞后新闻、多跟已经走在未来的人和工具待在一起"
+      }
+    },
+    {
+      "id": "sup-george-mack-1",
+      "title": "The Adults Don't Exist",
+      "author_ids": [
+        "george-mack"
+      ],
+      "year": "2026",
+      "published_at": "2026-06-16",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 6,
+      "topic": "破除权威滤镜与开始行动",
+      "url": "https://essays.highagency.com/p/adults-dont-exist",
+      "summary": "提出「成人综合征」概念，借名人的脆弱与荒诞戳破「等自己准备好再开始」的幻觉，帮你在不安中直接起步。",
+      "help": "solace",
+      "mental_models": [
+        "成人综合征",
+        "祛魅权威",
+        "行动先于准备"
+      ],
+      "decision_scenarios": [
+        "因觉得自己资历不够而不敢开启重要项目",
+        "过度仰望行业前辈或上司而陷入自我怀疑"
+      ],
+      "tags": [
+        "agency-and-initiative",
+        "action-over-analysis",
+        "mental-calibration"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "anxious",
+            "weight": "primary",
+            "reason": "戳破完美大人的虚幻滤镜，缓解冒充者综合征带来的自我否定"
+          },
+          {
+            "id": "blocked",
+            "weight": "secondary",
+            "reason": "别等所谓准备万全的许可时刻，在恐惧和粗糙中动手才可能成长"
+          }
+        ],
+        "help": "solace",
+        "summary": "提出「成人综合征」概念，借名人的脆弱与荒诞戳破「等自己准备好再开始」的幻觉，帮你在不安中直接起步。",
+        "mental_models": [
+          "成人综合征",
+          "祛魅权威",
+          "行动先于准备"
+        ],
+        "decision_scenarios": [
+          "因觉得自己资历不够而不敢开启重要项目",
+          "过度仰望行业前辈或上司而陷入自我怀疑"
+        ],
+        "tags": [
+          "agency-and-initiative",
+          "action-over-analysis",
+          "mental-calibration"
+        ],
+        "reason": "戳破完美大人的虚幻滤镜，缓解冒充者综合征带来的自我否定"
       }
     },
     {
@@ -1514,6 +1829,69 @@
       }
     },
     {
+      "id": "sup-nabeel-qureshi-3",
+      "title": "What Makes Art Great?",
+      "author_ids": [
+        "nabeel-qureshi"
+      ],
+      "year": "2026",
+      "published_at": "2026-05-03",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 21,
+      "topic": "生成式时代伟大作品的标准",
+      "url": "https://nabeelqu.substack.com/p/what-makes-art-great",
+      "summary": "从信息不可压缩度、大脑预测加工与陌生化机制剖析为何伟大作品依赖「惊奇感」，指明生成式时代人类审美判断力的护城河。",
+      "help": "perspective",
+      "mental_models": [
+        "高信息不可压缩度",
+        "预测违背与惊奇",
+        "去自动化陌生化"
+      ],
+      "decision_scenarios": [
+        "在满屏 AI 平庸套路内容中重新校准自己的审美与表达标准",
+        "写作或创作时思考如何超越可预测的陈词滥调"
+      ],
+      "tags": [
+        "craft-and-taste",
+        "tacit-knowledge",
+        "ai-verifiability"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "blocked",
+            "weight": "primary",
+            "reason": "揭示打动人心的关键不是辞藻华丽，而是打破套路预测的精确惊奇"
+          },
+          {
+            "id": "ai-shift",
+            "weight": "secondary",
+            "reason": "解释大模型为什么天然趋向均值平庸，帮你看清人类原创品味的不可替代处"
+          }
+        ],
+        "help": "perspective",
+        "summary": "从信息不可压缩度、大脑预测加工与陌生化机制剖析为何伟大作品依赖「惊奇感」，指明生成式时代人类审美判断力的护城河。",
+        "mental_models": [
+          "高信息不可压缩度",
+          "预测违背与惊奇",
+          "去自动化陌生化"
+        ],
+        "decision_scenarios": [
+          "在满屏 AI 平庸套路内容中重新校准自己的审美与表达标准",
+          "写作或创作时思考如何超越可预测的陈词滥调"
+        ],
+        "tags": [
+          "craft-and-taste",
+          "tacit-knowledge",
+          "ai-verifiability"
+        ],
+        "reason": "揭示打动人心的关键不是辞藻华丽，而是打破套路预测的精确惊奇"
+      }
+    },
+    {
       "id": "vol0072-c06",
       "title": "顶级纪录片导演是如何工作的？？",
       "author_ids": [
@@ -1640,6 +2018,69 @@
       }
     },
     {
+      "id": "sup-rosie-spinks-1",
+      "title": "A project will save you",
+      "author_ids": [
+        "rosie-spinks"
+      ],
+      "year": "2026",
+      "published_at": "2026-04-14",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 13,
+      "topic": "一个自有项目如何托住你",
+      "url": "https://rojospinks.substack.com/p/a-project-will-save-you",
+      "summary": "提出将谋生手段、意义来源与生活方式三要素解耦，论证「属于自己的长期项目」如何在裁员与 AI 动荡期重建时间锚点与心理韧性。",
+      "help": "solace",
+      "mental_models": [
+        "人生三要素解耦",
+        "自有项目锚点",
+        "与时间重建关系"
+      ],
+      "decision_scenarios": [
+        "面临行业裁员或职业失速时不知如何安放每天的精力与尊严",
+        "厌倦了把全部人生意义都绑定在单家公司的岗位晋升上"
+      ],
+      "tags": [
+        "career-positioning",
+        "solo-business",
+        "attention-and-energy"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "lost",
+            "weight": "primary",
+            "reason": "把赚钱、意义和生活拆分重配，靠一个真正属于自己的项目找回日常秩序"
+          },
+          {
+            "id": "burnout",
+            "weight": "secondary",
+            "reason": "当雇佣承诺不再可靠时，亲手打磨一件东西的过程比结果更能治愈虚无"
+          }
+        ],
+        "help": "solace",
+        "summary": "提出将谋生手段、意义来源与生活方式三要素解耦，论证「属于自己的长期项目」如何在裁员与 AI 动荡期重建时间锚点与心理韧性。",
+        "mental_models": [
+          "人生三要素解耦",
+          "自有项目锚点",
+          "与时间重建关系"
+        ],
+        "decision_scenarios": [
+          "面临行业裁员或职业失速时不知如何安放每天的精力与尊严",
+          "厌倦了把全部人生意义都绑定在单家公司的岗位晋升上"
+        ],
+        "tags": [
+          "career-positioning",
+          "solo-business",
+          "attention-and-energy"
+        ],
+        "reason": "把赚钱、意义和生活拆分重配，靠一个真正属于自己的项目找回日常秩序"
+      }
+    },
+    {
       "id": "sup-andy-matuschak-2",
       "title": "Apps and programming: two accidental tyrannies",
       "author_ids": [
@@ -1700,6 +2141,132 @@
           "human-ai-workflow"
         ],
         "reason": "解释为什么死板的现成软件常常卡住你的思路，启发你定制顺手的思考媒介"
+      }
+    },
+    {
+      "id": "sup-michael-nielsen-1",
+      "title": "Developing creative identity",
+      "author_ids": [
+        "michael-nielsen"
+      ],
+      "year": "2026",
+      "published_at": "2026-03-25",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (page_byline)",
+      "char_count": null,
+      "est_minutes": 50,
+      "topic": "跨界转型期重塑创造性身份",
+      "url": "https://michaelnotebook.com/dci/index.html",
+      "summary": "结合放弃物理教职近二十年的迷茫与探索，剖析跨界者如何离开旧共同体、容忍暂时「不可读」的身份真空，从实例中锻造新工具箱。",
+      "help": "perspective",
+      "mental_models": [
+        "不可读的身份真空",
+        "业余者问题意识",
+        "实例提炼概念武器"
+      ],
+      "decision_scenarios": [
+        "离开体制或成熟赛道后不知如何向外人介绍自己到底在做什么",
+        "探索非典型跨界方向时因缺少现成同侪评价体系而深感孤独焦虑"
+      ],
+      "tags": [
+        "career-positioning",
+        "long-term-compass",
+        "deep-learning"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "lost",
+            "weight": "primary",
+            "reason": "正视走出既有共同体后必然经历的身份失语期，给出从具体实例长出新身份的路径"
+          },
+          {
+            "id": "venture",
+            "weight": "secondary",
+            "reason": "鼓励像认真的业余者一样追问真问题，而不必急着套进现有行业头衔里"
+          }
+        ],
+        "help": "perspective",
+        "summary": "结合放弃物理教职近二十年的迷茫与探索，剖析跨界者如何离开旧共同体、容忍暂时「不可读」的身份真空，从实例中锻造新工具箱。",
+        "mental_models": [
+          "不可读的身份真空",
+          "业余者问题意识",
+          "实例提炼概念武器"
+        ],
+        "decision_scenarios": [
+          "离开体制或成熟赛道后不知如何向外人介绍自己到底在做什么",
+          "探索非典型跨界方向时因缺少现成同侪评价体系而深感孤独焦虑"
+        ],
+        "tags": [
+          "career-positioning",
+          "long-term-compass",
+          "deep-learning"
+        ],
+        "reason": "正视走出既有共同体后必然经历的身份失语期，给出从具体实例长出新身份的路径"
+      }
+    },
+    {
+      "id": "sup-neil-kakkar-1",
+      "title": "What I learned about burnout and anxiety at 30",
+      "author_ids": [
+        "neil-kakkar"
+      ],
+      "year": "2026",
+      "published_at": "2026-02-16",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 12,
+      "topic": "三十岁倦怠与焦虑复原笔记",
+      "url": "https://neilkakkar.com/burnout-anxiety-at-30.html",
+      "summary": "以「四条腿凳子」人生支撑模型、古德哈特定律误用身心指标与渐进式自我测试，给高压倦怠与恐慌发作人群提供诚实的复原坐标。",
+      "help": "solace",
+      "mental_models": [
+        "四腿凳人生支撑",
+        "身心指标古德哈特化",
+        "渐进边界测试"
+      ],
+      "decision_scenarios": [
+        "长期把生活重心全押在工作上导致身体告警或情绪崩溃",
+        "离开高压岗位后想重建节奏却急于求成、越用力越焦虑"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "systems-thinking",
+        "action-over-analysis"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "burnout",
+            "weight": "primary",
+            "reason": "看清工作、情感连接、运动与爱好四根支柱失衡的代价，稳步重建支撑"
+          },
+          {
+            "id": "anxious",
+            "weight": "secondary",
+            "reason": "停止用冰冷量化指标取代身体体感，用温和的小步测试拓宽安全边界"
+          }
+        ],
+        "help": "solace",
+        "summary": "以「四条腿凳子」人生支撑模型、古德哈特定律误用身心指标与渐进式自我测试，给高压倦怠与恐慌发作人群提供诚实的复原坐标。",
+        "mental_models": [
+          "四腿凳人生支撑",
+          "身心指标古德哈特化",
+          "渐进边界测试"
+        ],
+        "decision_scenarios": [
+          "长期把生活重心全押在工作上导致身体告警或情绪崩溃",
+          "离开高压岗位后想重建节奏却急于求成、越用力越焦虑"
+        ],
+        "tags": [
+          "attention-and-energy",
+          "systems-thinking",
+          "action-over-analysis"
+        ],
+        "reason": "看清工作、情感连接、运动与爱好四根支柱失衡的代价，稳步重建支撑"
       }
     },
     {
@@ -1765,6 +2332,69 @@
           "opportunity-cost"
         ],
         "reason": "给出构建创意时空的具体步骤，帮你解除紧绷状态、重新找回灵光与幽默感"
+      }
+    },
+    {
+      "id": "sup-alex-mccann-1",
+      "title": "The Nature of Meaningless Work",
+      "author_ids": [
+        "alex-mccann"
+      ],
+      "year": "2026",
+      "published_at": "2026-02-03",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 11,
+      "topic": "工作无意义感的五重病灶",
+      "url": "https://thestillwandering.substack.com/p/the-nature-of-meaningless-work",
+      "summary": "跳出「狗屁工作」的非黑即白，拆解影响距离、价值冲突、可替代性与伪必要性等五重病灶，帮你在换工作前对症下药。",
+      "help": "method",
+      "mental_models": [
+        "半空洞工作",
+        "影响反馈距离",
+        "价值冲突损耗"
+      ],
+      "decision_scenarios": [
+        "工作看似体面却每周日傍晚都感到莫名空洞沉重",
+        "准备跳槽前复盘上份工作究竟卡在哪个结构性环节"
+      ],
+      "tags": [
+        "career-positioning",
+        "mental-calibration",
+        "agency-and-initiative"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "burnout",
+            "weight": "primary",
+            "reason": "把笼统的「工作没意思」拆解为五个可诊断病因，防止跳进同款新坑"
+          },
+          {
+            "id": "lost",
+            "weight": "secondary",
+            "reason": "厘清你真正缺的是真实反馈、价值观自洽还是不可替代的个体表达"
+          }
+        ],
+        "help": "method",
+        "summary": "跳出「狗屁工作」的非黑即白，拆解影响距离、价值冲突、可替代性与伪必要性等五重病灶，帮你在换工作前对症下药。",
+        "mental_models": [
+          "半空洞工作",
+          "影响反馈距离",
+          "价值冲突损耗"
+        ],
+        "decision_scenarios": [
+          "工作看似体面却每周日傍晚都感到莫名空洞沉重",
+          "准备跳槽前复盘上份工作究竟卡在哪个结构性环节"
+        ],
+        "tags": [
+          "career-positioning",
+          "mental-calibration",
+          "agency-and-initiative"
+        ],
+        "reason": "把笼统的「工作没意思」拆解为五个可诊断病因，防止跳进同款新坑"
       }
     },
     {
@@ -1892,6 +2522,139 @@
       }
     },
     {
+      "id": "sup-celine-nguyen-1",
+      "title": "writing is an inherently dignified human activity",
+      "author_ids": [
+        "celine-nguyen"
+      ],
+      "year": "2025",
+      "published_at": "2025-12-29",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 35,
+      "topic": "全职之外守住创作的尊严",
+      "url": "https://www.personalcanon.com/p/writing-is-an-inherently-dignified",
+      "summary": "分享两年缓冲期、碎片时间推进与截止日期跨过品味落差等实操心法，在 AI 垃圾内容泛滥的时代捍卫人类慢思考与写作的尊严。",
+      "help": "method",
+      "mental_models": [
+        "两年目标缓冲期",
+        "碎片时间推进法",
+        "品味与产出落差"
+      ],
+      "decision_scenarios": [
+        "总觉得没有整块时间或非文科背景而迟迟不敢动笔",
+        "因早期作品水准配不上自己审美而中途放弃长期创作"
+      ],
+      "tags": [
+        "communication-craft",
+        "craft-and-taste",
+        "action-over-analysis"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "blocked",
+            "weight": "primary",
+            "reason": "用两年缓冲和碎片推进破除「等辞职或等整天空闲再写」的拖延借口"
+          },
+          {
+            "id": "ai-shift",
+            "weight": "secondary",
+            "reason": "证明认真阅读与独立书写在算法垃圾时代反而更受同好珍视"
+          }
+        ],
+        "help": "method",
+        "summary": "分享两年缓冲期、碎片时间推进与截止日期跨过品味落差等实操心法，在 AI 垃圾内容泛滥的时代捍卫人类慢思考与写作的尊严。",
+        "mental_models": [
+          "两年目标缓冲期",
+          "碎片时间推进法",
+          "品味与产出落差"
+        ],
+        "decision_scenarios": [
+          "总觉得没有整块时间或非文科背景而迟迟不敢动笔",
+          "因早期作品水准配不上自己审美而中途放弃长期创作"
+        ],
+        "tags": [
+          "communication-craft",
+          "craft-and-taste",
+          "action-over-analysis"
+        ],
+        "reason": "用两年缓冲和碎片推进破除「等辞职或等整天空闲再写」的拖延借口"
+      }
+    },
+    {
+      "id": "vol0123-c04",
+      "title": "编译长文｜无尽心智：重塑组织与时代的新钢火",
+      "author_ids": [
+        "ivan-zhao"
+      ],
+      "year": "2025",
+      "published_at": "2025-12-22",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 3731,
+      "est_minutes": 9,
+      "topic": null,
+      "url": "https://www.notion.com/blog/steam-steel-and-infinite-minds-ai",
+      "summary": "以钢铁时代作比，反思当前AI应用仍像在模仿旧媒介，前瞻当永不疲倦的智能体真正嵌入团队流程后，组织结构将迎来的深层重塑。",
+      "help": "perspective",
+      "mental_models": [
+        "新材料重构结构",
+        "永续智能体协同",
+        "旧媒介模仿陷阱"
+      ],
+      "decision_scenarios": [
+        "设计 AI 时代团队流程时打破按旧分工套插件的惯性",
+        "思考个人或组织该如何将智能体深度嵌入核心协作"
+      ],
+      "tags": [
+        "ai-capability-shift",
+        "human-ai-workflow",
+        "leadership-and-trust",
+        "systems-thinking"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "ai-shift",
+            "weight": "primary",
+            "reason": "帮你跳出 AI 只是提效小插件的浅层想象，看懂永续智能体如何改写组织分工"
+          },
+          {
+            "id": "world",
+            "weight": "secondary",
+            "reason": "从历史材料革命的尺度看懂 AI 时代拐点，预判软件与工作流的重构方向"
+          },
+          {
+            "id": "leading",
+            "weight": "secondary",
+            "reason": "提醒团队管理者思考当智能体加入协作后，现有的分工与管理节奏该如何改写"
+          }
+        ],
+        "help": "perspective",
+        "summary": "以钢铁时代作比，反思当前AI应用仍像在模仿旧媒介，前瞻当永不疲倦的智能体真正嵌入团队流程后，组织结构将迎来的深层重塑。",
+        "mental_models": [
+          "新材料重构结构",
+          "永续智能体协同",
+          "旧媒介模仿陷阱"
+        ],
+        "decision_scenarios": [
+          "设计 AI 时代团队流程时打破按旧分工套插件的惯性",
+          "思考个人或组织该如何将智能体深度嵌入核心协作"
+        ],
+        "tags": [
+          "ai-capability-shift",
+          "human-ai-workflow",
+          "leadership-and-trust",
+          "systems-thinking"
+        ],
+        "reason": "帮你跳出 AI 只是提效小插件的浅层想象，看懂永续智能体如何改写组织分工"
+      }
+    },
+    {
       "id": "vol0123-c03",
       "title": "编译长文｜新媒介法则",
       "author_ids": [
@@ -1905,7 +2668,7 @@
       "char_count": 5588,
       "est_minutes": 14,
       "topic": null,
-      "url": "https://substack.com/home/post/p-181691242",
+      "url": "https://www.a16z.news/p/laws-of-new-media",
       "summary": "追溯麦克卢汉父子构思媒介四元律的经过，呈现用强化、淘汰、逆转、复现四问看透任何新技术影响的思维框架。",
       "help": "perspective",
       "mental_models": [
@@ -2153,6 +2916,69 @@
       }
     },
     {
+      "id": "sup-george-mack-2",
+      "title": "How to engineer luck",
+      "author_ids": [
+        "george-mack"
+      ],
+      "year": "2025",
+      "published_at": "2025-10-22",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 7,
+      "topic": "如何系统性制造好运",
+      "url": "https://essays.highagency.com/p/how-could-you-double-your-luck-in",
+      "summary": "区分纯随机运气与可习得的技能型运气，给出主动引荐、删掉人情记分牌、追踪运气输入等十三条可落地法则。",
+      "help": "method",
+      "mental_models": [
+        "技能型运气",
+        "运气剃刀",
+        "取消人情记分牌"
+      ],
+      "decision_scenarios": [
+        "面对两个收益相近的选择时决定押注哪一个",
+        "想拓宽高质量人脉却厌倦功利社交交换"
+      ],
+      "tags": [
+        "asymmetric-bets",
+        "agency-and-initiative",
+        "probabilistic-thinking"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "deciding",
+            "weight": "primary",
+            "reason": "用运气剃刀与输入追踪法把模糊的运气变成可设计的日常选择"
+          },
+          {
+            "id": "lost",
+            "weight": "secondary",
+            "reason": "通过不求即时回报的善意连接，持续扩大人生与职业的机遇面"
+          }
+        ],
+        "help": "method",
+        "summary": "区分纯随机运气与可习得的技能型运气，给出主动引荐、删掉人情记分牌、追踪运气输入等十三条可落地法则。",
+        "mental_models": [
+          "技能型运气",
+          "运气剃刀",
+          "取消人情记分牌"
+        ],
+        "decision_scenarios": [
+          "面对两个收益相近的选择时决定押注哪一个",
+          "想拓宽高质量人脉却厌倦功利社交交换"
+        ],
+        "tags": [
+          "asymmetric-bets",
+          "agency-and-initiative",
+          "probabilistic-thinking"
+        ],
+        "reason": "用运气剃刀与输入追踪法把模糊的运气变成可设计的日常选择"
+      }
+    },
+    {
       "id": "vol0116-c01",
       "title": "2025 年诺贝尔奖得主乔尔·莫基尔访谈：技术进步如何促进经济增长",
       "author_ids": [
@@ -2167,7 +2993,7 @@
       "char_count": 11397,
       "est_minutes": 28,
       "topic": null,
-      "url": "https://a16zcrypto.com/posts/article/joel-mokyr-tech-progress-economic-growth/",
+      "url": "https://a16zfrontier.com/posts/article/joel-mokyr-tech-progress-economic-growth/",
       "summary": "2025年诺贝尔经济学奖得主深度访谈，解析人类如何走出千年停滞，指出实用知识、制造能力与开放制度缺一不可。",
       "help": "perspective",
       "mental_models": [
@@ -2214,6 +3040,69 @@
           "ai-capability-shift"
         ],
         "reason": "帮你从经济史大视野理解持续繁荣并非理所当然，而是特定文化与知识的产物"
+      }
+    },
+    {
+      "id": "sup-nicholas-carr-1",
+      "title": "Is Google Making Us Stupid?",
+      "author_ids": [
+        "nicholas-carr"
+      ],
+      "year": "2025",
+      "published_at": "2025-08-31",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 19,
+      "topic": "媒介如何重塑大脑阅读回路",
+      "url": "https://www.newcartographies.com/p/is-google-making-us-stupid",
+      "summary": "借重刊经典长文结合 AI 新序，探讨互联网与智能工具如何将深度阅读者驯化为碎片掠过者，警醒媒介本身就在重塑思维结构。",
+      "help": "perspective",
+      "mental_models": [
+        "媒介重塑神经回路",
+        "浅层扫读习惯",
+        "效率至上的认知代价"
+      ],
+      "decision_scenarios": [
+        "发现自己越来越难一口气读完一本厚书或一篇深度长文",
+        "评估新智能工具提升检索速度背后是否削弱了沉思耐心"
+      ],
+      "tags": [
+        "information-diet",
+        "protecting-human-agency",
+        "attention-and-energy"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "plateau",
+            "weight": "primary",
+            "reason": "解释为什么信息越触手可及，大脑越容易失去连贯深思的耐力"
+          },
+          {
+            "id": "ai-shift",
+            "weight": "secondary",
+            "reason": "从互联网历史反观 AI 浪潮，提醒技术绝不只是被动无害的工具"
+          }
+        ],
+        "help": "perspective",
+        "summary": "借重刊经典长文结合 AI 新序，探讨互联网与智能工具如何将深度阅读者驯化为碎片掠过者，警醒媒介本身就在重塑思维结构。",
+        "mental_models": [
+          "媒介重塑神经回路",
+          "浅层扫读习惯",
+          "效率至上的认知代价"
+        ],
+        "decision_scenarios": [
+          "发现自己越来越难一口气读完一本厚书或一篇深度长文",
+          "评估新智能工具提升检索速度背后是否削弱了沉思耐心"
+        ],
+        "tags": [
+          "information-diet",
+          "protecting-human-agency",
+          "attention-and-energy"
+        ],
+        "reason": "解释为什么信息越触手可及，大脑越容易失去连贯深思的耐力"
       }
     },
     {
@@ -2489,7 +3378,7 @@
       "char_count": 7456,
       "est_minutes": 19,
       "topic": null,
-      "url": "https://substack.com/home/post/p-170001065",
+      "url": "https://www.gurwinder.blog/p/how-social-media-shortens-your-life",
       "summary": "剖析短视频与信息流如何通过加速刺激扭曲人类的时间感知，解释人们为什么总在不知不觉中被偷走大段注意力与清醒岁月。",
       "help": "perspective",
       "mental_models": [
@@ -2682,7 +3571,7 @@
       "char_count": 13380,
       "est_minutes": 33,
       "topic": null,
-      "url": "https://scripod.com/episode/63zpy4adlcd6k6yfgyk7fvev/transcript",
+      "url": "https://www.hubermanlab.com/episode/essentials-adhd-how-anyone-can-improve-their-focus",
       "summary": "从神经生物学拆解 ADHD 与普通人分心的底层原因，区分专注与集中概念，提供无需盲目贴标签的注意力训练思路。",
       "help": "method",
       "mental_models": [
@@ -2935,6 +3824,69 @@
       }
     },
     {
+      "id": "sup-cate-hall-4",
+      "title": "Learn to love the Moat of Low Status",
+      "author_ids": [
+        "cate-hall"
+      ],
+      "year": "2025",
+      "published_at": "2025-07-02",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 8,
+      "topic": "跨越低地位护城河去学习",
+      "url": "https://usefulfictions.substack.com/p/learn-to-love-the-moat-of-low-status",
+      "summary": "剖析「低地位护城河」如何因害怕出丑而把成年人挡在跨界成长门外，示范如何在公开笨拙中把羞耻感转化为稀缺壁垒。",
+      "help": "solace",
+      "mental_models": [
+        "低地位护城河",
+        "当众试错耐受力",
+        "羞耻感转化为壁垒"
+      ],
+      "decision_scenarios": [
+        "想学新技能或跨行业却因怕丢脸而迟迟不敢开口起步",
+        "在熟悉领域待得太久而逐渐失去新鲜感与好奇心"
+      ],
+      "tags": [
+        "action-over-analysis",
+        "deep-learning",
+        "agency-and-initiative"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "blocked",
+            "weight": "primary",
+            "reason": "帮你接纳新手期必然显得笨拙的事实，迈出公开练习的第一步"
+          },
+          {
+            "id": "plateau",
+            "weight": "secondary",
+            "reason": "指出多数人止步不前并非缺乏天赋，而是不愿走进短暂失面的护城河"
+          }
+        ],
+        "help": "solace",
+        "summary": "剖析「低地位护城河」如何因害怕出丑而把成年人挡在跨界成长门外，示范如何在公开笨拙中把羞耻感转化为稀缺壁垒。",
+        "mental_models": [
+          "低地位护城河",
+          "当众试错耐受力",
+          "羞耻感转化为壁垒"
+        ],
+        "decision_scenarios": [
+          "想学新技能或跨行业却因怕丢脸而迟迟不敢开口起步",
+          "在熟悉领域待得太久而逐渐失去新鲜感与好奇心"
+        ],
+        "tags": [
+          "action-over-analysis",
+          "deep-learning",
+          "agency-and-initiative"
+        ],
+        "reason": "帮你接纳新手期必然显得笨拙的事实，迈出公开练习的第一步"
+      }
+    },
+    {
       "id": "vol0107-c03",
       "title": "热爱的表现是具体",
       "author_ids": [
@@ -2948,7 +3900,7 @@
       "char_count": 5280,
       "est_minutes": 13,
       "topic": null,
-      "url": "https://substack.com/home/post/p-166676460",
+      "url": "https://www.experimental-history.com/p/face-it-youre-a-crazy-person",
       "summary": "用「开咖啡馆进货咖啡豆」的犀利反问戳破浪漫幻想，指出真正热爱一件事的证据在于愿意接手它枯燥具体的日常运转细节。",
       "help": "perspective",
       "mental_models": [
@@ -3003,6 +3955,195 @@
       }
     },
     {
+      "id": "sup-morgan-housel-1",
+      "title": "Different Kinds of Smart",
+      "author_ids": [
+        "morgan-housel"
+      ],
+      "year": "2025",
+      "published_at": "2025-06-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 5,
+      "topic": "书本分数之外的五种智慧",
+      "url": "https://collabfund.com/blog/different-kinds-of-smart/",
+      "summary": "借 LTCM 破产案例提炼跨界联想、自信与偏执并存的杠铃性格、故事说服力、经验谦卑及转移注意力式延迟满足五种稀缺智慧。",
+      "help": "perspective",
+      "mental_models": [
+        "杠铃性格",
+        "注意力转移延迟满足",
+        "经验性谦卑"
+      ],
+      "decision_scenarios": [
+        "高智商或专业能力强却在复杂现实决策中频频踩坑",
+        "自制力总在长期诱惑前败下阵来，想找不靠硬熬的克制办法"
+      ],
+      "tags": [
+        "mental-calibration",
+        "inversion",
+        "second-order-effects"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "muddled",
+            "weight": "primary",
+            "reason": "点出智商和算力无法覆盖的盲区：生存余地、叙事力与对他者处境的共情"
+          },
+          {
+            "id": "money",
+            "weight": "secondary",
+            "reason": "警示用重要身家去赌不需要的暴利，守住永远不下牌桌的偏执底线"
+          }
+        ],
+        "help": "perspective",
+        "summary": "借 LTCM 破产案例提炼跨界联想、自信与偏执并存的杠铃性格、故事说服力、经验谦卑及转移注意力式延迟满足五种稀缺智慧。",
+        "mental_models": [
+          "杠铃性格",
+          "注意力转移延迟满足",
+          "经验性谦卑"
+        ],
+        "decision_scenarios": [
+          "高智商或专业能力强却在复杂现实决策中频频踩坑",
+          "自制力总在长期诱惑前败下阵来，想找不靠硬熬的克制办法"
+        ],
+        "tags": [
+          "mental-calibration",
+          "inversion",
+          "second-order-effects"
+        ],
+        "reason": "点出智商和算力无法覆盖的盲区：生存余地、叙事力与对他者处境的共情"
+      }
+    },
+    {
+      "id": "sup-cate-hall-3",
+      "title": "Maybe you’re not Actually Trying",
+      "author_ids": [
+        "cate-hall"
+      ],
+      "year": "2025",
+      "published_at": "2025-05-28",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 7,
+      "topic": "识别选择性能动性的盲区",
+      "url": "https://usefulfictions.substack.com/p/maybe-youre-not-actually-trying",
+      "summary": "点破人们常在工作外被冻结在早年无力感中，并用「错误感觉赏识」揭穿为何咬牙硬撑不等于真正动用资源去破局。",
+      "help": "method",
+      "mental_models": [
+        "选择性能动性",
+        "错误感觉赏识",
+        "自我冻结效应"
+      ],
+      "decision_scenarios": [
+        "工作上雷厉风行却对亲密关系或身心困扰长期忍耐躺平",
+        "误把耗费意志力硬扛当作自己已经尽力解决问题的证据"
+      ],
+      "tags": [
+        "agency-and-initiative",
+        "mental-calibration",
+        "attention-and-energy"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "anxious",
+            "weight": "primary",
+            "reason": "戳破「我已经很努力忍受了」的错觉，把你在工作里的解决能力迁回生活"
+          },
+          {
+            "id": "people",
+            "weight": "secondary",
+            "reason": "检查感情或家庭困境里是否仍用十几岁时的无助脚本应对当下问题"
+          }
+        ],
+        "help": "method",
+        "summary": "点破人们常在工作外被冻结在早年无力感中，并用「错误感觉赏识」揭穿为何咬牙硬撑不等于真正动用资源去破局。",
+        "mental_models": [
+          "选择性能动性",
+          "错误感觉赏识",
+          "自我冻结效应"
+        ],
+        "decision_scenarios": [
+          "工作上雷厉风行却对亲密关系或身心困扰长期忍耐躺平",
+          "误把耗费意志力硬扛当作自己已经尽力解决问题的证据"
+        ],
+        "tags": [
+          "agency-and-initiative",
+          "mental-calibration",
+          "attention-and-energy"
+        ],
+        "reason": "戳破「我已经很努力忍受了」的错觉，把你在工作里的解决能力迁回生活"
+      }
+    },
+    {
+      "id": "sup-nicholas-carr-2",
+      "title": "The Myth of Automated Learning",
+      "author_ids": [
+        "nicholas-carr"
+      ],
+      "year": "2025",
+      "published_at": "2025-05-27",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 8,
+      "topic": "自动化学习为何是个伪命题",
+      "url": "https://www.newcartographies.com/p/the-myth-of-automated-learning",
+      "summary": "借人因工程的技能增强、退化与发育不良三路径，辨析「产出作业」与「真实学习」之别，揭示过早用 AI 代劳摩擦的长期反噬。",
+      "help": "perspective",
+      "mental_models": [
+        "去技能化陷阱",
+        "产出与学习解耦",
+        "人因自动化三路径"
+      ],
+      "decision_scenarios": [
+        "借助大模型很快交出漂亮报告，事后却觉得能力毫无长进",
+        "困惑初学者在哪个阶段引入 AI 才不会扼杀基本功发育"
+      ],
+      "tags": [
+        "deep-learning",
+        "protecting-human-agency",
+        "ai-verifiability"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "ai-shift",
+            "weight": "primary",
+            "reason": "点明未掌握基本功前就外包思考，不仅无法成才，连驾驭 AI 的判断力也会萎缩"
+          },
+          {
+            "id": "plateau",
+            "weight": "secondary",
+            "reason": "认清学习价值不在成品本身，而在反复阅读、综合与推敲的辛苦过程"
+          }
+        ],
+        "help": "perspective",
+        "summary": "借人因工程的技能增强、退化与发育不良三路径，辨析「产出作业」与「真实学习」之别，揭示过早用 AI 代劳摩擦的长期反噬。",
+        "mental_models": [
+          "去技能化陷阱",
+          "产出与学习解耦",
+          "人因自动化三路径"
+        ],
+        "decision_scenarios": [
+          "借助大模型很快交出漂亮报告，事后却觉得能力毫无长进",
+          "困惑初学者在哪个阶段引入 AI 才不会扼杀基本功发育"
+        ],
+        "tags": [
+          "deep-learning",
+          "protecting-human-agency",
+          "ai-verifiability"
+        ],
+        "reason": "点明未掌握基本功前就外包思考，不仅无法成才，连驾驭 AI 的判断力也会萎缩"
+      }
+    },
+    {
       "id": "vol0099-c03",
       "title": "LLMs：电力炼就的智能引擎",
       "author_ids": [
@@ -3016,7 +4157,7 @@
       "char_count": 3712,
       "est_minutes": 9,
       "topic": null,
-      "url": "https://leebressler.substack.com/p/llms-convert-electricity-into-intelligence-fff",
+      "url": "https://web.archive.org/web/20250514143557/https://leebressler.substack.com/p/llms-convert-electricity-into-intelligence-fff",
       "summary": "指出大语言模型的本质是将电力转化为智能的机器，剖析算力幂律增长背后能源供应、经济成本与物理定律构成的硬约束。",
       "help": "perspective",
       "mental_models": [
@@ -3070,6 +4211,195 @@
           "systems-thinking"
         ],
         "reason": "把大模型还原为电力转化智能的物理引擎，帮你看清 AI 算力狂飙背后的真实硬约束"
+      }
+    },
+    {
+      "id": "sup-rosie-spinks-2",
+      "title": "Everyone I know is worried about work",
+      "author_ids": [
+        "rosie-spinks"
+      ],
+      "year": "2025",
+      "published_at": "2025-04-18",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 11,
+      "topic": "拆解知识工作者的绝缘幻觉",
+      "url": "https://rojospinks.substack.com/p/everyone-i-know-is-worried-about",
+      "summary": "拆解「高薪白领可以绝缘外部动荡」的幻觉，指出通过离屏生活技能、照护互助网络与长期同行口碑，才能建立更抗脆弱的安全感。",
+      "help": "perspective",
+      "mental_models": [
+        "绝缘幻觉",
+        "关系网抗脆弱性",
+        "离屏生活技能"
+      ],
+      "decision_scenarios": [
+        "只押注单一屏幕白领技能而对 AI 替代和行业周期深感恐慌",
+        "思考如何把人际往来从冷冰冰的简历投递转向真实互助信任"
+      ],
+      "tags": [
+        "career-positioning",
+        "relationships-and-empathy",
+        "systems-thinking"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "world",
+            "weight": "primary",
+            "reason": "点破「靠单一高薪职业买断人生风险」的脆弱假设，重构更接地气的生存底座"
+          },
+          {
+            "id": "anxious",
+            "weight": "secondary",
+            "reason": "从单一赛道的零和内卷抽身，把精力投向真实社区关系与跨界协作网络"
+          }
+        ],
+        "help": "perspective",
+        "summary": "拆解「高薪白领可以绝缘外部动荡」的幻觉，指出通过离屏生活技能、照护互助网络与长期同行口碑，才能建立更抗脆弱的安全感。",
+        "mental_models": [
+          "绝缘幻觉",
+          "关系网抗脆弱性",
+          "离屏生活技能"
+        ],
+        "decision_scenarios": [
+          "只押注单一屏幕白领技能而对 AI 替代和行业周期深感恐慌",
+          "思考如何把人际往来从冷冰冰的简历投递转向真实互助信任"
+        ],
+        "tags": [
+          "career-positioning",
+          "relationships-and-empathy",
+          "systems-thinking"
+        ],
+        "reason": "点破「靠单一高薪职业买断人生风险」的脆弱假设，重构更接地气的生存底座"
+      }
+    },
+    {
+      "id": "sup-jimmy-soni-1",
+      "title": "How My 76-Year-Old Ex-Con Friend Taught Me How To Really Live",
+      "author_ids": [
+        "jimmy-soni"
+      ],
+      "year": "2025",
+      "published_at": "2025-04-15",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 15,
+      "topic": "三十六年冤狱淬炼的生命课",
+      "url": "https://jimmysoni.substack.com/p/how-my-76-year-old-ex-con-friend",
+      "summary": "讲述被冤狱三十六年却始终保持尊严、自修成才并坚守边界的 Judy 故事，提炼逆境中守住主体性、找准人生支点与拒绝怨怼的韧性智慧。",
+      "help": "exemplar",
+      "mental_models": [
+        "不被处境驯化",
+        "硬边界与慈悲并行",
+        "以意义穿越熬煎"
+      ],
+      "decision_scenarios": [
+        "遭遇重大不公、挫折或漫长低谷时快被怨恨和自怜吞噬",
+        "在日常人际中分不清善良与无底线讨好的边界"
+      ],
+      "tags": [
+        "agency-and-initiative",
+        "long-term-compass",
+        "relationships-and-empathy"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "anxious",
+            "weight": "primary",
+            "reason": "以极端逆境中依然每日自持、持续求知的真实榜样，帮你在低谷重拾内在主权"
+          },
+          {
+            "id": "people",
+            "weight": "secondary",
+            "reason": "示范真正的温柔必须建立在敢于亮出硬边界、不被轻易欺侮的底气之上"
+          }
+        ],
+        "help": "exemplar",
+        "summary": "讲述被冤狱三十六年却始终保持尊严、自修成才并坚守边界的 Judy 故事，提炼逆境中守住主体性、找准人生支点与拒绝怨怼的韧性智慧。",
+        "mental_models": [
+          "不被处境驯化",
+          "硬边界与慈悲并行",
+          "以意义穿越熬煎"
+        ],
+        "decision_scenarios": [
+          "遭遇重大不公、挫折或漫长低谷时快被怨恨和自怜吞噬",
+          "在日常人际中分不清善良与无底线讨好的边界"
+        ],
+        "tags": [
+          "agency-and-initiative",
+          "long-term-compass",
+          "relationships-and-empathy"
+        ],
+        "reason": "以极端逆境中依然每日自持、持续求知的真实榜样，帮你在低谷重拾内在主权"
+      }
+    },
+    {
+      "id": "sup-julian-lehr-2",
+      "title": "The case against conversational interfaces",
+      "author_ids": [
+        "julian-lehr"
+      ],
+      "year": "2025",
+      "published_at": "2025-03-27",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (meta.article:published_time)",
+      "char_count": null,
+      "est_minutes": 9,
+      "topic": "对话界面的带宽局限与补位",
+      "url": "https://julian.digital/2025/03/27/the-case-against-conversational-interfaces/",
+      "summary": "从数据传输入出速度与有损压缩切入，论证自然语言作为操控指令太慢，提出「后思考操作选快捷键、思考生成期用对话增强」的模型。",
+      "help": "perspective",
+      "mental_models": [
+        "输入输出带宽不对称",
+        "快捷键即数据压缩",
+        "思考中对话增强"
+      ],
+      "decision_scenarios": [
+        "设计或挑选 AI 工具界面，纠结什么场景适合聊天框什么该用按钮",
+        "想把大模型用成思维陪练而不被琐碎的提示词打断常规工作流"
+      ],
+      "tags": [
+        "human-ai-workflow",
+        "first-principles",
+        "product-strategy"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "ai-shift",
+            "weight": "primary",
+            "reason": "讲清自然语言与图形快捷键各自的高效边界，帮你更聪明地组合人机交互"
+          },
+          {
+            "id": "venture",
+            "weight": "secondary",
+            "reason": "提醒产品设计者别盲目用聊天框取代成熟界面，而应聚焦模糊想法的生成期"
+          }
+        ],
+        "help": "perspective",
+        "summary": "从数据传输入出速度与有损压缩切入，论证自然语言作为操控指令太慢，提出「后思考操作选快捷键、思考生成期用对话增强」的模型。",
+        "mental_models": [
+          "输入输出带宽不对称",
+          "快捷键即数据压缩",
+          "思考中对话增强"
+        ],
+        "decision_scenarios": [
+          "设计或挑选 AI 工具界面，纠结什么场景适合聊天框什么该用按钮",
+          "想把大模型用成思维陪练而不被琐碎的提示词打断常规工作流"
+        ],
+        "tags": [
+          "human-ai-workflow",
+          "first-principles",
+          "product-strategy"
+        ],
+        "reason": "讲清自然语言与图形快捷键各自的高效边界，帮你更聪明地组合人机交互"
       }
     },
     {
@@ -3136,6 +4466,69 @@
       }
     },
     {
+      "id": "sup-morgan-housel-2",
+      "title": "Beautiful vs. Practical Advice",
+      "author_ids": [
+        "morgan-housel"
+      ],
+      "year": "2025",
+      "published_at": "2025-03-18",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 4,
+      "topic": "华丽理论与实用建议之别",
+      "url": "https://collabfund.com/blog/beautiful-vs-practical-advice/",
+      "summary": "借「杂志建筑师」隐喻剖析为何精致复杂的建议往往在现实中漏水，提醒你警惕迎合虚荣或利益的方案，回归朴素耐用的实用选择。",
+      "help": "perspective",
+      "mental_models": [
+        "杂志建筑师谬误",
+        "好看与实用分离",
+        "个体化方案原则"
+      ],
+      "decision_scenarios": [
+        "理财或人生规划听起来高深精妙，执行起来却让自己寝食难安",
+        "辨别专业顾问给的复杂策略究竟为了帮你还是显得他很聪明"
+      ],
+      "tags": [
+        "inversion",
+        "wealth-and-freedom",
+        "incentives-and-games"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "money",
+            "weight": "primary",
+            "reason": "帮你放弃华而不实的复杂理财幻觉，选择朴素简单但能长期安睡的配置"
+          },
+          {
+            "id": "deciding",
+            "weight": "secondary",
+            "reason": "提醒好的生活方案不需要拿奖，只需要经得住日常琐碎与个人承受力考验"
+          }
+        ],
+        "help": "perspective",
+        "summary": "借「杂志建筑师」隐喻剖析为何精致复杂的建议往往在现实中漏水，提醒你警惕迎合虚荣或利益的方案，回归朴素耐用的实用选择。",
+        "mental_models": [
+          "杂志建筑师谬误",
+          "好看与实用分离",
+          "个体化方案原则"
+        ],
+        "decision_scenarios": [
+          "理财或人生规划听起来高深精妙，执行起来却让自己寝食难安",
+          "辨别专业顾问给的复杂策略究竟为了帮你还是显得他很聪明"
+        ],
+        "tags": [
+          "inversion",
+          "wealth-and-freedom",
+          "incentives-and-games"
+        ],
+        "reason": "帮你放弃华而不实的复杂理财幻觉，选择朴素简单但能长期安睡的配置"
+      }
+    },
+    {
       "id": "vol0092-c05",
       "title": "如何过上充满智慧的生活？",
       "author_ids": [
@@ -3198,6 +4591,69 @@
           "long-term-compass"
         ],
         "reason": "日复一日应付琐碎生活感到精神贫瘠时，启发你通过追问万物根源找回思辨乐趣"
+      }
+    },
+    {
+      "id": "sup-gurwinder-bhogal-1",
+      "title": "Avoiding the Automation of your Heart",
+      "author_ids": [
+        "gurwinder-bhogal"
+      ],
+      "year": "2025",
+      "published_at": "2025-03-16",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 34,
+      "topic": "谨防内心判断力被自动化",
+      "url": "https://www.gurwinder.blog/p/avoiding-the-automation-of-your-heart",
+      "summary": "围绕自动化时代的能动性展开深度通信对谈，提出「AI 是人格放大器」与「思考厌恶」警告，剖析如何守住自我判断与主体性。",
+      "help": "perspective",
+      "mental_models": [
+        "AI 人格放大器",
+        "思考厌恶本能",
+        "主动增选而非消选"
+      ],
+      "decision_scenarios": [
+        "写消息、做决定前越来越习惯先问大模型才敢表态",
+        "反思长期依赖算法建议后是否正在丧失直觉与定力"
+      ],
+      "tags": [
+        "protecting-human-agency",
+        "human-ai-workflow",
+        "agency-and-initiative"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "ai-shift",
+            "weight": "primary",
+            "reason": "区分用 AI 扩展选项与交出选择权的两极分化，给出守住主体性的清醒预警"
+          },
+          {
+            "id": "people",
+            "weight": "secondary",
+            "reason": "警示把社交表达与情感判断外包给工具后，会悄悄瓦解真实人际信任"
+          }
+        ],
+        "help": "perspective",
+        "summary": "围绕自动化时代的能动性展开深度通信对谈，提出「AI 是人格放大器」与「思考厌恶」警告，剖析如何守住自我判断与主体性。",
+        "mental_models": [
+          "AI 人格放大器",
+          "思考厌恶本能",
+          "主动增选而非消选"
+        ],
+        "decision_scenarios": [
+          "写消息、做决定前越来越习惯先问大模型才敢表态",
+          "反思长期依赖算法建议后是否正在丧失直觉与定力"
+        ],
+        "tags": [
+          "protecting-human-agency",
+          "human-ai-workflow",
+          "agency-and-initiative"
+        ],
+        "reason": "区分用 AI 扩展选项与交出选择权的两极分化，给出守住主体性的清醒预警"
       }
     },
     {
@@ -3459,6 +4915,69 @@
           "deep-learning"
         ],
         "reason": "抚慰因手感生疏或阶段性失准而怀疑自己专业能力的你，理解直觉重建需要过程"
+      }
+    },
+    {
+      "id": "sup-dwarkesh-patel-4",
+      "title": "What fully automated firms will look like",
+      "author_ids": [
+        "dwarkesh-patel"
+      ],
+      "year": "2025",
+      "published_at": "2025-01-31",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 13,
+      "topic": "全自动数字组织的运行逻辑",
+      "url": "https://www.dwarkesh.com/p/ai-firm",
+      "summary": "跳出具体模型版本号，从数字智能可复制、可融合与测试时算力分配切入，推演全自动企业如何消解委托代理难题并重塑稀缺能力定义。",
+      "help": "perspective",
+      "mental_models": [
+        "数字智能可复制融合",
+        "委托代理消解",
+        "测试时算力分配"
+      ],
+      "decision_scenarios": [
+        "思考智能体大军普及后，传统中层管理与跨部门沟通会如何剧变",
+        "评估未来企业与个人究竟什么决策环节还值得投入高昂算力与心力"
+      ],
+      "tags": [
+        "ai-capability-shift",
+        "systems-thinking",
+        "organizational-politics"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "ai-shift",
+            "weight": "primary",
+            "reason": "超越「助手提效」的浅层想象，看清智能可复制融合后组织形态的底层重写"
+          },
+          {
+            "id": "world",
+            "weight": "secondary",
+            "reason": "从信息传递与文化演化角度理解数字组织为何能指数级加快试错迭代"
+          }
+        ],
+        "help": "perspective",
+        "summary": "跳出具体模型版本号，从数字智能可复制、可融合与测试时算力分配切入，推演全自动企业如何消解委托代理难题并重塑稀缺能力定义。",
+        "mental_models": [
+          "数字智能可复制融合",
+          "委托代理消解",
+          "测试时算力分配"
+        ],
+        "decision_scenarios": [
+          "思考智能体大军普及后，传统中层管理与跨部门沟通会如何剧变",
+          "评估未来企业与个人究竟什么决策环节还值得投入高昂算力与心力"
+        ],
+        "tags": [
+          "ai-capability-shift",
+          "systems-thinking",
+          "organizational-politics"
+        ],
+        "reason": "超越「助手提效」的浅层想象，看清智能可复制融合后组织形态的底层重写"
       }
     },
     {
@@ -3776,6 +5295,132 @@
       }
     },
     {
+      "id": "sup-utsav-mamoria-2",
+      "title": "Why are we so tired all the time?",
+      "author_ids": [
+        "utsav-mamoria"
+      ],
+      "year": "2024",
+      "published_at": "2024-12-02",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 14,
+      "topic": "现代人的疲惫与欲望陷阱",
+      "url": "https://utsavmamoria.substack.com/p/why-are-we-so-tired-all-the-time",
+      "summary": "剖析「大挤压」与「体验猎奇」如何把体验也变成消费品，帮你分辨跟风的薄欲望与真正滋养自己的厚欲望。",
+      "help": "solace",
+      "mental_models": [
+        "薄欲望与厚欲望",
+        "体验猎奇陷阱",
+        "生活目标通胀"
+      ],
+      "decision_scenarios": [
+        "物质条件改善却感到比过去更累更空虚",
+        "被同辈消费和体验打卡清单裹挟着不断透支精力"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "wealth-and-freedom",
+        "long-term-compass"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "burnout",
+            "weight": "primary",
+            "reason": "拆解三代压力挤压与欲望通胀如何让人持续透支，找回喘息空间"
+          },
+          {
+            "id": "anxious",
+            "weight": "secondary",
+            "reason": "辨识模仿他人而来的薄欲望，停止为了打卡而无限拉高人生清单"
+          }
+        ],
+        "help": "solace",
+        "summary": "剖析「大挤压」与「体验猎奇」如何把体验也变成消费品，帮你分辨跟风的薄欲望与真正滋养自己的厚欲望。",
+        "mental_models": [
+          "薄欲望与厚欲望",
+          "体验猎奇陷阱",
+          "生活目标通胀"
+        ],
+        "decision_scenarios": [
+          "物质条件改善却感到比过去更累更空虚",
+          "被同辈消费和体验打卡清单裹挟着不断透支精力"
+        ],
+        "tags": [
+          "attention-and-energy",
+          "wealth-and-freedom",
+          "long-term-compass"
+        ],
+        "reason": "拆解三代压力挤压与欲望通胀如何让人持续透支，找回喘息空间"
+      }
+    },
+    {
+      "id": "sup-michael-nielsen-2",
+      "title": "How to be a wise optimist about science and technology?",
+      "author_ids": [
+        "michael-nielsen"
+      ],
+      "year": "2024",
+      "published_at": "2024-12-01",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (page_byline)",
+      "char_count": null,
+      "est_minutes": 158,
+      "topic": "高能科技时代的审慎乐观",
+      "url": "https://michaelnotebook.com/optimism/index.html",
+      "summary": "源于亲历科研伦理抉择的万字深思，构建技术进步同时放大善恶能量的启发模型，探讨如何在超级智能与系统风险前保持负责任的乐观。",
+      "help": "perspective",
+      "mental_models": [
+        "技术善恶双放大",
+        "文明协同演化",
+        "差异化技术发展"
+      ],
+      "decision_scenarios": [
+        "面对 AI 与生物科技加速带来的双重效应感到无力或陷入极端悲观",
+        "科技从业者反思自身工作究竟是在增强安全韧性还是放大系统风险"
+      ],
+      "tags": [
+        "ai-capability-shift",
+        "systems-thinking",
+        "second-order-effects"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "world",
+            "weight": "primary",
+            "reason": "提供超越盲目加速与简单反智的审慎框架，看清人类制度与高能技术的赛跑"
+          },
+          {
+            "id": "ai-shift",
+            "weight": "secondary",
+            "reason": "引导从业者思考如何通过差异化研发与安全前置，把危机转化为文明成熟契机"
+          }
+        ],
+        "help": "perspective",
+        "summary": "源于亲历科研伦理抉择的万字深思，构建技术进步同时放大善恶能量的启发模型，探讨如何在超级智能与系统风险前保持负责任的乐观。",
+        "mental_models": [
+          "技术善恶双放大",
+          "文明协同演化",
+          "差异化技术发展"
+        ],
+        "decision_scenarios": [
+          "面对 AI 与生物科技加速带来的双重效应感到无力或陷入极端悲观",
+          "科技从业者反思自身工作究竟是在增强安全韧性还是放大系统风险"
+        ],
+        "tags": [
+          "ai-capability-shift",
+          "systems-thinking",
+          "second-order-effects"
+        ],
+        "reason": "提供超越盲目加速与简单反智的审慎框架，看清人类制度与高能技术的赛跑"
+      }
+    },
+    {
       "id": "vol0108-c03",
       "title": "学习的策略",
       "author_ids": [
@@ -3789,7 +5434,7 @@
       "char_count": 6867,
       "est_minutes": 17,
       "topic": null,
-      "url": "https://andymasley.substack.com/p/strategies-for-learning",
+      "url": "https://blog.andymasley.com/p/strategies-for-learning",
       "summary": "指出即便身处高强度脑力环境也容易浅尝辄止，并围绕自省、毅力、工具与监督机制给出一套持续高效学习的实践策略。",
       "help": "method",
       "mental_models": [
@@ -3838,6 +5483,69 @@
           "action-over-analysis"
         ],
         "reason": "针对学了很多却不见长进的瓶颈期，提供用结构化方法和监督拉升深度的方式"
+      }
+    },
+    {
+      "id": "sup-adam-mastroianni-3",
+      "title": "Underrated ways to change the world",
+      "author_ids": [
+        "adam-mastroianni"
+      ],
+      "year": "2024",
+      "published_at": "2024-11-19",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 15,
+      "topic": "被低估的改变世界普通路径",
+      "url": "https://www.experimental-history.com/p/underrated-ways-to-change-the-world",
+      "summary": "打破「要么身居高位、要么极端苦行」的二元行善误区，给出做吹哨人的第二勇敢倾听者、搭建同好场域与信息转接总机等务实路径。",
+      "help": "perspective",
+      "mental_models": [
+        "第二勇敢倾听者",
+        "搭建同好场域",
+        "信息转接总机"
+      ],
+      "decision_scenarios": [
+        "既没大权也没亿万身家，却想为社会或行业做点真正有益的事",
+        "看到身边有人孤独坚持正确却艰难的事时，犹豫自己能帮上什么忙"
+      ],
+      "tags": [
+        "agency-and-initiative",
+        "communication-craft",
+        "systems-thinking"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "world",
+            "weight": "primary",
+            "reason": "打破「无权无势就只能旁观」的善意瘫痪，展示普通人就能撬动的现实杠杆"
+          },
+          {
+            "id": "people",
+            "weight": "secondary",
+            "reason": "说明认真倾听吹哨人、把好书好人精准连在一起，本身就是改变命运的桥梁"
+          }
+        ],
+        "help": "perspective",
+        "summary": "打破「要么身居高位、要么极端苦行」的二元行善误区，给出做吹哨人的第二勇敢倾听者、搭建同好场域与信息转接总机等务实路径。",
+        "mental_models": [
+          "第二勇敢倾听者",
+          "搭建同好场域",
+          "信息转接总机"
+        ],
+        "decision_scenarios": [
+          "既没大权也没亿万身家，却想为社会或行业做点真正有益的事",
+          "看到身边有人孤独坚持正确却艰难的事时，犹豫自己能帮上什么忙"
+        ],
+        "tags": [
+          "agency-and-initiative",
+          "communication-craft",
+          "systems-thinking"
+        ],
+        "reason": "打破「无权无势就只能旁观」的善意瘫痪，展示普通人就能撬动的现实杠杆"
       }
     },
     {
@@ -4294,6 +6002,132 @@
       }
     },
     {
+      "id": "sup-henrik-karlsson-4",
+      "title": "Everything that turned out well in my life followed the same design process",
+      "author_ids": [
+        "henrik-karlsson"
+      ],
+      "year": "2024",
+      "published_at": "2024-08-05",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 14,
+      "topic": "顺应现实语境的展开决策法",
+      "url": "https://www.henrikkarlsson.xyz/p/unfolding",
+      "summary": "将建筑学「形式贴合语境」化用于婚姻、写作与职业，提倡用拆包概念、不预设禁区、科学抽离与高频反馈迭代取代空想蓝图。",
+      "help": "method",
+      "mental_models": [
+        "展开式决策",
+        "形式贴合语境",
+        "需求拆包与高频反馈"
+      ],
+      "decision_scenarios": [
+        "按脑海里的完美蓝图规划职业或亲密关系却屡屡碰壁",
+        "面对人生大事感到无从下手，想通过小步试探让答案自己浮现"
+      ],
+      "tags": [
+        "action-over-analysis",
+        "first-principles",
+        "reversible-decisions"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "deciding",
+            "weight": "primary",
+            "reason": "别再硬套脱离现实的宏大幻想，把大选择拆解成向真实语境提取反馈的小步实验"
+          },
+          {
+            "id": "lost",
+            "weight": "secondary",
+            "reason": "通过拆包工作和关系里的捆绑假设，为自己走出非标准化的合身人生路"
+          }
+        ],
+        "help": "method",
+        "summary": "将建筑学「形式贴合语境」化用于婚姻、写作与职业，提倡用拆包概念、不预设禁区、科学抽离与高频反馈迭代取代空想蓝图。",
+        "mental_models": [
+          "展开式决策",
+          "形式贴合语境",
+          "需求拆包与高频反馈"
+        ],
+        "decision_scenarios": [
+          "按脑海里的完美蓝图规划职业或亲密关系却屡屡碰壁",
+          "面对人生大事感到无从下手，想通过小步试探让答案自己浮现"
+        ],
+        "tags": [
+          "action-over-analysis",
+          "first-principles",
+          "reversible-decisions"
+        ],
+        "reason": "别再硬套脱离现实的宏大幻想，把大选择拆解成向真实语境提取反馈的小步实验"
+      }
+    },
+    {
+      "id": "sup-duncan-sabien-2",
+      "title": "Thresholding",
+      "author_ids": [
+        "duncan-sabien"
+      ],
+      "year": "2024",
+      "published_at": "2024-07-06",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 28,
+      "topic": "识别低烈度边界侵蚀",
+      "url": "https://homosabiens.substack.com/p/thresholding",
+      "summary": "剖析反复试探规则边缘的「卡阈值攻击」如何通过微害累积摧毁信任与制度公信力，帮你及早识别职场与社群消耗。",
+      "help": "perspective",
+      "mental_models": [
+        "卡阈值攻击",
+        "制度公信力侵蚀",
+        "共同知识破坏"
+      ],
+      "decision_scenarios": [
+        "团队或社群中有人总在规则边缘试探却每次都能辩解过关",
+        "评估看似微小的反复越界长期累积的真实破坏力"
+      ],
+      "tags": [
+        "organizational-politics",
+        "systems-thinking",
+        "incentives-and-games"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "office",
+            "weight": "primary",
+            "reason": "看穿职场里只占小便宜却拖垮执法成本与团队共识的隐蔽消耗者"
+          },
+          {
+            "id": "leading",
+            "weight": "secondary",
+            "reason": "帮助管理者理解为何明文规则挡不住擦边球，并及早形成共同认知"
+          }
+        ],
+        "help": "perspective",
+        "summary": "剖析反复试探规则边缘的「卡阈值攻击」如何通过微害累积摧毁信任与制度公信力，帮你及早识别职场与社群消耗。",
+        "mental_models": [
+          "卡阈值攻击",
+          "制度公信力侵蚀",
+          "共同知识破坏"
+        ],
+        "decision_scenarios": [
+          "团队或社群中有人总在规则边缘试探却每次都能辩解过关",
+          "评估看似微小的反复越界长期累积的真实破坏力"
+        ],
+        "tags": [
+          "organizational-politics",
+          "systems-thinking",
+          "incentives-and-games"
+        ],
+        "reason": "看穿职场里只占小便宜却拖垮执法成本与团队共识的隐蔽消耗者"
+      }
+    },
+    {
       "id": "vol0073-c05",
       "title": "实践本身就是目标",
       "author_ids": [
@@ -4679,6 +6513,69 @@
       }
     },
     {
+      "id": "sup-mark-manson-1",
+      "title": "How to Conquer Your Biggest Fear",
+      "author_ids": [
+        "mark-manson"
+      ],
+      "year": "2024",
+      "published_at": "2024-05-09",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 8,
+      "topic": "拆解并战胜恐惧的五种策略",
+      "url": "https://markmanson.net/how-to-conquer-your-biggest-fear",
+      "summary": "把大脑视为联想机器，系统拆解渐进暴露、正交暴露、适度高原训练、趣味重构与同伴问责等策略，帮被恐惧困住的读者打破回避惯性。",
+      "help": "method",
+      "mental_models": [
+        "正交暴露法",
+        "金发姑娘区高原训练",
+        "联想重构身份"
+      ],
+      "decision_scenarios": [
+        "对公开表达、开车或某项重要突破心怀长期恐惧却不知从何下手",
+        "直接硬碰硬失败后想找更温和但有效的脱敏替代切口"
+      ],
+      "tags": [
+        "action-over-analysis",
+        "agency-and-initiative",
+        "mental-calibration"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "anxious",
+            "weight": "primary",
+            "reason": "提供从侧面正交切入到趣味化改写记忆的具体办法，不再被恐惧定义自我"
+          },
+          {
+            "id": "deciding",
+            "weight": "secondary",
+            "reason": "教你用可控压力区间与盟友问责跨过心理门槛，把想做的事真正做成"
+          }
+        ],
+        "help": "method",
+        "summary": "把大脑视为联想机器，系统拆解渐进暴露、正交暴露、适度高原训练、趣味重构与同伴问责等策略，帮被恐惧困住的读者打破回避惯性。",
+        "mental_models": [
+          "正交暴露法",
+          "金发姑娘区高原训练",
+          "联想重构身份"
+        ],
+        "decision_scenarios": [
+          "对公开表达、开车或某项重要突破心怀长期恐惧却不知从何下手",
+          "直接硬碰硬失败后想找更温和但有效的脱敏替代切口"
+        ],
+        "tags": [
+          "action-over-analysis",
+          "agency-and-initiative",
+          "mental-calibration"
+        ],
+        "reason": "提供从侧面正交切入到趣味化改写记忆的具体办法，不再被恐惧定义自我"
+      }
+    },
+    {
       "id": "sup-andy-matuschak-1",
       "title": "How Might We Learn?",
       "author_ids": [
@@ -4881,7 +6778,7 @@
       "char_count": 4601,
       "est_minutes": 12,
       "topic": null,
-      "url": "https://psyche.co/ideas/you-are-your-body-heres-how-to-feel-more-at-home-in-it",
+      "url": "https://psyche.co/guides/you-are-your-body-heres-how-to-feel-more-at-home-in-it",
       "summary": "从慢性疼痛引发的身体怨念切入，介绍具身心理学如何帮人告别把身体当工具的疏离感，重建温和而踏实的身心同在体验。",
       "help": "solace",
       "mental_models": [
@@ -5054,6 +6951,69 @@
           "deep-learning"
         ],
         "reason": "当你被外部KPI绑架觉得自己毫无长进时，提供一套回归内在蜕变的尺子"
+      }
+    },
+    {
+      "id": "sup-duncan-sabien-1",
+      "title": "No Arrogance Like That Of The Recently Humbled",
+      "author_ids": [
+        "duncan-sabien"
+      ],
+      "year": "2024",
+      "published_at": "2024-03-03",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 13,
+      "topic": "警惕过来人的宽宏谬误",
+      "url": "https://homosabiens.substack.com/p/no-arrogance-like-that-of-the-recently",
+      "summary": "命名因自身挫败而居高临下断定他人也做不到的「宽宏谬误」，结合灰色谬误提醒你在犬儒劝退中保有校准力。",
+      "help": "perspective",
+      "mental_models": [
+        "宽宏谬误",
+        "灰色谬误",
+        "莫特—贝利论证"
+      ],
+      "decision_scenarios": [
+        "被资深前辈用「等你吃过亏就懂了」全盘否定时做判断",
+        "在争议讨论中识别对方偷换强弱命题的话术"
+      ],
+      "tags": [
+        "mental-calibration",
+        "information-diet",
+        "agency-and-initiative"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "muddled",
+            "weight": "primary",
+            "reason": "识破「我没做到所以谁都不可能做到」的认知防御，守住独立判断"
+          },
+          {
+            "id": "world",
+            "weight": "secondary",
+            "reason": "在看似老练实则犬儒的社会叙事里，分辨不同程度的灰度事实"
+          }
+        ],
+        "help": "perspective",
+        "summary": "命名因自身挫败而居高临下断定他人也做不到的「宽宏谬误」，结合灰色谬误提醒你在犬儒劝退中保有校准力。",
+        "mental_models": [
+          "宽宏谬误",
+          "灰色谬误",
+          "莫特—贝利论证"
+        ],
+        "decision_scenarios": [
+          "被资深前辈用「等你吃过亏就懂了」全盘否定时做判断",
+          "在争议讨论中识别对方偷换强弱命题的话术"
+        ],
+        "tags": [
+          "mental-calibration",
+          "information-diet",
+          "agency-and-initiative"
+        ],
+        "reason": "识破「我没做到所以谁都不可能做到」的认知防御，守住独立判断"
       }
     },
     {
@@ -5599,7 +7559,7 @@
       "char_count": 14571,
       "est_minutes": 36,
       "topic": "世界是如何运转的",
-      "url": "https://summerofprotocols.com/wp-content/uploads/2023/12/02-AUSTIN-2023-12-13.pdf",
+      "url": "https://files.protocolized.io/02-AUSTIN-2023-12-13.pdf",
       "summary": "从一次持续十二天的国道大堵车讲起，把城市拆解成物理基建与多层社会协议，剖析各层演化速度不同所造成的摩擦与生机。",
       "help": "perspective",
       "mental_models": [
@@ -5976,6 +7936,69 @@
       }
     },
     {
+      "id": "sup-paul-graham-3",
+      "title": "Superlinear Returns",
+      "author_ids": [
+        "paul-graham"
+      ],
+      "year": "2023",
+      "published_at": "2023-10",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (page_byline)",
+      "char_count": null,
+      "est_minutes": 20,
+      "topic": "识别并驾驭超线性回报",
+      "url": "https://paulgraham.com/superlinear.html",
+      "summary": "拆解「超线性回报」的两大底层成因——指数复利与临界阈值，并提炼寻找复利工作、持续学习而不过度狭隘优化的长期策略。",
+      "help": "perspective",
+      "mental_models": [
+        "超线性回报",
+        "指数增长与阈值",
+        "学习本身即复利"
+      ],
+      "decision_scenarios": [
+        "感觉同等努力在不同赛道回报差异巨大，不知该如何选方向",
+        "做职业与学习规划时纠结该专攻眼前热门还是保留探索余量"
+      ],
+      "tags": [
+        "asymmetric-bets",
+        "long-term-compass",
+        "first-principles"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "lost",
+            "weight": "primary",
+            "reason": "破除「一分耕耘一分收获」的线性直觉，教你寻找能随时间自我放大的复利工作"
+          },
+          {
+            "id": "venture",
+            "weight": "secondary",
+            "reason": "说明如何在未知前沿保持持续学习而不被过早的功利筛选剪掉黑马机会"
+          }
+        ],
+        "help": "perspective",
+        "summary": "拆解「超线性回报」的两大底层成因——指数复利与临界阈值，并提炼寻找复利工作、持续学习而不过度狭隘优化的长期策略。",
+        "mental_models": [
+          "超线性回报",
+          "指数增长与阈值",
+          "学习本身即复利"
+        ],
+        "decision_scenarios": [
+          "感觉同等努力在不同赛道回报差异巨大，不知该如何选方向",
+          "做职业与学习规划时纠结该专攻眼前热门还是保留探索余量"
+        ],
+        "tags": [
+          "asymmetric-bets",
+          "long-term-compass",
+          "first-principles"
+        ],
+        "reason": "破除「一分耕耘一分收获」的线性直觉，教你寻找能随时间自我放大的复利工作"
+      }
+    },
+    {
       "id": "vol0022-c07",
       "title": "Linear 是如何构建产品 How Linear builds product",
       "author_ids": [
@@ -6295,6 +8318,195 @@
       }
     },
     {
+      "id": "sup-henrik-karlsson-5",
+      "title": "Cultivating a state of mind where new ideas are born",
+      "author_ids": [
+        "henrik-karlsson"
+      ],
+      "year": "2023",
+      "published_at": "2023-07-26",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 20,
+      "topic": "呵护脆弱新想法的心智独处",
+      "url": "https://www.henrikkarlsson.xyz/p/good-ideas",
+      "summary": "借格罗滕迪克与伯格曼的工作手记，阐明为何幼苗期创意极怕群体评审，强调脱离同辈评判的心智独处才是突破时代边界的关键。",
+      "help": "perspective",
+      "mental_models": [
+        "脆弱想法的幼苗期",
+        "心智独处能力",
+        "超越时代隐形圈"
+      ],
+      "decision_scenarios": [
+        "一个很不成熟但让自己兴奋的念头一拿到圈子里讨论就被泼冷水",
+        "发觉自己训练有素却总在做和周围聪明人一模一样的平庸题目"
+      ],
+      "tags": [
+        "craft-and-taste",
+        "deep-learning",
+        "protecting-human-agency"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "blocked",
+            "weight": "primary",
+            "reason": "提醒别在创意还很脆弱时急着寻求他人认可，先在独处空间里让它长出根系"
+          },
+          {
+            "id": "plateau",
+            "weight": "secondary",
+            "reason": "指出一流训练往往让人困在既有圈子审美里，独处沉思才能触及未知原野"
+          }
+        ],
+        "help": "perspective",
+        "summary": "借格罗滕迪克与伯格曼的工作手记，阐明为何幼苗期创意极怕群体评审，强调脱离同辈评判的心智独处才是突破时代边界的关键。",
+        "mental_models": [
+          "脆弱想法的幼苗期",
+          "心智独处能力",
+          "超越时代隐形圈"
+        ],
+        "decision_scenarios": [
+          "一个很不成熟但让自己兴奋的念头一拿到圈子里讨论就被泼冷水",
+          "发觉自己训练有素却总在做和周围聪明人一模一样的平庸题目"
+        ],
+        "tags": [
+          "craft-and-taste",
+          "deep-learning",
+          "protecting-human-agency"
+        ],
+        "reason": "提醒别在创意还很脆弱时急着寻求他人认可，先在独处空间里让它长出根系"
+      }
+    },
+    {
+      "id": "sup-simon-sarris-1",
+      "title": "Reading Well",
+      "author_ids": [
+        "simon-sarris"
+      ],
+      "year": "2023",
+      "published_at": "2023-07-17",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 7,
+      "topic": "对抗僵化思维的慢读之道",
+      "url": "https://map.simonsarris.com/p/reading-well",
+      "summary": "反思技术从业者过度迷信可摘要非虚构的盲区，主张通过慢读、重读经典虚构作品培育难以提纲化的诗意直觉与非僵化判断力。",
+      "help": "perspective",
+      "mental_models": [
+        "抗摘要阅读",
+        "非系统化诗意直觉",
+        "经典重读复利"
+      ],
+      "decision_scenarios": [
+        "读了很多干货书单却感觉思考越来越干瘪套路化",
+        "总因没读完一本书而自责，不敢在阅读中顺从直觉剪枝"
+      ],
+      "tags": [
+        "deep-learning",
+        "information-diet",
+        "craft-and-taste"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "plateau",
+            "weight": "primary",
+            "reason": "提醒过度追求「提纲摘要」会漏掉世界最微妙的质感，重读经典才真正塑形心智"
+          },
+          {
+            "id": "muddled",
+            "weight": "secondary",
+            "reason": "用丰富故事经验冲刷非黑即白的硬性概念切分，练就更柔韧的现实理解力"
+          }
+        ],
+        "help": "perspective",
+        "summary": "反思技术从业者过度迷信可摘要非虚构的盲区，主张通过慢读、重读经典虚构作品培育难以提纲化的诗意直觉与非僵化判断力。",
+        "mental_models": [
+          "抗摘要阅读",
+          "非系统化诗意直觉",
+          "经典重读复利"
+        ],
+        "decision_scenarios": [
+          "读了很多干货书单却感觉思考越来越干瘪套路化",
+          "总因没读完一本书而自责，不敢在阅读中顺从直觉剪枝"
+        ],
+        "tags": [
+          "deep-learning",
+          "information-diet",
+          "craft-and-taste"
+        ],
+        "reason": "提醒过度追求「提纲摘要」会漏掉世界最微妙的质感，重读经典才真正塑形心智"
+      }
+    },
+    {
+      "id": "sup-eugene-wei-1",
+      "title": "How to Blow Up a Timeline",
+      "author_ids": [
+        "eugene-wei"
+      ],
+      "year": "2023",
+      "published_at": "2023-07-07",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 32,
+      "topic": "自发演化社区的脆弱性解剖",
+      "url": "https://www.eugenewei.com/blog/2023/7/6/how-to-blow-up-a-timeline",
+      "summary": "援引奥尔森集体行动惯性与简·雅各布斯城市活力理论，深刻阐释面对物理自然的第一性原理为何在自发演化的人类社群系统中失灵。",
+      "help": "perspective",
+      "mental_models": [
+        "集体行动惯性",
+        "自发演化路径依赖",
+        "人性非物理规则"
+      ],
+      "decision_scenarios": [
+        "接手成熟团队或社区后想大刀阔斧按纯逻辑重构现有规则",
+        "分析线上产品与线下街区为何一旦打破微妙氛围就难以复原"
+      ],
+      "tags": [
+        "systems-thinking",
+        "organizational-politics",
+        "second-order-effects"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "leading",
+            "weight": "primary",
+            "reason": "警示管理者别把改造组织当成造火箭，不懂既有默契与生态平衡就会亲手毁掉活力"
+          },
+          {
+            "id": "world",
+            "weight": "secondary",
+            "reason": "用集体行动与城市生态双重视角，解释复杂人类群体兴衰的底层规律"
+          }
+        ],
+        "help": "perspective",
+        "summary": "援引奥尔森集体行动惯性与简·雅各布斯城市活力理论，深刻阐释面对物理自然的第一性原理为何在自发演化的人类社群系统中失灵。",
+        "mental_models": [
+          "集体行动惯性",
+          "自发演化路径依赖",
+          "人性非物理规则"
+        ],
+        "decision_scenarios": [
+          "接手成熟团队或社区后想大刀阔斧按纯逻辑重构现有规则",
+          "分析线上产品与线下街区为何一旦打破微妙氛围就难以复原"
+        ],
+        "tags": [
+          "systems-thinking",
+          "organizational-politics",
+          "second-order-effects"
+        ],
+        "reason": "警示管理者别把改造组织当成造火箭，不懂既有默契与生态平衡就会亲手毁掉活力"
+      }
+    },
+    {
       "id": "sup-paul-graham-1",
       "title": "How to Do Great Work",
       "author_ids": [
@@ -6506,7 +8718,7 @@
       "char_count": 3562,
       "est_minutes": 9,
       "topic": "如何更好地工作",
-      "url": "https://ideas.ted.com/soft-skills-and-real-skills/",
+      "url": "https://www.ted.com/ideas/soft-skills-and-real-skills/",
       "summary": "批判职场把共情、担当与连接力贬低为「软技能」的偏见，指出这些难以被表格量化的真本事才是决定团队成败的关键。",
       "help": "perspective",
       "mental_models": [
@@ -6769,7 +8981,7 @@
       "char_count": 7264,
       "est_minutes": 18,
       "topic": "如何更好地思考",
-      "url": "https://thegeneralist.substack.com/p/where-do-great-ideas-come-from?s=r",
+      "url": "https://www.generalist.com/p/where-do-great-ideas-come-from",
       "summary": "综合三十余篇创造力研究论文，打破点子一文不值的片面论断，梳理容忍失败与初学者心态如何催生真正有价值的构想。",
       "help": "perspective",
       "mental_models": [
@@ -6958,6 +9170,69 @@
           "systems-thinking"
         ],
         "reason": "把人工智能失控的科幻恐惧拉回真实商业与组织责任语境，看清技术如何被用来转嫁代价"
+      }
+    },
+    {
+      "id": "sup-nadia-asparouhova-1",
+      "title": "Explaining tech’s notion of talent scarcity",
+      "author_ids": [
+        "nadia-asparouhova"
+      ],
+      "year": "2023",
+      "published_at": "2023-04-25",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 16,
+      "topic": "三种组织人才分布与定位",
+      "url": "https://nadia.xyz/top-talent",
+      "summary": "划分正态、帕累托与双峰三种人才分布，厘清通用全才与不可替代关键节点的差异，帮你看懂不同组织的文化与选拔逻辑。",
+      "help": "perspective",
+      "mental_models": [
+        "双峰人才分布",
+        "通用全才与关键节点",
+        "组织文化下游效应"
+      ],
+      "decision_scenarios": [
+        "纠结自己该做全面均衡的优等生还是深耕稀缺绝活",
+        "跳槽评估目标公司究竟奖赏流程服从、全能竞赛还是关键突破"
+      ],
+      "tags": [
+        "career-positioning",
+        "organizational-politics",
+        "systems-thinking"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "office",
+            "weight": "primary",
+            "reason": "看清不同行业对「顶尖人才」的底层定义差异，不再用错评价坐标"
+          },
+          {
+            "id": "lost",
+            "weight": "secondary",
+            "reason": "判断自己更适合走标准化晋升阶梯，还是成为某类难题的稀缺节点"
+          }
+        ],
+        "help": "perspective",
+        "summary": "划分正态、帕累托与双峰三种人才分布，厘清通用全才与不可替代关键节点的差异，帮你看懂不同组织的文化与选拔逻辑。",
+        "mental_models": [
+          "双峰人才分布",
+          "通用全才与关键节点",
+          "组织文化下游效应"
+        ],
+        "decision_scenarios": [
+          "纠结自己该做全面均衡的优等生还是深耕稀缺绝活",
+          "跳槽评估目标公司究竟奖赏流程服从、全能竞赛还是关键突破"
+        ],
+        "tags": [
+          "career-positioning",
+          "organizational-politics",
+          "systems-thinking"
+        ],
+        "reason": "看清不同行业对「顶尖人才」的底层定义差异，不再用错评价坐标"
       }
     },
     {
@@ -8697,6 +10972,69 @@
       }
     },
     {
+      "id": "sup-nabeel-qureshi-2",
+      "title": "Advice That Actually Worked For Me",
+      "author_ids": [
+        "nabeel-qureshi"
+      ],
+      "year": "2022",
+      "published_at": "2022-07-04",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 12,
+      "topic": "可实操的精力与估值法则",
+      "url": "https://nabeelqu.substack.com/p/advice",
+      "summary": "提炼精力正负反馈螺旋、警惕社交媒体虚假奖赏替代真实驱动力，以及用费米估算和上下界做数量级核验的日常高效习惯。",
+      "help": "method",
+      "mental_models": [
+        "精力正反馈螺旋",
+        "虚假奖赏替代",
+        "费米数量级估算"
+      ],
+      "decision_scenarios": [
+        "早上一起床刷手机导致整天陷入低能量拖延泥潭",
+        "面对耸动说法或商业判断时快速做数量级事实核查"
+      ],
+      "tags": [
+        "attention-and-energy",
+        "probabilistic-thinking",
+        "mental-calibration"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "overwhelmed",
+            "weight": "primary",
+            "reason": "用「晨间先做一件小而重要之事」启动精力正循环，打断越躺越累的拖延"
+          },
+          {
+            "id": "muddled",
+            "weight": "secondary",
+            "reason": "养成顺手算数量级和上下界的习惯，不再轻易被直觉错觉与谣言带偏"
+          }
+        ],
+        "help": "method",
+        "summary": "提炼精力正负反馈螺旋、警惕社交媒体虚假奖赏替代真实驱动力，以及用费米估算和上下界做数量级核验的日常高效习惯。",
+        "mental_models": [
+          "精力正反馈螺旋",
+          "虚假奖赏替代",
+          "费米数量级估算"
+        ],
+        "decision_scenarios": [
+          "早上一起床刷手机导致整天陷入低能量拖延泥潭",
+          "面对耸动说法或商业判断时快速做数量级事实核查"
+        ],
+        "tags": [
+          "attention-and-energy",
+          "probabilistic-thinking",
+          "mental-calibration"
+        ],
+        "reason": "用「晨间先做一件小而重要之事」启动精力正循环，打断越躺越累的拖延"
+      }
+    },
+    {
       "id": "vol0002-c04",
       "title": "Chip：创业家不追求7%确定回报，只冒险追求100%回报",
       "author_ids": [
@@ -9406,6 +11744,69 @@
       }
     },
     {
+      "id": "sup-visakan-veerasamy-1",
+      "title": "We were voyagers",
+      "author_ids": [
+        "visakan-veerasamy"
+      ],
+      "year": "2022",
+      "published_at": "2022-02-04",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 12,
+      "topic": "给孤独求知者的精神谱系",
+      "url": "https://visakanv.substack.com/p/we-were-voyagers",
+      "summary": "借博尔赫斯与尼采关于历史感与知识谱系的洞见，安抚在平庸环境中感到格格不入的求知者：你从未独行，背后是一条千年知识暗河。",
+      "help": "solace",
+      "mental_models": [
+        "根茎式知识贸易线",
+        "历史感与精神归属",
+        "为未来自己而写"
+      ],
+      "decision_scenarios": [
+        "因周围没人理解自己的热爱与好奇而习惯性压抑表达",
+        "被日常浅薄信息淹没，急需确认认真思考与求知的长期价值"
+      ],
+      "tags": [
+        "long-term-compass",
+        "deep-learning",
+        "communication-craft"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "people",
+            "weight": "primary",
+            "reason": "告诉在现实圈子里感到孤立的探索者：历代先贤与远程同好正构成你真正的共同体"
+          },
+          {
+            "id": "lost",
+            "weight": "secondary",
+            "reason": "把个人短暂的迷茫放进人类求知长河里，找回厚重而笃定的内心根基"
+          }
+        ],
+        "help": "solace",
+        "summary": "借博尔赫斯与尼采关于历史感与知识谱系的洞见，安抚在平庸环境中感到格格不入的求知者：你从未独行，背后是一条千年知识暗河。",
+        "mental_models": [
+          "根茎式知识贸易线",
+          "历史感与精神归属",
+          "为未来自己而写"
+        ],
+        "decision_scenarios": [
+          "因周围没人理解自己的热爱与好奇而习惯性压抑表达",
+          "被日常浅薄信息淹没，急需确认认真思考与求知的长期价值"
+        ],
+        "tags": [
+          "long-term-compass",
+          "deep-learning",
+          "communication-craft"
+        ],
+        "reason": "告诉在现实圈子里感到孤立的探索者：历代先贤与远程同好正构成你真正的共同体"
+      }
+    },
+    {
       "id": "vol0118-c03",
       "title": "专访布兰德：一个文明的成熟，是它愿意让事情变慢",
       "author_ids": [
@@ -9916,6 +12317,69 @@
       }
     },
     {
+      "id": "sup-julian-lehr-1",
+      "title": "The power of defaults",
+      "author_ids": [
+        "julian-lehr"
+      ],
+      "year": "2021",
+      "published_at": "2021-12-20",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (meta.article:published_time)",
+      "char_count": null,
+      "est_minutes": 22,
+      "topic": "网络效应之外的默认位置壁垒",
+      "url": "https://julian.digital/2021/12/20/the-power-of-defaults/",
+      "summary": "区分原子与比特的边际及多宿成本，提出「分层思考」分析框架，澄清网络效应常见迷思并揭示占据「默认位置」才是持久壁垒。",
+      "help": "perspective",
+      "mental_models": [
+        "分层思考法",
+        "多宿与切换成本",
+        "默认位置壁垒"
+      ],
+      "decision_scenarios": [
+        "分析商业护城河时分不清网络效应到底是增长引擎还是真实壁垒",
+        "判断数字产品在零切换成本环境下该如何建立不可绕过的入口"
+      ],
+      "tags": [
+        "product-strategy",
+        "systems-thinking",
+        "first-principles"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "venture",
+            "weight": "primary",
+            "reason": "拆破软件产品靠网络效应就能赢者通吃的神话，直指渠道与默认位置本质"
+          },
+          {
+            "id": "world",
+            "weight": "secondary",
+            "reason": "提供观察科技巨头竞争与产业链权力分配的纵深分层视角"
+          }
+        ],
+        "help": "perspective",
+        "summary": "区分原子与比特的边际及多宿成本，提出「分层思考」分析框架，澄清网络效应常见迷思并揭示占据「默认位置」才是持久壁垒。",
+        "mental_models": [
+          "分层思考法",
+          "多宿与切换成本",
+          "默认位置壁垒"
+        ],
+        "decision_scenarios": [
+          "分析商业护城河时分不清网络效应到底是增长引擎还是真实壁垒",
+          "判断数字产品在零切换成本环境下该如何建立不可绕过的入口"
+        ],
+        "tags": [
+          "product-strategy",
+          "systems-thinking",
+          "first-principles"
+        ],
+        "reason": "拆破软件产品靠网络效应就能赢者通吃的神话，直指渠道与默认位置本质"
+      }
+    },
+    {
       "id": "vol0061-c05",
       "title": "如何知道自己真的想要什么？",
       "author_ids": [
@@ -10377,7 +12841,7 @@
       "char_count": 6467,
       "est_minutes": 16,
       "topic": "个人成长/人生哲学",
-      "url": "http://wzr-share.wzqmt.com/top/folder17/2021-09-10/oP592TTmR5capX4P.html",
+      "url": "https://www.douban.com/note/812353414/",
       "summary": "戴锦华在对话中反思媒介简化、屏幕自恋与偶像现象，认为人无法直接教化他人，只能从改变自己出发寻找生命乐趣。",
       "help": "solace",
       "mental_models": [
@@ -11394,6 +13858,69 @@
           "agency-and-initiative"
         ],
         "reason": "不清楚自己处在个人成长哪个阶段、总在盲目模仿他人时，提供清晰的自我演化图谱"
+      }
+    },
+    {
+      "id": "sup-alex-danco-1",
+      "title": "The Michael Scott Theory of Social Class",
+      "author_ids": [
+        "alex-danco"
+      ],
+      "year": "2021",
+      "published_at": "2021-01-24",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 12,
+      "topic": "中产受教育阶层的表演困局",
+      "url": "https://danco.substack.com/p/the-michael-scott-theory-of-social",
+      "summary": "打通热尔韦原则与社会三阶梯模型，犀利揭示中产受教育阶层如何因脱离真实经济杠杆而陷入表演式话术、虚假头衔竞争与自我疏离。",
+      "help": "perspective",
+      "mental_models": [
+        "社会三阶梯模型",
+        "热尔韦三层结构",
+        "脱离杠杆的表演话术"
+      ],
+      "decision_scenarios": [
+        "在体面的白领或中层管理岗位上每天开会写词却感到极度虚无",
+        "思考普通专业人士如何摆脱凭证焦虑、真正触碰现实杠杆"
+      ],
+      "tags": [
+        "organizational-politics",
+        "incentives-and-games",
+        "career-positioning"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "office",
+            "weight": "primary",
+            "reason": "一针见血拆穿职场中层「既无底部松弛、又无顶部杠杆」的表演焦虑来源"
+          },
+          {
+            "id": "world",
+            "weight": "secondary",
+            "reason": "看懂不同阶层完全不同的游戏规则与语言密码，不再用错坐标系衡量自己"
+          }
+        ],
+        "help": "perspective",
+        "summary": "打通热尔韦原则与社会三阶梯模型，犀利揭示中产受教育阶层如何因脱离真实经济杠杆而陷入表演式话术、虚假头衔竞争与自我疏离。",
+        "mental_models": [
+          "社会三阶梯模型",
+          "热尔韦三层结构",
+          "脱离杠杆的表演话术"
+        ],
+        "decision_scenarios": [
+          "在体面的白领或中层管理岗位上每天开会写词却感到极度虚无",
+          "思考普通专业人士如何摆脱凭证焦虑、真正触碰现实杠杆"
+        ],
+        "tags": [
+          "organizational-politics",
+          "incentives-and-games",
+          "career-positioning"
+        ],
+        "reason": "一针见血拆穿职场中层「既无底部松弛、又无顶部杠杆」的表演焦虑来源"
       }
     },
     {
@@ -12889,6 +15416,69 @@
       }
     },
     {
+      "id": "sup-simon-sarris-2",
+      "title": "In Praise of the Gods",
+      "author_ids": [
+        "simon-sarris"
+      ],
+      "year": "2020",
+      "published_at": "2020-07-19",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 14,
+      "topic": "警惕抽象理性的离身化",
+      "url": "https://map.simonsarris.com/p/in-praise-of-the-gods",
+      "summary": "借建筑史与神话教育反思过度理性主义的麻木与「离身化」弊病，强调故事、审美具身经验与传统智慧对德性与直觉的根基作用。",
+      "help": "perspective",
+      "mental_models": [
+        "抽象理性离身化",
+        "故事培育直觉",
+        "传统隐性智慧"
+      ],
+      "decision_scenarios": [
+        "习惯用纯逻辑和效率指标审视生活却感到越来越麻木疏离",
+        "评估激进推倒重来方案时重新审视既有传统存在的合理性"
+      ],
+      "tags": [
+        "tacit-knowledge",
+        "systems-thinking",
+        "mental-calibration"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "world",
+            "weight": "primary",
+            "reason": "指出忽略具身感官与文化传统的纯理论规划往往制造出冷漠而脆弱的世界"
+          },
+          {
+            "id": "muddled",
+            "weight": "secondary",
+            "reason": "说明直觉并非低级情绪，而是经由叙事与经验长期沉淀出的高维判断力"
+          }
+        ],
+        "help": "perspective",
+        "summary": "借建筑史与神话教育反思过度理性主义的麻木与「离身化」弊病，强调故事、审美具身经验与传统智慧对德性与直觉的根基作用。",
+        "mental_models": [
+          "抽象理性离身化",
+          "故事培育直觉",
+          "传统隐性智慧"
+        ],
+        "decision_scenarios": [
+          "习惯用纯逻辑和效率指标审视生活却感到越来越麻木疏离",
+          "评估激进推倒重来方案时重新审视既有传统存在的合理性"
+        ],
+        "tags": [
+          "tacit-knowledge",
+          "systems-thinking",
+          "mental-calibration"
+        ],
+        "reason": "指出忽略具身感官与文化传统的纯理论规划往往制造出冷漠而脆弱的世界"
+      }
+    },
+    {
       "id": "vol0005-c04",
       "title": "This is water（生命中最简单又最困难的事）？",
       "author_ids": [
@@ -14372,132 +16962,6 @@
       }
     },
     {
-      "id": "vol0069-c03",
-      "title": "Part1：财富是你睡觉时还在帮你赚钱的资产",
-      "author_ids": [
-        "naval-ravikant"
-      ],
-      "year": "2019",
-      "published_at": "2019-12-28",
-      "date_precision": "day",
-      "date_status": "verified",
-      "date_note": null,
-      "char_count": 13060,
-      "est_minutes": 33,
-      "topic": "钱，我所欲也",
-      "url": "https://nav.al/rich",
-      "summary": "厘清财富、金钱与社会地位的根本差异，阐明真正的财务自由靠拥有睡后仍能生息的资产，而非单纯靠出卖工时赚取高薪。",
-      "help": "perspective",
-      "mental_models": [
-        "财富金钱地位三分",
-        "睡后资产所有权",
-        "时间出卖上限"
-      ],
-      "decision_scenarios": [
-        "只靠拼命加班换高薪却依然觉得没有财务底气时",
-        "规划如何从纯体力脑力打工转向积累股权或资产时"
-      ],
-      "tags": [
-        "wealth-and-freedom",
-        "asymmetric-bets",
-        "career-positioning"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "money",
-            "weight": "primary",
-            "reason": "重塑赚钱底层观念，区分消费用的钱与能产生被动收益的资产"
-          },
-          {
-            "id": "lost",
-            "weight": "secondary",
-            "reason": "提醒别陷入拼虚名、比地位的零和游戏，把精力转向创造价值"
-          }
-        ],
-        "help": "perspective",
-        "summary": "厘清财富、金钱与社会地位的根本差异，阐明真正的财务自由靠拥有睡后仍能生息的资产，而非单纯靠出卖工时赚取高薪。",
-        "mental_models": [
-          "财富金钱地位三分",
-          "睡后资产所有权",
-          "时间出卖上限"
-        ],
-        "decision_scenarios": [
-          "只靠拼命加班换高薪却依然觉得没有财务底气时",
-          "规划如何从纯体力脑力打工转向积累股权或资产时"
-        ],
-        "tags": [
-          "wealth-and-freedom",
-          "asymmetric-bets",
-          "career-positioning"
-        ],
-        "reason": "重塑赚钱底层观念，区分消费用的钱与能产生被动收益的资产"
-      }
-    },
-    {
-      "id": "vol0069-c06",
-      "title": "Part4：承担起责任，才能发挥影响力",
-      "author_ids": [
-        "naval-ravikant"
-      ],
-      "year": "2019",
-      "published_at": "2019-12-28",
-      "date_precision": "day",
-      "date_status": "verified",
-      "date_note": null,
-      "char_count": 14215,
-      "est_minutes": 36,
-      "topic": "如何更好地工作",
-      "url": "https://nav.al/rich",
-      "summary": "阐述以个人名义承担商业风险为何是撬动资本、团队、代码与媒体等杠杆的前提，担责越明确，社会回馈的信用与股权越高。",
-      "help": "perspective",
-      "mental_models": [
-        "无许可杠杆分类",
-        "实名担责与信用",
-        "代码媒体复利"
-      ],
-      "decision_scenarios": [
-        "希望在职场或创业中获得更大话语权与股权回报时",
-        "纠结要不要用个人声誉公开背书并启动个人项目时"
-      ],
-      "tags": [
-        "asymmetric-bets",
-        "solo-business",
-        "agency-and-initiative"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "money",
-            "weight": "primary",
-            "reason": "揭示从打工人跃迁为杠杆拥有者的关键：敢于用信誉担责"
-          },
-          {
-            "id": "office",
-            "weight": "secondary",
-            "reason": "鼓励在职场和业务中主动揽下明确责任，而非躲在集体背后"
-          }
-        ],
-        "help": "perspective",
-        "summary": "阐述以个人名义承担商业风险为何是撬动资本、团队、代码与媒体等杠杆的前提，担责越明确，社会回馈的信用与股权越高。",
-        "mental_models": [
-          "无许可杠杆分类",
-          "实名担责与信用",
-          "代码媒体复利"
-        ],
-        "decision_scenarios": [
-          "希望在职场或创业中获得更大话语权与股权回报时",
-          "纠结要不要用个人声誉公开背书并启动个人项目时"
-        ],
-        "tags": [
-          "asymmetric-bets",
-          "solo-business",
-          "agency-and-initiative"
-        ],
-        "reason": "揭示从打工人跃迁为杠杆拥有者的关键：敢于用信誉担责"
-      }
-    },
-    {
       "id": "vol0023-c06",
       "title": "创造财富的阶梯：「逐步积累财富」的路线图",
       "author_ids": [
@@ -15017,6 +17481,67 @@
       }
     },
     {
+      "id": "vol0027-c06",
+      "title": "稻盛和夫告别演讲：如何讲述企业哲学",
+      "author_ids": [
+        "kazuo-inamori"
+      ],
+      "year": "2019",
+      "published_at": "2019-07",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 5608,
+      "est_minutes": 14,
+      "topic": "组织管理",
+      "url": "https://finance.sina.cn/chanjing/gl/2019-07-21/detail-ihytcitm3522943.d.html",
+      "summary": "稻盛和夫在盛和塾告别演讲中回顾京瓷与日航经验，强调经营哲学不是提升业绩的工具，而须以员工幸福为初心并率先垂范。",
+      "help": "method",
+      "mental_models": [
+        "以员工幸福为原点",
+        "经营哲学身教",
+        "超越利润的使命"
+      ],
+      "decision_scenarios": [
+        "推行企业价值观却遭遇员工敷衍抵触时",
+        "创业者反思公司存在的根本意义与长期初心时"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "long-term-compass"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "leading",
+            "weight": "primary",
+            "reason": "解答管理者讲文化总被员工抵触的难题：动机须纯粹且老板先践行"
+          },
+          {
+            "id": "venture",
+            "weight": "secondary",
+            "reason": "以实业创立与企业重建经历，说明创业长青为何需要超越赚钱的信念"
+          }
+        ],
+        "help": "method",
+        "summary": "稻盛和夫在盛和塾告别演讲中回顾京瓷与日航经验，强调经营哲学不是提升业绩的工具，而须以员工幸福为初心并率先垂范。",
+        "mental_models": [
+          "以员工幸福为原点",
+          "经营哲学身教",
+          "超越利润的使命"
+        ],
+        "decision_scenarios": [
+          "推行企业价值观却遭遇员工敷衍抵触时",
+          "创业者反思公司存在的根本意义与长期初心时"
+        ],
+        "tags": [
+          "leadership-and-trust",
+          "long-term-compass"
+        ],
+        "reason": "解答管理者讲文化总被员工抵触的难题：动机须纯粹且老板先践行"
+      }
+    },
+    {
       "id": "vol0087-c06",
       "title": "认知的习得性无助",
       "author_ids": [
@@ -15467,6 +17992,69 @@
       }
     },
     {
+      "id": "vol0069-c06",
+      "title": "Part4：承担起责任，才能发挥影响力",
+      "author_ids": [
+        "naval-ravikant"
+      ],
+      "year": "2019",
+      "published_at": "2019-04-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 14215,
+      "est_minutes": 36,
+      "topic": "如何更好地工作",
+      "url": "https://nav.al/accountability-leverage",
+      "summary": "阐述以个人名义承担商业风险为何是撬动资本、团队、代码与媒体等杠杆的前提，担责越明确，社会回馈的信用与股权越高。",
+      "help": "perspective",
+      "mental_models": [
+        "无许可杠杆分类",
+        "实名担责与信用",
+        "代码媒体复利"
+      ],
+      "decision_scenarios": [
+        "希望在职场或创业中获得更大话语权与股权回报时",
+        "纠结要不要用个人声誉公开背书并启动个人项目时"
+      ],
+      "tags": [
+        "asymmetric-bets",
+        "solo-business",
+        "agency-and-initiative"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "money",
+            "weight": "primary",
+            "reason": "揭示从打工人跃迁为杠杆拥有者的关键：敢于用信誉担责"
+          },
+          {
+            "id": "office",
+            "weight": "secondary",
+            "reason": "鼓励在职场和业务中主动揽下明确责任，而非躲在集体背后"
+          }
+        ],
+        "help": "perspective",
+        "summary": "阐述以个人名义承担商业风险为何是撬动资本、团队、代码与媒体等杠杆的前提，担责越明确，社会回馈的信用与股权越高。",
+        "mental_models": [
+          "无许可杠杆分类",
+          "实名担责与信用",
+          "代码媒体复利"
+        ],
+        "decision_scenarios": [
+          "希望在职场或创业中获得更大话语权与股权回报时",
+          "纠结要不要用个人声誉公开背书并启动个人项目时"
+        ],
+        "tags": [
+          "asymmetric-bets",
+          "solo-business",
+          "agency-and-initiative"
+        ],
+        "reason": "揭示从打工人跃迁为杠杆拥有者的关键：敢于用信誉担责"
+      }
+    },
+    {
       "id": "vol0069-c05",
       "title": "Part3：读你所爱，直到爱上阅读",
       "author_ids": [
@@ -15846,6 +18434,69 @@
           "leadership-and-trust"
         ],
         "reason": "当你觉得对方越界或不体谅时，先识别彼此从小长大的隐性规范本就不同"
+      }
+    },
+    {
+      "id": "vol0069-c03",
+      "title": "Part1：财富是你睡觉时还在帮你赚钱的资产",
+      "author_ids": [
+        "naval-ravikant"
+      ],
+      "year": "2019",
+      "published_at": "2019-02-28",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 13060,
+      "est_minutes": 33,
+      "topic": "钱，我所欲也",
+      "url": "https://nav.al/seek-wealth",
+      "summary": "厘清财富、金钱与社会地位的根本差异，阐明真正的财务自由靠拥有睡后仍能生息的资产，而非单纯靠出卖工时赚取高薪。",
+      "help": "perspective",
+      "mental_models": [
+        "财富金钱地位三分",
+        "睡后资产所有权",
+        "时间出卖上限"
+      ],
+      "decision_scenarios": [
+        "只靠拼命加班换高薪却依然觉得没有财务底气时",
+        "规划如何从纯体力脑力打工转向积累股权或资产时"
+      ],
+      "tags": [
+        "wealth-and-freedom",
+        "asymmetric-bets",
+        "career-positioning"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "money",
+            "weight": "primary",
+            "reason": "重塑赚钱底层观念，区分消费用的钱与能产生被动收益的资产"
+          },
+          {
+            "id": "lost",
+            "weight": "secondary",
+            "reason": "提醒别陷入拼虚名、比地位的零和游戏，把精力转向创造价值"
+          }
+        ],
+        "help": "perspective",
+        "summary": "厘清财富、金钱与社会地位的根本差异，阐明真正的财务自由靠拥有睡后仍能生息的资产，而非单纯靠出卖工时赚取高薪。",
+        "mental_models": [
+          "财富金钱地位三分",
+          "睡后资产所有权",
+          "时间出卖上限"
+        ],
+        "decision_scenarios": [
+          "只靠拼命加班换高薪却依然觉得没有财务底气时",
+          "规划如何从纯体力脑力打工转向积累股权或资产时"
+        ],
+        "tags": [
+          "wealth-and-freedom",
+          "asymmetric-bets",
+          "career-positioning"
+        ],
+        "reason": "重塑赚钱底层观念，区分消费用的钱与能产生被动收益的资产"
       }
     },
     {
@@ -16369,67 +19020,6 @@
       }
     },
     {
-      "id": "vol0027-c06",
-      "title": "稻盛和夫告别演讲：如何讲述企业哲学",
-      "author_ids": [
-        "kazuo-inamori"
-      ],
-      "year": "2019",
-      "published_at": "2019",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
-      "char_count": 5608,
-      "est_minutes": 14,
-      "topic": "组织管理",
-      "url": "https://www.163.com/dy/article/EKL8J7P20514EL4A.html",
-      "summary": "稻盛和夫在盛和塾告别演讲中回顾京瓷与日航经验，强调经营哲学不是提升业绩的工具，而须以员工幸福为初心并率先垂范。",
-      "help": "method",
-      "mental_models": [
-        "以员工幸福为原点",
-        "经营哲学身教",
-        "超越利润的使命"
-      ],
-      "decision_scenarios": [
-        "推行企业价值观却遭遇员工敷衍抵触时",
-        "创业者反思公司存在的根本意义与长期初心时"
-      ],
-      "tags": [
-        "leadership-and-trust",
-        "long-term-compass"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "leading",
-            "weight": "primary",
-            "reason": "解答管理者讲文化总被员工抵触的难题：动机须纯粹且老板先践行"
-          },
-          {
-            "id": "venture",
-            "weight": "secondary",
-            "reason": "以实业创立与企业重建经历，说明创业长青为何需要超越赚钱的信念"
-          }
-        ],
-        "help": "method",
-        "summary": "稻盛和夫在盛和塾告别演讲中回顾京瓷与日航经验，强调经营哲学不是提升业绩的工具，而须以员工幸福为初心并率先垂范。",
-        "mental_models": [
-          "以员工幸福为原点",
-          "经营哲学身教",
-          "超越利润的使命"
-        ],
-        "decision_scenarios": [
-          "推行企业价值观却遭遇员工敷衍抵触时",
-          "创业者反思公司存在的根本意义与长期初心时"
-        ],
-        "tags": [
-          "leadership-and-trust",
-          "long-term-compass"
-        ],
-        "reason": "解答管理者讲文化总被员工抵触的难题：动机须纯粹且老板先践行"
-      }
-    },
-    {
       "id": "vol0031-c05",
       "title": "如何达到无限增长的临界点？",
       "author_ids": [
@@ -16744,6 +19334,69 @@
           "opportunity-cost"
         ],
         "reason": "当你啃书啃到怀疑人生、越读越倦怠时，教你在不适合的书上及时止损换道"
+      }
+    },
+    {
+      "id": "vol0013-c04",
+      "title": "人人可用的16个产品管理心智模型",
+      "author_ids": [
+        "brandon-chu"
+      ],
+      "year": "2018",
+      "published_at": "2018-08-19",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 5500,
+      "est_minutes": 14,
+      "topic": "产品/思维模型",
+      "url": "https://brandonmchu.com/blog/2018-08-19-product-management-mental-models-for-everyone",
+      "summary": "从投入方向、设计规划与交付迭代三个阶段梳理 16 个产品心智模型，配合实例说明普通人如何借框架提升日常判断质量。",
+      "help": "method",
+      "mental_models": [
+        "投入产出杠杆矩阵",
+        "时间跨度拆解",
+        "置信度渐进验证"
+      ],
+      "decision_scenarios": [
+        "项目需求繁多需要评估该优先做哪件高杠杆事项时",
+        "做日常决策希望有一套结构化清单减少拍脑袋时"
+      ],
+      "tags": [
+        "product-strategy",
+        "probabilistic-thinking",
+        "opportunity-cost"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "muddled",
+            "weight": "primary",
+            "reason": "提供成体系的思维模型工具箱，把模糊直觉变成清晰推演"
+          },
+          {
+            "id": "deciding",
+            "weight": "secondary",
+            "reason": "帮助判断该往哪投入精力，避免在低价值事项上空转"
+          }
+        ],
+        "help": "method",
+        "summary": "从投入方向、设计规划与交付迭代三个阶段梳理 16 个产品心智模型，配合实例说明普通人如何借框架提升日常判断质量。",
+        "mental_models": [
+          "投入产出杠杆矩阵",
+          "时间跨度拆解",
+          "置信度渐进验证"
+        ],
+        "decision_scenarios": [
+          "项目需求繁多需要评估该优先做哪件高杠杆事项时",
+          "做日常决策希望有一套结构化清单减少拍脑袋时"
+        ],
+        "tags": [
+          "product-strategy",
+          "probabilistic-thinking",
+          "opportunity-cost"
+        ],
+        "reason": "提供成体系的思维模型工具箱，把模糊直觉变成清晰推演"
       }
     },
     {
@@ -17537,7 +20190,7 @@
       "char_count": 14836,
       "est_minutes": 37,
       "topic": "如何更好的思考",
-      "url": "https://latticeworkinvesting.com/2018/04/06/peter-kaufman-on-the-multidisciplinary-approach-to-thinking/",
+      "url": "https://fs.blog/great-talks/multidisciplinary-approach-thinking-peter-kaufman/",
       "summary": "《穷查理宝典》编者彼得·考夫曼现场演讲，阐释为何真正理解问题就意味着知道如何行动，并用跨学科思维扫除决策盲点。",
       "help": "method",
       "mental_models": [
@@ -18115,6 +20768,69 @@
       }
     },
     {
+      "id": "sup-brandon-chu-2",
+      "title": "The First Principles of Product Management",
+      "author_ids": [
+        "brandon-chu"
+      ],
+      "year": "2018",
+      "published_at": "2018-01-07",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 16,
+      "topic": "产品战略与资源约束求解",
+      "url": "https://www.brandonmchu.com/blog/2018-01-07-the-first-principles-of-product-management",
+      "summary": "将复杂产品实践归结为使命拆解、客户与宏观信号捕捉以及人钱时三重约束求解，点出「时间是唯一不可再生硬约束」的战略本质。",
+      "help": "method",
+      "mental_models": [
+        "人钱时三重约束",
+        "客户回声与宏观预警",
+        "通过他人成事"
+      ],
+      "decision_scenarios": [
+        "面对多条看似合理的产品路线不知如何收束优先级",
+        "从亲力亲为的执行者转向带动团队协同推进目标"
+      ],
+      "tags": [
+        "product-strategy",
+        "first-principles",
+        "leadership-and-trust"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "leading",
+            "weight": "primary",
+            "reason": "帮你看清管理者真正的职责不是包办产出，而是校准方向与调动他人成事"
+          },
+          {
+            "id": "venture",
+            "weight": "secondary",
+            "reason": "在人手、资金和窗口期有限时，从目标与环境信号交汇处找对切口"
+          }
+        ],
+        "help": "method",
+        "summary": "将复杂产品实践归结为使命拆解、客户与宏观信号捕捉以及人钱时三重约束求解，点出「时间是唯一不可再生硬约束」的战略本质。",
+        "mental_models": [
+          "人钱时三重约束",
+          "客户回声与宏观预警",
+          "通过他人成事"
+        ],
+        "decision_scenarios": [
+          "面对多条看似合理的产品路线不知如何收束优先级",
+          "从亲力亲为的执行者转向带动团队协同推进目标"
+        ],
+        "tags": [
+          "product-strategy",
+          "first-principles",
+          "leadership-and-trust"
+        ],
+        "reason": "帮你看清管理者真正的职责不是包办产出，而是校准方向与调动他人成事"
+      }
+    },
+    {
       "id": "vol0002-c07",
       "title": "弗兰克·斯洛特曼：平庸是无声的杀手",
       "author_ids": [
@@ -18369,69 +21085,6 @@
           "leadership-and-trust"
         ],
         "reason": "帮创业者和做产品的人对焦核心价值，跳出只卖工具的局限"
-      }
-    },
-    {
-      "id": "vol0013-c04",
-      "title": "人人可用的16个产品管理心智模型",
-      "author_ids": [
-        "brandon-chu"
-      ],
-      "year": "2018",
-      "published_at": "2018",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
-      "char_count": 5500,
-      "est_minutes": 14,
-      "topic": "产品/思维模型",
-      "url": "https://blackboxofpm.com/product-management-mental-models-for-everyone-31e7828cb50b",
-      "summary": "从投入方向、设计规划与交付迭代三个阶段梳理 16 个产品心智模型，配合实例说明普通人如何借框架提升日常判断质量。",
-      "help": "method",
-      "mental_models": [
-        "投入产出杠杆矩阵",
-        "时间跨度拆解",
-        "置信度渐进验证"
-      ],
-      "decision_scenarios": [
-        "项目需求繁多需要评估该优先做哪件高杠杆事项时",
-        "做日常决策希望有一套结构化清单减少拍脑袋时"
-      ],
-      "tags": [
-        "product-strategy",
-        "probabilistic-thinking",
-        "opportunity-cost"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "muddled",
-            "weight": "primary",
-            "reason": "提供成体系的思维模型工具箱，把模糊直觉变成清晰推演"
-          },
-          {
-            "id": "deciding",
-            "weight": "secondary",
-            "reason": "帮助判断该往哪投入精力，避免在低价值事项上空转"
-          }
-        ],
-        "help": "method",
-        "summary": "从投入方向、设计规划与交付迭代三个阶段梳理 16 个产品心智模型，配合实例说明普通人如何借框架提升日常判断质量。",
-        "mental_models": [
-          "投入产出杠杆矩阵",
-          "时间跨度拆解",
-          "置信度渐进验证"
-        ],
-        "decision_scenarios": [
-          "项目需求繁多需要评估该优先做哪件高杠杆事项时",
-          "做日常决策希望有一套结构化清单减少拍脑袋时"
-        ],
-        "tags": [
-          "product-strategy",
-          "probabilistic-thinking",
-          "opportunity-cost"
-        ],
-        "reason": "提供成体系的思维模型工具箱，把模糊直觉变成清晰推演"
       }
     },
     {
@@ -19020,69 +21673,6 @@
           "agency-and-initiative"
         ],
         "reason": "积累了一堆笔记却毫无安全感和进步感时，提醒你用实际产出取代囤积式学习"
-      }
-    },
-    {
-      "id": "vol0127-c03",
-      "title": "论笔记本的意义",
-      "author_ids": [
-        "joan-didion"
-      ],
-      "year": "2017",
-      "published_at": "2017-10",
-      "date_precision": "month",
-      "date_status": "verified",
-      "date_note": null,
-      "char_count": 5709,
-      "est_minutes": 14,
-      "topic": null,
-      "url": "https://sanmiguelwritersconference.org/wp-content/uploads/2017/10/406-706-Looking-Back-Moving-Forward-Jessica-Handler.pdf",
-      "summary": "借自己笔记本里看似莫名其妙的旧日片段，阐述个人书写并非为了客观存史，而是为了在多年以后还能重新触摸彼时此刻的自我心境。",
-      "help": "solace",
-      "mental_models": [
-        "主观心境锚点",
-        "碎片记忆重连",
-        "非功利私人书写"
-      ],
-      "decision_scenarios": [
-        "嫌日记琐碎无用想放弃记录时保留对当下感受的锚点",
-        "在人生转折感到迷茫时通过重读旧笔记找回真实自我"
-      ],
-      "tags": [
-        "communication-craft",
-        "long-term-compass",
-        "tacit-knowledge"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "lost",
-            "weight": "primary",
-            "reason": "在岁月流逝感到模糊抽离时，提醒你用私密记录为曾经鲜活的自己留下一道锚点"
-          },
-          {
-            "id": "muddled",
-            "weight": "secondary",
-            "reason": "打消“写日记必须工整有用”的顾虑，允许自己只记录触动心弦的零散瞬间"
-          }
-        ],
-        "help": "solace",
-        "summary": "借自己笔记本里看似莫名其妙的旧日片段，阐述个人书写并非为了客观存史，而是为了在多年以后还能重新触摸彼时此刻的自我心境。",
-        "mental_models": [
-          "主观心境锚点",
-          "碎片记忆重连",
-          "非功利私人书写"
-        ],
-        "decision_scenarios": [
-          "嫌日记琐碎无用想放弃记录时保留对当下感受的锚点",
-          "在人生转折感到迷茫时通过重读旧笔记找回真实自我"
-        ],
-        "tags": [
-          "communication-craft",
-          "long-term-compass",
-          "tacit-knowledge"
-        ],
-        "reason": "在岁月流逝感到模糊抽离时，提醒你用私密记录为曾经鲜活的自己留下一道锚点"
       }
     },
     {
@@ -19796,6 +22386,69 @@
       }
     },
     {
+      "id": "sup-brandon-chu-1",
+      "title": "Making Good Decisions as a Product Manager",
+      "author_ids": [
+        "brandon-chu"
+      ],
+      "year": "2017",
+      "published_at": "2017-07-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 11,
+      "topic": "按决策赌注动态分配时间",
+      "url": "https://www.brandonmchu.com/blog/2017-07-11-making-good-decisions-as-a-product-manager",
+      "summary": "从投入资源、正面收益与负面代价三维度刻画决策重要性，结合信息帕累托律，教你小事快定、大事凑足置信度再押注。",
+      "help": "method",
+      "mental_models": [
+        "决策重要性三维谱系",
+        "置信度阈值匹配",
+        "信息帕累托律"
+      ],
+      "decision_scenarios": [
+        "在日常琐碎选择上过度纠结导致团队或个人停滞",
+        "重大决定前判断究竟还要收集多少信息才够动手"
+      ],
+      "tags": [
+        "reversible-decisions",
+        "opportunity-cost",
+        "probabilistic-thinking"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "deciding",
+            "weight": "primary",
+            "reason": "用可逆性与代价谱系分级处理选择，把珍贵时间只留给少数高赌注决策"
+          },
+          {
+            "id": "overwhelmed",
+            "weight": "secondary",
+            "reason": "停止用 100% 信息完美主义拖延低风险决定，快速疏通日常卡点"
+          }
+        ],
+        "help": "method",
+        "summary": "从投入资源、正面收益与负面代价三维度刻画决策重要性，结合信息帕累托律，教你小事快定、大事凑足置信度再押注。",
+        "mental_models": [
+          "决策重要性三维谱系",
+          "置信度阈值匹配",
+          "信息帕累托律"
+        ],
+        "decision_scenarios": [
+          "在日常琐碎选择上过度纠结导致团队或个人停滞",
+          "重大决定前判断究竟还要收集多少信息才够动手"
+        ],
+        "tags": [
+          "reversible-decisions",
+          "opportunity-cost",
+          "probabilistic-thinking"
+        ],
+        "reason": "用可逆性与代价谱系分级处理选择，把珍贵时间只留给少数高赌注决策"
+      }
+    },
+    {
       "id": "vol0061-c04",
       "title": "暴力与神圣：学院是吉拉尔式恐怖的温床",
       "author_ids": [
@@ -20183,6 +22836,69 @@
       }
     },
     {
+      "id": "vol0033-c07",
+      "title": "高效团队的优先级排序指南",
+      "author_ids": [
+        "brandon-chu"
+      ],
+      "year": "2017",
+      "published_at": "2017-03-06",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 6241,
+      "est_minutes": 16,
+      "topic": "更好的工作",
+      "url": "https://brandonmchu.com/blog/2017-03-06-ruthless-prioritization",
+      "summary": "拆解项目间与项目内两层优先级排序法则，主张把取舍当成持续日常而非例行公事，优先推进对客户价值最大的少部分事项。",
+      "help": "method",
+      "mental_models": [
+        "两层优先级排序",
+        "持续动态取舍",
+        "用户价值对齐"
+      ],
+      "decision_scenarios": [
+        "团队待办列表越拉越长却迟迟交付不出核心价值",
+        "决定把宝贵研发精力押注新功能还是优化现有体验"
+      ],
+      "tags": [
+        "opportunity-cost",
+        "product-strategy",
+        "leadership-and-trust"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "overwhelmed",
+            "weight": "primary",
+            "reason": "用两层排序框架砍掉伪需求，让团队从繁杂待办中脱身"
+          },
+          {
+            "id": "leading",
+            "weight": "secondary",
+            "reason": "教会管理者带团队持续做取舍，防止精力分散在次要目标"
+          }
+        ],
+        "help": "method",
+        "summary": "拆解项目间与项目内两层优先级排序法则，主张把取舍当成持续日常而非例行公事，优先推进对客户价值最大的少部分事项。",
+        "mental_models": [
+          "两层优先级排序",
+          "持续动态取舍",
+          "用户价值对齐"
+        ],
+        "decision_scenarios": [
+          "团队待办列表越拉越长却迟迟交付不出核心价值",
+          "决定把宝贵研发精力押注新功能还是优化现有体验"
+        ],
+        "tags": [
+          "opportunity-cost",
+          "product-strategy",
+          "leadership-and-trust"
+        ],
+        "reason": "用两层排序框架砍掉伪需求，让团队从繁杂待办中脱身"
+      }
+    },
+    {
       "id": "vol0089-c06",
       "title": "无策略的策略",
       "author_ids": [
@@ -20565,69 +23281,6 @@
           "incentives-and-games"
         ],
         "reason": "想做双边平台或撮合生意却没人来时，用这三要素逐一排查产品机制到底卡在哪"
-      }
-    },
-    {
-      "id": "vol0033-c07",
-      "title": "高效团队的优先级排序指南",
-      "author_ids": [
-        "brandon-chu"
-      ],
-      "year": "2017",
-      "published_at": "2017",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
-      "char_count": 6241,
-      "est_minutes": 16,
-      "topic": "更好的工作",
-      "url": "https://blackboxofpm.com/ruthless-prioritization-e4256e3520a9",
-      "summary": "拆解项目间与项目内两层优先级排序法则，主张把取舍当成持续日常而非例行公事，优先推进对客户价值最大的少部分事项。",
-      "help": "method",
-      "mental_models": [
-        "两层优先级排序",
-        "持续动态取舍",
-        "用户价值对齐"
-      ],
-      "decision_scenarios": [
-        "团队待办列表越拉越长却迟迟交付不出核心价值",
-        "决定把宝贵研发精力押注新功能还是优化现有体验"
-      ],
-      "tags": [
-        "opportunity-cost",
-        "product-strategy",
-        "leadership-and-trust"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "overwhelmed",
-            "weight": "primary",
-            "reason": "用两层排序框架砍掉伪需求，让团队从繁杂待办中脱身"
-          },
-          {
-            "id": "leading",
-            "weight": "secondary",
-            "reason": "教会管理者带团队持续做取舍，防止精力分散在次要目标"
-          }
-        ],
-        "help": "method",
-        "summary": "拆解项目间与项目内两层优先级排序法则，主张把取舍当成持续日常而非例行公事，优先推进对客户价值最大的少部分事项。",
-        "mental_models": [
-          "两层优先级排序",
-          "持续动态取舍",
-          "用户价值对齐"
-        ],
-        "decision_scenarios": [
-          "团队待办列表越拉越长却迟迟交付不出核心价值",
-          "决定把宝贵研发精力押注新功能还是优化现有体验"
-        ],
-        "tags": [
-          "opportunity-cost",
-          "product-strategy",
-          "leadership-and-trust"
-        ],
-        "reason": "用两层排序框架砍掉伪需求，让团队从繁杂待办中脱身"
       }
     },
     {
@@ -21532,6 +24185,69 @@
       }
     },
     {
+      "id": "sup-nate-soares-1",
+      "title": "Deliberate Once",
+      "author_ids": [
+        "nate-soares"
+      ],
+      "year": "2016",
+      "published_at": "2016-05-23",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "char_count": null,
+      "est_minutes": 7,
+      "topic": "只审慎一次的决策纪律",
+      "url": "https://mindingourway.com/deliberate-once/",
+      "summary": "精准区分「承诺回避念头」「中止信号」与「困惑警报」，提出充分审慎一次、建立模型并在新证据出现前不再反复内耗。",
+      "help": "method",
+      "mental_models": [
+        "一次性审慎",
+        "困惑警报机制",
+        "元信心校准"
+      ],
+      "decision_scenarios": [
+        "选定一条路径后仍反复怀疑是否有更好选项",
+        "分辨直觉里的不安是胆怯还是被忽略了关键盲区"
+      ],
+      "tags": [
+        "reversible-decisions",
+        "mental-calibration",
+        "opportunity-cost"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "deciding",
+            "weight": "primary",
+            "reason": "给出从无休止犹豫切换到坚定执行的清晰标准，避免重复耗神"
+          },
+          {
+            "id": "anxious",
+            "weight": "secondary",
+            "reason": "教你分辨常规不确定感与真正值得停下重估的困惑警报"
+          }
+        ],
+        "help": "method",
+        "summary": "精准区分「承诺回避念头」「中止信号」与「困惑警报」，提出充分审慎一次、建立模型并在新证据出现前不再反复内耗。",
+        "mental_models": [
+          "一次性审慎",
+          "困惑警报机制",
+          "元信心校准"
+        ],
+        "decision_scenarios": [
+          "选定一条路径后仍反复怀疑是否有更好选项",
+          "分辨直觉里的不安是胆怯还是被忽略了关键盲区"
+        ],
+        "tags": [
+          "reversible-decisions",
+          "mental-calibration",
+          "opportunity-cost"
+        ],
+        "reason": "给出从无休止犹豫切换到坚定执行的清晰标准，避免重复耗神"
+      }
+    },
+    {
       "id": "vol0067-c06",
       "title": "习惯养成的实验性框架",
       "author_ids": [
@@ -21917,6 +24633,74 @@
       }
     },
     {
+      "id": "vol0074-c04",
+      "title": "电视剧大师 Marxuach 的十一条工作法则",
+      "author_ids": [
+        "javier-grillo-marxuach"
+      ],
+      "year": "2016",
+      "published_at": "2016-01-20",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 17120,
+      "est_minutes": 43,
+      "topic": "如何更好地工作",
+      "url": "https://web.archive.org/web/20180619040312/http://okbjgm.weebly.com/uploads/3/1/5/0/31506003/11_laws_of_showrunning_nice_version.pdf",
+      "summary": "资深剧集统筹总结二十年一线带队教训，用十一条工作法则阐明创意项目如何兼顾艺术直觉、团队管理与商业交付。",
+      "help": "method",
+      "mental_models": [
+        "创意与交付双轨制",
+        "去自我中心统筹",
+        "协作边界明确化"
+      ],
+      "decision_scenarios": [
+        "带领创意或研发团队时平衡个人审美坚持与按期上线压力",
+        "在跨部门项目里因版权、署名或话语权产生摩擦时校准协作规则"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "craft-and-taste",
+        "organizational-politics"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "leading",
+            "weight": "primary",
+            "reason": "教创意型管理者放下个人英雄主义，学会规划流程、激励他人并扛起统筹责任"
+          },
+          {
+            "id": "office",
+            "weight": "secondary",
+            "reason": "揭示复杂协作场景里的职场生存规则，看清创意之外的专业交付要求"
+          },
+          {
+            "id": "people",
+            "weight": "secondary",
+            "reason": "提醒主创分清作品核心与自我中心，懂得尊重合作者才能留住好团队"
+          }
+        ],
+        "help": "method",
+        "summary": "资深剧集统筹总结二十年一线带队教训，用十一条工作法则阐明创意项目如何兼顾艺术直觉、团队管理与商业交付。",
+        "mental_models": [
+          "创意与交付双轨制",
+          "去自我中心统筹",
+          "协作边界明确化"
+        ],
+        "decision_scenarios": [
+          "带领创意或研发团队时平衡个人审美坚持与按期上线压力",
+          "在跨部门项目里因版权、署名或话语权产生摩擦时校准协作规则"
+        ],
+        "tags": [
+          "leadership-and-trust",
+          "craft-and-taste",
+          "organizational-politics"
+        ],
+        "reason": "教创意型管理者放下个人英雄主义，学会规划流程、激励他人并扛起统筹责任"
+      }
+    },
+    {
       "id": "vol0039-c03",
       "title": "人生苦短：想做就立刻行动",
       "author_ids": [
@@ -22045,74 +24829,6 @@
           "inversion"
         ],
         "reason": "以惨痛个案敲响警钟，看清赌博成瘾如何击穿理性高管防线、掏空家产"
-      }
-    },
-    {
-      "id": "vol0074-c04",
-      "title": "电视剧大师 Marxuach 的十一条工作法则",
-      "author_ids": [
-        "javier-grillo-marxuach"
-      ],
-      "year": "2016",
-      "published_at": "2016",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
-      "char_count": 17120,
-      "est_minutes": 43,
-      "topic": "如何更好地工作",
-      "url": "https://okbjgm.weebly.com/uploads/3/1/5/0/31506003/11_laws_of_showrunning_nice_version.pdf",
-      "summary": "资深剧集统筹总结二十年一线带队教训，用十一条工作法则阐明创意项目如何兼顾艺术直觉、团队管理与商业交付。",
-      "help": "method",
-      "mental_models": [
-        "创意与交付双轨制",
-        "去自我中心统筹",
-        "协作边界明确化"
-      ],
-      "decision_scenarios": [
-        "带领创意或研发团队时平衡个人审美坚持与按期上线压力",
-        "在跨部门项目里因版权、署名或话语权产生摩擦时校准协作规则"
-      ],
-      "tags": [
-        "leadership-and-trust",
-        "craft-and-taste",
-        "organizational-politics"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "leading",
-            "weight": "primary",
-            "reason": "教创意型管理者放下个人英雄主义，学会规划流程、激励他人并扛起统筹责任"
-          },
-          {
-            "id": "office",
-            "weight": "secondary",
-            "reason": "揭示复杂协作场景里的职场生存规则，看清创意之外的专业交付要求"
-          },
-          {
-            "id": "people",
-            "weight": "secondary",
-            "reason": "提醒主创分清作品核心与自我中心，懂得尊重合作者才能留住好团队"
-          }
-        ],
-        "help": "method",
-        "summary": "资深剧集统筹总结二十年一线带队教训，用十一条工作法则阐明创意项目如何兼顾艺术直觉、团队管理与商业交付。",
-        "mental_models": [
-          "创意与交付双轨制",
-          "去自我中心统筹",
-          "协作边界明确化"
-        ],
-        "decision_scenarios": [
-          "带领创意或研发团队时平衡个人审美坚持与按期上线压力",
-          "在跨部门项目里因版权、署名或话语权产生摩擦时校准协作规则"
-        ],
-        "tags": [
-          "leadership-and-trust",
-          "craft-and-taste",
-          "organizational-politics"
-        ],
-        "reason": "教创意型管理者放下个人英雄主义，学会规划流程、激励他人并扛起统筹责任"
       }
     },
     {
@@ -23158,6 +25874,71 @@
       }
     },
     {
+      "id": "vol0034-c03",
+      "title": "项飚：贴着地皮看世界",
+      "author_ids": [
+        "xiang-biao"
+      ],
+      "year": "2015",
+      "published_at": "2015-05-06",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 4422,
+      "est_minutes": 11,
+      "topic": "更好的思考",
+      "url": "https://web.archive.org/web/20150709145916/http://www.nfcmag.com/article/5546.html",
+      "summary": "反思学者跨越舒适区做异域田野调查的价值，主张以多一分犹豫与反省的逆动态度，扎进真实细节而非空谈宏观概念。",
+      "help": "perspective",
+      "mental_models": [
+        "贴着地皮的田野视角",
+        "多一分犹豫的逆动态度",
+        "具体经验反抗空谈"
+      ],
+      "decision_scenarios": [
+        "习惯用宏大标签下结论却看不清真实处境时",
+        "怀疑自己做的冷门或缓慢工作是否值当时",
+        "跨越舒适区扎进一线细节收集真实一手信息时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "tacit-knowledge",
+        "action-over-analysis"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "muddled",
+            "weight": "primary",
+            "reason": "习惯用宏大标签快速下结论却看不清真实处境时，提醒你蹲下来贴近具体细节找依据"
+          },
+          {
+            "id": "lost",
+            "weight": "secondary",
+            "reason": "怀疑自己所做冷门或艰难工作的价值时，看懂跳出主流惯性的逆动精神有何意义"
+          }
+        ],
+        "help": "perspective",
+        "summary": "反思学者跨越舒适区做异域田野调查的价值，主张以多一分犹豫与反省的逆动态度，扎进真实细节而非空谈宏观概念。",
+        "mental_models": [
+          "贴着地皮的田野视角",
+          "多一分犹豫的逆动态度",
+          "具体经验反抗空谈"
+        ],
+        "decision_scenarios": [
+          "习惯用宏大标签下结论却看不清真实处境时",
+          "怀疑自己做的冷门或缓慢工作是否值当时",
+          "跨越舒适区扎进一线细节收集真实一手信息时"
+        ],
+        "tags": [
+          "mental-calibration",
+          "tacit-knowledge",
+          "action-over-analysis"
+        ],
+        "reason": "习惯用宏大标签快速下结论却看不清真实处境时，提醒你蹲下来贴近具体细节找依据"
+      }
+    },
+    {
       "id": "vol0061-c07",
       "title": "全力以赴的敷衍了事",
       "author_ids": [
@@ -23482,71 +26263,6 @@
           "leadership-and-trust"
         ],
         "reason": "想做开发者工具或底层服务时，看 Stripe 如何从副业痛点切入并找到第一批种子用户"
-      }
-    },
-    {
-      "id": "vol0034-c03",
-      "title": "项飚：贴着地皮看世界",
-      "author_ids": [
-        "xiang-biao"
-      ],
-      "year": "2015",
-      "published_at": "2015",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
-      "char_count": 4422,
-      "est_minutes": 11,
-      "topic": "更好的思考",
-      "url": "http://www.nfcmag.com/article/5546.html",
-      "summary": "反思学者跨越舒适区做异域田野调查的价值，主张以多一分犹豫与反省的逆动态度，扎进真实细节而非空谈宏观概念。",
-      "help": "perspective",
-      "mental_models": [
-        "贴着地皮的田野视角",
-        "多一分犹豫的逆动态度",
-        "具体经验反抗空谈"
-      ],
-      "decision_scenarios": [
-        "习惯用宏大标签下结论却看不清真实处境时",
-        "怀疑自己做的冷门或缓慢工作是否值当时",
-        "跨越舒适区扎进一线细节收集真实一手信息时"
-      ],
-      "tags": [
-        "mental-calibration",
-        "tacit-knowledge",
-        "action-over-analysis"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "muddled",
-            "weight": "primary",
-            "reason": "习惯用宏大标签快速下结论却看不清真实处境时，提醒你蹲下来贴近具体细节找依据"
-          },
-          {
-            "id": "lost",
-            "weight": "secondary",
-            "reason": "怀疑自己所做冷门或艰难工作的价值时，看懂跳出主流惯性的逆动精神有何意义"
-          }
-        ],
-        "help": "perspective",
-        "summary": "反思学者跨越舒适区做异域田野调查的价值，主张以多一分犹豫与反省的逆动态度，扎进真实细节而非空谈宏观概念。",
-        "mental_models": [
-          "贴着地皮的田野视角",
-          "多一分犹豫的逆动态度",
-          "具体经验反抗空谈"
-        ],
-        "decision_scenarios": [
-          "习惯用宏大标签下结论却看不清真实处境时",
-          "怀疑自己做的冷门或缓慢工作是否值当时",
-          "跨越舒适区扎进一线细节收集真实一手信息时"
-        ],
-        "tags": [
-          "mental-calibration",
-          "tacit-knowledge",
-          "action-over-analysis"
-        ],
-        "reason": "习惯用宏大标签快速下结论却看不清真实处境时，提醒你蹲下来贴近具体细节找依据"
       }
     },
     {
@@ -23950,7 +26666,7 @@
       "char_count": 1368,
       "est_minutes": 3,
       "topic": null,
-      "url": "https://graydon.livejournal.com/196162.html",
+      "url": "https://web.archive.org/web/20241225050316/https://graydon2.dreamwidth.org/193447.html",
       "summary": "对比插画、视频与动态多媒体，从耐久性、传播效率与抽象概念表达力三个维度论证为何文字始终是最强大的沟通技术。",
       "help": "perspective",
       "mental_models": [
@@ -24830,6 +27546,74 @@
       }
     },
     {
+      "id": "vol0086-c04",
+      "title": "对冲基金教父乔治·索罗斯谈：何为反身性？",
+      "author_ids": [
+        "george-soros"
+      ],
+      "year": "2014",
+      "published_at": "2014-01-13",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 22163,
+      "est_minutes": 55,
+      "topic": "世界是如何运转的",
+      "url": "https://www.georgesoros.com/2014/01/13/fallibility-reflexivity-and-the-human-uncertainty-principle-2/",
+      "summary": "索罗斯回溯师从波普尔的思想历程，系统阐述「易错性」与「反身性」理论，解释市场认知偏见如何直接改写现实基本面。",
+      "help": "perspective",
+      "mental_models": [
+        "反身性双向反馈",
+        "人类认知易错性",
+        "肥皂泡兴衰周期"
+      ],
+      "decision_scenarios": [
+        "面对狂热叙事或资产泡沫时判断预期与基本面如何互相强化",
+        "做重大押注前预设自己可能看错并提前留出纠错退出机制"
+      ],
+      "tags": [
+        "systems-thinking",
+        "mental-calibration",
+        "probabilistic-thinking"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "world",
+            "weight": "primary",
+            "reason": "揭示人类社会为何不像自然科学那样可控，预期与现实永远在互相塑造"
+          },
+          {
+            "id": "money",
+            "weight": "secondary",
+            "reason": "帮助看清金融泡沫与市场踩踏的根源，避免用静态均衡模型盲目下注"
+          },
+          {
+            "id": "muddled",
+            "weight": "secondary",
+            "reason": "提醒你承认自身判断天生带有盲点，在观察世界时保留纠错余地"
+          }
+        ],
+        "help": "perspective",
+        "summary": "索罗斯回溯师从波普尔的思想历程，系统阐述「易错性」与「反身性」理论，解释市场认知偏见如何直接改写现实基本面。",
+        "mental_models": [
+          "反身性双向反馈",
+          "人类认知易错性",
+          "肥皂泡兴衰周期"
+        ],
+        "decision_scenarios": [
+          "面对狂热叙事或资产泡沫时判断预期与基本面如何互相强化",
+          "做重大押注前预设自己可能看错并提前留出纠错退出机制"
+        ],
+        "tags": [
+          "systems-thinking",
+          "mental-calibration",
+          "probabilistic-thinking"
+        ],
+        "reason": "揭示人类社会为何不像自然科学那样可控，预期与现实永远在互相塑造"
+      }
+    },
+    {
       "id": "vol0045-c04",
       "title": "Tim Urban：你家族的过去、现在和未来",
       "author_ids": [
@@ -25156,74 +27940,6 @@
       }
     },
     {
-      "id": "vol0086-c04",
-      "title": "对冲基金教父乔治·索罗斯谈：何为反身性？",
-      "author_ids": [
-        "george-soros"
-      ],
-      "year": "2014",
-      "published_at": "2014",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站返回 HTTP 403 拦截，沿用原档案年份",
-      "char_count": 22163,
-      "est_minutes": 55,
-      "topic": "世界是如何运转的",
-      "url": "https://www.tandfonline.com/doi/full/10.1080/1350178X.2013.859415",
-      "summary": "索罗斯回溯师从波普尔的思想历程，系统阐述「易错性」与「反身性」理论，解释市场认知偏见如何直接改写现实基本面。",
-      "help": "perspective",
-      "mental_models": [
-        "反身性双向反馈",
-        "人类认知易错性",
-        "肥皂泡兴衰周期"
-      ],
-      "decision_scenarios": [
-        "面对狂热叙事或资产泡沫时判断预期与基本面如何互相强化",
-        "做重大押注前预设自己可能看错并提前留出纠错退出机制"
-      ],
-      "tags": [
-        "systems-thinking",
-        "mental-calibration",
-        "probabilistic-thinking"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "world",
-            "weight": "primary",
-            "reason": "揭示人类社会为何不像自然科学那样可控，预期与现实永远在互相塑造"
-          },
-          {
-            "id": "money",
-            "weight": "secondary",
-            "reason": "帮助看清金融泡沫与市场踩踏的根源，避免用静态均衡模型盲目下注"
-          },
-          {
-            "id": "muddled",
-            "weight": "secondary",
-            "reason": "提醒你承认自身判断天生带有盲点，在观察世界时保留纠错余地"
-          }
-        ],
-        "help": "perspective",
-        "summary": "索罗斯回溯师从波普尔的思想历程，系统阐述「易错性」与「反身性」理论，解释市场认知偏见如何直接改写现实基本面。",
-        "mental_models": [
-          "反身性双向反馈",
-          "人类认知易错性",
-          "肥皂泡兴衰周期"
-        ],
-        "decision_scenarios": [
-          "面对狂热叙事或资产泡沫时判断预期与基本面如何互相强化",
-          "做重大押注前预设自己可能看错并提前留出纠错退出机制"
-        ],
-        "tags": [
-          "systems-thinking",
-          "mental-calibration",
-          "probabilistic-thinking"
-        ],
-        "reason": "揭示人类社会为何不像自然科学那样可控，预期与现实永远在互相塑造"
-      }
-    },
-    {
       "id": "vol0013-c06",
       "title": "安德鲁：抑郁，我们各自隐藏的秘密",
       "author_ids": [
@@ -25349,6 +28065,71 @@
           "mental-calibration"
         ],
         "reason": "帮你筛掉那些只是听起来很美的伪目标，在面临人生取舍时诚实评估投入意愿"
+      }
+    },
+    {
+      "id": "vol0030-c07",
+      "title": "你应该拥有系统而非目标",
+      "author_ids": [
+        "scott-adams"
+      ],
+      "year": "2013",
+      "published_at": "2013-10-12",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 3208,
+      "est_minutes": 8,
+      "topic": "思维方式",
+      "url": "https://www.wsj.com/articles/SB10001424052702304626104579121813075903866",
+      "summary": "以年轻时在飞机上受商业高管点拨的亲历故事，论证死盯终点目标让人陷入持久失败感，而搭建可反复执行的系统才是赢家之道。",
+      "help": "perspective",
+      "mental_models": [
+        "系统优先于终点目标",
+        "消除达标前持久失败",
+        "每日可执行成长回路"
+      ],
+      "decision_scenarios": [
+        "死盯大目标迟迟够不着天天被挫败感折磨时",
+        "想戒掉三分钟热度建立每天稳步推进的节奏时",
+        "把宏大愿望拆成不靠意志力也能跑的系统时"
+      ],
+      "tags": [
+        "systems-thinking",
+        "action-over-analysis",
+        "attention-and-energy"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "plateau",
+            "weight": "primary",
+            "reason": "努力追逐某个大目标却迟迟摸不到边时，教你把注意力换成每天都能达成的持续成长系统"
+          },
+          {
+            "id": "burnout",
+            "weight": "secondary",
+            "reason": "在达成目标前天天被自己还没成功的焦虑折磨时，用系统执行带来的确定感替代内耗"
+          }
+        ],
+        "help": "perspective",
+        "summary": "以年轻时在飞机上受商业高管点拨的亲历故事，论证死盯终点目标让人陷入持久失败感，而搭建可反复执行的系统才是赢家之道。",
+        "mental_models": [
+          "系统优先于终点目标",
+          "消除达标前持久失败",
+          "每日可执行成长回路"
+        ],
+        "decision_scenarios": [
+          "死盯大目标迟迟够不着天天被挫败感折磨时",
+          "想戒掉三分钟热度建立每天稳步推进的节奏时",
+          "把宏大愿望拆成不靠意志力也能跑的系统时"
+        ],
+        "tags": [
+          "systems-thinking",
+          "action-over-analysis",
+          "attention-and-energy"
+        ],
+        "reason": "努力追逐某个大目标却迟迟摸不到边时，教你把注意力换成每天都能达成的持续成长系统"
       }
     },
     {
@@ -26729,11 +29510,11 @@
       "published_at": "2012",
       "date_precision": "year",
       "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
+      "date_note": "Wayback 存档页面未标精确月日，沿用原档案年份",
       "char_count": 9769,
       "est_minutes": 24,
       "topic": "如何更好地思考",
-      "url": "https://qaboom.com/cultivating-a-jiu-jitsu-mindset/",
+      "url": "https://web.archive.org/web/20130814041512/http://qaboom.com/cultivating-a-jiu-jitsu-mindset/",
       "summary": "从巴西柔术的借力与关节控制悟出生活策略，教你克制硬拼蛮干的冲动，训练自己识别问题杠杆点并用最小投入撬动最大变化。",
       "help": "method",
       "mental_models": [
@@ -26980,7 +29761,7 @@
         "john-tierney"
       ],
       "year": "2011",
-      "published_at": "2011-08-21",
+      "published_at": "2011-08-17",
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
@@ -29099,6 +31880,69 @@
       }
     },
     {
+      "id": "vol0035-c06",
+      "title": "如何提升你的领导力？",
+      "author_ids": [
+        "bill-george"
+      ],
+      "year": "2007",
+      "published_at": "2007-02",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 10498,
+      "est_minutes": 26,
+      "topic": "更好的工作",
+      "url": "https://hbr.org/2007/02/discovering-your-authentic-leadership",
+      "summary": "基于对百余位领袖的深度访谈，阐明领导者不必套用固定模板，而应从自身经历与逆境提炼真诚的带领之道。",
+      "help": "method",
+      "mental_models": [
+        "真北领导力罗盘",
+        "逆境提炼信念",
+        "非模板化带队"
+      ],
+      "decision_scenarios": [
+        "刚带团队照搬大厂管理模板却水土不服时回归自身风格",
+        "经历职业重大挫折后把伤痕转化为团队认同的核心价值观"
+      ],
+      "tags": [
+        "leadership-and-trust",
+        "long-term-compass",
+        "agency-and-initiative"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "leading",
+            "weight": "primary",
+            "reason": "纠偏必须具备某种强势性格才能管人的误区，帮你建立真实可信的领导风格"
+          },
+          {
+            "id": "lost",
+            "weight": "secondary",
+            "reason": "引导你把过往挫折重新编织成个人信念，而非被动旁观自己的经历"
+          }
+        ],
+        "help": "method",
+        "summary": "基于对百余位领袖的深度访谈，阐明领导者不必套用固定模板，而应从自身经历与逆境提炼真诚的带领之道。",
+        "mental_models": [
+          "真北领导力罗盘",
+          "逆境提炼信念",
+          "非模板化带队"
+        ],
+        "decision_scenarios": [
+          "刚带团队照搬大厂管理模板却水土不服时回归自身风格",
+          "经历职业重大挫折后把伤痕转化为团队认同的核心价值观"
+        ],
+        "tags": [
+          "leadership-and-trust",
+          "long-term-compass",
+          "agency-and-initiative"
+        ],
+        "reason": "纠偏必须具备某种强势性格才能管人的误区，帮你建立真实可信的领导风格"
+      }
+    },
+    {
       "id": "vol0015-c07",
       "title": "技术的本质",
       "author_ids": [
@@ -29164,69 +32008,6 @@
           "first-principles"
         ],
         "reason": "从文明与哲学根底看清技术时代：技术不只是中立工具，也在塑造人"
-      }
-    },
-    {
-      "id": "vol0035-c06",
-      "title": "如何提升你的领导力？",
-      "author_ids": [
-        "bill-george"
-      ],
-      "year": "2007",
-      "published_at": "2007",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站返回 HTTP 403 拦截，沿用原档案年份",
-      "char_count": 10498,
-      "est_minutes": 26,
-      "topic": "更好的工作",
-      "url": "https://projects.iq.harvard.edu/files/wappp/files/discovering_your_authentic_leadership21.pdf",
-      "summary": "基于对百余位领袖的深度访谈，阐明领导者不必套用固定模板，而应从自身经历与逆境提炼真诚的带领之道。",
-      "help": "method",
-      "mental_models": [
-        "真北领导力罗盘",
-        "逆境提炼信念",
-        "非模板化带队"
-      ],
-      "decision_scenarios": [
-        "刚带团队照搬大厂管理模板却水土不服时回归自身风格",
-        "经历职业重大挫折后把伤痕转化为团队认同的核心价值观"
-      ],
-      "tags": [
-        "leadership-and-trust",
-        "long-term-compass",
-        "agency-and-initiative"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "leading",
-            "weight": "primary",
-            "reason": "纠偏必须具备某种强势性格才能管人的误区，帮你建立真实可信的领导风格"
-          },
-          {
-            "id": "lost",
-            "weight": "secondary",
-            "reason": "引导你把过往挫折重新编织成个人信念，而非被动旁观自己的经历"
-          }
-        ],
-        "help": "method",
-        "summary": "基于对百余位领袖的深度访谈，阐明领导者不必套用固定模板，而应从自身经历与逆境提炼真诚的带领之道。",
-        "mental_models": [
-          "真北领导力罗盘",
-          "逆境提炼信念",
-          "非模板化带队"
-        ],
-        "decision_scenarios": [
-          "刚带团队照搬大厂管理模板却水土不服时回归自身风格",
-          "经历职业重大挫折后把伤痕转化为团队认同的核心价值观"
-        ],
-        "tags": [
-          "leadership-and-trust",
-          "long-term-compass",
-          "agency-and-initiative"
-        ],
-        "reason": "纠偏必须具备某种强势性格才能管人的误区，帮你建立真实可信的领导风格"
       }
     },
     {
@@ -31189,7 +33970,7 @@
       "char_count": 6217,
       "est_minutes": 16,
       "topic": "管理/职场",
-      "url": "https://amazon.jobs/content/en/our-workplace/leadership-principles",
+      "url": "https://atoz.amazon/en-us/discover/leadership-principles",
       "summary": "完整呈现顾客至上、主人翁精神、敢于谏言并服从等十六条亚马逊日常准则，展示企业如何把抽象文化写成可执行规范。",
       "help": "method",
       "mental_models": [
@@ -31247,14 +34028,14 @@
         "bowen-h-mccoy"
       ],
       "year": "1997",
-      "published_at": "1997",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站静态页未标精确日期，沿用原档案年份",
+      "published_at": "1997-05",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
       "char_count": 6874,
       "est_minutes": 17,
       "topic": "管理哲学",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/10167597",
+      "url": "https://hbr.org/1997/05/the-parable-of-the-sadhu",
       "summary": "通过尼泊尔雪山偶遇垂危苦行僧却无人停步救助的真实经历，拷问高压目标驱动下个人底线与集体责任分散的组织伦理难题。",
       "help": "exemplar",
       "mental_models": [
@@ -31318,11 +34099,11 @@
       "published_at": "1997",
       "date_precision": "year",
       "date_status": "year_only",
-      "date_note": "源站返回 HTTP 403 拦截，沿用原档案年份",
+      "date_note": "PDF 文献未标具体月日，沿用原档案年份",
       "char_count": 9570,
       "est_minutes": 24,
       "topic": "教育/学习",
-      "url": "https://onlinelibrary.wiley.com/doi/10.1002/j.2168-9830.1998.tb00363.x",
+      "url": "https://eldri.ssh.is/images/stories/S%C3%B3knar%C3%A1%C3%A6tlun/heimas%C3%AD%C3%B0a/Herbert%20Simon-What%20We%20Know%20About%20Learning.pdf",
       "summary": "从认知科学角度解析专家是如何炼成的，指出直觉本质上是长期积累的模式识别与关联检索，为高效教学与刻意练习提供坐标。",
       "help": "method",
       "mental_models": [
@@ -31445,14 +34226,14 @@
         "n-gregory-mankiw"
       ],
       "year": "1996",
-      "published_at": "1996",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
+      "published_at": "1996-03",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
       "char_count": 9794,
       "est_minutes": 24,
       "topic": "如何更好地工作",
-      "url": "https://doi.org/10.1177/056943459604000102",
+      "url": "https://web.archive.org/web/20170329085151/http://scholar.harvard.edu/files/mankiw/files/my_rules_of_thumb.pdf",
       "summary": "以哈佛终身教授的坦诚视角分享六条治学与工作原则，涵盖跟对好导师、只做自己真正感兴趣的课题以及持续向同行学习。",
       "help": "method",
       "mental_models": [
@@ -31636,14 +34417,14 @@
         "peter-drucker"
       ],
       "year": "1993",
-      "published_at": "1993",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站静态页未标精确日期，沿用原档案年份",
+      "published_at": "1993-05",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
       "char_count": 10706,
       "est_minutes": 27,
       "topic": "组织管理",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/10126150",
+      "url": "https://hbr.org/1993/05/the-post-capitalist-executive-an-interview-with-peter-f-drucker",
       "summary": "预见知识社会对传统科层制的瓦解，阐明现代管理者无法再单纯依赖命令与控制，必须学会用信任、任务导向和透明信息凝聚团队。",
       "help": "perspective",
       "mental_models": [
@@ -32291,6 +35072,69 @@
       }
     },
     {
+      "id": "vol0113-c01",
+      "title": "论扯淡：一种比谎言更可怕的语言腐败",
+      "author_ids": [
+        "harry-frankfurt"
+      ],
+      "year": "1986",
+      "published_at": "1986",
+      "date_precision": "year",
+      "date_status": "year_only",
+      "date_note": "原论文首刊于 1986 年 Raritan Quarterly，PDF 未标具体日期",
+      "char_count": 13034,
+      "est_minutes": 33,
+      "topic": null,
+      "url": "https://www2.csudh.edu/ccauthen/576f12/frankfurt__harry_-_on_bullshit.pdf",
+      "summary": "从分析哲学视角界定「胡扯」的本质，辨析它与普通撒谎的区别，揭示现代文化中不在乎真假的语言通胀如何产生。",
+      "help": "perspective",
+      "mental_models": [
+        "胡扯与谎言二分",
+        "真值漠视机制",
+        "语言通胀效应"
+      ],
+      "decision_scenarios": [
+        "面对充满大词却无事实支撑的职场汇报时",
+        "分辨公共讨论与AI生成内容里的空洞话术时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "information-diet",
+        "communication-craft"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "muddled",
+            "weight": "primary",
+            "reason": "教你分辨真伪之外的第三种语言陷阱——只顾造势而无视事实"
+          },
+          {
+            "id": "office",
+            "weight": "secondary",
+            "reason": "看穿职场汇报与公共讨论里包装华丽却空洞无物的语言泡沫"
+          }
+        ],
+        "help": "perspective",
+        "summary": "从分析哲学视角界定「胡扯」的本质，辨析它与普通撒谎的区别，揭示现代文化中不在乎真假的语言通胀如何产生。",
+        "mental_models": [
+          "胡扯与谎言二分",
+          "真值漠视机制",
+          "语言通胀效应"
+        ],
+        "decision_scenarios": [
+          "面对充满大词却无事实支撑的职场汇报时",
+          "分辨公共讨论与AI生成内容里的空洞话术时"
+        ],
+        "tags": [
+          "mental-calibration",
+          "information-diet",
+          "communication-craft"
+        ],
+        "reason": "教你分辨真伪之外的第三种语言陷阱——只顾造势而无视事实"
+      }
+    },
+    {
       "id": "vol0006-c03",
       "title": "《花花公子》专访乔布斯",
       "author_ids": [
@@ -32666,6 +35510,69 @@
           "information-diet"
         ],
         "reason": "看穿新媒介如何悄然改写感知方式与社会结构，而不只停留在讨论内容好坏"
+      }
+    },
+    {
+      "id": "vol0127-c03",
+      "title": "论笔记本的意义",
+      "author_ids": [
+        "joan-didion"
+      ],
+      "year": "1968",
+      "published_at": "1968",
+      "date_precision": "year",
+      "date_status": "year_only",
+      "date_note": "收录于 1968 年散文集 Slouching Towards Bethlehem",
+      "char_count": 5709,
+      "est_minutes": 14,
+      "topic": null,
+      "url": "http://pdf-objects.com/files/00-On-Keeping-a-Notebook.pdf",
+      "summary": "借自己笔记本里看似莫名其妙的旧日片段，阐述个人书写并非为了客观存史，而是为了在多年以后还能重新触摸彼时此刻的自我心境。",
+      "help": "solace",
+      "mental_models": [
+        "主观心境锚点",
+        "碎片记忆重连",
+        "非功利私人书写"
+      ],
+      "decision_scenarios": [
+        "嫌日记琐碎无用想放弃记录时保留对当下感受的锚点",
+        "在人生转折感到迷茫时通过重读旧笔记找回真实自我"
+      ],
+      "tags": [
+        "communication-craft",
+        "long-term-compass",
+        "tacit-knowledge"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "lost",
+            "weight": "primary",
+            "reason": "在岁月流逝感到模糊抽离时，提醒你用私密记录为曾经鲜活的自己留下一道锚点"
+          },
+          {
+            "id": "muddled",
+            "weight": "secondary",
+            "reason": "打消“写日记必须工整有用”的顾虑，允许自己只记录触动心弦的零散瞬间"
+          }
+        ],
+        "help": "solace",
+        "summary": "借自己笔记本里看似莫名其妙的旧日片段，阐述个人书写并非为了客观存史，而是为了在多年以后还能重新触摸彼时此刻的自我心境。",
+        "mental_models": [
+          "主观心境锚点",
+          "碎片记忆重连",
+          "非功利私人书写"
+        ],
+        "decision_scenarios": [
+          "嫌日记琐碎无用想放弃记录时保留对当下感受的锚点",
+          "在人生转折感到迷茫时通过重读旧笔记找回真实自我"
+        ],
+        "tags": [
+          "communication-craft",
+          "long-term-compass",
+          "tacit-knowledge"
+        ],
+        "reason": "在岁月流逝感到模糊抽离时，提醒你用私密记录为曾经鲜活的自己留下一道锚点"
       }
     },
     {
@@ -33177,6 +36084,74 @@
       }
     },
     {
+      "id": "vol0085-c04",
+      "title": "何为帕金森定律？",
+      "author_ids": [
+        "cyril-northcote-parkinson"
+      ],
+      "year": "1955",
+      "published_at": "1955-11-19",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "char_count": 4137,
+      "est_minutes": 10,
+      "topic": "世界是如何运转的",
+      "url": "https://web.archive.org/web/20240630005444/https://www.conniff.com/wp-content/uploads/Parkinsons-Law-The-Economist.pdf",
+      "summary": "从老太太花一整天寄明信片讲起，以冷峻幽默拆解时间膨胀与组织人员自我增殖的规律，看穿大机构人浮于事的结构性成因。",
+      "help": "perspective",
+      "mental_models": [
+        "帕金森时间膨胀律",
+        "科层人员增殖机制",
+        "工作量与人手脱钩"
+      ],
+      "decision_scenarios": [
+        "团队不断招人却感觉审批变慢、大家反而更忙时",
+        "一项小任务因为截止日期太宽松而拖延一整天时"
+      ],
+      "tags": [
+        "organizational-politics",
+        "incentives-and-games",
+        "systems-thinking"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "world",
+            "weight": "primary",
+            "reason": "揭示公共部门与大组织脱离实际工作量自我扩张的铁律"
+          },
+          {
+            "id": "office",
+            "weight": "secondary",
+            "reason": "解释为什么人手越多流程越繁琐，看清职场低效根源"
+          },
+          {
+            "id": "overwhelmed",
+            "weight": "secondary",
+            "reason": "点破时间越充裕越易拖拉的心理，提醒给自己设紧期限"
+          }
+        ],
+        "help": "perspective",
+        "summary": "从老太太花一整天寄明信片讲起，以冷峻幽默拆解时间膨胀与组织人员自我增殖的规律，看穿大机构人浮于事的结构性成因。",
+        "mental_models": [
+          "帕金森时间膨胀律",
+          "科层人员增殖机制",
+          "工作量与人手脱钩"
+        ],
+        "decision_scenarios": [
+          "团队不断招人却感觉审批变慢、大家反而更忙时",
+          "一项小任务因为截止日期太宽松而拖延一整天时"
+        ],
+        "tags": [
+          "organizational-politics",
+          "incentives-and-games",
+          "systems-thinking"
+        ],
+        "reason": "揭示公共部门与大组织脱离实际工作量自我扩张的铁律"
+      }
+    },
+    {
       "id": "vol0014-c06",
       "title": "See It Now：与奥本海默的对话",
       "author_ids": [
@@ -33237,6 +36212,71 @@
           "protecting-human-agency"
         ],
         "reason": "面对影响深远却充满不确定性的抉择，学会把我还不知道写进决策前提里"
+      }
+    },
+    {
+      "id": "vol0130-c18",
+      "title": "狐狸与刺猬",
+      "author_ids": [
+        "isaiah-berlin"
+      ],
+      "year": "1953",
+      "published_at": "1953",
+      "date_precision": "year",
+      "date_status": "year_only",
+      "date_note": "原著首版于 1953 年，PDF 扫描本未标具体月日",
+      "char_count": 2277,
+      "est_minutes": 6,
+      "topic": null,
+      "url": "https://web.archive.org/web/20160313030040/http://arvindguptatoys.com/arvindgupta/hedgehog-berlin.pdf",
+      "summary": "借古希腊诗句区分刺猬型与狐狸型两种思想气质，对照了将万物纳入单一秩序与顺应多元现实的截然不同思维路径。",
+      "help": "perspective",
+      "mental_models": [
+        "刺猬一元秩序思维",
+        "狐狸多元现实思维",
+        "认知气质自我接纳"
+      ],
+      "decision_scenarios": [
+        "因兴趣广泛不够专注单一而自我怀疑时",
+        "辨识专家或团队的一元执念与多元视角时",
+        "在复杂决策中搭配刺猬型定力与狐狸型警觉时"
+      ],
+      "tags": [
+        "mental-calibration",
+        "systems-thinking",
+        "career-positioning"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "lost",
+            "weight": "primary",
+            "reason": "当你因兴趣分散或不够专注单一而自我怀疑时，帮你接纳自己的认知天性"
+          },
+          {
+            "id": "muddled",
+            "weight": "secondary",
+            "reason": "提供一把识别不同思想家和决策风格的标尺，看清一元叙事与多元视角的边界"
+          }
+        ],
+        "help": "perspective",
+        "summary": "借古希腊诗句区分刺猬型与狐狸型两种思想气质，对照了将万物纳入单一秩序与顺应多元现实的截然不同思维路径。",
+        "mental_models": [
+          "刺猬一元秩序思维",
+          "狐狸多元现实思维",
+          "认知气质自我接纳"
+        ],
+        "decision_scenarios": [
+          "因兴趣广泛不够专注单一而自我怀疑时",
+          "辨识专家或团队的一元执念与多元视角时",
+          "在复杂决策中搭配刺猬型定力与狐狸型警觉时"
+        ],
+        "tags": [
+          "mental-calibration",
+          "systems-thinking",
+          "career-positioning"
+        ],
+        "reason": "当你因兴趣分散或不够专注单一而自我怀疑时，帮你接纳自己的认知天性"
       }
     },
     {
@@ -34015,6 +37055,132 @@
           "incentives-and-games"
         ],
         "reason": "看穿各种榜单与基准测试的刷分游戏，建立不被漂亮数字迷惑的免疫力"
+      }
+    },
+    {
+      "id": "sup-dan-luu-3",
+      "title": "What to learn",
+      "author_ids": [
+        "dan-luu"
+      ],
+      "year": null,
+      "published_at": null,
+      "date_precision": "unknown",
+      "date_status": "undated",
+      "date_note": "源站静态文章页未标注明确发表日期",
+      "char_count": null,
+      "est_minutes": 19,
+      "topic": "打破盲从的技能学习决策",
+      "url": "https://danluu.com/learn-what/",
+      "summary": "用亲身实证打破「学某种屠龙技就能百倍提效」的跟风建议，提出深耕少数核心招式、放大自身相对优势并结合学习环境选型的理性策略。",
+      "help": "method",
+      "mental_models": [
+        "少数核心招式",
+        "相对优势放大",
+        "高回报学习环境"
+      ],
+      "decision_scenarios": [
+        "面对网上铺天盖地的必学清单感到焦虑，不知把时间花在哪",
+        "权衡是补齐所有短板当通才，还是把优势项练成不可替代的长板"
+      ],
+      "tags": [
+        "career-positioning",
+        "opportunity-cost",
+        "deep-learning"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "plateau",
+            "weight": "primary",
+            "reason": "戳破幸存者偏差包装的「必学神技」，教你看自身相对天赋与真实环境来选课"
+          },
+          {
+            "id": "deciding",
+            "weight": "secondary",
+            "reason": "说明在协作分工的职场中，放大少数杀手锏往往比平均补短板划算得多"
+          }
+        ],
+        "help": "method",
+        "summary": "用亲身实证打破「学某种屠龙技就能百倍提效」的跟风建议，提出深耕少数核心招式、放大自身相对优势并结合学习环境选型的理性策略。",
+        "mental_models": [
+          "少数核心招式",
+          "相对优势放大",
+          "高回报学习环境"
+        ],
+        "decision_scenarios": [
+          "面对网上铺天盖地的必学清单感到焦虑，不知把时间花在哪",
+          "权衡是补齐所有短板当通才，还是把优势项练成不可替代的长板"
+        ],
+        "tags": [
+          "career-positioning",
+          "opportunity-cost",
+          "deep-learning"
+        ],
+        "reason": "戳破幸存者偏差包装的「必学神技」，教你看自身相对天赋与真实环境来选课"
+      }
+    },
+    {
+      "id": "sup-david-chapman-1",
+      "title": "The collapse of rational certainty",
+      "author_ids": [
+        "david-chapman"
+      ],
+      "year": null,
+      "published_at": null,
+      "date_precision": "unknown",
+      "date_status": "undated",
+      "date_note": "源站静态文章页未标注明确发表日期",
+      "char_count": null,
+      "est_minutes": 30,
+      "topic": "确定性崩塌后的理性坐标",
+      "url": "https://meaningness.com/collapse-of-rational-certainty",
+      "summary": "回顾数学与物理基础危机如何终结绝对理性主义幻想，阐明为何仍需坚持可修正的「相对化理性」以应对现代混乱。",
+      "help": "perspective",
+      "mental_models": [
+        "相对化理性",
+        "系统模式与流动模式",
+        "反永恒主义"
+      ],
+      "decision_scenarios": [
+        "发现权威模型与专家共识也会出错而陷入虚无主义",
+        "需要在高度不确定的公共或复杂议题中保持清醒判断"
+      ],
+      "tags": [
+        "mental-calibration",
+        "probabilistic-thinking",
+        "systems-thinking"
+      ],
+      "annotation": {
+        "dilemmas": [
+          {
+            "id": "muddled",
+            "weight": "primary",
+            "reason": "打破「要么绝对正确、要么全盘虚无」的二分陷阱，重建稳健认识论"
+          },
+          {
+            "id": "world",
+            "weight": "secondary",
+            "reason": "从百年思想史脉络看清现代社会意义崩解与理性失信的深层原因"
+          }
+        ],
+        "help": "perspective",
+        "summary": "回顾数学与物理基础危机如何终结绝对理性主义幻想，阐明为何仍需坚持可修正的「相对化理性」以应对现代混乱。",
+        "mental_models": [
+          "相对化理性",
+          "系统模式与流动模式",
+          "反永恒主义"
+        ],
+        "decision_scenarios": [
+          "发现权威模型与专家共识也会出错而陷入虚无主义",
+          "需要在高度不确定的公共或复杂议题中保持清醒判断"
+        ],
+        "tags": [
+          "mental-calibration",
+          "probabilistic-thinking",
+          "systems-thinking"
+        ],
+        "reason": "打破「要么绝对正确、要么全盘虚无」的二分陷阱，重建稳健认识论"
       }
     },
     {
@@ -35059,69 +38225,6 @@
       }
     },
     {
-      "id": "vol0029-c04",
-      "title": "小心你人生中的“虚荣指标”",
-      "author_ids": [
-        "julian-shapiro"
-      ],
-      "year": null,
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站超时或不可达且原档案无年份",
-      "char_count": 5227,
-      "est_minutes": 13,
-      "topic": "思维方式",
-      "url": "https://blogdice.com/articles/julian-shapiro/blog-vanity-metrics/",
-      "summary": "借用创业界“虚荣指标”概念，盘点阅读时长、粉丝数等看似体面却无实效的人生陷阱，提供筛选真目标的三步检视框架。",
-      "help": "method",
-      "mental_models": [
-        "虚荣指标剥离",
-        "三步真目标审计",
-        "表面勤奋警惕"
-      ],
-      "decision_scenarios": [
-        "读书打卡、粉丝数和加班时长很漂亮却毫无实质收获时重选核心指标",
-        "制定季度或年度目标时把虚荣数字替换成真正带来自由或能力的产出"
-      ],
-      "tags": [
-        "mental-calibration",
-        "long-term-compass",
-        "opportunity-cost"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "lost",
-            "weight": "primary",
-            "reason": "当你怀疑自己忙碌半天却在追逐他人眼里的体面标签时，帮你识别假目标"
-          },
-          {
-            "id": "plateau",
-            "weight": "secondary",
-            "reason": "跳出刷数量、攒履历的表面勤奋，把时间重新押注在能产生真实复利的事上"
-          }
-        ],
-        "help": "method",
-        "summary": "借用创业界“虚荣指标”概念，盘点阅读时长、粉丝数等看似体面却无实效的人生陷阱，提供筛选真目标的三步检视框架。",
-        "mental_models": [
-          "虚荣指标剥离",
-          "三步真目标审计",
-          "表面勤奋警惕"
-        ],
-        "decision_scenarios": [
-          "读书打卡、粉丝数和加班时长很漂亮却毫无实质收获时重选核心指标",
-          "制定季度或年度目标时把虚荣数字替换成真正带来自由或能力的产出"
-        ],
-        "tags": [
-          "mental-calibration",
-          "long-term-compass",
-          "opportunity-cost"
-        ],
-        "reason": "当你怀疑自己忙碌半天却在追逐他人眼里的体面标签时，帮你识别假目标"
-      }
-    },
-    {
       "id": "vol0029-c06",
       "title": "深度阅读为何如此重要？",
       "author_ids": [
@@ -35182,71 +38285,6 @@
           "protecting-human-agency"
         ],
         "reason": "点破碎片阅读如何侵蚀深度理解，提醒你守住长程思考力"
-      }
-    },
-    {
-      "id": "vol0030-c07",
-      "title": "你应该拥有系统而非目标",
-      "author_ids": [
-        "scott-adams"
-      ],
-      "year": null,
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站超时或不可达且原档案无年份",
-      "char_count": 3208,
-      "est_minutes": 8,
-      "topic": "思维方式",
-      "url": "https://www.wsj.com/articles/SB10001424052702304626104579121813075903866",
-      "summary": "以年轻时在飞机上受商业高管点拨的亲历故事，论证死盯终点目标让人陷入持久失败感，而搭建可反复执行的系统才是赢家之道。",
-      "help": "perspective",
-      "mental_models": [
-        "系统优先于终点目标",
-        "消除达标前持久失败",
-        "每日可执行成长回路"
-      ],
-      "decision_scenarios": [
-        "死盯大目标迟迟够不着天天被挫败感折磨时",
-        "想戒掉三分钟热度建立每天稳步推进的节奏时",
-        "把宏大愿望拆成不靠意志力也能跑的系统时"
-      ],
-      "tags": [
-        "systems-thinking",
-        "action-over-analysis",
-        "attention-and-energy"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "plateau",
-            "weight": "primary",
-            "reason": "努力追逐某个大目标却迟迟摸不到边时，教你把注意力换成每天都能达成的持续成长系统"
-          },
-          {
-            "id": "burnout",
-            "weight": "secondary",
-            "reason": "在达成目标前天天被自己还没成功的焦虑折磨时，用系统执行带来的确定感替代内耗"
-          }
-        ],
-        "help": "perspective",
-        "summary": "以年轻时在飞机上受商业高管点拨的亲历故事，论证死盯终点目标让人陷入持久失败感，而搭建可反复执行的系统才是赢家之道。",
-        "mental_models": [
-          "系统优先于终点目标",
-          "消除达标前持久失败",
-          "每日可执行成长回路"
-        ],
-        "decision_scenarios": [
-          "死盯大目标迟迟够不着天天被挫败感折磨时",
-          "想戒掉三分钟热度建立每天稳步推进的节奏时",
-          "把宏大愿望拆成不靠意志力也能跑的系统时"
-        ],
-        "tags": [
-          "systems-thinking",
-          "action-over-analysis",
-          "attention-and-energy"
-        ],
-        "reason": "努力追逐某个大目标却迟迟摸不到边时，教你把注意力换成每天都能达成的持续成长系统"
       }
     },
     {
@@ -36173,74 +39211,6 @@
       }
     },
     {
-      "id": "vol0085-c04",
-      "title": "何为帕金森定律？",
-      "author_ids": [
-        "cyril-northcote-parkinson"
-      ],
-      "year": null,
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站超时或不可达且原档案无年份",
-      "char_count": 4137,
-      "est_minutes": 10,
-      "topic": "世界是如何运转的",
-      "url": "https://www.conniff.com/wp-content/uploads/Parkinsons-Law-The-Economist.pdf",
-      "summary": "从老太太花一整天寄明信片讲起，以冷峻幽默拆解时间膨胀与组织人员自我增殖的规律，看穿大机构人浮于事的结构性成因。",
-      "help": "perspective",
-      "mental_models": [
-        "帕金森时间膨胀律",
-        "科层人员增殖机制",
-        "工作量与人手脱钩"
-      ],
-      "decision_scenarios": [
-        "团队不断招人却感觉审批变慢、大家反而更忙时",
-        "一项小任务因为截止日期太宽松而拖延一整天时"
-      ],
-      "tags": [
-        "organizational-politics",
-        "incentives-and-games",
-        "systems-thinking"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "world",
-            "weight": "primary",
-            "reason": "揭示公共部门与大组织脱离实际工作量自我扩张的铁律"
-          },
-          {
-            "id": "office",
-            "weight": "secondary",
-            "reason": "解释为什么人手越多流程越繁琐，看清职场低效根源"
-          },
-          {
-            "id": "overwhelmed",
-            "weight": "secondary",
-            "reason": "点破时间越充裕越易拖拉的心理，提醒给自己设紧期限"
-          }
-        ],
-        "help": "perspective",
-        "summary": "从老太太花一整天寄明信片讲起，以冷峻幽默拆解时间膨胀与组织人员自我增殖的规律，看穿大机构人浮于事的结构性成因。",
-        "mental_models": [
-          "帕金森时间膨胀律",
-          "科层人员增殖机制",
-          "工作量与人手脱钩"
-        ],
-        "decision_scenarios": [
-          "团队不断招人却感觉审批变慢、大家反而更忙时",
-          "一项小任务因为截止日期太宽松而拖延一整天时"
-        ],
-        "tags": [
-          "organizational-politics",
-          "incentives-and-games",
-          "systems-thinking"
-        ],
-        "reason": "揭示公共部门与大组织脱离实际工作量自我扩张的铁律"
-      }
-    },
-    {
       "id": "vol0086-c05",
       "title": "谁能说出更大的数字？",
       "author_ids": [
@@ -36445,7 +39415,7 @@
       "char_count": 15782,
       "est_minutes": 39,
       "topic": "人类和社会",
-      "url": "https://ctext.org/mengzi/gong-sun-chou-i/zhs",
+      "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A",
       "summary": "借孟子与公孙丑的经典问答，辨析管仲霸业与王道仁政的高下之分，引出对立志格局、修身养气及社会治理正道的追问。",
       "help": "perspective",
       "mental_models": [
@@ -37076,69 +40046,6 @@
       }
     },
     {
-      "id": "vol0113-c01",
-      "title": "论扯淡：一种比谎言更可怕的语言腐败",
-      "author_ids": [
-        "harry-frankfurt"
-      ],
-      "year": null,
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "char_count": 13034,
-      "est_minutes": 33,
-      "topic": null,
-      "url": "https://www.math.mcgill.ca/rags/JAC/124/bs.html",
-      "summary": "从分析哲学视角界定「胡扯」的本质，辨析它与普通撒谎的区别，揭示现代文化中不在乎真假的语言通胀如何产生。",
-      "help": "perspective",
-      "mental_models": [
-        "胡扯与谎言二分",
-        "真值漠视机制",
-        "语言通胀效应"
-      ],
-      "decision_scenarios": [
-        "面对充满大词却无事实支撑的职场汇报时",
-        "分辨公共讨论与AI生成内容里的空洞话术时"
-      ],
-      "tags": [
-        "mental-calibration",
-        "information-diet",
-        "communication-craft"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "muddled",
-            "weight": "primary",
-            "reason": "教你分辨真伪之外的第三种语言陷阱——只顾造势而无视事实"
-          },
-          {
-            "id": "office",
-            "weight": "secondary",
-            "reason": "看穿职场汇报与公共讨论里包装华丽却空洞无物的语言泡沫"
-          }
-        ],
-        "help": "perspective",
-        "summary": "从分析哲学视角界定「胡扯」的本质，辨析它与普通撒谎的区别，揭示现代文化中不在乎真假的语言通胀如何产生。",
-        "mental_models": [
-          "胡扯与谎言二分",
-          "真值漠视机制",
-          "语言通胀效应"
-        ],
-        "decision_scenarios": [
-          "面对充满大词却无事实支撑的职场汇报时",
-          "分辨公共讨论与AI生成内容里的空洞话术时"
-        ],
-        "tags": [
-          "mental-calibration",
-          "information-diet",
-          "communication-craft"
-        ],
-        "reason": "教你分辨真伪之外的第三种语言陷阱——只顾造势而无视事实"
-      }
-    },
-    {
       "id": "vol0114-c01",
       "title": "没有笑声的制度会变得危险",
       "author_ids": [
@@ -37215,7 +40122,7 @@
       "char_count": 5864,
       "est_minutes": 15,
       "topic": null,
-      "url": "https://www.organism.earth/library/document/the-joker#part-1",
+      "url": "https://www.organism.earth/library/document/the-joker#part-2",
       "summary": "区分把事做好的投入与死板较真，借戏谑者视角指出自然万物与社会角色皆如音乐舞蹈，为过程本身而非终点而存在。",
       "help": "perspective",
       "mental_models": [
@@ -37278,7 +40185,7 @@
       "char_count": 6912,
       "est_minutes": 17,
       "topic": null,
-      "url": "https://www.organism.earth/library/document/the-joker#part-1",
+      "url": "https://www.organism.earth/library/document/the-joker#part-3",
       "summary": "从小丑视角剖析超脱与沉溺的反转，指出真正迷路的是把生活规则当宇宙中心的古板人，而游戏也能既轻盈又真诚。",
       "help": "solace",
       "mental_models": [
@@ -37341,7 +40248,7 @@
       "char_count": 7865,
       "est_minutes": 20,
       "topic": null,
-      "url": "https://www.organism.earth/library/document/the-joker#part-1",
+      "url": "https://www.organism.earth/library/document/the-joker#part-4",
       "summary": "把生死比作波峰与波谷的交替节奏，指出恐惧源于担心空白之后再无回响，其实焦虑的战栗与开怀大笑本是同一种震动。",
       "help": "solace",
       "mental_models": [
@@ -37524,141 +40431,6 @@
           "leadership-and-trust"
         ],
         "reason": "探讨组织如何避免随创始人或时代老化，建立可传承的自我更新机制"
-      }
-    },
-    {
-      "id": "vol0119-c01",
-      "title": "西蒙的“最后一课”：好奇心杀不死的猫",
-      "author_ids": [
-        "herbert-simon"
-      ],
-      "year": null,
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "char_count": 10803,
-      "est_minutes": 27,
-      "topic": null,
-      "url": "https://iiif.library.cmu.edu/file/Simon_box00021_fld01438_bdl0001_doc0001/Simon_box00021_fld01438_bdl0001_doc0001.pdf",
-      "summary": "七十五岁的西蒙在卡内基梅隆大学分享治学与人生回望，谈好奇心如何驱使他在多个学科间穿梭，展现保持终身探索欲的智识榜样。",
-      "help": "exemplar",
-      "mental_models": [
-        "跨学科好奇心驱动",
-        "终身探索者轨迹",
-        "问题导向穿梭边界"
-      ],
-      "decision_scenarios": [
-        "对单一专业感到厌倦想跨界却怕太晚时",
-        "丢失探索欲想从全才学者身上找回热忱时",
-        "设计不被专业标签锁死的长期治学方向时"
-      ],
-      "tags": [
-        "deep-learning",
-        "long-term-compass",
-        "agency-and-initiative"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "plateau",
-            "weight": "primary",
-            "reason": "对专业边界感到厌倦或丧失探索热情时，从全才学者一生的好奇心实践里汲取能量"
-          },
-          {
-            "id": "lost",
-            "weight": "secondary",
-            "reason": "在年岁增长或跨界尝试时犹豫是否太晚，看懂长期主义研究者如何看待探索本身"
-          }
-        ],
-        "help": "exemplar",
-        "summary": "七十五岁的西蒙在卡内基梅隆大学分享治学与人生回望，谈好奇心如何驱使他在多个学科间穿梭，展现保持终身探索欲的智识榜样。",
-        "mental_models": [
-          "跨学科好奇心驱动",
-          "终身探索者轨迹",
-          "问题导向穿梭边界"
-        ],
-        "decision_scenarios": [
-          "对单一专业感到厌倦想跨界却怕太晚时",
-          "丢失探索欲想从全才学者身上找回热忱时",
-          "设计不被专业标签锁死的长期治学方向时"
-        ],
-        "tags": [
-          "deep-learning",
-          "long-term-compass",
-          "agency-and-initiative"
-        ],
-        "reason": "对专业边界感到厌倦或丧失探索热情时，从全才学者一生的好奇心实践里汲取能量"
-      }
-    },
-    {
-      "id": "vol0123-c04",
-      "title": "编译长文｜无尽心智：重塑组织与时代的新钢火",
-      "author_ids": [
-        "ivan-zhao"
-      ],
-      "year": null,
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "char_count": 3731,
-      "est_minutes": 9,
-      "topic": null,
-      "url": "https://x.com/ivanhzhao/status/2003192654545539400",
-      "summary": "以钢铁时代作比，反思当前AI应用仍像在模仿旧媒介，前瞻当永不疲倦的智能体真正嵌入团队流程后，组织结构将迎来的深层重塑。",
-      "help": "perspective",
-      "mental_models": [
-        "新材料重构结构",
-        "永续智能体协同",
-        "旧媒介模仿陷阱"
-      ],
-      "decision_scenarios": [
-        "设计 AI 时代团队流程时打破按旧分工套插件的惯性",
-        "思考个人或组织该如何将智能体深度嵌入核心协作"
-      ],
-      "tags": [
-        "ai-capability-shift",
-        "human-ai-workflow",
-        "leadership-and-trust",
-        "systems-thinking"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "ai-shift",
-            "weight": "primary",
-            "reason": "帮你跳出 AI 只是提效小插件的浅层想象，看懂永续智能体如何改写组织分工"
-          },
-          {
-            "id": "world",
-            "weight": "secondary",
-            "reason": "从历史材料革命的尺度看懂 AI 时代拐点，预判软件与工作流的重构方向"
-          },
-          {
-            "id": "leading",
-            "weight": "secondary",
-            "reason": "提醒团队管理者思考当智能体加入协作后，现有的分工与管理节奏该如何改写"
-          }
-        ],
-        "help": "perspective",
-        "summary": "以钢铁时代作比，反思当前AI应用仍像在模仿旧媒介，前瞻当永不疲倦的智能体真正嵌入团队流程后，组织结构将迎来的深层重塑。",
-        "mental_models": [
-          "新材料重构结构",
-          "永续智能体协同",
-          "旧媒介模仿陷阱"
-        ],
-        "decision_scenarios": [
-          "设计 AI 时代团队流程时打破按旧分工套插件的惯性",
-          "思考个人或组织该如何将智能体深度嵌入核心协作"
-        ],
-        "tags": [
-          "ai-capability-shift",
-          "human-ai-workflow",
-          "leadership-and-trust",
-          "systems-thinking"
-        ],
-        "reason": "帮你跳出 AI 只是提效小插件的浅层想象，看懂永续智能体如何改写组织分工"
       }
     },
     {
@@ -37916,71 +40688,6 @@
           "mental-calibration"
         ],
         "reason": "揭示选项过多反而引发决策瘫痪与事后懊悔的心理机制"
-      }
-    },
-    {
-      "id": "vol0130-c18",
-      "title": "狐狸与刺猬",
-      "author_ids": [
-        "isaiah-berlin"
-      ],
-      "year": null,
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站超时或不可达且原档案无年份",
-      "char_count": 2277,
-      "est_minutes": 6,
-      "topic": null,
-      "url": "https://www.arvindguptatoys.com/arvindgupta/hedgehog-berlin.pdf",
-      "summary": "借古希腊诗句区分刺猬型与狐狸型两种思想气质，对照了将万物纳入单一秩序与顺应多元现实的截然不同思维路径。",
-      "help": "perspective",
-      "mental_models": [
-        "刺猬一元秩序思维",
-        "狐狸多元现实思维",
-        "认知气质自我接纳"
-      ],
-      "decision_scenarios": [
-        "因兴趣广泛不够专注单一而自我怀疑时",
-        "辨识专家或团队的一元执念与多元视角时",
-        "在复杂决策中搭配刺猬型定力与狐狸型警觉时"
-      ],
-      "tags": [
-        "mental-calibration",
-        "systems-thinking",
-        "career-positioning"
-      ],
-      "annotation": {
-        "dilemmas": [
-          {
-            "id": "lost",
-            "weight": "primary",
-            "reason": "当你因兴趣分散或不够专注单一而自我怀疑时，帮你接纳自己的认知天性"
-          },
-          {
-            "id": "muddled",
-            "weight": "secondary",
-            "reason": "提供一把识别不同思想家和决策风格的标尺，看清一元叙事与多元视角的边界"
-          }
-        ],
-        "help": "perspective",
-        "summary": "借古希腊诗句区分刺猬型与狐狸型两种思想气质，对照了将万物纳入单一秩序与顺应多元现实的截然不同思维路径。",
-        "mental_models": [
-          "刺猬一元秩序思维",
-          "狐狸多元现实思维",
-          "认知气质自我接纳"
-        ],
-        "decision_scenarios": [
-          "因兴趣广泛不够专注单一而自我怀疑时",
-          "辨识专家或团队的一元执念与多元视角时",
-          "在复杂决策中搭配刺猬型定力与狐狸型警觉时"
-        ],
-        "tags": [
-          "mental-calibration",
-          "systems-thinking",
-          "career-positioning"
-        ],
-        "reason": "当你因兴趣分散或不够专注单一而自我怀疑时，帮你接纳自己的认知天性"
       }
     },
     {

@@ -917,10 +917,10 @@ describe("performance assets: WebP 头像映射、预计算星图与客户端数
     assert.equal(avatarSourcesMod.resolveAvatarWebp(""), null);
   });
 
-  it("build-web-data + reconstructArticlesFromAuthors: 完整复原 589 篇文章且顺序与多作者 ID 零丢失", () => {
+  it("build-web-data + reconstructArticlesFromAuthors: 完整复原 632 篇文章且顺序与多作者 ID 零丢失", () => {
     const stats = webDataBuildMod.buildWebClientAssets(webRoot);
     assert.equal(stats.membersCount, 382);
-    assert.equal(stats.articlesCount, 589);
+    assert.equal(stats.articlesCount, 632);
     assert.equal(stats.webpMissingCount, 0);
     assert.equal(stats.webpReadyCount, stats.avatarCount);
 

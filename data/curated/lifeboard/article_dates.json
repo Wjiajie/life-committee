@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "resolved_at": "2026-12-19T16:09:32+00:00",
-  "count": 530,
+  "resolved_at": "2026-12-23T16:10:00+00:00",
+  "count": 528,
   "articles": {
     "vol0001-c03": {
       "published_at": "2022-11-14",
@@ -300,11 +300,12 @@
       "est_minutes": 36
     },
     "vol0008-c08": {
-      "published_at": "1997",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站静态页未标精确日期，沿用原档案年份",
-      "est_minutes": 17
+      "published_at": "1997-05",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 17,
+      "url": "https://hbr.org/1997/05/the-parable-of-the-sadhu"
     },
     "vol0009-c04": {
       "published_at": "2016-12-22",
@@ -402,7 +403,8 @@
       "date_precision": "year",
       "date_status": "year_only",
       "date_note": "源站静态页未标精确日期，沿用原档案年份",
-      "est_minutes": 16
+      "est_minutes": 16,
+      "url": "https://atoz.amazon/en-us/discover/leadership-principles"
     },
     "vol0012-c03": {
       "published_at": "1945-07",
@@ -447,11 +449,12 @@
       "est_minutes": 12
     },
     "vol0013-c04": {
-      "published_at": "2018",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
-      "est_minutes": 14
+      "published_at": "2018-08-19",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 14,
+      "url": "https://brandonmchu.com/blog/2018-08-19-product-management-mental-models-for-everyone"
     },
     "vol0013-c05": {
       "published_at": "2018-04-28",
@@ -528,7 +531,8 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 16
+      "est_minutes": 16,
+      "url": "https://www.douban.com/note/812353414/"
     },
     "vol0015-c07": {
       "published_at": "2007",
@@ -626,8 +630,9 @@
       "published_at": "1997",
       "date_precision": "year",
       "date_status": "year_only",
-      "date_note": "源站返回 HTTP 403 拦截，沿用原档案年份",
-      "est_minutes": 24
+      "date_note": "PDF 文献未标具体月日，沿用原档案年份",
+      "est_minutes": 24,
+      "url": "https://eldri.ssh.is/images/stories/S%C3%B3knar%C3%A1%C3%A6tlun/heimas%C3%AD%C3%B0a/Herbert%20Simon-What%20We%20Know%20About%20Learning.pdf"
     },
     "vol0019-c03": {
       "published_at": "2018",
@@ -889,11 +894,12 @@
       "est_minutes": 12
     },
     "vol0026-c07": {
-      "published_at": "1993",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站静态页未标精确日期，沿用原档案年份",
-      "est_minutes": 27
+      "published_at": "1993-05",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 27,
+      "url": "https://hbr.org/1993/05/the-post-capitalist-executive-an-interview-with-peter-f-drucker"
     },
     "vol0027-c04": {
       "published_at": "2015-10",
@@ -910,11 +916,12 @@
       "est_minutes": 30
     },
     "vol0027-c06": {
-      "published_at": "2019",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
-      "est_minutes": 14
+      "published_at": "2019-07",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 14,
+      "url": "https://finance.sina.cn/chanjing/gl/2019-07-21/detail-ihytcitm3522943.d.html"
     },
     "vol0027-c07": {
       "published_at": "2014",
@@ -950,13 +957,6 @@
       "date_status": "verified",
       "date_note": null,
       "est_minutes": 93
-    },
-    "vol0029-c04": {
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站超时或不可达且原档案无年份",
-      "est_minutes": 13
     },
     "vol0029-c05": {
       "published_at": "2000-09-01",
@@ -1008,10 +1008,10 @@
       "est_minutes": 45
     },
     "vol0030-c07": {
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站超时或不可达且原档案无年份",
+      "published_at": "2013-10-12",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
       "est_minutes": 8
     },
     "vol0031-c03": {
@@ -1113,18 +1113,20 @@
       "est_minutes": 24
     },
     "vol0033-c07": {
-      "published_at": "2017",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
-      "est_minutes": 16
+      "published_at": "2017-03-06",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 16,
+      "url": "https://brandonmchu.com/blog/2017-03-06-ruthless-prioritization"
     },
     "vol0034-c03": {
-      "published_at": "2015",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
-      "est_minutes": 11
+      "published_at": "2015-05-06",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 11,
+      "url": "https://web.archive.org/web/20150709145916/http://www.nfcmag.com/article/5546.html"
     },
     "vol0034-c04": {
       "published_at": "2012-11",
@@ -1162,11 +1164,12 @@
       "est_minutes": 31
     },
     "vol0035-c06": {
-      "published_at": "2007",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站返回 HTTP 403 拦截，沿用原档案年份",
-      "est_minutes": 26
+      "published_at": "2007-02",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 26,
+      "url": "https://hbr.org/2007/02/discovering-your-authentic-leadership"
     },
     "vol0035-c07": {
       "published_at": "2023",
@@ -1635,7 +1638,8 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 37
+      "est_minutes": 37,
+      "url": "https://fs.blog/great-talks/multidisciplinary-approach-thinking-peter-kaufman/"
     },
     "vol0049-c04": {
       "published_at": "1995",
@@ -1673,7 +1677,7 @@
       "est_minutes": 40
     },
     "vol0050-c05": {
-      "published_at": "2011-08-21",
+      "published_at": "2011-08-17",
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
@@ -1747,7 +1751,8 @@
       "date_precision": "month",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 36
+      "est_minutes": 36,
+      "url": "https://files.protocolized.io/02-AUSTIN-2023-12-13.pdf"
     },
     "vol0052-c07": {
       "published_at": "2013-05-16",
@@ -2051,11 +2056,12 @@
       "est_minutes": 14
     },
     "vol0062-c03": {
-      "published_at": "1996",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
-      "est_minutes": 24
+      "published_at": "1996-03",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 24,
+      "url": "https://web.archive.org/web/20170329085151/http://scholar.harvard.edu/files/mankiw/files/my_rules_of_thumb.pdf"
     },
     "vol0062-c04": {
       "published_at": "2020-09-02",
@@ -2231,7 +2237,8 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 13
+      "est_minutes": 13,
+      "url": "https://unfashionable.blog/p/an-introduction-to-ergodicity/"
     },
     "vol0067-c04": {
       "published_at": "2022",
@@ -2297,11 +2304,12 @@
       "est_minutes": 12
     },
     "vol0069-c03": {
-      "published_at": "2019-12-28",
+      "published_at": "2019-02-28",
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 33
+      "est_minutes": 33,
+      "url": "https://nav.al/seek-wealth"
     },
     "vol0069-c04": {
       "published_at": "2019-03-19",
@@ -2318,11 +2326,12 @@
       "est_minutes": 13
     },
     "vol0069-c06": {
-      "published_at": "2019-12-28",
+      "published_at": "2019-04-11",
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 36
+      "est_minutes": 36,
+      "url": "https://nav.al/accountability-leverage"
     },
     "vol0069-c07": {
       "published_at": "2019-04-29",
@@ -2356,8 +2365,9 @@
       "published_at": "2012",
       "date_precision": "year",
       "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
-      "est_minutes": 24
+      "date_note": "Wayback 存档页面未标精确月日，沿用原档案年份",
+      "est_minutes": 24,
+      "url": "https://web.archive.org/web/20130814041512/http://qaboom.com/cultivating-a-jiu-jitsu-mindset/"
     },
     "vol0070-c05": {
       "published_at": "2014-06-01",
@@ -2497,7 +2507,8 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 18
+      "est_minutes": 18,
+      "url": "https://www.generalist.com/p/where-do-great-ideas-come-from"
     },
     "vol0074-c03": {
       "published_at": "2018-07-24",
@@ -2507,11 +2518,12 @@
       "est_minutes": 34
     },
     "vol0074-c04": {
-      "published_at": "2016",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站不可达，沿用原档案年份",
-      "est_minutes": 43
+      "published_at": "2016-01-20",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 43,
+      "url": "https://web.archive.org/web/20180619040312/http://okbjgm.weebly.com/uploads/3/1/5/0/31506003/11_laws_of_showrunning_nice_version.pdf"
     },
     "vol0074-c05": {
       "published_at": "2022",
@@ -2597,7 +2609,8 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 9
+      "est_minutes": 9,
+      "url": "https://www.ted.com/ideas/soft-skills-and-real-skills/"
     },
     "vol0077-c03": {
       "published_at": "2009-03-02",
@@ -2968,14 +2981,16 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 13
+      "est_minutes": 13,
+      "url": "https://www.experimental-history.com/p/face-it-youre-a-crazy-person"
     },
     "vol0108-c01": {
       "published_at": "2014-10-13",
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 3
+      "est_minutes": 3,
+      "url": "https://web.archive.org/web/20241225050316/https://graydon2.dreamwidth.org/193447.html"
     },
     "vol0108-c02": {
       "published_at": "2024-04-25",
@@ -2989,7 +3004,8 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 17
+      "est_minutes": 17,
+      "url": "https://blog.andymasley.com/p/strategies-for-learning"
     },
     "vol0108-c04": {
       "published_at": "2024-10-01",
@@ -3094,7 +3110,8 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 19
+      "est_minutes": 19,
+      "url": "https://www.gurwinder.blog/p/how-social-media-shortens-your-life"
     },
     "vol0112-c06": {
       "published_at": "2025-08-26",
@@ -3104,11 +3121,12 @@
       "est_minutes": 12
     },
     "vol0113-c01": {
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "est_minutes": 33
+      "published_at": "1986",
+      "date_precision": "year",
+      "date_status": "year_only",
+      "date_note": "原论文首刊于 1986 年 Raritan Quarterly，PDF 未标具体日期",
+      "est_minutes": 33,
+      "url": "https://www2.csudh.edu/ccauthen/576f12/frankfurt__harry_-_on_bullshit.pdf"
     },
     "vol0113-c03": {
       "published_at": "2025-08-29",
@@ -3129,28 +3147,32 @@
       "date_precision": "unknown",
       "date_status": "undated",
       "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "est_minutes": 23
+      "est_minutes": 23,
+      "url": "https://www.organism.earth/library/document/the-joker#part-1"
     },
     "vol0114-c02": {
       "published_at": null,
       "date_precision": "unknown",
       "date_status": "undated",
       "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "est_minutes": 15
+      "est_minutes": 15,
+      "url": "https://www.organism.earth/library/document/the-joker#part-2"
     },
     "vol0114-c03": {
       "published_at": null,
       "date_precision": "unknown",
       "date_status": "undated",
       "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "est_minutes": 17
+      "est_minutes": 17,
+      "url": "https://www.organism.earth/library/document/the-joker#part-3"
     },
     "vol0114-c04": {
       "published_at": null,
       "date_precision": "unknown",
       "date_status": "undated",
       "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "est_minutes": 20
+      "est_minutes": 20,
+      "url": "https://www.organism.earth/library/document/the-joker#part-4"
     },
     "vol0115-c01": {
       "published_at": "2011-09-27",
@@ -3164,7 +3186,8 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 28
+      "est_minutes": 28,
+      "url": "https://a16zfrontier.com/posts/article/joel-mokyr-tech-progress-economic-growth/"
     },
     "vol0117-c01": {
       "published_at": "2006-06-01",
@@ -3208,13 +3231,6 @@
       "date_note": null,
       "est_minutes": 55
     },
-    "vol0119-c01": {
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "est_minutes": 27
-    },
     "vol0119-c02": {
       "published_at": "2025-03-03",
       "date_precision": "day",
@@ -3241,7 +3257,8 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 33
+      "est_minutes": 33,
+      "url": "https://www.hubermanlab.com/episode/essentials-adhd-how-anyone-can-improve-their-focus"
     },
     "vol0120-c01": {
       "published_at": "2025-12-03",
@@ -3283,14 +3300,16 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 14
+      "est_minutes": 14,
+      "url": "https://www.a16z.news/p/laws-of-new-media"
     },
     "vol0123-c04": {
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "est_minutes": 9
+      "published_at": "2025-12-22",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 9,
+      "url": "https://www.notion.com/blog/steam-steel-and-infinite-minds-ai"
     },
     "vol0124-c01": {
       "published_at": "2025-07-29",
@@ -3321,11 +3340,12 @@
       "est_minutes": 21
     },
     "vol0127-c03": {
-      "published_at": "2017-10",
-      "date_precision": "month",
-      "date_status": "verified",
-      "date_note": null,
-      "est_minutes": 14
+      "published_at": "1968",
+      "date_precision": "year",
+      "date_status": "year_only",
+      "date_note": "收录于 1968 年散文集 Slouching Towards Bethlehem",
+      "est_minutes": 14,
+      "url": "http://pdf-objects.com/files/00-On-Keeping-a-Notebook.pdf"
     },
     "vol0130-c12": {
       "published_at": "2016-03-04",
@@ -3370,11 +3390,12 @@
       "est_minutes": 26
     },
     "vol0130-c18": {
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站超时或不可达且原档案无年份",
-      "est_minutes": 6
+      "published_at": "1953",
+      "date_precision": "year",
+      "date_status": "year_only",
+      "date_note": "原著首版于 1953 年，PDF 扫描本未标具体月日",
+      "est_minutes": 6,
+      "url": "https://web.archive.org/web/20160313030040/http://arvindguptatoys.com/arvindgupta/hedgehog-berlin.pdf"
     },
     "vol0130-c19": {
       "published_at": "2022-07-08",
@@ -3402,7 +3423,8 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 12
+      "est_minutes": 12,
+      "url": "https://psyche.co/guides/you-are-your-body-heres-how-to-feel-more-at-home-in-it"
     },
     "vol0095-c04": {
       "published_at": "2013-03-05",
@@ -3514,14 +3536,16 @@
       "date_precision": "day",
       "date_status": "verified",
       "date_note": null,
-      "est_minutes": 9
+      "est_minutes": 9,
+      "url": "https://web.archive.org/web/20250514143557/https://leebressler.substack.com/p/llms-convert-electricity-into-intelligence-fff"
     },
     "vol0085-c04": {
-      "published_at": null,
-      "date_precision": "unknown",
-      "date_status": "undated",
-      "date_note": "源站超时或不可达且原档案无年份",
-      "est_minutes": 10
+      "published_at": "1955-11-19",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 10,
+      "url": "https://web.archive.org/web/20240630005444/https://www.conniff.com/wp-content/uploads/Parkinsons-Law-The-Economist.pdf"
     },
     "vol0085-c05": {
       "published_at": "2015",
@@ -3545,11 +3569,12 @@
       "est_minutes": 28
     },
     "vol0086-c04": {
-      "published_at": "2014",
-      "date_precision": "year",
-      "date_status": "year_only",
-      "date_note": "源站返回 HTTP 403 拦截，沿用原档案年份",
-      "est_minutes": 55
+      "published_at": "2014-01-13",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": null,
+      "est_minutes": 55,
+      "url": "https://www.georgesoros.com/2014/01/13/fallibility-reflexivity-and-the-human-uncertainty-principle-2/"
     },
     "vol0086-c05": {
       "published_at": null,
@@ -3696,7 +3721,8 @@
       "date_precision": "unknown",
       "date_status": "undated",
       "date_note": "源站静态页未标注发表日期且原档案无年份",
-      "est_minutes": 39
+      "est_minutes": 39,
+      "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A"
     },
     "vol0094-c04": {
       "published_at": "2019-01-22",

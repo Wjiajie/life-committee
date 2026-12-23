@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:09:32+00:00",
+  "updated_at": "2026-12-23T16:15:00+00:00",
   "articles": [
     {
       "id": "sup-ethan-mollick-1",
@@ -887,6 +887,681 @@
       "est_minutes": 36,
       "topic": "科研批判与决策级证据校准",
       "source_checked_at": "2026-12-20T05:05:00+00:00"
+    },
+    {
+      "id": "sup-george-mack-1",
+      "title": "The Adults Don't Exist",
+      "author_ids": [
+        "george-mack"
+      ],
+      "url": "https://essays.highagency.com/p/adults-dont-exist",
+      "published_at": "2026-06-16",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 6,
+      "topic": "破除权威滤镜与开始行动",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-george-mack-2",
+      "title": "How to engineer luck",
+      "author_ids": [
+        "george-mack"
+      ],
+      "url": "https://essays.highagency.com/p/how-could-you-double-your-luck-in",
+      "published_at": "2025-10-22",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 7,
+      "topic": "如何系统性制造好运",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-utsav-mamoria-1",
+      "title": "Friction is the answer to the human desire for meaning",
+      "author_ids": [
+        "utsav-mamoria"
+      ],
+      "url": "https://utsavmamoria.substack.com/p/friction-is-the-answer-to-the-human",
+      "published_at": "2026-08-02",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 34,
+      "topic": "算法时代的建设性摩擦",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-utsav-mamoria-2",
+      "title": "Why are we so tired all the time?",
+      "author_ids": [
+        "utsav-mamoria"
+      ],
+      "url": "https://utsavmamoria.substack.com/p/why-are-we-so-tired-all-the-time",
+      "published_at": "2024-12-02",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 14,
+      "topic": "现代人的疲惫与欲望陷阱",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-nate-soares-1",
+      "title": "Deliberate Once",
+      "author_ids": [
+        "nate-soares"
+      ],
+      "url": "https://mindingourway.com/deliberate-once/",
+      "published_at": "2016-05-23",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 7,
+      "topic": "只审慎一次的决策纪律",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-david-chapman-1",
+      "title": "The collapse of rational certainty",
+      "author_ids": [
+        "david-chapman"
+      ],
+      "url": "https://meaningness.com/collapse-of-rational-certainty",
+      "published_at": null,
+      "date_precision": "unknown",
+      "date_status": "undated",
+      "date_note": "源站静态文章页未标注明确发表日期",
+      "est_minutes": 30,
+      "topic": "确定性崩塌后的理性坐标",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-duncan-sabien-1",
+      "title": "No Arrogance Like That Of The Recently Humbled",
+      "author_ids": [
+        "duncan-sabien"
+      ],
+      "url": "https://homosabiens.substack.com/p/no-arrogance-like-that-of-the-recently",
+      "published_at": "2024-03-03",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 13,
+      "topic": "警惕过来人的宽宏谬误",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-duncan-sabien-2",
+      "title": "Thresholding",
+      "author_ids": [
+        "duncan-sabien"
+      ],
+      "url": "https://homosabiens.substack.com/p/thresholding",
+      "published_at": "2024-07-06",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 28,
+      "topic": "识别低烈度边界侵蚀",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-alex-mccann-1",
+      "title": "The Nature of Meaningless Work",
+      "author_ids": [
+        "alex-mccann"
+      ],
+      "url": "https://thestillwandering.substack.com/p/the-nature-of-meaningless-work",
+      "published_at": "2026-02-03",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 11,
+      "topic": "工作无意义感的五重病灶",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-sascha-fast-1",
+      "title": "You Cannot Avoid the Strain When You Want Good Notes",
+      "author_ids": [
+        "sascha-fast"
+      ],
+      "url": "https://zettelkasten.de/posts/strain-of-writing-good-notes/",
+      "published_at": "2026-12-18",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (time_tag)",
+      "est_minutes": 7,
+      "topic": "AI 时代为何记笔记要吃力",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-nadia-asparouhova-1",
+      "title": "Explaining tech’s notion of talent scarcity",
+      "author_ids": [
+        "nadia-asparouhova"
+      ],
+      "url": "https://nadia.xyz/top-talent",
+      "published_at": "2023-04-25",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 16,
+      "topic": "三种组织人才分布与定位",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-nintil-1",
+      "title": "How to figure it out",
+      "author_ids": [
+        "nintil"
+      ],
+      "url": "https://nintil.com/how-to-figure-it-out/",
+      "published_at": "2026-12-08",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 4,
+      "topic": "独立弄懂一件事的启发法",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-nintil-2",
+      "title": "Therapy is like dating: how to know if it's working",
+      "author_ids": [
+        "nintil"
+      ],
+      "url": "https://nintil.com/therapy-howto/",
+      "published_at": "2026-09-17",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 15,
+      "topic": "理性派如何挑选心理咨询",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-brandon-chu-1",
+      "title": "Making Good Decisions as a Product Manager",
+      "author_ids": [
+        "brandon-chu"
+      ],
+      "url": "https://www.brandonmchu.com/blog/2017-07-11-making-good-decisions-as-a-product-manager",
+      "published_at": "2017-07-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 11,
+      "topic": "按决策赌注动态分配时间",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-brandon-chu-2",
+      "title": "The First Principles of Product Management",
+      "author_ids": [
+        "brandon-chu"
+      ],
+      "url": "https://www.brandonmchu.com/blog/2018-01-07-the-first-principles-of-product-management",
+      "published_at": "2018-01-07",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 16,
+      "topic": "产品战略与资源约束求解",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-cate-hall-3",
+      "title": "Maybe you’re not Actually Trying",
+      "author_ids": [
+        "cate-hall"
+      ],
+      "url": "https://usefulfictions.substack.com/p/maybe-youre-not-actually-trying",
+      "published_at": "2025-05-28",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 7,
+      "topic": "识别选择性能动性的盲区",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-cate-hall-4",
+      "title": "Learn to love the Moat of Low Status",
+      "author_ids": [
+        "cate-hall"
+      ],
+      "url": "https://usefulfictions.substack.com/p/learn-to-love-the-moat-of-low-status",
+      "published_at": "2025-07-02",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 8,
+      "topic": "跨越低地位护城河去学习",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-nabeel-qureshi-2",
+      "title": "Advice That Actually Worked For Me",
+      "author_ids": [
+        "nabeel-qureshi"
+      ],
+      "url": "https://nabeelqu.substack.com/p/advice",
+      "published_at": "2022-07-04",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 12,
+      "topic": "可实操的精力与估值法则",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-nabeel-qureshi-3",
+      "title": "What Makes Art Great?",
+      "author_ids": [
+        "nabeel-qureshi"
+      ],
+      "url": "https://nabeelqu.substack.com/p/what-makes-art-great",
+      "published_at": "2026-05-03",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 21,
+      "topic": "生成式时代伟大作品的标准",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-simon-sarris-1",
+      "title": "Reading Well",
+      "author_ids": [
+        "simon-sarris"
+      ],
+      "url": "https://map.simonsarris.com/p/reading-well",
+      "published_at": "2023-07-17",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 7,
+      "topic": "对抗僵化思维的慢读之道",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-simon-sarris-2",
+      "title": "In Praise of the Gods",
+      "author_ids": [
+        "simon-sarris"
+      ],
+      "url": "https://map.simonsarris.com/p/in-praise-of-the-gods",
+      "published_at": "2020-07-19",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 14,
+      "topic": "警惕抽象理性的离身化",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-gurwinder-bhogal-1",
+      "title": "Avoiding the Automation of your Heart",
+      "author_ids": [
+        "gurwinder-bhogal"
+      ],
+      "url": "https://www.gurwinder.blog/p/avoiding-the-automation-of-your-heart",
+      "published_at": "2025-03-16",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 34,
+      "topic": "谨防内心判断力被自动化",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-neil-kakkar-1",
+      "title": "What I learned about burnout and anxiety at 30",
+      "author_ids": [
+        "neil-kakkar"
+      ],
+      "url": "https://neilkakkar.com/burnout-anxiety-at-30.html",
+      "published_at": "2026-02-16",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 12,
+      "topic": "三十岁倦怠与焦虑复原笔记",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-nicholas-carr-1",
+      "title": "Is Google Making Us Stupid?",
+      "author_ids": [
+        "nicholas-carr"
+      ],
+      "url": "https://www.newcartographies.com/p/is-google-making-us-stupid",
+      "published_at": "2025-08-31",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 19,
+      "topic": "媒介如何重塑大脑阅读回路",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-nicholas-carr-2",
+      "title": "The Myth of Automated Learning",
+      "author_ids": [
+        "nicholas-carr"
+      ],
+      "url": "https://www.newcartographies.com/p/the-myth-of-automated-learning",
+      "published_at": "2025-05-27",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 8,
+      "topic": "自动化学习为何是个伪命题",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-celine-nguyen-1",
+      "title": "writing is an inherently dignified human activity",
+      "author_ids": [
+        "celine-nguyen"
+      ],
+      "url": "https://www.personalcanon.com/p/writing-is-an-inherently-dignified",
+      "published_at": "2025-12-29",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 35,
+      "topic": "全职之外守住创作的尊严",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-rosie-spinks-1",
+      "title": "A project will save you",
+      "author_ids": [
+        "rosie-spinks"
+      ],
+      "url": "https://rojospinks.substack.com/p/a-project-will-save-you",
+      "published_at": "2026-04-14",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 13,
+      "topic": "一个自有项目如何托住你",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-rosie-spinks-2",
+      "title": "Everyone I know is worried about work",
+      "author_ids": [
+        "rosie-spinks"
+      ],
+      "url": "https://rojospinks.substack.com/p/everyone-i-know-is-worried-about",
+      "published_at": "2025-04-18",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 11,
+      "topic": "拆解知识工作者的绝缘幻觉",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-visakan-veerasamy-1",
+      "title": "We were voyagers",
+      "author_ids": [
+        "visakan-veerasamy"
+      ],
+      "url": "https://visakanv.substack.com/p/we-were-voyagers",
+      "published_at": "2022-02-04",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 12,
+      "topic": "给孤独求知者的精神谱系",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-julian-lehr-1",
+      "title": "The power of defaults",
+      "author_ids": [
+        "julian-lehr"
+      ],
+      "url": "https://julian.digital/2021/12/20/the-power-of-defaults/",
+      "published_at": "2021-12-20",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (meta.article:published_time)",
+      "est_minutes": 22,
+      "topic": "网络效应之外的默认位置壁垒",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-julian-lehr-2",
+      "title": "The case against conversational interfaces",
+      "author_ids": [
+        "julian-lehr"
+      ],
+      "url": "https://julian.digital/2025/03/27/the-case-against-conversational-interfaces/",
+      "published_at": "2025-03-27",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (meta.article:published_time)",
+      "est_minutes": 9,
+      "topic": "对话界面的带宽局限与补位",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-mark-manson-1",
+      "title": "How to Conquer Your Biggest Fear",
+      "author_ids": [
+        "mark-manson"
+      ],
+      "url": "https://markmanson.net/how-to-conquer-your-biggest-fear",
+      "published_at": "2024-05-09",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 8,
+      "topic": "拆解并战胜恐惧的五种策略",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-morgan-housel-1",
+      "title": "Different Kinds of Smart",
+      "author_ids": [
+        "morgan-housel"
+      ],
+      "url": "https://collabfund.com/blog/different-kinds-of-smart/",
+      "published_at": "2025-06-11",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 5,
+      "topic": "书本分数之外的五种智慧",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-morgan-housel-2",
+      "title": "Beautiful vs. Practical Advice",
+      "author_ids": [
+        "morgan-housel"
+      ],
+      "url": "https://collabfund.com/blog/beautiful-vs-practical-advice/",
+      "published_at": "2025-03-18",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 4,
+      "topic": "华丽理论与实用建议之别",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-michael-nielsen-1",
+      "title": "Developing creative identity",
+      "author_ids": [
+        "michael-nielsen"
+      ],
+      "url": "https://michaelnotebook.com/dci/index.html",
+      "published_at": "2026-03-25",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (page_byline)",
+      "est_minutes": 50,
+      "topic": "跨界转型期重塑创造性身份",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-michael-nielsen-2",
+      "title": "How to be a wise optimist about science and technology?",
+      "author_ids": [
+        "michael-nielsen"
+      ],
+      "url": "https://michaelnotebook.com/optimism/index.html",
+      "published_at": "2024-12-01",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (page_byline)",
+      "est_minutes": 158,
+      "topic": "高能科技时代的审慎乐观",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-eugene-wei-1",
+      "title": "How to Blow Up a Timeline",
+      "author_ids": [
+        "eugene-wei"
+      ],
+      "url": "https://www.eugenewei.com/blog/2023/7/6/how-to-blow-up-a-timeline",
+      "published_at": "2023-07-07",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 32,
+      "topic": "自发演化社区的脆弱性解剖",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-dan-luu-3",
+      "title": "What to learn",
+      "author_ids": [
+        "dan-luu"
+      ],
+      "url": "https://danluu.com/learn-what/",
+      "published_at": null,
+      "date_precision": "unknown",
+      "date_status": "undated",
+      "date_note": "源站静态文章页未标注明确发表日期",
+      "est_minutes": 19,
+      "topic": "打破盲从的技能学习决策",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-jimmy-soni-1",
+      "title": "How My 76-Year-Old Ex-Con Friend Taught Me How To Really Live",
+      "author_ids": [
+        "jimmy-soni"
+      ],
+      "url": "https://jimmysoni.substack.com/p/how-my-76-year-old-ex-con-friend",
+      "published_at": "2025-04-15",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 15,
+      "topic": "三十六年冤狱淬炼的生命课",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-alex-danco-1",
+      "title": "The Michael Scott Theory of Social Class",
+      "author_ids": [
+        "alex-danco"
+      ],
+      "url": "https://danco.substack.com/p/the-michael-scott-theory-of-social",
+      "published_at": "2021-01-24",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 12,
+      "topic": "中产受教育阶层的表演困局",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-paul-graham-3",
+      "title": "Superlinear Returns",
+      "author_ids": [
+        "paul-graham"
+      ],
+      "url": "https://paulgraham.com/superlinear.html",
+      "published_at": "2023-10",
+      "date_precision": "month",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (page_byline)",
+      "est_minutes": 20,
+      "topic": "识别并驾驭超线性回报",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-dwarkesh-patel-4",
+      "title": "What fully automated firms will look like",
+      "author_ids": [
+        "dwarkesh-patel"
+      ],
+      "url": "https://www.dwarkesh.com/p/ai-firm",
+      "published_at": "2025-01-31",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 13,
+      "topic": "全自动数字组织的运行逻辑",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-henrik-karlsson-4",
+      "title": "Everything that turned out well in my life followed the same design process",
+      "author_ids": [
+        "henrik-karlsson"
+      ],
+      "url": "https://www.henrikkarlsson.xyz/p/unfolding",
+      "published_at": "2024-08-05",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 14,
+      "topic": "顺应现实语境的展开决策法",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-henrik-karlsson-5",
+      "title": "Cultivating a state of mind where new ideas are born",
+      "author_ids": [
+        "henrik-karlsson"
+      ],
+      "url": "https://www.henrikkarlsson.xyz/p/good-ideas",
+      "published_at": "2023-07-26",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 20,
+      "topic": "呵护脆弱新想法的心智独处",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
+    },
+    {
+      "id": "sup-adam-mastroianni-3",
+      "title": "Underrated ways to change the world",
+      "author_ids": [
+        "adam-mastroianni"
+      ],
+      "url": "https://www.experimental-history.com/p/underrated-ways-to-change-the-world",
+      "published_at": "2024-11-19",
+      "date_precision": "day",
+      "date_status": "verified",
+      "date_note": "HTTP 200 源站核验 (json_ld.datePublished)",
+      "est_minutes": 15,
+      "topic": "被低估的改变世界普通路径",
+      "source_checked_at": "2026-12-23T16:15:00+00:00"
     }
   ]
 }

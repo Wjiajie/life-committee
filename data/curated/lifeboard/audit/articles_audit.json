@@ -1,22 +1,23 @@
 {
   "version": 1,
-  "audited_at": "2026-12-19T16:09:32+00:00",
+  "audited_at": "2026-12-23T16:10:00+00:00",
   "summary_counts": {
     "total_catalog_site_articles": 591,
-    "kept": 530,
-    "deleted": 61,
+    "kept": 528,
+    "deleted": 63,
     "deleted_by_reason": {
       "duplicate_article": 6,
       "ephemeral_news_or_pr": 19,
       "excluded_anthropic_affiliation": 1,
       "no_public_url": 4,
       "off_positioning_lifestyle_or_art": 17,
-      "pure_science_or_trivia": 14
+      "pure_science_or_trivia": 14,
+      "unreachable_no_valid_source": 2
     },
     "date_status": {
-      "undated": 62,
-      "verified": 356,
-      "year_only": 112
+      "undated": 55,
+      "verified": 368,
+      "year_only": 105
     },
     "date_source": {
       "author_rss_feed": 3,
@@ -28,11 +29,12 @@
       "meta.date": 1,
       "meta.dcterms.created": 1,
       "page_byline": 14,
+      "source_verified_r1": 3,
       "time_tag": 15,
-      "undated": 62,
+      "undated": 57,
       "url_path": 27
     },
-    "supplemental_articles_added": 59
+    "supplemental_articles_added": 104
   },
   "articles": [
     {
@@ -992,11 +994,11 @@
         "half_life": 3
       },
       "date_resolution": {
-        "published_at": "1997",
-        "date_precision": "year",
-        "date_status": "year_only",
+        "published_at": "1997-05",
+        "date_precision": "month",
+        "date_status": "verified",
         "date_source": "catalog.year",
-        "note": "源站静态页未标精确日期，沿用原档案年份"
+        "note": null
       }
     },
     {
@@ -1472,11 +1474,11 @@
         "half_life": 2
       },
       "date_resolution": {
-        "published_at": "2018",
-        "date_precision": "year",
-        "date_status": "year_only",
+        "published_at": "2018-08-19",
+        "date_precision": "day",
+        "date_status": "verified",
         "date_source": "catalog.year",
-        "note": "源站不可达，沿用原档案年份"
+        "note": null
       }
     },
     {
@@ -2076,7 +2078,7 @@
         "date_precision": "year",
         "date_status": "year_only",
         "date_source": "catalog.year",
-        "note": "源站返回 HTTP 403 拦截，沿用原档案年份"
+        "note": "PDF 文献未标具体月日，沿用原档案年份"
       }
     },
     {
@@ -2945,11 +2947,11 @@
         "half_life": 3
       },
       "date_resolution": {
-        "published_at": "1993",
-        "date_precision": "year",
-        "date_status": "year_only",
+        "published_at": "1993-05",
+        "date_precision": "month",
+        "date_status": "verified",
         "date_source": "catalog.year",
-        "note": "源站静态页未标精确日期，沿用原档案年份"
+        "note": null
       }
     },
     {
@@ -3027,11 +3029,11 @@
         "half_life": 2
       },
       "date_resolution": {
-        "published_at": "2019",
-        "date_precision": "year",
-        "date_status": "year_only",
+        "published_at": "2019-07",
+        "date_precision": "month",
+        "date_status": "verified",
         "date_source": "catalog.year",
-        "note": "源站不可达，沿用原档案年份"
+        "note": null
       }
     },
     {
@@ -3183,21 +3185,15 @@
       "author_ids": [
         "julian-shapiro"
       ],
-      "decision": "keep",
-      "reason_code": "keep_qualified_fit",
-      "reason": "具备清晰可迁移思考框架与长尾价值，符合决策定位核心标准",
+      "decision": "delete",
+      "reason_code": "unreachable_no_valid_source",
+      "reason": "原博客页面 julian.com/blog/vanity-metrics 已下线返回 404，第三方转载站 blogdice.com 永久超时且 Wayback Machine 对该域名拒绝归档（403），全网无其他可核验英文原文出处",
       "scores": {
         "relevance": 2,
         "thinking": 2,
         "half_life": 2
       },
-      "date_resolution": {
-        "published_at": null,
-        "date_precision": "unknown",
-        "date_status": "undated",
-        "date_source": "undated",
-        "note": "源站超时或不可达且原档案无年份"
-      }
+      "date_resolution": null
     },
     {
       "article_id": "vol0029-c05",
@@ -3369,11 +3365,11 @@
         "half_life": 2
       },
       "date_resolution": {
-        "published_at": null,
-        "date_precision": "unknown",
-        "date_status": "undated",
-        "date_source": "undated",
-        "note": "源站超时或不可达且原档案无年份"
+        "published_at": "2013-10-12",
+        "date_precision": "day",
+        "date_status": "verified",
+        "date_source": "source_verified_r1",
+        "note": null
       }
     },
     {
@@ -3699,11 +3695,11 @@
         "half_life": 2
       },
       "date_resolution": {
-        "published_at": "2017",
-        "date_precision": "year",
-        "date_status": "year_only",
+        "published_at": "2017-03-06",
+        "date_precision": "day",
+        "date_status": "verified",
         "date_source": "catalog.year",
-        "note": "源站不可达，沿用原档案年份"
+        "note": null
       }
     },
     {
@@ -3721,11 +3717,11 @@
         "half_life": 2
       },
       "date_resolution": {
-        "published_at": "2015",
-        "date_precision": "year",
-        "date_status": "year_only",
+        "published_at": "2015-05-06",
+        "date_precision": "day",
+        "date_status": "verified",
         "date_source": "catalog.year",
-        "note": "源站不可达，沿用原档案年份"
+        "note": null
       }
     },
     {
@@ -3888,11 +3884,11 @@
         "half_life": 3
       },
       "date_resolution": {
-        "published_at": "2007",
-        "date_precision": "year",
-        "date_status": "year_only",
+        "published_at": "2007-02",
+        "date_precision": "month",
+        "date_status": "verified",
         "date_source": "catalog.year",
-        "note": "源站返回 HTTP 403 拦截，沿用原档案年份"
+        "note": null
       }
     },
     {
@@ -5594,7 +5590,7 @@
         "half_life": 2
       },
       "date_resolution": {
-        "published_at": "2011-08-21",
+        "published_at": "2011-08-17",
         "date_precision": "day",
         "date_status": "verified",
         "date_source": "url_path",
@@ -6847,11 +6843,11 @@
         "half_life": 3
       },
       "date_resolution": {
-        "published_at": "1996",
-        "date_precision": "year",
-        "date_status": "year_only",
+        "published_at": "1996-03",
+        "date_precision": "month",
+        "date_status": "verified",
         "date_source": "catalog.year",
-        "note": "源站不可达，沿用原档案年份"
+        "note": null
       }
     },
     {
@@ -7649,7 +7645,7 @@
         "half_life": 3
       },
       "date_resolution": {
-        "published_at": "2019-12-28",
+        "published_at": "2019-02-28",
         "date_precision": "day",
         "date_status": "verified",
         "date_source": "json_ld.datePublished",
@@ -7715,7 +7711,7 @@
         "half_life": 3
       },
       "date_resolution": {
-        "published_at": "2019-12-28",
+        "published_at": "2019-04-11",
         "date_precision": "day",
         "date_status": "verified",
         "date_source": "json_ld.datePublished",
@@ -7829,7 +7825,7 @@
         "date_precision": "year",
         "date_status": "year_only",
         "date_source": "catalog.year",
-        "note": "源站不可达，沿用原档案年份"
+        "note": "Wayback 存档页面未标精确月日，沿用原档案年份"
       }
     },
     {
@@ -8309,11 +8305,11 @@
         "half_life": 2
       },
       "date_resolution": {
-        "published_at": "2016",
-        "date_precision": "year",
-        "date_status": "year_only",
+        "published_at": "2016-01-20",
+        "date_precision": "day",
+        "date_status": "verified",
         "date_source": "catalog.year",
-        "note": "源站不可达，沿用原档案年份"
+        "note": null
       }
     },
     {
@@ -10375,11 +10371,11 @@
         "half_life": 3
       },
       "date_resolution": {
-        "published_at": null,
-        "date_precision": "unknown",
-        "date_status": "undated",
+        "published_at": "1986",
+        "date_precision": "year",
+        "date_status": "year_only",
         "date_source": "undated",
-        "note": "源站静态页未标注发表日期且原档案无年份"
+        "note": "原论文首刊于 1986 年 Raritan Quarterly，PDF 未标具体日期"
       }
     },
     {
@@ -10839,21 +10835,15 @@
       "author_ids": [
         "herbert-simon"
       ],
-      "decision": "keep",
-      "reason_code": "keep_benchmark_classic",
-      "reason": "标杆级高半衰期经典或 AI 时代深度框架，直接回应定位与思维训练需求",
+      "decision": "delete",
+      "reason_code": "unreachable_no_valid_source",
+      "reason": "CMU 档案 PDF 链接 iiif.library.cmu.edu 永久连接失败/502，且 Wayback Machine 与全网均无可读存档或可用镜像全文",
       "scores": {
         "relevance": 3,
         "thinking": 2,
         "half_life": 3
       },
-      "date_resolution": {
-        "published_at": null,
-        "date_precision": "unknown",
-        "date_status": "undated",
-        "date_source": "undated",
-        "note": "源站静态页未标注发表日期且原档案无年份"
-      }
+      "date_resolution": null
     },
     {
       "article_id": "vol0119-c02",
@@ -11123,11 +11113,11 @@
         "half_life": 3
       },
       "date_resolution": {
-        "published_at": null,
-        "date_precision": "unknown",
-        "date_status": "undated",
-        "date_source": "undated",
-        "note": "源站静态页未标注发表日期且原档案无年份"
+        "published_at": "2025-12-22",
+        "date_precision": "day",
+        "date_status": "verified",
+        "date_source": "source_verified_r1",
+        "note": null
       }
     },
     {
@@ -11265,11 +11255,11 @@
         "half_life": 2
       },
       "date_resolution": {
-        "published_at": "2017-10",
-        "date_precision": "month",
-        "date_status": "verified",
+        "published_at": "1968",
+        "date_precision": "year",
+        "date_status": "year_only",
         "date_source": "url_path",
-        "note": null
+        "note": "收录于 1968 年散文集 Slouching Towards Bethlehem"
       }
     },
     {
@@ -11435,11 +11425,11 @@
         "half_life": 3
       },
       "date_resolution": {
-        "published_at": null,
-        "date_precision": "unknown",
-        "date_status": "undated",
+        "published_at": "1953",
+        "date_precision": "year",
+        "date_status": "year_only",
         "date_source": "undated",
-        "note": "源站超时或不可达且原档案无年份"
+        "note": "原著首版于 1953 年，PDF 扫描本未标具体月日"
       }
     },
     {
@@ -11947,11 +11937,11 @@
         "half_life": 2
       },
       "date_resolution": {
-        "published_at": null,
-        "date_precision": "unknown",
-        "date_status": "undated",
-        "date_source": "undated",
-        "note": "源站超时或不可达且原档案无年份"
+        "published_at": "1955-11-19",
+        "date_precision": "day",
+        "date_status": "verified",
+        "date_source": "source_verified_r1",
+        "note": null
       }
     },
     {
@@ -12035,11 +12025,11 @@
         "half_life": 3
       },
       "date_resolution": {
-        "published_at": "2014",
-        "date_precision": "year",
-        "date_status": "year_only",
+        "published_at": "2014-01-13",
+        "date_precision": "day",
+        "date_status": "verified",
         "date_source": "catalog.year",
-        "note": "源站返回 HTTP 403 拦截，沿用原档案年份"
+        "note": null
       }
     },
     {
