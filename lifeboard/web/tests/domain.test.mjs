@@ -30,6 +30,7 @@ const atlasMod = await import("../lib/atlas-graph.ts");
 const avatarSourcesMod = await import("../lib/avatar-sources.ts");
 const previewCorpusMod = await import("../lib/preview-corpus.ts");
 const homeShowcaseMod = await import("../lib/home-showcase.ts");
+const atlasPaletteMod = await import("../components/atlas/palette.ts");
 const webDataBuildMod = await import("../scripts/build-web-data.mjs");
 const exportFixMod = await import("../scripts/fix-export-segments.mjs");
 
@@ -1320,6 +1321,57 @@ describe("home-showcase: 首页 5 幕产品叙事数据与真实委员引用校�
       assert.ok(["cream", "apricot", "sage", "rose", "butter"].includes(n.tone));
       assert.ok(["washi-center", "washi-left", "washi-right", "pin"].includes(n.tapeStyle));
       assert.ok(n.author_name.length > 0);
+    }
+  });
+
+  it("atlas palette: 宣纸星盘全部使用 CSS 变量自动适配昼夜双主题且 72 刻度严格在视口内", () => {
+    const archivalSectors = atlasPaletteMod.getAtlasPalette(false, "sectors");
+    for (const key of [
+      "grid",
+      "gridStrong",
+      "edgeBase",
+      "edgePrimary",
+      "edgeSecondary",
+      "flowLine",
+      "nodeBg",
+      "nodeText",
+      "nodeMuted",
+      "textHalo",
+      "starDust",
+      "seatedGold",
+    ]) {
+      assert.match(
+        archivalSectors[key],
+        /^var\(--atlas-/,
+        `宣纸星盘配色 ${key} 必须经由 CSS 变量响应昼/夜主题`,
+      );
+    }
+
+    for (const hex of [
+      "#0E5A8A",
+      "#8C5A08",
+      "#1B6B50",
+      "#6339A6",
+      "#A64412",
+      "#9E2955",
+      "#9A5B06",
+      "#A62646",
+    ]) {
+      assert.match(
+        atlasPaletteMod.resolveArchivalAccent(hex),
+        /^var\(--atlas-/,
+        `星域/交战区原色 ${hex} 必须映射至昼夜响应式 CSS 变量`,
+      );
+    }
+
+    assert.equal(atlasPaletteMod.COMPASS_TICKS.length, 72);
+    for (const t of atlasPaletteMod.COMPASS_TICKS) {
+      for (const x of [Number(t.x1), Number(t.x2)]) {
+        assert.ok(x >= 0 && x <= atlasPaletteMod.VIEW_W, `刻度 X 越界: ${x}`);
+      }
+      for (const y of [Number(t.y1), Number(t.y2)]) {
+        assert.ok(y >= 0 && y <= atlasPaletteMod.VIEW_H, `刻度 Y 越界: ${y}`);
+      }
     }
   });
 });

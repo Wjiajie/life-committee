@@ -43,15 +43,48 @@
   --brand-badge-fg-l: #f3eddd;
   --brand-star-dot-l: #d98a6c;
 
-  /* 便利贴纸张色系（亮色） */
-  --note-cream-l: #fbf6e8;
-  --note-apricot-l: #f7eedc;
-  --note-sage-l: #eff0e2;
-  --note-rose-l: #f5eae2;
-  --note-butter-l: #faf2d7;
-  --note-rule-l: rgba(107, 91, 75, 0.08);
-  --note-shadow-l: rgba(58, 47, 39, 0.22);
-  --note-tape-l: rgba(212, 193, 162, 0.56);
+  /* Hero 复古手工卡纸相框色（亮色） */
+  --hero-frame-rose-l: #dcc3b9;
+  --hero-frame-sage-l: #d0d7c0;
+  --hero-frame-sand-l: #dccdb8;
+
+  /* 便利贴纸张色系（亮色：温润但可明显分辨的书桌便签纸色） */
+  --note-cream-l: #fcf7e6;
+  --note-apricot-l: #f8e5cf;
+  --note-sage-l: #e5ecd8;
+  --note-rose-l: #f4e0da;
+  --note-butter-l: #f9ecbf;
+  --note-rule-l: rgba(107, 91, 75, 0.085);
+  --note-gum-l: rgba(58, 47, 39, 0.055);
+  --note-shadow-l: rgba(58, 47, 39, 0.28);
+  --note-tape-l: rgba(215, 194, 158, 0.68);
+  --note-tape-stripe-l: rgba(255, 252, 242, 0.32);
+
+  /* 古典宣纸星盘 SVG 语义色（亮色） */
+  --atlas-grid-l: rgba(58, 47, 39, 0.16);
+  --atlas-grid-strong-l: rgba(58, 47, 39, 0.36);
+  --atlas-edge-base-l: rgba(172, 131, 116, 0.48);
+  --atlas-edge-primary-l: #81574a;
+  --atlas-edge-secondary-l: #6b5b4b;
+  --atlas-flow-line-l: #3a2f27;
+  --atlas-node-bg-l: #f8f3e6;
+  --atlas-node-text-l: #3a2f27;
+  --atlas-node-muted-l: #6b5b4b;
+  --atlas-text-halo-l: #f3eddd;
+  --atlas-star-dust-l: #8d7d6d;
+  --atlas-seated-gold-l: #81574a;
+  --atlas-core-halo-sectors-l: #81574a;
+  --atlas-core-halo-zones-l: #9a3e2e;
+  --atlas-sec-mind-l: #265b7d;
+  --atlas-sec-decision-l: #8c5a08;
+  --atlas-sec-career-l: #256850;
+  --atlas-sec-ai-l: #6339a6;
+  --atlas-sec-org-l: #a64412;
+  --atlas-sec-self-l: #9e2955;
+  --atlas-zone-self-l: #9a5b06;
+  --atlas-zone-work-l: #a64412;
+  --atlas-zone-mind-l: #265b7d;
+  --atlas-zone-world-l: #a62646;
 
   /* 暗色原色（夜 · 暖炭古铜天文台） */
   --bg-d: #151210;
@@ -82,15 +115,48 @@
   --brand-badge-fg-d: #191410;
   --brand-star-dot-d: #c96f53;
 
-  /* 便利贴纸张色系（暗色） */
-  --note-cream-d: #231f1a;
-  --note-apricot-d: #272019;
-  --note-sage-d: #1f231d;
-  --note-rose-d: #281f1d;
-  --note-butter-d: #292419;
-  --note-rule-d: rgba(239, 233, 220, 0.06);
-  --note-shadow-d: rgba(0, 0, 0, 0.52);
-  --note-tape-d: rgba(183, 141, 121, 0.34);
+  /* Hero 复古手工卡纸相框色（暗色：沉稳古铜卡纸） */
+  --hero-frame-rose-d: #4c3b36;
+  --hero-frame-sage-d: #384036;
+  --hero-frame-sand-d: #494034;
+
+  /* 便利贴纸张色系（暗色：烛光书桌夜笺） */
+  --note-cream-d: #25201b;
+  --note-apricot-d: #2c231a;
+  --note-sage-d: #20261e;
+  --note-rose-d: #2b201e;
+  --note-butter-d: #2d271a;
+  --note-rule-d: rgba(239, 233, 220, 0.065);
+  --note-gum-d: rgba(255, 242, 220, 0.045);
+  --note-shadow-d: rgba(0, 0, 0, 0.62);
+  --note-tape-d: rgba(186, 152, 122, 0.36);
+  --note-tape-stripe-d: rgba(255, 244, 226, 0.14);
+
+  /* 古典宣纸星盘 SVG 语义色（暗色：夜·烛光古铜星盘） */
+  --atlas-grid-d: rgba(216, 166, 121, 0.22);
+  --atlas-grid-strong-d: rgba(216, 166, 121, 0.45);
+  --atlas-edge-base-d: rgba(183, 141, 121, 0.46);
+  --atlas-edge-primary-d: #d8a679;
+  --atlas-edge-secondary-d: #9bc3d8;
+  --atlas-flow-line-d: #f6f0e1;
+  --atlas-node-bg-d: #201b17;
+  --atlas-node-text-d: #efe9dc;
+  --atlas-node-muted-d: #c3b7a6;
+  --atlas-text-halo-d: #151210;
+  --atlas-star-dust-d: #7c6f60;
+  --atlas-seated-gold-d: #e8bf86;
+  --atlas-core-halo-sectors-d: #d8a679;
+  --atlas-core-halo-zones-d: #df8b6b;
+  --atlas-sec-mind-d: #7ec2e6;
+  --atlas-sec-decision-d: #e5be72;
+  --atlas-sec-career-d: #6fc8a3;
+  --atlas-sec-ai-d: #bea4ee;
+  --atlas-sec-org-d: #ec9968;
+  --atlas-sec-self-d: #e68fb2;
+  --atlas-zone-self-d: #e5be72;
+  --atlas-zone-work-d: #ec9968;
+  --atlas-zone-mind-d: #7ec2e6;
+  --atlas-zone-world-d: #ea889c;
 
   /* 语义色默认回退（亮色） */
   --bg: var(--bg-l);
@@ -121,14 +187,45 @@
   --brand-badge-fg: var(--brand-badge-fg-l);
   --brand-star-dot: var(--brand-star-dot-l);
 
+  --hero-frame-rose: var(--hero-frame-rose-l);
+  --hero-frame-sage: var(--hero-frame-sage-l);
+  --hero-frame-sand: var(--hero-frame-sand-l);
+
   --note-cream: var(--note-cream-l);
   --note-apricot: var(--note-apricot-l);
   --note-sage: var(--note-sage-l);
   --note-rose: var(--note-rose-l);
   --note-butter: var(--note-butter-l);
   --note-rule: var(--note-rule-l);
+  --note-gum: var(--note-gum-l);
   --note-shadow: var(--note-shadow-l);
   --note-tape: var(--note-tape-l);
+  --note-tape-stripe: var(--note-tape-stripe-l);
+
+  --atlas-grid: var(--atlas-grid-l);
+  --atlas-grid-strong: var(--atlas-grid-strong-l);
+  --atlas-edge-base: var(--atlas-edge-base-l);
+  --atlas-edge-primary: var(--atlas-edge-primary-l);
+  --atlas-edge-secondary: var(--atlas-edge-secondary-l);
+  --atlas-flow-line: var(--atlas-flow-line-l);
+  --atlas-node-bg: var(--atlas-node-bg-l);
+  --atlas-node-text: var(--atlas-node-text-l);
+  --atlas-node-muted: var(--atlas-node-muted-l);
+  --atlas-text-halo: var(--atlas-text-halo-l);
+  --atlas-star-dust: var(--atlas-star-dust-l);
+  --atlas-seated-gold: var(--atlas-seated-gold-l);
+  --atlas-core-halo-sectors: var(--atlas-core-halo-sectors-l);
+  --atlas-core-halo-zones: var(--atlas-core-halo-zones-l);
+  --atlas-sec-mind: var(--atlas-sec-mind-l);
+  --atlas-sec-decision: var(--atlas-sec-decision-l);
+  --atlas-sec-career: var(--atlas-sec-career-l);
+  --atlas-sec-ai: var(--atlas-sec-ai-l);
+  --atlas-sec-org: var(--atlas-sec-org-l);
+  --atlas-sec-self: var(--atlas-sec-self-l);
+  --atlas-zone-self: var(--atlas-zone-self-l);
+  --atlas-zone-work: var(--atlas-zone-work-l);
+  --atlas-zone-mind: var(--atlas-zone-mind-l);
+  --atlas-zone-world: var(--atlas-zone-world-l);
 
   --resolved-scheme: light;
   color-scheme: light dark;
@@ -163,14 +260,45 @@
     --brand-badge-fg: var(--brand-badge-fg-d);
     --brand-star-dot: var(--brand-star-dot-d);
 
+    --hero-frame-rose: var(--hero-frame-rose-d);
+    --hero-frame-sage: var(--hero-frame-sage-d);
+    --hero-frame-sand: var(--hero-frame-sand-d);
+
     --note-cream: var(--note-cream-d);
     --note-apricot: var(--note-apricot-d);
     --note-sage: var(--note-sage-d);
     --note-rose: var(--note-rose-d);
     --note-butter: var(--note-butter-d);
     --note-rule: var(--note-rule-d);
+    --note-gum: var(--note-gum-d);
     --note-shadow: var(--note-shadow-d);
     --note-tape: var(--note-tape-d);
+    --note-tape-stripe: var(--note-tape-stripe-d);
+
+    --atlas-grid: var(--atlas-grid-d);
+    --atlas-grid-strong: var(--atlas-grid-strong-d);
+    --atlas-edge-base: var(--atlas-edge-base-d);
+    --atlas-edge-primary: var(--atlas-edge-primary-d);
+    --atlas-edge-secondary: var(--atlas-edge-secondary-d);
+    --atlas-flow-line: var(--atlas-flow-line-d);
+    --atlas-node-bg: var(--atlas-node-bg-d);
+    --atlas-node-text: var(--atlas-node-text-d);
+    --atlas-node-muted: var(--atlas-node-muted-d);
+    --atlas-text-halo: var(--atlas-text-halo-d);
+    --atlas-star-dust: var(--atlas-star-dust-d);
+    --atlas-seated-gold: var(--atlas-seated-gold-d);
+    --atlas-core-halo-sectors: var(--atlas-core-halo-sectors-d);
+    --atlas-core-halo-zones: var(--atlas-core-halo-zones-d);
+    --atlas-sec-mind: var(--atlas-sec-mind-d);
+    --atlas-sec-decision: var(--atlas-sec-decision-d);
+    --atlas-sec-career: var(--atlas-sec-career-d);
+    --atlas-sec-ai: var(--atlas-sec-ai-d);
+    --atlas-sec-org: var(--atlas-sec-org-d);
+    --atlas-sec-self: var(--atlas-sec-self-d);
+    --atlas-zone-self: var(--atlas-zone-self-d);
+    --atlas-zone-work: var(--atlas-zone-work-d);
+    --atlas-zone-mind: var(--atlas-zone-mind-d);
+    --atlas-zone-world: var(--atlas-zone-world-d);
   }
 
   &[data-theme="dark"] {
@@ -204,14 +332,45 @@
     --brand-badge-fg: var(--brand-badge-fg-d);
     --brand-star-dot: var(--brand-star-dot-d);
 
+    --hero-frame-rose: var(--hero-frame-rose-d);
+    --hero-frame-sage: var(--hero-frame-sage-d);
+    --hero-frame-sand: var(--hero-frame-sand-d);
+
     --note-cream: var(--note-cream-d);
     --note-apricot: var(--note-apricot-d);
     --note-sage: var(--note-sage-d);
     --note-rose: var(--note-rose-d);
     --note-butter: var(--note-butter-d);
     --note-rule: var(--note-rule-d);
+    --note-gum: var(--note-gum-d);
     --note-shadow: var(--note-shadow-d);
     --note-tape: var(--note-tape-d);
+    --note-tape-stripe: var(--note-tape-stripe-d);
+
+    --atlas-grid: var(--atlas-grid-d);
+    --atlas-grid-strong: var(--atlas-grid-strong-d);
+    --atlas-edge-base: var(--atlas-edge-base-d);
+    --atlas-edge-primary: var(--atlas-edge-primary-d);
+    --atlas-edge-secondary: var(--atlas-edge-secondary-d);
+    --atlas-flow-line: var(--atlas-flow-line-d);
+    --atlas-node-bg: var(--atlas-node-bg-d);
+    --atlas-node-text: var(--atlas-node-text-d);
+    --atlas-node-muted: var(--atlas-node-muted-d);
+    --atlas-text-halo: var(--atlas-text-halo-d);
+    --atlas-star-dust: var(--atlas-star-dust-d);
+    --atlas-seated-gold: var(--atlas-seated-gold-d);
+    --atlas-core-halo-sectors: var(--atlas-core-halo-sectors-d);
+    --atlas-core-halo-zones: var(--atlas-core-halo-zones-d);
+    --atlas-sec-mind: var(--atlas-sec-mind-d);
+    --atlas-sec-decision: var(--atlas-sec-decision-d);
+    --atlas-sec-career: var(--atlas-sec-career-d);
+    --atlas-sec-ai: var(--atlas-sec-ai-d);
+    --atlas-sec-org: var(--atlas-sec-org-d);
+    --atlas-sec-self: var(--atlas-sec-self-d);
+    --atlas-zone-self: var(--atlas-zone-self-d);
+    --atlas-zone-work: var(--atlas-zone-work-d);
+    --atlas-zone-mind: var(--atlas-zone-mind-d);
+    --atlas-zone-world: var(--atlas-zone-world-d);
   }
 
   &[data-theme="light"] {
@@ -245,14 +404,45 @@
     --brand-badge-fg: var(--brand-badge-fg-l);
     --brand-star-dot: var(--brand-star-dot-l);
 
+    --hero-frame-rose: var(--hero-frame-rose-l);
+    --hero-frame-sage: var(--hero-frame-sage-l);
+    --hero-frame-sand: var(--hero-frame-sand-l);
+
     --note-cream: var(--note-cream-l);
     --note-apricot: var(--note-apricot-l);
     --note-sage: var(--note-sage-l);
     --note-rose: var(--note-rose-l);
     --note-butter: var(--note-butter-l);
     --note-rule: var(--note-rule-l);
+    --note-gum: var(--note-gum-l);
     --note-shadow: var(--note-shadow-l);
     --note-tape: var(--note-tape-l);
+    --note-tape-stripe: var(--note-tape-stripe-l);
+
+    --atlas-grid: var(--atlas-grid-l);
+    --atlas-grid-strong: var(--atlas-grid-strong-l);
+    --atlas-edge-base: var(--atlas-edge-base-l);
+    --atlas-edge-primary: var(--atlas-edge-primary-l);
+    --atlas-edge-secondary: var(--atlas-edge-secondary-l);
+    --atlas-flow-line: var(--atlas-flow-line-l);
+    --atlas-node-bg: var(--atlas-node-bg-l);
+    --atlas-node-text: var(--atlas-node-text-l);
+    --atlas-node-muted: var(--atlas-node-muted-l);
+    --atlas-text-halo: var(--atlas-text-halo-l);
+    --atlas-star-dust: var(--atlas-star-dust-l);
+    --atlas-seated-gold: var(--atlas-seated-gold-l);
+    --atlas-core-halo-sectors: var(--atlas-core-halo-sectors-l);
+    --atlas-core-halo-zones: var(--atlas-core-halo-zones-l);
+    --atlas-sec-mind: var(--atlas-sec-mind-l);
+    --atlas-sec-decision: var(--atlas-sec-decision-l);
+    --atlas-sec-career: var(--atlas-sec-career-l);
+    --atlas-sec-ai: var(--atlas-sec-ai-l);
+    --atlas-sec-org: var(--atlas-sec-org-l);
+    --atlas-sec-self: var(--atlas-sec-self-l);
+    --atlas-zone-self: var(--atlas-zone-self-l);
+    --atlas-zone-work: var(--atlas-zone-work-l);
+    --atlas-zone-mind: var(--atlas-zone-mind-l);
+    --atlas-zone-world: var(--atlas-zone-world-l);
   }
 
   /* 派生半透明色（oklab） */
@@ -268,10 +458,8 @@
     serif;
   --font-sans-clean: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI",
     "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-script-stack: "LifeCommitteeScript", "LifeCommitteeWordmark",
-    "Snell Roundhand", "Brush Script MT", cursive;
-  --font-wordmark-stack: "LifeCommitteeWordmark", "LifeCommitteeScript",
-    "Snell Roundhand", cursive;
+  --font-script-stack: "LifeCommitteeScript", "Snell Roundhand",
+    "Brush Script MT", cursive;
   --font-mono-stack: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas,
     monospace;
   --radius-arch: 6px;
@@ -422,12 +610,12 @@ textarea {
 
 .brand-script-banner {
   font-family: var(--font-script-stack);
-  font-size: clamp(3.6rem, 11.2vw, 11.6rem);
+  font-size: clamp(4.1rem, 13.4vw, 14rem);
   font-weight: 400;
   line-height: 1;
   letter-spacing: 0.01em;
   color: #f6f0e1;
-  text-shadow: 0 3px 34px rgba(58, 47, 39, 0.34);
+  text-shadow: 0 4px 28px rgba(58, 47, 39, 0.28);
   white-space: nowrap;
 }
 
@@ -536,7 +724,7 @@ h4 {
   position: sticky;
   top: 0;
   z-index: 35;
-  background: color-mix(in oklab, var(--bg) 88%, transparent);
+  background: color-mix(in oklab, var(--bg) 93%, transparent);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
@@ -652,6 +840,18 @@ h4 {
   padding: 12%;
 }
 
+.hero-frame-rose {
+  background: var(--hero-frame-rose);
+}
+
+.hero-frame-sage {
+  background: var(--hero-frame-sage);
+}
+
+.hero-frame-sand {
+  background: var(--hero-frame-sand);
+}
+
 .hero-specimen.is-framed img {
   mix-blend-mode: multiply;
   filter: grayscale(1) contrast(1.08);
@@ -700,26 +900,36 @@ h4 {
   filter: sepia(0.12) contrast(1.03);
 }
 
+/* 暗色模式下：实体铜版天体（土星/满月/浑天仪）保真暖金打光，线描墨迹天体（彗星/星系）转为古铜亮笔 */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .hero-celestial-img {
-    filter: invert(0.84) sepia(0.32) hue-rotate(348deg) brightness(0.95);
+    filter: brightness(1.06) contrast(1.08) sepia(0.14)
+      drop-shadow(0 0 18px rgba(216, 166, 121, 0.16));
+  }
+  :root:not([data-theme="light"]) .hero-celestial-img[data-celestial-tone="ink"] {
+    filter: invert(0.88) sepia(0.36) saturate(0.75) brightness(0.98);
   }
 }
 
 :root[data-theme="dark"] .hero-celestial-img {
-  filter: invert(0.84) sepia(0.32) hue-rotate(348deg) brightness(0.95);
+  filter: brightness(1.06) contrast(1.08) sepia(0.14)
+    drop-shadow(0 0 18px rgba(216, 166, 121, 0.16));
+}
+
+:root[data-theme="dark"] .hero-celestial-img[data-celestial-tone="ink"] {
+  filter: invert(0.88) sepia(0.36) saturate(0.75) brightness(0.98);
 }
 
 .hero-copy-veil::before {
   content: "";
   position: absolute;
-  inset: -64px -90px;
+  inset: -64px -96px;
   z-index: -1;
   pointer-events: none;
   background: radial-gradient(
     closest-side,
-    color-mix(in oklab, var(--bg) 94%, transparent) 0%,
-    color-mix(in oklab, var(--bg) 74%, transparent) 60%,
+    color-mix(in oklab, var(--bg) 96%, transparent) 0%,
+    color-mix(in oklab, var(--bg) 82%, transparent) 64%,
     transparent 100%
   );
 }
@@ -837,109 +1047,139 @@ h4 {
 }
 
 /* ============== 仿真便利贴系统（Archival Sticky Notes） ============== */
-.sticky-wall-masonry {
-  columns: 1;
-  column-gap: 1.75rem;
+/* 采用行优先响应式网格，严格按时间倒序左→右阅读，加载更多不重排且彻底杜绝多列胶带裁切 */
+.sticky-wall-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.25rem 1.75rem;
+  align-items: start;
 }
 
 @media (min-width: 640px) {
-  .sticky-wall-masonry {
-    columns: 2;
+  .sticky-wall-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (min-width: 1024px) {
-  .sticky-wall-masonry {
-    columns: 3;
+  .sticky-wall-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
 .sticky-note-slot {
-  break-inside: avoid;
-  padding-top: 14px;
-  padding-bottom: 18px;
+  padding-top: 12px;
+  transform: translateY(var(--note-offset-y, 0px));
 }
 
 .sticky-note {
   position: relative;
-  padding-top: 0.35rem;
-  border-radius: 3px 3px 16px 3px;
-  border: 1px solid color-mix(in oklab, var(--text) 14%, transparent);
+  border-radius: 2px;
+  border: 1px solid color-mix(in oklab, var(--text) 16%, transparent);
   background-color: var(--note-bg, var(--note-cream));
+  /* 顶沿背胶压痕带 + 细微纸张纵深光感 + 笔记本横格线 */
   background-image:
     linear-gradient(
       180deg,
-      rgba(255, 255, 255, 0.24) 0%,
-      rgba(255, 255, 255, 0) 24%,
-      rgba(58, 47, 39, 0.03) 100%
+      var(--note-gum) 0px,
+      var(--note-gum) 28px,
+      rgba(255, 255, 255, 0.22) 29px,
+      rgba(255, 255, 255, 0) 56%,
+      rgba(58, 47, 39, 0.04) 100%
     ),
     repeating-linear-gradient(
       to bottom,
       transparent 0px,
-      transparent 29px,
-      var(--note-rule) 29px,
-      var(--note-rule) 30px
+      transparent 28px,
+      var(--note-rule) 28px,
+      var(--note-rule) 29px
     );
   transform: rotate(var(--note-tilt, 0deg));
   box-shadow:
-    0 1px 2px rgba(58, 47, 39, 0.08),
-    0 10px 22px -14px var(--note-shadow);
+    0 1px 2px rgba(58, 47, 39, 0.09),
+    0 12px 24px -16px var(--note-shadow);
   transition:
-    transform 320ms var(--ease),
-    box-shadow 320ms var(--ease),
-    border-color 220ms var(--ease);
+    transform 300ms var(--ease),
+    box-shadow 300ms var(--ease),
+    border-color 200ms var(--ease);
 }
 
-/* 仿真纸张底角微翘阴影（模拟便签底部略微悬离桌面） */
+/* 双层真实纸张底沿微翘悬空投影（左下贴纸浅影 + 右下起翘深影） */
+.sticky-note::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  bottom: 5px;
+  width: 44%;
+  height: 14px;
+  z-index: -1;
+  background: var(--note-shadow);
+  filter: blur(7px);
+  transform: rotate(-1.6deg);
+  opacity: 0.34;
+  transition: opacity 300ms var(--ease), transform 300ms var(--ease);
+}
+
 .sticky-note::after {
   content: "";
   position: absolute;
   right: 12px;
-  bottom: 5px;
-  width: 56%;
-  height: 16px;
+  bottom: 4px;
+  width: 58%;
+  height: 18px;
   z-index: -1;
   background: var(--note-shadow);
-  filter: blur(8px);
-  transform: rotate(2.6deg);
-  opacity: 0.52;
-  transition: opacity 320ms var(--ease), transform 320ms var(--ease);
+  filter: blur(9px);
+  transform: rotate(2.8deg);
+  opacity: 0.58;
+  transition: opacity 300ms var(--ease), transform 300ms var(--ease);
 }
 
-/* 仿真右下折角微翘高光 */
+/* 精准右下折角微翘纸页（与 2px 直角严格贴合，昼夜双主题零缝隙） */
 .sticky-note-curl {
   position: absolute;
-  right: 0;
-  bottom: 0;
-  width: 22px;
-  height: 22px;
+  right: -1px;
+  bottom: -1px;
+  width: 24px;
+  height: 24px;
   pointer-events: none;
-  border-top-left-radius: 5px;
   background: linear-gradient(
     315deg,
-    var(--bg) 47%,
-    color-mix(in oklab, var(--text) 16%, transparent) 49%,
-    color-mix(in oklab, var(--note-bg, var(--note-cream)) 86%, var(--text)) 56%,
-    color-mix(in oklab, var(--note-bg, var(--note-cream)) 96%, #ffffff) 100%
+    var(--bg) 47.5%,
+    color-mix(in oklab, var(--text) 24%, transparent) 49.5%,
+    color-mix(in oklab, var(--note-bg, var(--note-cream)) 78%, var(--text)) 52%,
+    color-mix(in oklab, var(--note-bg, var(--note-cream)) 94%, #ffffff) 74%,
+    color-mix(in oklab, var(--note-bg, var(--note-cream)) 88%, var(--text)) 100%
   );
+  border-top-left-radius: 3px;
+  box-shadow: -3px -3px 6px -4px var(--note-shadow);
 }
 
-/* 和纸胶带（Washi Tape）装饰贴片 */
+/* 半透明锯齿手撕和纸胶带（Washi Tape） */
 .sticky-tape {
   position: absolute;
-  top: -11px;
-  height: 22px;
-  width: 78px;
+  top: -12px;
+  height: 24px;
+  width: 82px;
   pointer-events: none;
-  background: var(--note-tape);
-  border-inline: 1px dashed color-mix(in oklab, var(--text) 14%, transparent);
+  background-color: var(--note-tape);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent 0px,
+    transparent 5px,
+    var(--note-tape-stripe) 5px,
+    var(--note-tape-stripe) 7px
+  );
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.34),
-    0 2px 6px rgba(58, 47, 39, 0.12);
+    inset 0 1px 0 rgba(255, 255, 255, 0.36),
+    inset 0 -1px 0 rgba(58, 47, 39, 0.1),
+    0 3px 7px -2px rgba(58, 47, 39, 0.2);
   backdrop-filter: blur(1px);
   clip-path: polygon(
-    0% 6%, 4% 0%, 96% 2%, 100% 10%,
-    98% 92%, 94% 100%, 5% 98%, 1% 90%
+    2% 0%, 98% 2%,
+    100% 18%, 96% 32%, 100% 50%, 96% 68%, 100% 84%, 97% 100%,
+    3% 98%,
+    0% 82%, 4% 66%, 0% 48%, 4% 30%, 0% 14%
   );
 }
 
@@ -950,35 +1190,49 @@ h4 {
 
 .sticky-tape--left {
   left: 18px;
-  width: 68px;
-  transform: rotate(-7deg);
+  width: 72px;
+  transform: rotate(-7.5deg);
 }
 
 .sticky-tape--right {
-  right: 22px;
-  width: 68px;
+  right: 20px;
+  width: 72px;
   transform: rotate(6.5deg);
 }
 
-/* 铜头图钉装饰 */
+/* 复古立体铜头图钉（带斜向桌面投射阴影） */
 .sticky-pin {
   position: absolute;
-  top: -7px;
+  top: -8px;
   left: 50%;
-  width: 14px;
-  height: 14px;
+  width: 15px;
+  height: 15px;
   transform: translateX(-50%);
   border-radius: 9999px;
   pointer-events: none;
   background: radial-gradient(
-    circle at 35% 32%,
-    #e5c5a4 0%,
-    #a87158 55%,
-    #5c3d30 100%
+    circle at 34% 30%,
+    #f0d4b3 0%,
+    #b67b5e 52%,
+    #5a392b 100%
   );
   box-shadow:
-    0 3px 6px rgba(58, 47, 39, 0.38),
-    inset 0 1px 2px rgba(255, 255, 255, 0.48);
+    0 3px 5px rgba(42, 30, 22, 0.42),
+    inset 0 1px 2px rgba(255, 250, 240, 0.56);
+}
+
+.sticky-pin::after {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 9px;
+  width: 11px;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(42, 30, 22, 0.24);
+  filter: blur(2px);
+  transform: rotate(24deg);
+  z-index: -1;
 }
 
 .sticky-note--cream {
@@ -1005,16 +1259,22 @@ h4 {
 .sticky-note:focus-within {
   z-index: 4;
   transform: translateY(-6px) rotate(0deg);
-  border-color: color-mix(in oklab, var(--accent) 42%, var(--border));
+  border-color: color-mix(in oklab, var(--accent) 45%, var(--border));
   box-shadow:
-    0 2px 4px rgba(58, 47, 39, 0.08),
-    0 22px 40px -20px var(--note-shadow);
+    0 2px 5px rgba(58, 47, 39, 0.1),
+    0 24px 44px -22px var(--note-shadow);
+}
+
+.sticky-note:hover::before,
+.sticky-note:focus-within::before {
+  opacity: 0.46;
+  transform: translateY(3px) rotate(-1deg);
 }
 
 .sticky-note:hover::after,
 .sticky-note:focus-within::after {
-  opacity: 0.78;
-  transform: translateY(3px) rotate(1.4deg);
+  opacity: 0.82;
+  transform: translateY(4px) rotate(1.6deg);
 }
 
 /* ============== 横向滚动玫瑰陶土肖像带 + LifeCommittee 艺术字 ============== */
@@ -1520,13 +1780,13 @@ dialog.star-card-dialog::backdrop {
   }
 }
 
-/* 滚动入画（原生 View Timeline 渐进增强） */
+/* 滚动入画（原生 View Timeline 渐进增强：固定像素入场区间，高区块永不卡半透明） */
 @media (prefers-reduced-motion: no-preference) {
-  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+  @supports ((animation-timeline: view()) and (animation-range: entry 0px entry 180px)) {
     @keyframes reveal-rise {
       from {
-        opacity: 0.25;
-        transform: translateY(20px);
+        opacity: 0.35;
+        transform: translateY(16px);
       }
       to {
         opacity: 1;
@@ -1537,7 +1797,7 @@ dialog.star-card-dialog::backdrop {
     .reveal-on-scroll {
       animation: reveal-rise auto linear both;
       animation-timeline: view();
-      animation-range: entry 0% cover 18%;
+      animation-range: entry 0px entry 180px;
     }
   }
 }
@@ -1547,6 +1807,7 @@ dialog.star-card-dialog::backdrop {
     scroll-behavior: auto;
   }
   .sticky-note,
+  .sticky-note::before,
   .sticky-note::after {
     transition: none;
   }
@@ -1559,6 +1820,7 @@ dialog.star-card-dialog::backdrop {
   }
   body::before,
   .portrait-vignette,
+  .sticky-note::before,
   .sticky-note::after,
   .sticky-tape {
     display: none;

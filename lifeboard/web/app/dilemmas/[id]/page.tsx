@@ -213,7 +213,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
                 </p>
 
                 {item.articleTitle ? (
-                  <div className="mt-4 rounded-[3px] border border-border bg-bg p-4">
+                  <div className="mt-4 rounded-[6px] border border-border bg-bg p-4">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <div className="flex flex-wrap items-baseline gap-2 text-sm font-medium text-text">
                         <span className="text-text-3">从这篇读起：</span>
@@ -324,7 +324,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
             <SmartLink
               key={d.id}
               href={`/dilemmas/${d.id}/`}
-              className="rounded-[3px] border border-border bg-surface px-3 py-1.5 text-xs text-text-2 no-underline transition-colors hover:border-control hover:text-text"
+              className="rounded-[6px] border border-border bg-surface px-3 py-1.5 text-xs text-text-2 no-underline transition-colors hover:border-control hover:text-text"
             >
               {d.name}
             </SmartLink>

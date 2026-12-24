@@ -29,6 +29,7 @@ import {
   DESKTOP_ITEM_HEIGHT,
   getAtlasPalette,
   MOBILE_ITEM_HEIGHT,
+  resolveArchivalAccent,
   VELOCITY_DEBOUNCE_THRESHOLD,
   VIEW_H,
   VIEW_W,
@@ -248,7 +249,10 @@ export function StarAtlasClient({
   const innerAccentById = useMemo(
     () =>
       Object.fromEntries(
-        innerNodes.map((n) => [n.id, isCosmic ? n.accentHex : n.archivalHex]),
+        innerNodes.map((n) => [
+          n.id,
+          isCosmic ? n.accentHex : resolveArchivalAccent(n.archivalHex),
+        ]),
       ),
     [innerNodes, isCosmic],
   );
@@ -585,11 +589,15 @@ export function StarAtlasClient({
 
   const activeFilterAccent = useMemo(() => {
     if (focus?.type === "sector" || focus?.type === "zone") {
-      return innerAccentById[focus.id] ?? (isCosmic ? "#38BDF8" : "#9A2B22");
+      return (
+        innerAccentById[focus.id] ??
+        (isCosmic ? "#38BDF8" : "var(--atlas-edge-primary)")
+      );
     }
     if (hoveredInnerId) {
       return (
-        innerAccentById[hoveredInnerId] ?? (isCosmic ? "#38BDF8" : "#9A2B22")
+        innerAccentById[hoveredInnerId] ??
+        (isCosmic ? "#38BDF8" : "var(--atlas-edge-primary)")
       );
     }
     return null;
@@ -1104,12 +1112,12 @@ export function StarAtlasClient({
                         mode === "sectors"
                           ? isCosmic
                             ? "#38BDF8"
-                            : "#2A5C4D"
+                            : "var(--atlas-core-halo-sectors)"
                           : isCosmic
                             ? "#F59E0B"
-                            : "#9A2B22"
+                            : "var(--atlas-core-halo-zones)"
                       }
-                      stopOpacity={isCosmic ? "0.26" : "0.13"}
+                      stopOpacity={isCosmic ? "0.26" : "0.14"}
                     />
                     <stop offset="100%" stopColor="transparent" stopOpacity="0" />
                   </radialGradient>

@@ -37,10 +37,10 @@ export function ThemeToggle() {
         >
           <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
         </svg>
-        <span className="sr-only">切换为暗色沙龙主题</span>
+        <span className="sr-only">切换为夜间古铜天文台主题</span>
       </span>
 
-      {/* 暗色态显示太阳图标（提示切到亮色画廊） */}
+      {/* 暗色态显示太阳图标（提示切到昼间宣纸书阁） */}
       <span className="show-when-dark items-center gap-1.5">
         <svg
           width="15"
@@ -56,7 +56,7 @@ export function ThemeToggle() {
           <circle cx="12" cy="12" r="4" />
           <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
         </svg>
-        <span className="sr-only">切换为亮色画廊主题</span>
+        <span className="sr-only">切换为昼间宣纸书阁主题</span>
       </span>
     </button>
   );

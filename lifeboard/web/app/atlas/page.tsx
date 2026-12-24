@@ -16,7 +16,7 @@ export async function generateMetadata(): Promise<Metadata> {
   ]);
   return {
     title: "思想星图 · 星域与交战区",
-    description: `以科幻星图交互浏览全部 ${authors.length} 位思想委员与 ${articles.length} 篇长文：在【星域】追踪 6 大标签域联结，在【交战区】锁定 15 项具体现实困境的破局成员。`,
+    description: `以古典宣纸星盘与深空夜盘双模式交互浏览全部 ${authors.length} 位思想委员与 ${articles.length} 篇长文：在【星域】追踪 6 大标签域联结，在【交战区】锁定 15 项具体现实困境的破局成员。`,
   };
 }
 

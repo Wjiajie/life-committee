@@ -152,8 +152,8 @@ export const StarAtlasBackgroundLayer = memo(function StarAtlasBackgroundLayer({
           />
         ))}
 
-        {/* 72 格赤经刻度环 */}
-        <g className={isCosmic ? "atlas-orbit-slow" : undefined}>
+        {/* 72 格赤经刻度环（椭圆框与刻度保持静止精准咬合，避免椭圆旋转错位） */}
+        <g>
           {COMPASS_TICKS.map((tick) => (
             <line
               key={tick.deg}
@@ -167,7 +167,7 @@ export const StarAtlasBackgroundLayer = memo(function StarAtlasBackgroundLayer({
           ))}
         </g>
 
-        {/* 中心古典四向罗盘指针 + 星数读数 */}
+        {/* 中心古典四向罗盘指针 + 星数读数（深空模式下仅旋转正圆内环，保证严格同心） */}
         <circle
           cx={CX}
           cy={CY}
@@ -176,6 +176,7 @@ export const StarAtlasBackgroundLayer = memo(function StarAtlasBackgroundLayer({
           stroke={palette.gridStrong}
           strokeWidth="0.95"
           strokeDasharray="3 4"
+          className={isCosmic ? "atlas-orbit-slow" : undefined}
         />
         <g opacity={isCosmic ? 0.45 : 0.34}>
           <path

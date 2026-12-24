@@ -44,22 +44,38 @@ export function getAtlasPalette(isCosmic: boolean, mode: AtlasMode): AtlasPalett
       seatedGold: "#E8BF86",
     };
   }
-  // 宣纸星盘模式：与首页古典星盘 100% 同源的墨褐 × 陶土 × 宣纸美学
+  // 宣纸星盘模式：与首页古典星盘同源，经由 CSS 变量自动适配昼·宣纸星盘与夜·古铜星盘
   return {
-    grid: "rgba(58, 47, 39, 0.16)",
-    gridStrong: "rgba(58, 47, 39, 0.36)",
-    edgeBase: "rgba(172, 131, 116, 0.45)",
-    edgePrimary: "#81574A",
-    edgeSecondary: "#6B5B4B",
-    flowLine: "#3A2F27",
-    flowOpacity: 0.32,
-    nodeBg: "#F8F3E6",
-    nodeText: "#3A2F27",
-    nodeMuted: "#6B5B4B",
-    textHalo: "#F3EDDD",
-    starDust: "#8D7D6D",
-    seatedGold: "#81574A",
+    grid: "var(--atlas-grid)",
+    gridStrong: "var(--atlas-grid-strong)",
+    edgeBase: "var(--atlas-edge-base)",
+    edgePrimary: "var(--atlas-edge-primary)",
+    edgeSecondary: "var(--atlas-edge-secondary)",
+    flowLine: "var(--atlas-flow-line)",
+    flowOpacity: 0.36,
+    nodeBg: "var(--atlas-node-bg)",
+    nodeText: "var(--atlas-node-text)",
+    nodeMuted: "var(--atlas-node-muted)",
+    textHalo: "var(--atlas-text-halo)",
+    starDust: "var(--atlas-star-dust)",
+    seatedGold: "var(--atlas-seated-gold)",
   };
+}
+
+/** 将星域 / 交战区亮色原色映射至可自动响应昼夜主题的 CSS 变量 */
+const ARCHIVAL_HEX_TO_CSS_VAR: Record<string, string> = {
+  "#0E5A8A": "var(--atlas-sec-mind)",
+  "#8C5A08": "var(--atlas-sec-decision)",
+  "#1B6B50": "var(--atlas-sec-career)",
+  "#6339A6": "var(--atlas-sec-ai)",
+  "#A64412": "var(--atlas-sec-org)",
+  "#9E2955": "var(--atlas-sec-self)",
+  "#9A5B06": "var(--atlas-zone-self)",
+  "#A62646": "var(--atlas-zone-world)",
+};
+
+export function resolveArchivalAccent(hex: string): string {
+  return ARCHIVAL_HEX_TO_CSS_VAR[hex.toUpperCase()] ?? hex;
 }
 
 /** 预计算 72 条古典天文星盘赤经刻度（与首页星盘同源，每 5° 一格、每 30° 一主刻度） */

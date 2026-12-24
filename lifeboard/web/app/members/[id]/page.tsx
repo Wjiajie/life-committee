@@ -135,7 +135,7 @@ export default async function MemberPage({ params }: Props) {
           ) : null}
 
           {author.quote_hook ? (
-            <blockquote className="prose-copy mt-5 rounded-[3px] border-l-2 border-accent bg-surface-2 px-4 py-3 text-[0.95rem] font-medium text-text">
+            <blockquote className="prose-copy mt-5 rounded-[6px] border-l-2 border-accent bg-surface-2 px-4 py-3 text-[0.95rem] font-medium text-text">
               {author.quote_hook}
             </blockquote>
           ) : null}

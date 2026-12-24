@@ -13,7 +13,7 @@ import { IconList, IconMembers } from "@/components/Icons";
 import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { ReadToggle } from "@/components/ReadToggle";
 import { SmartLink } from "@/components/SmartLink";
-import { resolveAvatarWebp } from "@/lib/avatar-sources";
+import { StickyNoteCard } from "@/components/StickyNoteCard";
 import {
   getCachedArticlesTimeline,
   loadArticlesTimelineClient,
@@ -562,124 +562,36 @@ function ArticlesTimelineInner({
           </div>
         )
       ) : viewMode === "notes" ? (
-        <div className="sticky-wall-masonry mt-10 pt-3">
+        <div className="sticky-wall-grid mt-10 pt-2">
           {visible.map((art, idx) => {
-            const dateInfo = formatArticleDate(art.published_at, art.date_status);
             const styleMeta = hashArticleStyle(art.id);
             const firstAuthorId = art.author_ids[0] ?? "";
             const firstAvatar = authorAvatars[firstAuthorId] ?? null;
-            const firstWebp = resolveAvatarWebp(firstAvatar);
             const firstAuthorName = authorNames[firstAuthorId] || firstAuthorId;
 
             return (
-              <div key={art.id} className="sticky-note-slot">
-                <article
-                  style={{ "--note-tilt": `${styleMeta.tilt}deg` } as React.CSSProperties}
-                  className={`sticky-note sticky-note--${styleMeta.tone}`}
-                >
-                {styleMeta.tape === "pin" ? (
-                  <span aria-hidden="true" className="sticky-pin" />
-                ) : (
-                  <span
-                    aria-hidden="true"
-                    className={`sticky-tape ${
-                      styleMeta.tape === "washi-left"
-                        ? "sticky-tape--left"
-                        : styleMeta.tape === "washi-right"
-                          ? "sticky-tape--right"
-                          : "sticky-tape--center"
-                    }`}
-                  />
-                )}
-                <span aria-hidden="true" className="sticky-note-curl" />
-
-                <div className="px-6 pb-4 pt-6">
-                  <div className="mb-2 flex items-center justify-between gap-2 text-[11px]">
-                    <span className="font-mono-num text-text-3">
-                      #{String(idx + 1).padStart(3, "0")}
-                    </span>
-                    <div className="flex items-center gap-1.5">
-                      {art.is_signature ? (
-                        <span className="rounded-[3px] bg-[var(--accent-soft)] px-1.5 py-0.5 text-[10.5px] font-medium text-accent-soft-text">
-                          代表篇
-                        </span>
-                      ) : null}
-                      {art.url ? (
-                        <a
-                          href={art.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="rounded-[3px] border border-border bg-bg/70 px-1.5 py-0.5 text-[10.5px] text-text-2 no-underline hover:border-accent hover:text-accent"
-                        >
-                          原文 ↗
-                        </a>
-                      ) : null}
-                    </div>
-                  </div>
-
-                  <h2 className="font-serif-display text-[1.1rem] font-semibold leading-snug text-text">
-                    <PreviewTrigger
-                      target={{ kind: "article", id: art.id }}
-                      className="font-serif-display font-semibold text-text"
-                    >
-                      {art.title}
-                    </PreviewTrigger>
-                  </h2>
-
-                  {art.summary ? (
-                    <p className="mt-2.5 text-[13.5px] leading-[1.82] text-text-2">
-                      {art.summary}
-                    </p>
-                  ) : null}
-
-                  {art.mental_models.length ? (
-                    <ul className="mt-3.5 flex flex-wrap gap-x-3 gap-y-1 text-xs text-accent">
-                      {art.mental_models.slice(0, 3).map((m) => (
-                        <li key={m} className="inline-flex items-center gap-1">
-                          <span aria-hidden="true" className="text-[9px]">✦</span>
-                          <PreviewTrigger
-                            target={{ kind: "model", id: m, sourceArticleId: art.id }}
-                            className="text-xs text-accent"
-                          >
-                            {m}
-                          </PreviewTrigger>
-                        </li>
-                      ))}
-                    </ul>
-                  ) : null}
-                </div>
-
-                <footer className="flex items-center justify-between gap-2 border-t border-dashed border-border/90 px-6 pb-5 pt-3">
-                  <PreviewTrigger
-                    target={{ kind: "author", id: firstAuthorId }}
-                    className="inline-flex min-w-0 items-center gap-2 text-xs font-semibold text-text no-underline hover:text-accent"
-                  >
-                    {firstAvatar ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={firstWebp?.src128 ?? firstAvatar}
-                        alt=""
-                        width={24}
-                        height={24}
-                        loading="lazy"
-                        className="h-6 w-6 shrink-0 rounded-full object-cover object-top grayscale"
-                      />
-                    ) : (
-                      <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-surface-2 text-[11px] font-semibold text-text">
-                        {firstAuthorName.slice(0, 1)}
-                      </span>
-                    )}
-                    <span className="truncate">{firstAuthorName}</span>
-                  </PreviewTrigger>
-                  <div className="flex shrink-0 items-center gap-2">
-                    <span className="font-mono-num whitespace-nowrap text-[11px] text-text-2">
-                      {dateInfo.text} · {readingMinutes(art.est_minutes, art.char_count)}
-                    </span>
-                    <ReadToggle articleId={art.id} title={art.title} compact />
-                  </div>
-                </footer>
-                </article>
-              </div>
+              <StickyNoteCard
+                key={art.id}
+                id={art.id}
+                indexLabel={`#${String(idx + 1).padStart(3, "0")}`}
+                title={art.title}
+                summary={art.summary}
+                publishedAt={art.published_at}
+                dateStatus={art.date_status}
+                estMinutes={art.est_minutes}
+                charCount={art.char_count}
+                url={art.url}
+                mentalModels={art.mental_models}
+                isSignature={art.is_signature}
+                authorId={firstAuthorId}
+                authorName={firstAuthorName}
+                authorAvatar={firstAvatar}
+                tone={styleMeta.tone}
+                tiltDeg={styleMeta.tilt}
+                tapeStyle={styleMeta.tape}
+                verticalOffsetPx={(idx % 3) * 4}
+                headingLevel="h2"
+              />
             );
           })}
         </div>

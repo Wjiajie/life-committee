@@ -6,7 +6,7 @@ import type {
   GalaxyFrame,
   OrbitalInnerNode,
 } from "@/lib/atlas-graph";
-import type { AtlasPalette } from "./palette";
+import { resolveArchivalAccent, type AtlasPalette } from "./palette";
 
 export type AtlasHoverTarget = {
   type: "sector" | "zone" | "member" | "star";
@@ -147,7 +147,9 @@ export const StarAtlasDynamicOverlay = memo(function StarAtlasDynamicOverlay({
           hoveredInnerId === node.id ||
           frame.litInnerIds.has(node.id);
         const isDim = hasInnerFocus && !isActive;
-        const nodeAccent = isCosmic ? node.accentHex : node.archivalHex;
+        const nodeAccent = isCosmic
+          ? node.accentHex
+          : resolveArchivalAccent(node.archivalHex);
 
         return (
           <g
@@ -349,7 +351,8 @@ export const StarAtlasDynamicOverlay = memo(function StarAtlasDynamicOverlay({
       <g aria-hidden="true">
         {frame.prewarmStars.map((pw) => {
           const pwColor =
-            activeFilterAccent ?? (isCosmic ? pw.accentHex : pw.archivalHex);
+            activeFilterAccent ??
+            (isCosmic ? pw.accentHex : resolveArchivalAccent(pw.archivalHex));
           return (
             <g key={`pw-${pw.id}`} className="atlas-beam-fade">
               <circle
@@ -380,7 +383,8 @@ export const StarAtlasDynamicOverlay = memo(function StarAtlasDynamicOverlay({
           (m.mark.start_deg || 0) + (m.mark.rotate_deg || 0)
         ).toFixed(1);
         const accent =
-          activeFilterAccent ?? (isCosmic ? st.accentHex : st.archivalHex);
+          activeFilterAccent ??
+          (isCosmic ? st.accentHex : resolveArchivalAccent(st.archivalHex));
         const strokeMain = isL3
           ? accent
           : st.isSeated

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { BrandWordmark } from "@/components/BrandIdentity";
 import {
   LandingMemberDialog,
@@ -66,10 +66,19 @@ export function LandingArchiveMarquee({
   cliInstall,
 }: Props) {
   const [paused, setPaused] = useState(false);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
   const [copied, setCopied] = useState(false);
   const [spotlight, setSpotlight] = useState<LandingMemberSpotlight | null>(
     null,
   );
+
+  useEffect(() => {
+    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const sync = () => setPrefersReducedMotion(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
 
   const half = Math.ceil(members.length / 2);
   const rowA = members.slice(0, half);
@@ -115,13 +124,15 @@ export function LandingArchiveMarquee({
             <Link href="/members/" className="btn-primary">
               走近全部委员档案
             </Link>
-            <button
-              type="button"
-              onClick={() => setPaused((p) => !p)}
-              className="border-b border-border pb-0.5 text-sm text-text-2 transition-colors hover:border-text hover:text-text"
-            >
-              {paused ? "继续" : "暂停"}
-            </button>
+            {!prefersReducedMotion ? (
+              <button
+                type="button"
+                onClick={() => setPaused((p) => !p)}
+                className="border-b border-border pb-0.5 text-sm text-text-2 transition-colors hover:border-text hover:text-text"
+              >
+                {paused ? "继续" : "暂停"}
+              </button>
+            ) : null}
           </div>
         </div>
       </section>

@@ -43,6 +43,34 @@ export function LandingMemberDialog({ member, onClose, onAnother }: Props) {
     }
   }, [member]);
 
+  // Safari 等暂不支持 <dialog closedby="any"> 的点击遮罩轻关闭兜底（双端校验，防止框选文本误关）
+  useEffect(() => {
+    const dlg = dialogRef.current;
+    if (!dlg || "closedBy" in HTMLDialogElement.prototype) return;
+    let pressedOutside = false;
+    const isOutside = (e: PointerEvent) => {
+      const r = dlg.getBoundingClientRect();
+      return (
+        e.clientX < r.left ||
+        e.clientX > r.right ||
+        e.clientY < r.top ||
+        e.clientY > r.bottom
+      );
+    };
+    const onDown = (e: PointerEvent) => {
+      pressedOutside = isOutside(e);
+    };
+    const onUp = (e: PointerEvent) => {
+      if (pressedOutside && isOutside(e)) dlg.close();
+    };
+    dlg.addEventListener("pointerdown", onDown);
+    dlg.addEventListener("pointerup", onUp);
+    return () => {
+      dlg.removeEventListener("pointerdown", onDown);
+      dlg.removeEventListener("pointerup", onUp);
+    };
+  }, []);
+
   const fallbackMark: MarkDef = member?.mark ?? {
     glyph: (member?.name || "?").slice(0, 1),
     kind: "person",
@@ -58,10 +86,8 @@ export function LandingMemberDialog({ member, onClose, onAnother }: Props) {
       ref={dialogRef}
       className="star-card-dialog"
       onClose={onClose}
-      onClick={(e) => {
-        if (e.target === dialogRef.current) onClose();
-      }}
       aria-label={member ? `${member.name} 人物简卡` : "思想者简卡"}
+      {...({ closedby: "any" } as Record<string, string>)}
     >
       {member ? (
         <article

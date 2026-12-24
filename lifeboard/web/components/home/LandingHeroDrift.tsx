@@ -15,17 +15,17 @@ type Props = {
 };
 
 const CELESTIAL_ASSETS = [
-  { name: "planet", src: "/sky/planet.webp", ratio: 262 / 560 },
-  { name: "moon", src: "/sky/moon.webp", ratio: 559 / 560 },
-  { name: "comet", src: "/sky/comet.webp", ratio: 560 / 542 },
-  { name: "armillary", src: "/sky/armillary.webp", ratio: 560 / 402 },
-  { name: "galaxy", src: "/sky/galaxy.webp", ratio: 346 / 560 },
+  { name: "planet", src: "/sky/planet.webp", ratio: 262 / 560, tone: "solid" },
+  { name: "moon", src: "/sky/moon.webp", ratio: 559 / 560, tone: "solid" },
+  { name: "comet", src: "/sky/comet.webp", ratio: 560 / 542, tone: "ink" },
+  { name: "armillary", src: "/sky/armillary.webp", ratio: 560 / 402, tone: "solid" },
+  { name: "galaxy", src: "/sky/galaxy.webp", ratio: 346 / 560, tone: "ink" },
 ] as const;
 
-const FRAME_TILES: ReadonlyArray<string | null> = [
-  "#dcc3b9",
-  "#d0d7c0",
-  "#dccdb8",
+const FRAME_TILE_CLASSES: ReadonlyArray<string | null> = [
+  "hero-frame-rose",
+  "hero-frame-sage",
+  "hero-frame-sand",
   null,
   null,
   null,
@@ -38,6 +38,7 @@ type DriftNode =
       kind: "celestial";
       src: string;
       ratio: number;
+      tone: "solid" | "ink";
       size: number;
       angle: number;
       t: number;
@@ -48,7 +49,7 @@ type DriftNode =
       kind: "member";
       member: ShowcaseMemberChip;
       size: number;
-      tile: string | null;
+      tileClass: string | null;
       angle: number;
       t: number;
       speed: number;
@@ -90,6 +91,7 @@ function buildDriftNodes(
         kind: "celestial",
         src: sky.src,
         ratio: sky.ratio,
+        tone: sky.tone,
         size: 74 + rand() * 52,
         angle,
         t,
@@ -102,7 +104,8 @@ function buildDriftNodes(
         kind: "member",
         member,
         size: 48 + rand() * 44,
-        tile: FRAME_TILES[Math.floor(rand() * FRAME_TILES.length)],
+        tileClass:
+          FRAME_TILE_CLASSES[Math.floor(rand() * FRAME_TILE_CLASSES.length)],
         angle,
         t,
         speed,
@@ -120,6 +123,7 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
 
   const [seed, setSeed] = useState(17);
   const [userPaused, setUserPaused] = useState(false);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
   const [hoveredId, setHoveredId] = useState<string | null>(null);
   const [spotlight, setSpotlight] = useState<LandingMemberSpotlight | null>(
     null,
@@ -127,9 +131,16 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
 
   // 客户端首次挂载后轻度随机化展示组合，保持 SSR hydration 完全一致
   useEffect(() => {
+    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const syncMotion = () => setPrefersReducedMotion(mq.matches);
+    syncMotion();
+    mq.addEventListener("change", syncMotion);
     const nextSeed = Math.floor(Math.random() * 90000) + 1000;
     const id = window.requestAnimationFrame(() => setSeed(nextSeed));
-    return () => window.cancelAnimationFrame(id);
+    return () => {
+      window.cancelAnimationFrame(id);
+      mq.removeEventListener("change", syncMotion);
+    };
   }, []);
 
   useEffect(() => {
@@ -270,6 +281,7 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
                     src={node.src}
                     alt=""
                     draggable={false}
+                    data-celestial-tone={node.tone}
                     className="hero-celestial-img"
                   />
                 </div>
@@ -289,8 +301,7 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
               >
                 <button
                   type="button"
-                  className={`hero-specimen ${node.tile ? "is-framed" : ""}`}
-                  style={node.tile ? { background: node.tile } : undefined}
+                  className={`hero-specimen ${node.tileClass ? `is-framed ${node.tileClass}` : ""}`}
                   aria-label={`查看委员 ${node.member.name}`}
                   onPointerEnter={() => {
                     hoverPauseRef.current = true;
@@ -331,7 +342,7 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
         {/* 中央宣言与行动区 */}
         <div className="hero-copy-veil pointer-events-none relative z-[120] mx-auto max-w-3xl px-6 text-center">
           <h1 className="hero-title text-text">
-            在思想星海中校准坐标，
+            在思想<span className="whitespace-nowrap">星海中</span>校准坐标，
             <br />
             召集你的 7 席<span className="whitespace-nowrap">人生董事会</span>
           </h1>
@@ -345,7 +356,7 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
             <button
               type="button"
               onClick={() => pickRandomMember()}
-              className="btn-ghost"
+              className="btn-ghost !bg-bg/85 backdrop-blur-[2px]"
             >
               随手摘一颗星
             </button>
@@ -365,15 +376,17 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
             <IconShuffle size={12} />
             <span>换一批</span>
           </button>
-          <button
-            type="button"
-            onClick={() => setUserPaused((p) => !p)}
-            aria-label={userPaused ? "恢复星海漂浮动画" : "暂停星海漂浮动画"}
-            className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-border bg-bg/85 px-3 text-xs text-text-2 backdrop-blur-sm transition-colors hover:border-control hover:text-text"
-          >
-            {userPaused ? <IconPlay size={11} /> : <IconPause size={11} />}
-            <span>{userPaused ? "继续" : "暂停"}</span>
-          </button>
+          {!prefersReducedMotion ? (
+            <button
+              type="button"
+              onClick={() => setUserPaused((p) => !p)}
+              aria-label={userPaused ? "恢复星海漂浮动画" : "暂停星海漂浮动画"}
+              className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-border bg-bg/85 px-3 text-xs text-text-2 backdrop-blur-sm transition-colors hover:border-control hover:text-text"
+            >
+              {userPaused ? <IconPlay size={11} /> : <IconPause size={11} />}
+              <span>{userPaused ? "继续" : "暂停"}</span>
+            </button>
+          ) : null}
         </div>
       </section>
 
