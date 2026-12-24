@@ -114,14 +114,14 @@ export function BackupCenterPanel({ embedded = false }: Props) {
       {!storageAvailable ? (
         <div
           role="status"
-          className="rounded-[3px] border border-accent/50 bg-[var(--accent-soft)] px-4 py-3 text-xs text-text"
+          className="rounded-[8px] border border-accent/50 bg-[var(--accent-soft)] px-4 py-3 text-xs text-text"
         >
           当前浏览器限制了本地缓存（如隐私无痕模式），关闭标签页后数据可能丢失。请务必使用下方「下载到本地设备」保存 JSON 备份文件。
         </div>
       ) : null}
 
       {/* 当前浏览器缓存盘点 */}
-      <div className="rounded-[3px] border border-border bg-bg p-4">
+      <div className="rounded-[10px] border border-border bg-bg p-4">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border pb-2.5">
           <div>
             <p className="font-mono-num text-[11px] tracking-[0.1em] text-text-3">
@@ -161,7 +161,7 @@ export function BackupCenterPanel({ embedded = false }: Props) {
           ].map((stat) => (
             <div
               key={stat.label}
-              className="rounded-[2px] border border-border bg-surface px-3 py-2"
+              className="rounded-[6px] border border-border bg-surface px-3 py-2"
             >
               <div
                 className={`font-mono-num text-base font-semibold ${
@@ -209,7 +209,7 @@ export function BackupCenterPanel({ embedded = false }: Props) {
               重置全部缓存
             </button>
           ) : (
-            <span className="ml-auto inline-flex items-center gap-2 rounded-[3px] border border-accent px-2.5 py-1 text-xs">
+            <span className="ml-auto inline-flex items-center gap-2 rounded-[6px] border border-accent px-2.5 py-1 text-xs">
               <span className="text-accent">确认清空？</span>
               <button
                 type="button"
@@ -240,7 +240,7 @@ export function BackupCenterPanel({ embedded = false }: Props) {
           }}
           onDragLeave={() => setDragActive(false)}
           onDrop={handleDrop}
-          className={`mt-3 rounded-[3px] border border-dashed px-4 py-3 text-center text-xs transition-colors ${
+          className={`mt-3 rounded-[8px] border border-dashed px-4 py-3 text-center text-xs transition-colors ${
             dragActive
               ? "border-accent bg-[var(--accent-soft)] text-accent-soft-text"
               : "border-border bg-surface/60 text-text-3"
@@ -253,14 +253,14 @@ export function BackupCenterPanel({ embedded = false }: Props) {
         {parseError ? (
           <div
             role="alert"
-            className="mt-3 rounded-[3px] border border-accent/60 bg-[var(--accent-soft)] px-3.5 py-2.5 text-xs text-accent-soft-text"
+            className="mt-3 rounded-[8px] border border-accent/60 bg-[var(--accent-soft)] px-3.5 py-2.5 text-xs text-accent-soft-text"
           >
             {parseError}
           </div>
         ) : null}
 
         {pendingBackup ? (
-          <div className="mt-3 rounded-[3px] border border-read/60 bg-[var(--read-soft)] p-4 text-xs">
+          <div className="mt-3 rounded-[8px] border border-read/60 bg-[var(--read-soft)] p-4 text-xs">
             <p className="font-semibold text-text">
               已解析本地备份：{pendingBackup.filename}（Schema v
               {pendingBackup.parsed.sourceVersion}）
@@ -322,7 +322,7 @@ export function BackupCenterPanel({ embedded = false }: Props) {
       </div>
 
       {/* 用户偏好设置（同步存入浏览器缓存与本地备份） */}
-      <div className="rounded-[3px] border border-border bg-bg p-4">
+      <div className="rounded-[10px] border border-border bg-bg p-4">
         <p className="font-mono-num text-[11px] tracking-[0.1em] text-text-3">
           PREFERENCES · 个人偏好（随备份一并导出）
         </p>
@@ -330,7 +330,7 @@ export function BackupCenterPanel({ embedded = false }: Props) {
         <div className="mt-3 grid gap-3.5 sm:grid-cols-2">
           <div>
             <span className="block text-xs font-medium text-text">昼夜主题</span>
-            <div className="mt-1.5 inline-flex rounded-[3px] border border-border bg-surface-2 p-0.5 text-xs">
+            <div className="mt-1.5 inline-flex rounded-[6px] border border-border bg-surface-2 p-0.5 text-xs">
               {(
                 [
                   { id: "system", label: "跟随系统" },
@@ -343,7 +343,7 @@ export function BackupCenterPanel({ embedded = false }: Props) {
                   type="button"
                   aria-pressed={prefs.theme === opt.id}
                   onClick={() => updateUserPreferences({ theme: opt.id })}
-                  className={`min-h-7 rounded-[2px] px-2.5 transition-colors ${
+                  className={`min-h-7 rounded-[5px] px-2.5 transition-colors ${
                     prefs.theme === opt.id
                       ? "bg-surface font-medium text-text"
                       : "text-text-2 hover:text-text"
@@ -359,7 +359,7 @@ export function BackupCenterPanel({ embedded = false }: Props) {
             <span className="block text-xs font-medium text-text">
               星图默认视角
             </span>
-            <div className="mt-1.5 inline-flex rounded-[3px] border border-border bg-surface-2 p-0.5 text-xs">
+            <div className="mt-1.5 inline-flex rounded-[6px] border border-border bg-surface-2 p-0.5 text-xs">
               {(
                 [
                   { id: "sectors", label: "星域（标签）" },
@@ -371,7 +371,7 @@ export function BackupCenterPanel({ embedded = false }: Props) {
                   type="button"
                   aria-pressed={prefs.atlasMode === opt.id}
                   onClick={() => updateUserPreferences({ atlasMode: opt.id })}
-                  className={`min-h-7 rounded-[2px] px-2.5 transition-colors ${
+                  className={`min-h-7 rounded-[5px] px-2.5 transition-colors ${
                     prefs.atlasMode === opt.id
                       ? "bg-surface font-medium text-text"
                       : "text-text-2 hover:text-text"
@@ -387,7 +387,7 @@ export function BackupCenterPanel({ embedded = false }: Props) {
             <span className="block text-xs font-medium text-text">
               星图视口风格
             </span>
-            <div className="mt-1.5 inline-flex rounded-[3px] border border-border bg-surface-2 p-0.5 text-xs">
+            <div className="mt-1.5 inline-flex rounded-[6px] border border-border bg-surface-2 p-0.5 text-xs">
               {(
                 [
                   { id: "archival", label: "宣纸星盘" },
@@ -399,7 +399,7 @@ export function BackupCenterPanel({ embedded = false }: Props) {
                   type="button"
                   aria-pressed={prefs.atlasTheme === opt.id}
                   onClick={() => updateUserPreferences({ atlasTheme: opt.id })}
-                  className={`min-h-7 rounded-[2px] px-2.5 transition-colors ${
+                  className={`min-h-7 rounded-[5px] px-2.5 transition-colors ${
                     prefs.atlasTheme === opt.id
                       ? "bg-surface font-medium text-text"
                       : "text-text-2 hover:text-text"
@@ -415,7 +415,7 @@ export function BackupCenterPanel({ embedded = false }: Props) {
             <span className="block text-xs font-medium text-text">
               圆桌辩论默认风格
             </span>
-            <div className="mt-1.5 inline-flex rounded-[3px] border border-border bg-surface-2 p-0.5 text-xs">
+            <div className="mt-1.5 inline-flex rounded-[6px] border border-border bg-surface-2 p-0.5 text-xs">
               {(
                 [
                   { id: "sharp", label: "深度交锋" },
@@ -428,7 +428,7 @@ export function BackupCenterPanel({ embedded = false }: Props) {
                   type="button"
                   aria-pressed={prefs.debateStyle === opt.id}
                   onClick={() => updateUserPreferences({ debateStyle: opt.id })}
-                  className={`min-h-7 rounded-[2px] px-2 transition-colors ${
+                  className={`min-h-7 rounded-[5px] px-2 transition-colors ${
                     prefs.debateStyle === opt.id
                       ? "bg-surface font-medium text-text"
                       : "text-text-2 hover:text-text"
@@ -532,7 +532,7 @@ export function BackupCenterDialog({
         <button
           type="button"
           onClick={() => dialogRef.current?.close()}
-          className="rounded-[3px] border border-border px-2.5 py-1 font-mono text-xs text-text-3 hover:border-control hover:text-text"
+          className="rounded-[6px] border border-border px-2.5 py-1 font-mono text-xs text-text-3 transition-colors hover:border-control hover:text-text"
         >
           Esc
         </button>

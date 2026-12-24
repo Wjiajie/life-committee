@@ -101,21 +101,63 @@ export const COMPASS_TICKS: ReadonlyArray<{
   };
 });
 
-/** 6 条星域放射经线（与首页星盘 60° 扇区一致） */
-export const SECTOR_SPOKES: ReadonlyArray<{
+/** 中心古典罗盘圆环外缘起笔半径（避开 r=50 中心虚圆） */
+export const SPOKE_INNER_RADIUS = 52;
+/** 内环禁区 / 外环星海分界椭圆半径（与 StarAtlasBackgroundLayer 虚圆严格一致） */
+export const OUTER_BELT_INNER_RX = 224;
+export const OUTER_BELT_INNER_RY = 190;
+
+export type AtlasSpoke = {
   deg: number;
   x1: string;
   y1: string;
   x2: string;
   y2: string;
-}> = Array.from({ length: 6 }, (_, i) => {
-  const deg = i * 60;
-  const rad = ((deg - 90) * Math.PI) / 180;
-  return {
-    deg,
-    x1: (CX + 52 * Math.cos(rad) * 1.16).toFixed(1),
-    y1: (CY + 52 * Math.sin(rad) * 0.86).toFixed(1),
-    x2: (CX + 368 * Math.cos(rad) * 1.19).toFixed(1),
-    y2: (CY + 368 * Math.sin(rad) * 0.855).toFixed(1),
-  };
-});
+};
+
+/**
+ * 6 条星域扇区边界经线（30°/90°/150°/210°/270°/330°）。
+ * 6 个星域行星核与各自外环星群均以 0°/60°/120°/180°/240°/300° 为中心展开 ±30° 扇区，
+ * 因此边界经线位于相邻星域之间、严格通过星盘中心 (CX, CY)，并在外端精确咬合主刻度环。
+ */
+export const SECTOR_SPOKES: ReadonlyArray<AtlasSpoke> = Array.from(
+  { length: 6 },
+  (_, i) => {
+    const deg = i * 60 + 30;
+    const rad = ((deg - 90) * Math.PI) / 180;
+    const vx = 368 * Math.cos(rad) * 1.19;
+    const vy = 368 * Math.sin(rad) * 0.855;
+    const len = Math.hypot(vx, vy);
+    const ux = vx / len;
+    const uy = vy / len;
+    return {
+      deg,
+      x1: (CX + ux * SPOKE_INNER_RADIUS).toFixed(1),
+      y1: (CY + uy * SPOKE_INNER_RADIUS).toFixed(1),
+      x2: (CX + vx).toFixed(1),
+      y2: (CY + vy).toFixed(1),
+    };
+  },
+);
+
+/**
+ * 交战区模式下的 6 条外环星域边界经线：
+ * 从外环星海内界椭圆 (224, 190) 起笔至主刻度环，既保留外环 6 星域分野，又彻底避开内环 15 座交战区菱标与文字。
+ */
+export const ZONE_OUTER_SPOKES: ReadonlyArray<AtlasSpoke> = Array.from(
+  { length: 6 },
+  (_, i) => {
+    const deg = i * 60 + 30;
+    const rad = ((deg - 90) * Math.PI) / 180;
+    const vx = 368 * Math.cos(rad) * 1.19;
+    const vy = 368 * Math.sin(rad) * 0.855;
+    const tInner = 1 / Math.hypot(vx / OUTER_BELT_INNER_RX, vy / OUTER_BELT_INNER_RY);
+    return {
+      deg,
+      x1: (CX + vx * tInner).toFixed(1),
+      y1: (CY + vy * tInner).toFixed(1),
+      x2: (CX + vx).toFixed(1),
+      y2: (CY + vy).toFixed(1),
+    };
+  },
+);

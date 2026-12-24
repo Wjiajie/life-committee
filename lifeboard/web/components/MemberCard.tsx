@@ -99,7 +99,7 @@ export function MemberCard({
           {member.primary_dilemmas.slice(0, 2).map((did) => (
             <span
               key={did}
-              className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-[11px] text-text-3"
+              className="rounded-[4px] bg-surface-2 px-2 py-0.5 text-[11px] text-text-3"
             >
               {dilemmaNames?.[did] || did}
             </span>

@@ -2,7 +2,7 @@
 
 import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
-import { AtlasLoadingSkeleton } from "@/components/HomeStarAtlasSection";
+import { AtlasLoadingSkeleton } from "@/components/atlas/AtlasLoadingSkeleton";
 import { StarAtlasClient } from "@/components/StarAtlasClient";
 import {
   getCachedMembersIndex,
@@ -52,7 +52,7 @@ export function AtlasPageBridge({ groups, tags, totalMembers }: Props) {
 
   if (loadError) {
     return (
-      <div className="space-y-3 rounded-[4px] border border-border bg-surface p-12 text-center text-sm">
+      <div className="space-y-3 rounded-[10px] border border-border bg-surface p-12 text-center text-sm shadow-[0_8px_24px_-18px_rgba(58,47,39,0.2)]">
         <p className="text-accent">{loadError}</p>
         <button
           type="button"

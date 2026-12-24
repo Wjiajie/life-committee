@@ -127,7 +127,7 @@ export function StickyNoteCard({
             </span>
             <div className="flex items-center gap-1.5">
               {isSignature ? (
-                <span className="rounded-[3px] border border-accent/40 bg-[var(--accent-soft)] px-1.5 py-0.5 text-[10.5px] font-medium text-accent-soft-text">
+                <span className="rounded-[4px] border border-accent/40 bg-[var(--accent-soft)] px-1.5 py-0.5 text-[10.5px] font-medium text-accent-soft-text">
                   代表篇
                 </span>
               ) : null}
@@ -137,7 +137,7 @@ export function StickyNoteCard({
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`打开《${title}》原文`}
-                  className="inline-flex items-center gap-0.5 rounded-[3px] border border-border/85 bg-bg/65 px-1.5 py-0.5 text-[10.5px] text-text-2 no-underline transition-colors hover:border-accent hover:text-accent"
+                  className="inline-flex items-center gap-0.5 rounded-[4px] border border-border/85 bg-bg/65 px-1.5 py-0.5 text-[10.5px] text-text-2 no-underline transition-colors hover:border-accent hover:text-accent"
                 >
                   <span>原文</span>
                   <IconExternal size={10} />

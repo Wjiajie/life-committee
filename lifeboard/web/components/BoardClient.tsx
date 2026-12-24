@@ -433,7 +433,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
     return (
       <div className="mx-auto max-w-6xl px-5 py-20 text-center text-sm">
         {indexError ? (
-          <div className="mx-auto max-w-md space-y-3 rounded-[4px] border border-border bg-surface p-6">
+          <div className="mx-auto max-w-md space-y-3 rounded-[10px] border border-border bg-surface p-6 shadow-[0_8px_24px_-18px_rgba(58,47,39,0.2)]">
             <p className="text-accent">{indexError}</p>
             <button
               type="button"
@@ -455,19 +455,22 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
   return (
     <div className="mx-auto max-w-6xl px-5 pb-20 pt-10">
       {/* 极简页头 */}
-      <header className="flex flex-wrap items-end justify-between gap-4 border-b border-border pb-5">
+      <header className="flex flex-wrap items-end justify-between gap-4 border-b border-border pb-6">
         <div>
           <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
-            ROUNDTABLE
+            ROUNDTABLE · 最多 {MAX_ROUNDTABLE_SEATS} 席动态阵营思辨
           </p>
           <div className="mt-1.5 flex items-baseline gap-3">
-            <h1 className="font-serif-display text-3xl font-bold tracking-tight text-text sm:text-4xl">
+            <h1 className="font-serif-display text-3xl font-bold tracking-[0.04em] text-text sm:text-4xl">
               董事会圆桌
             </h1>
-            <span className="font-mono-num rounded-[2px] border border-accent/45 bg-[var(--accent-soft)] px-2 py-0.5 text-xs font-medium text-accent-soft-text">
+            <span className="font-mono-num rounded-[6px] border border-accent/45 bg-[var(--accent-soft)] px-2.5 py-0.5 text-xs font-medium text-accent-soft-text">
               {validSeats.length} / {MAX_ROUNDTABLE_SEATS}
             </span>
           </div>
+          <p className="mt-2 max-w-2xl text-sm text-text-2">
+            自由排布最多 {MAX_ROUNDTABLE_SEATS} 位跨领域思想者围坐圆桌，一键生成注入真实文献与思维模型的圆桌辩论 Prompt。
+          </p>
         </div>
 
         <div className="no-print flex flex-wrap items-center gap-2">
@@ -506,7 +509,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
         <div
           role="status"
           aria-live="polite"
-          className="no-print mt-4 flex items-center justify-between rounded-[3px] border border-border bg-surface-2 px-4 py-2 text-xs text-text"
+          className="no-print mt-4 flex items-center justify-between rounded-[8px] border border-border bg-surface-2 px-4 py-2.5 text-xs text-text"
         >
           <span>已移出「{undoSeat.name}」</span>
           <button
@@ -524,7 +527,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
 
       {/* #v2. 分享导入条 */}
       {sharedIds ? (
-        <section className="no-print mt-5 rounded-[3px] border border-accent/50 bg-[var(--accent-soft)] p-4">
+        <section className="no-print mt-5 rounded-[10px] border border-accent/50 bg-[var(--accent-soft)] p-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <p className="font-serif-display text-sm font-bold text-text">
               收到 {sharedIds.length} 位分享席位
@@ -562,7 +565,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
                 <li key={id}>
                   <PreviewTrigger
                     target={{ kind: "author", id }}
-                    className="inline-flex items-center gap-1.5 rounded-[3px] border border-border bg-surface px-2 py-1 text-xs text-text no-underline"
+                    className="inline-flex items-center gap-1.5 rounded-[6px] border border-border bg-surface px-2.5 py-1 text-xs text-text no-underline"
                   >
                     <Mark
                       mark={m.mark}
@@ -595,7 +598,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
                 <button
                   type="button"
                   onClick={handleLoadPreset}
-                  className="inline-flex items-center gap-1 rounded-[2px] border border-accent/50 bg-[var(--accent-soft)] px-2 py-0.5 text-[11px] font-medium text-accent-soft-text hover:opacity-85"
+                  className="inline-flex items-center gap-1 rounded-[6px] border border-accent/50 bg-[var(--accent-soft)] px-2.5 py-1 text-[11px] font-medium text-accent-soft-text hover:opacity-85"
                 >
                   <IconSpark size={12} />
                   <span>载入 5 席</span>
@@ -613,7 +616,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
                 </button>
               ) : null}
               {confirmClearSeats ? (
-                <span className="inline-flex items-center gap-1.5 rounded-[2px] border border-accent px-2 py-0.5">
+                <span className="inline-flex items-center gap-1.5 rounded-[6px] border border-accent px-2 py-0.5">
                   <button
                     type="button"
                     onClick={() => {
@@ -664,12 +667,12 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
                     ? "已满 7 席 · 先移出再补位"
                     : `搜委员入席（余 ${MAX_ROUNDTABLE_SEATS - validSeats.length} 席）`
                 }
-                className="min-h-9 w-full rounded-[3px] border border-control bg-bg pl-8 pr-3 text-xs text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
+                className="min-h-9 w-full rounded-[6px] border border-control bg-bg pl-8 pr-3 text-xs text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
               />
             </div>
 
             {searchResults.length > 0 ? (
-              <ul className="mt-1.5 divide-y divide-border rounded-[3px] border border-border bg-bg">
+              <ul className="mt-1.5 divide-y divide-border overflow-hidden rounded-[8px] border border-border bg-bg">
                 {searchResults.map((a) => {
                   const already = seatedIdSet.has(a.id);
                   return (
@@ -700,7 +703,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
                           addRoundtableSeatWithToast(a.id, a.name);
                           setMemberSearch("");
                         }}
-                        className="shrink-0 rounded-[2px] border border-accent/60 bg-[var(--accent-soft)] px-2 py-0.5 text-[11px] font-medium text-accent-soft-text disabled:opacity-45"
+                        className="shrink-0 rounded-[5px] border border-accent/60 bg-[var(--accent-soft)] px-2.5 py-1 text-[11px] font-medium text-accent-soft-text disabled:opacity-45"
                       >
                         {already ? "在席" : "+ 入席"}
                       </button>
@@ -721,7 +724,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
             <h2 className="font-serif-display text-lg font-bold text-text">
               圆桌辩论 Prompt
             </h2>
-            <span className="font-mono-num rounded-[2px] bg-surface-2 px-2 py-0.5 text-[11px] text-text-2">
+            <span className="font-mono-num rounded-[5px] bg-surface-2 px-2 py-0.5 text-[11px] text-text-2">
               1–{Math.max(1, validSeats.length)} 阵营
             </span>
           </div>
@@ -741,7 +744,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
                     key={i}
                     type="button"
                     onClick={() => updateDebateTopic(sample)}
-                    className="rounded-[2px] border border-border bg-bg px-2 py-0.5 text-[11px] text-text-3 hover:border-accent hover:text-accent"
+                    className="rounded-[5px] border border-border bg-bg px-2 py-0.5 text-[11px] text-text-3 transition-colors hover:border-accent hover:text-accent"
                   >
                     示例 {i + 1}
                   </button>
@@ -754,12 +757,12 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
               value={cache.data.debateTopic}
               onChange={(e) => updateDebateTopic(e.target.value)}
               placeholder="输入你的决策困境、选项与顾虑…"
-              className="mt-1.5 w-full rounded-[3px] border border-control bg-bg p-3 text-sm leading-relaxed text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
+              className="mt-1.5 w-full rounded-[6px] border border-control bg-bg p-3 text-sm leading-relaxed text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
             />
           </div>
 
           {/* 辩论参数 */}
-          <div className="flex flex-wrap items-center justify-between gap-3 rounded-[3px] border border-border bg-bg px-3 py-2.5 text-xs">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-[8px] border border-border bg-bg px-3 py-2.5 text-xs">
             <div className="flex flex-wrap items-center gap-1.5">
               {(
                 [
@@ -773,7 +776,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
                   type="button"
                   aria-pressed={cache.preferences.debateStyle === st.id}
                   onClick={() => updateUserPreferences({ debateStyle: st.id })}
-                  className={`min-h-7 rounded-[2px] border px-2.5 transition-colors ${
+                  className={`min-h-7 rounded-[6px] border px-2.5 transition-colors ${
                     cache.preferences.debateStyle === st.id
                       ? "border-accent bg-[var(--accent-soft)] font-medium text-accent-soft-text"
                       : "border-border bg-surface text-text-2 hover:border-control"
@@ -820,7 +823,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
             </div>
             <pre
               aria-label="实时生成的圆桌辩论 Prompt"
-              className="max-h-[320px] overflow-y-auto whitespace-pre-wrap break-words rounded-[3px] border border-border bg-bg p-3.5 font-mono text-xs leading-relaxed text-text-2"
+              className="max-h-[320px] overflow-y-auto whitespace-pre-wrap break-words rounded-[8px] border border-border bg-bg p-3.5 font-mono text-xs leading-relaxed text-text-2"
             >
               {debatePrompt}
             </pre>
@@ -863,15 +866,15 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
               readOnly
               value={copyFallback}
               rows={4}
-              className="w-full rounded-[2px] border border-dashed border-accent bg-surface p-2 font-mono text-xs text-text"
+              className="w-full rounded-[6px] border border-dashed border-accent bg-surface p-2 font-mono text-xs text-text"
             />
           ) : null}
 
-          <details className="no-print rounded-[3px] border border-border bg-bg px-3 py-2 text-xs">
+          <details className="no-print rounded-[8px] border border-border bg-bg px-3 py-2 text-xs">
             <summary className="cursor-pointer text-text-2 hover:text-text">
               Skill 校验命令
             </summary>
-            <pre className="mt-2 overflow-x-auto rounded-[2px] bg-surface p-2 font-mono text-[11px] text-text-2">
+            <pre className="mt-2 overflow-x-auto rounded-[6px] bg-surface p-2 font-mono text-[11px] text-text-2">
               {skillLookupCmd}
             </pre>
           </details>
@@ -899,7 +902,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
           </div>
 
           {reserveSaved.length === 0 ? (
-            <p className="rounded-[3px] border border-border bg-surface p-4 text-xs text-text-3">
+            <p className="rounded-[8px] border border-border bg-surface p-4 text-xs text-text-3">
               暂无候补收藏
             </p>
           ) : (
@@ -907,7 +910,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
               {reserveSaved.map(({ member }) => (
                 <li
                   key={member.id}
-                  className="flex items-center justify-between gap-3 rounded-[3px] border border-border bg-surface p-2.5 text-xs"
+                  className="flex items-center justify-between gap-3 rounded-[8px] border border-border bg-surface p-3 text-xs shadow-[0_6px_18px_-14px_rgba(58,47,39,0.16)]"
                 >
                   <div className="flex min-w-0 items-center gap-2.5">
                     <Mark
@@ -939,7 +942,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
                       onClick={() =>
                         addRoundtableSeatWithToast(member.id, member.name)
                       }
-                      className="rounded-[2px] border border-accent/60 bg-[var(--accent-soft)] px-2 py-1 text-[11px] font-medium text-accent-soft-text"
+                      className="rounded-[6px] border border-accent/60 bg-[var(--accent-soft)] px-2.5 py-1 text-[11px] font-medium text-accent-soft-text"
                     >
                       入席
                     </button>
@@ -975,7 +978,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
 
           {cache.data.wantToReadArticles.length > 0 && !corpus ? (
             corpusError ? (
-              <div className="flex flex-wrap items-center justify-between gap-2 rounded-[3px] border border-border bg-surface p-4 text-xs">
+              <div className="flex flex-wrap items-center justify-between gap-2 rounded-[8px] border border-border bg-surface p-4 text-xs">
                 <span className="text-accent">{corpusError}</span>
                 <button
                   type="button"
@@ -986,12 +989,12 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
                 </button>
               </div>
             ) : (
-              <p className="rounded-[3px] border border-border bg-surface p-4 text-xs text-text-3">
+              <p className="rounded-[8px] border border-border bg-surface p-4 text-xs text-text-3">
                 正在载入待读篇目详情……
               </p>
             )
           ) : wantToReadItems.length === 0 ? (
-            <p className="rounded-[3px] border border-border bg-surface p-4 text-xs text-text-3">
+            <p className="rounded-[8px] border border-border bg-surface p-4 text-xs text-text-3">
               待读为空
             </p>
           ) : (
@@ -1001,7 +1004,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
                 return (
                   <li
                     key={art.id}
-                    className="rounded-[3px] border border-border bg-surface p-3 text-xs"
+                    className="rounded-[8px] border border-border bg-surface p-3 text-xs shadow-[0_6px_18px_-14px_rgba(58,47,39,0.16)]"
                   >
                     <div className="flex flex-wrap items-start justify-between gap-2">
                       <div className="min-w-0 flex-1">
@@ -1022,7 +1025,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
                             href={art.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1 rounded-[2px] bg-accent px-2 py-1 text-[11px] font-medium text-accent-fg no-underline"
+                            className="inline-flex items-center gap-1 rounded-[5px] bg-accent px-2 py-1 text-[11px] font-medium text-accent-fg no-underline"
                           >
                             <span>原文</span>
                             <IconExternal size={11} />
@@ -1031,7 +1034,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
                         <button
                           type="button"
                           onClick={() => toggleReadArticleCached(art.id)}
-                          className="inline-flex items-center gap-1 rounded-[2px] border border-read/50 bg-[var(--read-soft)] px-2 py-1 text-[11px] text-read-soft-text"
+                          className="inline-flex items-center gap-1 rounded-[5px] border border-read/50 bg-[var(--read-soft)] px-2 py-1 text-[11px] text-read-soft-text"
                         >
                           <IconCheck size={12} />
                           <span>已读</span>
@@ -1068,7 +1071,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
           value={cache.data.note}
           onChange={(e) => updateNoteCached(e.target.value)}
           placeholder="记录思考或补充背景（仅存本地）…"
-          className="mt-2.5 w-full rounded-[3px] border border-control bg-surface p-3 text-sm leading-relaxed text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
+          className="mt-2.5 w-full rounded-[8px] border border-control bg-surface p-3 text-sm leading-relaxed text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
         />
       </section>
 

@@ -1373,5 +1373,276 @@ describe("home-showcase: 首页 5 幕产品叙事数据与真实委员引用校�
         assert.ok(y >= 0 && y <= atlasPaletteMod.VIEW_H, `刻度 Y 越界: ${y}`);
       }
     }
+
+    // 深空夜盘主色保持暖古铜天文台色系，不回落旧版冷蓝灰
+    const cosmicSectors = atlasPaletteMod.getAtlasPalette(true, "sectors");
+    const cosmicZones = atlasPaletteMod.getAtlasPalette(true, "zones");
+    assert.equal(cosmicSectors.edgePrimary, "#D8A679");
+    assert.equal(cosmicZones.edgePrimary, "#E59866");
+    assert.equal(cosmicSectors.nodeBg, "#191512");
+  });
+
+  it("atlas geometry: SECTOR_SPOKES 对齐星域扇区边界，绝不穿过 6 星域行星核或 15 交战区中心", () => {
+    const rawAuthors = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "authors.json"), "utf8"),
+    ).authors;
+    const rawDilemmas = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "dilemmas.json"), "utf8"),
+    ).groups;
+    const rawTags = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "tags.json"), "utf8"),
+    ).tags;
+
+    const atlasMembers = rawAuthors.map((a) => {
+      const tagSet = new Set();
+      const dilSet = new Set(a.primary_dilemmas);
+      for (const art of a.articles) {
+        for (const t of art.tags || []) tagSet.add(t);
+        for (const d of art.dilemmas || []) dilSet.add(d.id);
+      }
+      return {
+        id: a.id,
+        catalog_no: a.catalog_no,
+        name: a.name,
+        name_en: a.name_en,
+        role: a.role,
+        mark: a.mark,
+        avatar: a.avatar ?? null,
+        featured: a.featured,
+        article_count: a.article_count,
+        primary_dilemmas: a.primary_dilemmas,
+        all_dilemmas: Array.from(dilSet),
+        tags: Array.from(tagSet),
+        lens: a.lens,
+        when_to_consult: a.when_to_consult,
+        quote_hook: a.quote_hook,
+        sig_id: null,
+        sig_title: null,
+        sig_url: null,
+        sig_date: null,
+        sig_status: "undated",
+        sig_minutes: null,
+        sig_models: [],
+      };
+    });
+
+    const { sectors, zones, memberSectorMap } = atlasMod.buildAtlasTopology(
+      atlasMembers,
+      rawDilemmas,
+      rawTags,
+    );
+    const sectorNodes = atlasMod.buildInnerNodes("sectors", sectors, zones);
+    const zoneNodes = atlasMod.buildInnerNodes("zones", sectors, zones);
+    const starfield = atlasMod.buildFullStarfield(
+      atlasMembers,
+      sectors,
+      memberSectorMap,
+    );
+
+    const spokes = atlasPaletteMod.SECTOR_SPOKES;
+    const ticksByDeg = new Map(
+      atlasPaletteMod.COMPASS_TICKS.map((t) => [t.deg, t]),
+    );
+    const { CX, CY, VIEW_W, VIEW_H, SPOKE_INNER_RADIUS } = atlasPaletteMod;
+
+    assert.deepEqual(
+      spokes.map((s) => s.deg),
+      [30, 90, 150, 210, 270, 330],
+      "6 条星域边界经线必须位于相邻 60° 星域之间",
+    );
+
+    const pointToSegmentDist = (px, py, x1, y1, x2, y2) => {
+      const dx = x2 - x1;
+      const dy = y2 - y1;
+      const lenSq = dx * dx + dy * dy;
+      const t =
+        lenSq > 0
+          ? Math.max(0, Math.min(1, ((px - x1) * dx + (py - y1) * dy) / lenSq))
+          : 0;
+      return Math.hypot(px - (x1 + t * dx), py - (y1 + t * dy));
+    };
+
+    for (const sp of spokes) {
+      const x1 = Number(sp.x1);
+      const y1 = Number(sp.y1);
+      const x2 = Number(sp.x2);
+      const y2 = Number(sp.y2);
+
+      // 内端位于中心 r=50 罗盘圆环外缘，外端精准咬合对应 30° 主刻度
+      const innerR = Math.hypot(x1 - CX, y1 - CY);
+      assert.ok(
+        Math.abs(innerR - SPOKE_INNER_RADIUS) < 0.2,
+        `经线 ${sp.deg}° 内端半径偏离 ${SPOKE_INNER_RADIUS}: ${innerR.toFixed(2)}`,
+      );
+      assert.ok(x2 >= 0 && x2 <= VIEW_W && y2 >= 0 && y2 <= VIEW_H);
+
+      const tick = ticksByDeg.get(sp.deg);
+      assert.ok(tick, `缺少与经线 ${sp.deg}° 对应的主刻度`);
+      assert.equal(sp.x2, tick.x1, `经线 ${sp.deg}° 外端 X 应精确咬合主刻度`);
+      assert.equal(sp.y2, tick.y1, `经线 ${sp.deg}° 外端 Y 应精确咬合主刻度`);
+
+      // 经线射线严格经过星盘中心 (CX, CY)
+      const ux = (x2 - CX) / Math.hypot(x2 - CX, y2 - CY);
+      const uy = (y2 - CY) / Math.hypot(x2 - CX, y2 - CY);
+      const crossErr = Math.abs((x1 - CX) * uy - (y1 - CY) * ux);
+      assert.ok(
+        crossErr < 0.25,
+        `经线 ${sp.deg}° 未与中心共线，偏差 ${crossErr.toFixed(3)}px`,
+      );
+
+      // 与 6 个星域行星核圆盘（半径 31px + 聚焦环 41px）保持充分安全间距
+      for (const node of sectorNodes) {
+        const d = pointToSegmentDist(node.x, node.y, x1, y1, x2, y2);
+        assert.ok(
+          d > 55,
+          `经线 ${sp.deg}° 逼近或穿过星域节点 ${node.id}: 距离=${d.toFixed(1)}px`,
+        );
+      }
+    }
+
+    // 交战区模式使用外环边界经线 ZONE_OUTER_SPOKES，严格起笔于外环内界椭圆并避开全部 15 座交战区菱标
+    const zoneSpokes = atlasPaletteMod.ZONE_OUTER_SPOKES;
+    assert.deepEqual(
+      zoneSpokes.map((s) => s.deg),
+      [30, 90, 150, 210, 270, 330],
+    );
+    for (const sp of zoneSpokes) {
+      const x1 = Number(sp.x1);
+      const y1 = Number(sp.y1);
+      const x2 = Number(sp.x2);
+      const y2 = Number(sp.y2);
+      const ellipseNorm = Math.hypot(
+        (x1 - CX) / atlasPaletteMod.OUTER_BELT_INNER_RX,
+        (y1 - CY) / atlasPaletteMod.OUTER_BELT_INNER_RY,
+      );
+      assert.ok(
+        Math.abs(ellipseNorm - 1) < 0.01,
+        `交战区外环经线 ${sp.deg}° 内端未贴合内界椭圆: norm=${ellipseNorm.toFixed(3)}`,
+      );
+      for (const node of zoneNodes) {
+        const d = pointToSegmentDist(node.x, node.y, x1, y1, x2, y2);
+        assert.ok(
+          d > 35,
+          `交战区外环经线 ${sp.deg}° 逼近交战区节点 ${node.id}: 距离=${d.toFixed(1)}px`,
+        );
+      }
+    }
+
+    // 外环各星域星群质心应落在对应星域中心方向（偏离边界经线至少 15°）
+    const normDeg = (d) => ((d % 360) + 360) % 360;
+    const angDiff = (a, b) => {
+      const diff = Math.abs(normDeg(a) - normDeg(b));
+      return Math.min(diff, 360 - diff);
+    };
+    for (let sIdx = 0; sIdx < sectors.length; sIdx++) {
+      const pts = starfield.filter((p) => p.sectorIdx === sIdx);
+      assert.ok(pts.length > 0);
+      let sx = 0;
+      let sy = 0;
+      for (const p of pts) {
+        // 还原椭圆缩放以计算参数极角
+        const nx = (p.x - CX) / 442;
+        const ny = (p.y - CY) / 312;
+        const len = Math.hypot(nx, ny) || 1;
+        sx += nx / len;
+        sy += ny / len;
+      }
+      const meanDegFromNorth = normDeg((Math.atan2(sy, sx) * 180) / Math.PI + 90);
+      const expectedCenterDeg = sIdx * 60;
+      assert.ok(
+        angDiff(meanDegFromNorth, expectedCenterDeg) < 15,
+        `星域 ${sectors[sIdx].id} 星群质心角 ${meanDegFromNorth.toFixed(1)}° 偏离中心 ${expectedCenterDeg}°`,
+      );
+      for (const sp of spokes) {
+        assert.ok(
+          angDiff(meanDegFromNorth, sp.deg) > 15,
+          `星域 ${sectors[sIdx].id} 星群质心角 ${meanDegFromNorth.toFixed(1)}° 不应落在边界经线 ${sp.deg}° 附近`,
+        );
+      }
+    }
+  });
+
+  it("computeDriftItemFrame: 严格过滤不可见/过小漂浮节点并在窗口缩放时按比例重定位", () => {
+    const degenerate = homeShowcaseMod.computeDriftItemFrame({
+      kind: "member",
+      size: 72,
+      heightRatio: 1.25,
+      angle: 0.5,
+      t: 0.5,
+      stageWidth: 0,
+      stageHeight: 0,
+    });
+    assert.equal(degenerate.visible, false);
+    assert.equal(degenerate.interactive, false);
+    assert.ok(Number.isFinite(degenerate.translateX));
+
+    // 初生过小节点（t 极小）不可交互
+    const tiny = homeShowcaseMod.computeDriftItemFrame({
+      kind: "member",
+      size: 56,
+      heightRatio: 1.25,
+      angle: 0.4,
+      t: 0.02,
+      stageWidth: 1440,
+      stageHeight: 860,
+    });
+    assert.equal(tiny.interactive, false);
+
+    // 边缘淡出节点（t 接近 1）不可交互
+    const edgeOut = homeShowcaseMod.computeDriftItemFrame({
+      kind: "member",
+      size: 72,
+      heightRatio: 1.25,
+      angle: 0.2,
+      t: 0.99,
+      stageWidth: 1440,
+      stageHeight: 860,
+    });
+    assert.equal(edgeOut.interactive, false);
+
+    // 清晰可见的中段委员节点应可交互，而天体节点永远不进入键盘交互
+    const midMember = homeShowcaseMod.computeDriftItemFrame({
+      kind: "member",
+      size: 76,
+      heightRatio: 1.25,
+      angle: 0.6,
+      t: 0.48,
+      stageWidth: 1440,
+      stageHeight: 860,
+    });
+    assert.equal(midMember.visible, true);
+    assert.equal(midMember.interactive, true);
+
+    const midCelestial = homeShowcaseMod.computeDriftItemFrame({
+      kind: "celestial",
+      size: 96,
+      heightRatio: 0.8,
+      angle: 0.6,
+      t: 0.48,
+      stageWidth: 1440,
+      stageHeight: 860,
+    });
+    assert.equal(midCelestial.visible, true);
+    assert.equal(midCelestial.interactive, false);
+
+    // 减少动效静态模式下窗口从桌面缩窄至移动端时，同一 t 必须按新视口重新定位
+    const mobileResized = homeShowcaseMod.computeDriftItemFrame({
+      kind: "member",
+      size: 76,
+      heightRatio: 1.25,
+      angle: 0.6,
+      t: 0.48,
+      stageWidth: 390,
+      stageHeight: 700,
+    });
+    assert.notEqual(
+      Math.round(mobileResized.cx),
+      Math.round(midMember.cx),
+      "窗口缩放后静态节点中心 X 坐标必须随视口更新",
+    );
+    assert.ok(
+      mobileResized.cx < midMember.cx,
+      "移动端窄屏下右侧节点应向新中心收缩而非滞留在桌面像素坐标",
+    );
   });
 });

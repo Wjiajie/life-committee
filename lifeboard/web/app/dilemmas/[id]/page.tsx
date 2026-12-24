@@ -85,11 +85,11 @@ export default async function DilemmaDetailPage({ params }: Props) {
       <header className="mt-6 border-b border-border pb-8">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="min-w-0 flex-1">
-            <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
-              {current.groupName} · 主命中 {primary.length} 位 · 延伸{" "}
+            <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
+              CONTESTED ZONE · {current.groupName} · 主命中 {primary.length} 位 · 延伸{" "}
               {secondary.length} 位
             </p>
-            <h1 className="mt-2 text-3xl font-semibold tracking-tight text-text sm:text-4xl">
+            <h1 className="font-serif-display mt-2 text-3xl font-bold tracking-[0.04em] text-text sm:text-4xl">
               {current.name}
             </h1>
             <p className="prose-copy mt-3 text-base text-text-2">
@@ -138,7 +138,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
 
       {/* 主命中委员 */}
       <section className="py-10">
-        <h2 className="text-2xl font-semibold tracking-tight text-text">
+        <h2 className="font-serif-display text-2xl font-semibold tracking-[0.03em] text-text">
           主攻委员（{primary.length}）
         </h2>
 
@@ -181,7 +181,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
                           </span>
                         ) : null}
                         {hLabel ? (
-                          <span className="rounded-[2px] bg-[var(--accent-soft)] px-2 py-0.5 text-xs text-accent-soft-text">
+                          <span className="rounded-[5px] bg-[var(--accent-soft)] px-2 py-0.5 text-xs text-accent-soft-text">
                             {hLabel}
                           </span>
                         ) : null}
@@ -213,7 +213,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
                 </p>
 
                 {item.articleTitle ? (
-                  <div className="mt-4 rounded-[6px] border border-border bg-bg p-4">
+                  <div className="mt-4 rounded-[8px] border border-border bg-bg p-4">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <div className="flex flex-wrap items-baseline gap-2 text-sm font-medium text-text">
                         <span className="text-text-3">从这篇读起：</span>
@@ -232,7 +232,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
                             href={item.articleUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="rounded-[2px] border border-border bg-surface px-1.5 py-0.5 text-xs font-normal text-text-2 no-underline hover:border-accent hover:text-accent"
+                            className="rounded-[5px] border border-border bg-surface px-2 py-0.5 text-xs font-normal text-text-2 no-underline transition-colors hover:border-accent hover:text-accent"
                           >
                             原文 ↗
                           </a>
@@ -279,14 +279,14 @@ export default async function DilemmaDetailPage({ params }: Props) {
       {/* 延伸视角 */}
       {secondary.length ? (
         <section className="border-t border-border py-10">
-          <h2 className="text-xl font-semibold text-text">
+          <h2 className="font-serif-display text-xl font-semibold tracking-[0.03em] text-text">
             延伸视角与补充阅读（{secondary.length} 位）
           </h2>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
             {secondary.slice(0, 24).map((item) => (
               <div
                 key={item.author.id}
-                className="cv-row flex items-start justify-between gap-3 rounded-[10px] border border-border bg-surface p-4"
+                className="cv-row flex items-start justify-between gap-3 rounded-[10px] border border-border bg-surface p-4 shadow-[0_6px_18px_-14px_rgba(58,47,39,0.16)]"
               >
                 <div className="min-w-0">
                   <PreviewTrigger
@@ -316,7 +316,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
 
       {/* 其他困境导航 */}
       <section className="border-t border-border pt-10">
-        <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
+        <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
           MORE DILEMMAS · 继续漫游
         </p>
         <div className="mt-4 flex flex-wrap gap-2">

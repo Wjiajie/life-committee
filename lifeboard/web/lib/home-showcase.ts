@@ -502,3 +502,85 @@ export function buildLandingStickyNotes(params: {
     };
   });
 }
+
+export type DriftItemFrame = {
+  cx: number;
+  cy: number;
+  translateX: number;
+  translateY: number;
+  scale: number;
+  fade: number;
+  finalOpacity: number;
+  zIndex: number;
+  visible: boolean;
+  interactive: boolean;
+};
+
+/**
+ * 计算首页 Hero 景深漂浮节点的实时几何位置、可见度与键盘/指针可交互阈值。
+ * 保持纯函数以便在减少动效、窗口缩放与自动化单测中严格验证边界。
+ */
+export function computeDriftItemFrame(params: {
+  kind: "celestial" | "member";
+  size: number;
+  heightRatio: number;
+  angle: number;
+  t: number;
+  stageWidth: number;
+  stageHeight: number;
+}): DriftItemFrame {
+  const { kind, size, heightRatio, angle, t, stageWidth, stageHeight } = params;
+  if (stageWidth <= 0 || stageHeight <= 0 || size <= 0) {
+    return {
+      cx: 0,
+      cy: 0,
+      translateX: 0,
+      translateY: 0,
+      scale: 0.18,
+      fade: 0,
+      finalOpacity: 0,
+      zIndex: 0,
+      visible: false,
+      interactive: false,
+    };
+  }
+
+  const maxDist = Math.hypot(stageWidth, stageHeight) * 0.58;
+  const eased = t * t * 0.58 + t * 0.42;
+  const dist = 28 + eased * maxDist;
+  const aspectX = stageWidth >= stageHeight ? 1.12 : 0.76;
+  const aspectY = stageWidth >= stageHeight ? 0.74 : 1.04;
+  const cx = stageWidth / 2 + Math.cos(angle) * dist * aspectX;
+  const cy = stageHeight / 2 + Math.sin(angle) * dist * aspectY;
+  const scale = 0.18 + eased * 1.24;
+  const itemH = size * heightRatio;
+  const halfW = (size * scale) / 2;
+  const halfH = (itemH * scale) / 2;
+  const margin = Math.min(
+    cx - halfW,
+    stageWidth - cx - halfW,
+    cy - halfH,
+    stageHeight - cy - halfH,
+  );
+  const fade =
+    Math.min(1, t / 0.16) *
+    Math.min(1, (1 - t) / 0.09) *
+    Math.max(0, Math.min(1, margin / 48));
+  const finalOpacity = fade * (0.34 + 0.66 * Math.min(1, eased * 2.3));
+  const visible = finalOpacity > 0.01;
+  const interactive =
+    kind === "member" && visible && scale * size >= 42 && fade >= 0.22;
+
+  return {
+    cx,
+    cy,
+    translateX: cx - size / 2,
+    translateY: cy - itemH / 2,
+    scale,
+    fade,
+    finalOpacity,
+    zIndex: Math.round(eased * 100),
+    visible,
+    interactive,
+  };
+}

@@ -40,7 +40,7 @@ export function PreviewCardHeader({
           <button
             type="button"
             onClick={onTogglePin}
-            className={`font-mono-num rounded-[2px] border px-1.5 py-0.5 text-[10px] ${
+            className={`font-mono-num rounded-[5px] border px-1.5 py-0.5 text-[10px] transition-colors ${
               pinned
                 ? "border-accent bg-[var(--accent-soft)] text-accent-soft-text"
                 : "border-border text-text-3 hover:text-text"
@@ -53,7 +53,7 @@ export function PreviewCardHeader({
           <button
             type="button"
             onClick={onStepBack}
-            className="rounded-[2px] border border-border px-1.5 py-0.5 text-[10.5px] text-text-2 hover:border-accent hover:text-accent"
+            className="rounded-[5px] border border-border px-1.5 py-0.5 text-[10.5px] text-text-2 transition-colors hover:border-accent hover:text-accent"
           >
             ← 返回上层
           </button>
@@ -63,7 +63,7 @@ export function PreviewCardHeader({
         type="button"
         onClick={onClose}
         aria-label={`关闭第 ${depth} 层预览`}
-        className="rounded-[2px] border border-border px-2 py-0.5 font-mono text-[11px] text-text-3 hover:border-control hover:text-text"
+        className="rounded-[5px] border border-border px-2 py-0.5 font-mono text-[11px] text-text-3 transition-colors hover:border-control hover:text-text"
       >
         ✕
       </button>
@@ -158,19 +158,19 @@ export function RecursivePreviewCardBody({
       <div className="space-y-3.5 p-4 text-xs">
         <div className="flex flex-wrap items-center gap-1.5">
           {dateInfo.isUndated ? (
-            <span className="font-mono-num rounded-[2px] border border-dashed border-accent/60 bg-[var(--accent-soft)] px-2 py-0.5 text-[11px] text-accent-soft-text">
+            <span className="font-mono-num rounded-[5px] border border-dashed border-accent/60 bg-[var(--accent-soft)] px-2 py-0.5 text-[11px] text-accent-soft-text">
               {dateInfo.text}
             </span>
           ) : (
-            <span className="font-mono-num rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-[11px] text-text">
+            <span className="font-mono-num rounded-[5px] border border-border bg-surface-2 px-2 py-0.5 text-[11px] text-text">
               {dateInfo.text}
             </span>
           )}
-          <span className="font-mono-num rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-[11px] text-text-2">
+          <span className="font-mono-num rounded-[5px] border border-border bg-surface-2 px-2 py-0.5 text-[11px] text-text-2">
             {readingMinutes(art.est_minutes, art.char_count)}
           </span>
           {hLabel ? (
-            <span className="rounded-[2px] bg-[var(--read-soft)] px-2 py-0.5 text-[11px] font-medium text-read-soft-text">
+            <span className="rounded-[5px] bg-[var(--read-soft)] px-2 py-0.5 text-[11px] font-medium text-read-soft-text">
               {hLabel}
             </span>
           ) : null}
@@ -236,7 +236,7 @@ export function RecursivePreviewCardBody({
                       sourceArticleId: art.id,
                     });
                   }}
-                  className="rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-[11.5px] text-text transition-colors hover:border-accent hover:text-accent"
+                  className="rounded-[5px] border border-border bg-surface-2 px-2 py-0.5 text-[11.5px] text-text transition-colors hover:border-accent hover:text-accent"
                 >
                   {m} ↗
                 </button>
@@ -246,7 +246,7 @@ export function RecursivePreviewCardBody({
         ) : null}
 
         {scenarios.length ? (
-          <div className="rounded-[3px] border-l-2 border-accent bg-surface-2/80 px-3 py-2">
+          <div className="rounded-[6px] border-l-2 border-accent bg-surface-2/80 px-3 py-2">
             <p className="font-mono-num mb-1 text-[10.5px] tracking-[0.06em] text-text-3">
               何时值得花时间读这篇
             </p>
@@ -269,7 +269,7 @@ export function RecursivePreviewCardBody({
                   e.stopPropagation();
                   onDrill({ kind: "tag", id: tid });
                 }}
-                className="font-mono-num rounded-[2px] border border-border px-2 py-0.5 text-[11px] text-text-3 hover:border-accent hover:text-accent"
+                className="font-mono-num rounded-[5px] border border-border px-2 py-0.5 text-[11px] text-text-3 transition-colors hover:border-accent hover:text-accent"
               >
                 #{corpus.tagById[tid]?.name || tid}
               </button>
@@ -279,7 +279,7 @@ export function RecursivePreviewCardBody({
                 key={did}
                 href={`/dilemmas/${did}/`}
                 onClick={onNavigateClose}
-                className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-[11px] text-text-2 no-underline hover:text-accent"
+                className="rounded-[5px] bg-surface-2 px-2 py-0.5 text-[11px] text-text-2 no-underline hover:text-accent"
               >
                 {corpus.dilemmas[did]?.name || did}
               </SmartLink>
@@ -293,7 +293,7 @@ export function RecursivePreviewCardBody({
               type="button"
               onClick={() => toggleWantToRead(art.id, art.title)}
               aria-pressed={isWant}
-              className={`min-h-8 rounded-[3px] border px-2.5 text-xs transition-colors ${
+              className={`min-h-8 rounded-[6px] border px-2.5 text-xs transition-colors ${
                 isWant
                   ? "border-accent bg-[var(--accent-soft)] font-medium text-accent-soft-text"
                   : "border-border bg-bg text-text-2 hover:border-control hover:text-text"
@@ -305,7 +305,7 @@ export function RecursivePreviewCardBody({
               type="button"
               onClick={() => toggleReadArticleCached(art.id)}
               aria-pressed={isRead}
-              className={`min-h-8 rounded-[3px] border px-2.5 text-xs transition-colors ${
+              className={`min-h-8 rounded-[6px] border px-2.5 text-xs transition-colors ${
                 isRead
                   ? "border-read/50 bg-[var(--read-soft)] font-medium text-read-soft-text"
                   : "border-border bg-bg text-text-2 hover:border-control hover:text-text"
@@ -320,7 +320,7 @@ export function RecursivePreviewCardBody({
               href={art.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-8 items-center gap-1 rounded-[3px] bg-accent px-3 py-1 text-xs font-medium text-accent-fg no-underline hover:opacity-90"
+              className="inline-flex min-h-8 items-center gap-1 rounded-[6px] bg-accent px-3 py-1 text-xs font-medium text-accent-fg no-underline hover:opacity-90"
             >
               <span>前往原文学习 ↗</span>
             </a>
@@ -378,7 +378,7 @@ export function RecursivePreviewCardBody({
               {a.lens.map((l) => (
                 <span
                   key={l}
-                  className="rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-[11.5px] text-text"
+                  className="rounded-[5px] border border-border bg-surface-2 px-2 py-0.5 text-[11.5px] text-text"
                 >
                   {l}
                 </span>
@@ -388,7 +388,7 @@ export function RecursivePreviewCardBody({
         ) : null}
 
         {a.quote_hook ? (
-          <blockquote className="rounded-[2px] border-l-2 border-accent bg-surface-2/80 px-3 py-2 text-text">
+          <blockquote className="rounded-[6px] border-l-2 border-accent bg-surface-2/80 px-3 py-2 text-text">
             “{a.quote_hook}”
           </blockquote>
         ) : null}
@@ -422,7 +422,7 @@ export function RecursivePreviewCardBody({
                       e.stopPropagation();
                       onDrill({ kind: "article", id: art.id });
                     }}
-                    className="flex w-full items-baseline justify-between gap-2 rounded-[2px] border border-border bg-bg px-2.5 py-2 text-left transition-colors hover:border-accent"
+                    className="flex w-full items-baseline justify-between gap-2 rounded-[6px] border border-border bg-bg px-2.5 py-2 text-left transition-colors hover:border-accent"
                   >
                     <span className="gwern-trigger font-medium text-text">
                       《{art.title}》
@@ -441,7 +441,7 @@ export function RecursivePreviewCardBody({
           <button
             type="button"
             onClick={() => toggleRoundtableSeatWithToast(a.id, a.name)}
-            className={`min-h-8 rounded-[3px] border px-2.5 text-xs transition-colors ${
+            className={`min-h-8 rounded-[6px] border px-2.5 text-xs transition-colors ${
               isSeated
                 ? "border-accent bg-accent font-medium text-accent-fg"
                 : "border-accent/60 bg-[var(--accent-soft)] font-medium text-accent-soft-text hover:bg-accent hover:text-accent-fg"
@@ -507,7 +507,7 @@ export function RecursivePreviewCardBody({
             return (
               <div
                 key={art.id}
-                className="rounded-[2px] border border-border bg-bg p-2.5"
+                className="rounded-[6px] border border-border bg-bg p-2.5"
               >
                 <div className="flex items-start justify-between gap-2">
                   <button
@@ -522,7 +522,7 @@ export function RecursivePreviewCardBody({
                     《{art.title}》
                   </button>
                   <span
-                    className={`shrink-0 rounded-[2px] px-1.5 py-0.5 text-[10px] ${
+                    className={`shrink-0 rounded-[4px] px-1.5 py-0.5 text-[10px] ${
                       isExact
                         ? "bg-[var(--accent-soft)] text-accent-soft-text"
                         : "bg-surface-2 text-text-3"
@@ -600,7 +600,7 @@ export function RecursivePreviewCardBody({
           return (
             <div
               key={art.id}
-              className="rounded-[2px] border border-border bg-bg p-2.5"
+              className="rounded-[6px] border border-border bg-bg p-2.5"
             >
               <button
                 type="button"

@@ -484,7 +484,7 @@ export function RecursivePreviewProvider({
             type="button"
             data-preview-control="true"
             onClick={() => setLayer2(null)}
-            className="flex w-full shrink-0 items-center justify-between gap-2 rounded-[4px] border border-border bg-surface px-3.5 py-2.5 text-left text-xs font-medium text-text shadow-md"
+            className="flex w-full shrink-0 items-center justify-between gap-2 rounded-[8px] border border-border bg-surface px-3.5 py-2.5 text-left text-xs font-medium text-text shadow-md"
           >
             <span className="truncate">← 返回 L1 预判：{layer1Label}</span>
             <span className="font-mono-num shrink-0 text-[10.5px] text-accent">

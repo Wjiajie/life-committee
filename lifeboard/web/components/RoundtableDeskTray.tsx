@@ -76,7 +76,7 @@ export function RoundtableDeskTray() {
   return (
     <aside
       aria-label="董事会圆桌席位托盘"
-      className="no-print fixed inset-x-0 bottom-0 z-40 border-t border-border bg-surface/95 shadow-[0_-8px_32px_rgba(0,0,0,0.16)] backdrop-blur-md"
+      className="no-print fixed inset-x-0 bottom-0 z-40 border-t border-border bg-surface/95 shadow-[0_-8px_32px_rgba(58,47,39,0.14)] backdrop-blur-md"
     >
       <div className="mx-auto max-w-6xl px-4">
         <div className="flex min-h-12 items-center justify-between gap-2 py-2">
@@ -92,7 +92,7 @@ export function RoundtableDeskTray() {
                 董事会圆桌
               </span>
               <span className="font-serif-display sm:hidden">圆桌</span>
-              <span className="font-mono-num shrink-0 rounded-[2px] border border-accent/50 bg-[var(--accent-soft)] px-1.5 py-0.5 text-[11px] text-accent-soft-text">
+              <span className="font-mono-num shrink-0 rounded-[5px] border border-accent/50 bg-[var(--accent-soft)] px-1.5 py-0.5 text-[11px] text-accent-soft-text">
                 <span className="hidden sm:inline">
                   {seats.length} / {MAX_ROUNDTABLE_SEATS} 席
                 </span>
@@ -108,7 +108,7 @@ export function RoundtableDeskTray() {
                 return (
                   <span
                     key={s.id}
-                    className="inline-flex shrink-0 items-center gap-1 rounded-[2px] border border-border bg-bg px-1.5 py-0.5 text-[11px] text-text-2"
+                    className="inline-flex shrink-0 items-center gap-1 rounded-[5px] border border-border bg-bg px-1.5 py-0.5 text-[11px] text-text-2"
                   >
                     {a ? (
                       <Mark
@@ -125,7 +125,7 @@ export function RoundtableDeskTray() {
                 );
               })}
               {seats.length > 5 ? (
-                <span className="font-mono-num shrink-0 rounded-[2px] border border-border bg-surface-2 px-1.5 py-0.5 text-[10.5px] text-text-3">
+                <span className="font-mono-num shrink-0 rounded-[5px] border border-border bg-surface-2 px-1.5 py-0.5 text-[10.5px] text-text-3">
                   +{seats.length - 5}
                 </span>
               ) : null}
@@ -141,13 +141,13 @@ export function RoundtableDeskTray() {
             <button
               type="button"
               onClick={openBackupCenter}
-              className="hidden min-h-8 items-center rounded-[3px] border border-border bg-bg px-2.5 text-xs text-text-2 hover:border-control hover:text-text sm:inline-flex"
+              className="hidden min-h-8 items-center rounded-[6px] border border-border bg-bg px-2.5 text-xs text-text-2 transition-colors hover:border-control hover:text-text sm:inline-flex"
             >
               本地备份
             </button>
             <Link
               href="/board/"
-              className="inline-flex min-h-8 items-center whitespace-nowrap rounded-[3px] border border-border bg-bg px-2 text-xs text-text-2 no-underline hover:border-control hover:text-text sm:px-2.5"
+              className="inline-flex min-h-8 items-center whitespace-nowrap rounded-[6px] border border-border bg-bg px-2 text-xs text-text-2 no-underline transition-colors hover:border-control hover:text-text sm:px-2.5"
             >
               <span className="hidden sm:inline">圆桌议事厅 →</span>
               <span className="sm:hidden">议事厅 →</span>

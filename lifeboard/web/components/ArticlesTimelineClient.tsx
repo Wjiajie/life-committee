@@ -290,13 +290,18 @@ function ArticlesTimelineInner({
   return (
     <div className="mx-auto max-w-6xl px-5 pb-16 pt-10">
       <header className="border-b border-border pb-6">
-        <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
-          ARTICLES TIMELINE · REVERSE CHRONOLOGICAL
+        <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
+          ARTICLES TIMELINE · 严格按发表日期倒序
         </p>
-        <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
-          <h1 className="font-serif-display text-3xl font-bold tracking-tight text-text sm:text-4xl">
-            文章时间线
-          </h1>
+        <div className="mt-1.5 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h1 className="font-serif-display text-3xl font-bold tracking-[0.04em] text-text sm:text-4xl">
+              文章时间线
+            </h1>
+            <p className="mt-2 max-w-2xl text-sm text-text-2">
+              按时间线或仿真书桌便利贴墙阅览全部高半衰期长文，支持按思维模型、受控标签与困境组合检索。
+            </p>
+          </div>
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <div
               role="group"
@@ -358,7 +363,7 @@ function ArticlesTimelineInner({
                   setVisibleCount(PAGE_SIZE);
                 }}
                 placeholder="搜索标题、思维模型（如：第一性原理）、作者或场景…"
-                className="min-h-10 w-full rounded-[3px] border border-control bg-surface px-3.5 py-2 text-sm text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
+                className="min-h-10 w-full rounded-[6px] border border-control bg-surface px-3.5 py-2 text-sm text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
               />
             </div>
 
@@ -374,7 +379,7 @@ function ArticlesTimelineInner({
                   setDilemmaId(e.target.value);
                   setVisibleCount(PAGE_SIZE);
                 }}
-                className="min-h-10 w-full rounded-[3px] border border-border bg-surface px-3 py-2 text-xs text-text focus:border-accent focus:outline-none"
+                className="min-h-10 w-full rounded-[6px] border border-border bg-surface px-3 py-2 text-xs text-text focus:border-accent focus:outline-none"
               >
                 <option value="all">全部 {dilemmaCount} 项困境</option>
                 {groups.map((g) => (
@@ -393,7 +398,7 @@ function ArticlesTimelineInner({
             <div
               role="group"
               aria-label="按帮助类型筛选"
-              className="flex flex-wrap items-center gap-1 rounded-[3px] border border-border bg-surface-2 p-1 lg:col-span-4"
+              className="flex flex-wrap items-center gap-1 rounded-[6px] border border-border bg-surface-2 p-1 lg:col-span-4"
             >
               {HELP_FILTERS.map((hf) => {
                 const active = helpType === hf.id;
@@ -406,7 +411,7 @@ function ArticlesTimelineInner({
                       setHelpType(hf.id);
                       setVisibleCount(PAGE_SIZE);
                     }}
-                    className={`min-h-8 flex-1 rounded-[2px] px-2 text-xs whitespace-nowrap transition-colors ${
+                    className={`min-h-8 flex-1 rounded-[5px] px-2 text-xs whitespace-nowrap transition-colors ${
                       active
                         ? "bg-surface font-medium text-text shadow-none"
                         : "text-text-2 hover:text-text"
@@ -431,7 +436,7 @@ function ArticlesTimelineInner({
                 setTagId("all");
                 setVisibleCount(PAGE_SIZE);
               }}
-              className={`min-h-7 rounded-[2px] border px-2.5 text-xs transition-colors ${
+              className={`min-h-7 rounded-[6px] border px-2.5 text-xs transition-colors ${
                 tagId === "all"
                   ? "border-accent/40 bg-[var(--accent-soft)] font-medium text-accent-soft-text"
                   : "border-border bg-surface text-text-2 hover:border-control hover:text-text"
@@ -451,7 +456,7 @@ function ArticlesTimelineInner({
                     setVisibleCount(PAGE_SIZE);
                   }}
                   title={t.description}
-                  className={`min-h-7 rounded-[2px] border px-2.5 text-xs transition-colors ${
+                  className={`min-h-7 rounded-[6px] border px-2.5 text-xs transition-colors ${
                     active
                       ? "border-accent/40 bg-[var(--accent-soft)] font-medium text-accent-soft-text"
                       : "border-border bg-surface-2 text-text-2 hover:border-control hover:text-text"
@@ -492,7 +497,7 @@ function ArticlesTimelineInner({
                     setReadFilter(opt.id);
                     setVisibleCount(PAGE_SIZE);
                   }}
-                  className={`min-h-7 rounded-[2px] border px-2.5 transition-colors ${
+                  className={`min-h-7 rounded-[6px] border px-2.5 transition-colors ${
                     readFilter === opt.id
                       ? "border-text bg-text font-medium text-bg"
                       : "border-border bg-surface text-text-2 hover:border-control"
@@ -520,7 +525,7 @@ function ArticlesTimelineInner({
       {fullLoadError ? (
         <div
           role="status"
-          className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-[3px] border border-accent/45 bg-[var(--accent-soft)] px-4 py-2.5 text-xs"
+          className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-[8px] border border-accent/45 bg-[var(--accent-soft)] px-4 py-2.5 text-xs"
         >
           <span className="text-text">{fullLoadError}</span>
           <button
@@ -606,7 +611,7 @@ function ArticlesTimelineInner({
               <div key={art.id}>
                 {showUndatedBanner ? (
                   <div className="mb-4 mt-6 flex flex-wrap items-center gap-3 border-t border-border pt-6">
-                    <span className="font-mono-num rounded-[4px] border border-dashed border-control px-2.5 py-1 text-xs text-text-2">
+                    <span className="font-mono-num rounded-[6px] border border-dashed border-control px-2.5 py-1 text-xs text-text-2">
                       源站未标日期
                     </span>
                     <span className="text-xs text-text-3">
@@ -622,7 +627,7 @@ function ArticlesTimelineInner({
                       {dateInfo.isUndated ? (
                         <span
                           title={art.date_note || "源站未标注明确日期"}
-                          className="font-mono-num inline-flex w-fit rounded-[2px] border border-dashed border-control px-2 py-0.5 text-xs text-text-3"
+                          className="font-mono-num inline-flex w-fit rounded-[5px] border border-dashed border-control px-2 py-0.5 text-xs text-text-3"
                         >
                           {dateInfo.text}
                         </span>
@@ -635,7 +640,7 @@ function ArticlesTimelineInner({
                         </time>
                       )}
                       {art.is_signature ? (
-                        <span className="rounded-[2px] bg-[var(--accent-soft)] px-2 py-0.5 text-xs font-medium text-accent-soft-text">
+                        <span className="rounded-[5px] bg-[var(--accent-soft)] px-2 py-0.5 text-xs font-medium text-accent-soft-text">
                           代表篇
                         </span>
                       ) : null}
@@ -673,7 +678,7 @@ function ArticlesTimelineInner({
                             href={art.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="ml-2 inline-flex items-center rounded-[2px] border border-border bg-bg px-2 py-0.5 align-middle text-xs font-normal text-text-2 no-underline transition-colors hover:border-accent hover:text-accent"
+                            className="ml-2 inline-flex items-center rounded-[5px] border border-border bg-bg px-2 py-0.5 align-middle text-xs font-normal text-text-2 no-underline transition-colors hover:border-accent hover:text-accent"
                           >
                             <span>原文</span>
                             <span aria-hidden="true" className="ml-1">
@@ -685,7 +690,7 @@ function ArticlesTimelineInner({
                       </h2>
                       <div className="flex shrink-0 flex-wrap items-center gap-1.5">
                         {hLabel ? (
-                          <span className="rounded-[2px] bg-surface-2 px-2 py-1 text-xs text-text-2">
+                          <span className="rounded-[5px] bg-surface-2 px-2 py-1 text-xs text-text-2">
                             {hLabel}
                           </span>
                         ) : null}
@@ -693,7 +698,7 @@ function ArticlesTimelineInner({
                           type="button"
                           onClick={() => toggleWantToRead(art.id, art.title)}
                           aria-pressed={wantSet.has(art.id)}
-                          className={`inline-flex min-h-8 items-center rounded-[3px] border px-2 text-xs transition-colors ${
+                          className={`inline-flex min-h-8 items-center rounded-[6px] border px-2.5 text-xs transition-colors ${
                             wantSet.has(art.id)
                               ? "border-accent bg-[var(--accent-soft)] font-medium text-accent-soft-text"
                               : "border-border bg-bg text-text-2 hover:border-control hover:text-text"
@@ -735,7 +740,7 @@ function ArticlesTimelineInner({
 
                     {/* 决策适用场景 */}
                     {art.decision_scenarios.length ? (
-                      <div className="rounded-[3px] border-l-2 border-control bg-surface-2 px-3.5 py-2.5 text-xs leading-relaxed text-text-2">
+                      <div className="rounded-[6px] border-l-2 border-control bg-surface-2 px-3.5 py-2.5 text-xs leading-relaxed text-text-2">
                         <span className="font-medium text-text">适用场景：</span>
                         {art.decision_scenarios.join("；")}
                       </div>
@@ -751,7 +756,7 @@ function ArticlesTimelineInner({
                             setTagId(tagId === tid ? "all" : tid);
                             setVisibleCount(PAGE_SIZE);
                           }}
-                          className={`font-mono-num rounded-[2px] border px-2 py-0.5 text-xs transition-colors ${
+                          className={`font-mono-num rounded-[5px] border px-2 py-0.5 text-xs transition-colors ${
                             tagId === tid
                               ? "border-accent/40 bg-[var(--accent-soft)] text-accent-soft-text"
                               : "border-border text-text-3 hover:border-control hover:text-text"
@@ -764,7 +769,7 @@ function ArticlesTimelineInner({
                         <SmartLink
                           key={did}
                           href={`/dilemmas/${did}/`}
-                          className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-xs text-text-2 no-underline hover:text-accent"
+                          className="rounded-[5px] bg-surface-2 px-2 py-0.5 text-xs text-text-2 no-underline hover:text-accent"
                         >
                           {dilemmaNames[did] || did}
                         </SmartLink>

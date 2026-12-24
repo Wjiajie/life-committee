@@ -7,7 +7,11 @@ import {
   type LandingMemberSpotlight,
 } from "@/components/home/LandingMemberDialog";
 import { resolveAvatarWebp } from "@/lib/avatar-sources";
-import type { HomeShowcaseData, ShowcaseMemberChip } from "@/lib/home-showcase";
+import {
+  computeDriftItemFrame,
+  type HomeShowcaseData,
+  type ShowcaseMemberChip,
+} from "@/lib/home-showcase";
 
 type Props = {
   driftMembers: ShowcaseMemberChip[];
@@ -156,74 +160,115 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
     const stage = stageRef.current;
     if (!stage) return;
 
-    const reducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)",
-    ).matches;
+    const reducedMotion =
+      prefersReducedMotion ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let rafId = 0;
+    let relayoutRafId = 0;
     let lastTs = performance.now();
     let inView = true;
+
+    const applyLayout = (dt: number, allowAdvance: boolean) => {
+      const w = stage.clientWidth;
+      const h = stage.clientHeight;
+      if (w <= 0 || h <= 0) return;
+
+      const shouldAdvance =
+        allowAdvance &&
+        !reducedMotion &&
+        !hoverPauseRef.current &&
+        !userPausedRef.current;
+
+      nodes.forEach((node, idx) => {
+        if (shouldAdvance) {
+          node.t = (node.t + dt * node.speed) % 1;
+        }
+        const heightRatio = node.kind === "celestial" ? node.ratio : 1.25;
+        const frame = computeDriftItemFrame({
+          kind: node.kind,
+          size: node.size,
+          heightRatio,
+          angle: node.angle,
+          t: node.t,
+          stageWidth: w,
+          stageHeight: h,
+        });
+
+        const el = itemRefs.current[idx];
+        if (!el) return;
+
+        el.style.transform = `translate3d(${frame.translateX.toFixed(1)}px, ${frame.translateY.toFixed(1)}px, 0) scale(${frame.scale.toFixed(3)})`;
+        el.style.opacity = frame.finalOpacity.toFixed(3);
+        el.style.zIndex = String(frame.zIndex);
+
+        const btn = el.firstElementChild as HTMLElement | null;
+        if (btn && node.kind === "member") {
+          const isFocused = document.activeElement === btn;
+          const canInteract = frame.interactive || isFocused;
+          el.style.visibility =
+            frame.visible || isFocused ? "visible" : "hidden";
+          btn.style.pointerEvents = frame.interactive ? "auto" : "none";
+          btn.tabIndex = canInteract ? 0 : -1;
+          if (canInteract) {
+            btn.removeAttribute("aria-hidden");
+          } else {
+            btn.setAttribute("aria-hidden", "true");
+          }
+        } else {
+          el.style.visibility = frame.visible ? "visible" : "hidden";
+        }
+      });
+    };
+
+    const scheduleStaticRelayout = () => {
+      if (relayoutRafId !== 0) return;
+      relayoutRafId = window.requestAnimationFrame(() => {
+        relayoutRafId = 0;
+        applyLayout(0, false);
+      });
+    };
 
     const io =
       typeof IntersectionObserver !== "undefined"
         ? new IntersectionObserver(
             (entries) => {
               inView = entries.some((e) => e.isIntersecting);
+              if (inView && reducedMotion) {
+                scheduleStaticRelayout();
+              }
             },
             { threshold: 0.02 },
           )
         : null;
     io?.observe(stage);
 
+    const ro =
+      typeof ResizeObserver !== "undefined"
+        ? new ResizeObserver(() => {
+            if (reducedMotion || userPausedRef.current || !inView) {
+              scheduleStaticRelayout();
+            }
+          })
+        : null;
+    ro?.observe(stage);
+
+    const onWindowResize = () => {
+      if (reducedMotion || userPausedRef.current || !inView) {
+        scheduleStaticRelayout();
+      }
+    };
+    window.addEventListener("resize", onWindowResize, { passive: true });
+
+    let hasInitialPaint = false;
     const renderFrame = (ts: number) => {
       const dt = Math.min(0.05, Math.max(0, (ts - lastTs) / 1000));
       lastTs = ts;
 
-      if (inView) {
-        const w = stage.clientWidth;
-        const h = stage.clientHeight;
-        const maxDist = Math.hypot(w, h) * 0.58;
-        const shouldAdvance =
-          !reducedMotion && !hoverPauseRef.current && !userPausedRef.current;
-
-        nodes.forEach((node, idx) => {
-          if (shouldAdvance) {
-            node.t = (node.t + dt * node.speed) % 1;
-          }
-          const t = node.t;
-          const eased = t * t * 0.58 + t * 0.42;
-          const dist = 28 + eased * maxDist;
-          const aspectX = w >= h ? 1.12 : 0.76;
-          const aspectY = w >= h ? 0.74 : 1.04;
-          const cx = w / 2 + Math.cos(node.angle) * dist * aspectX;
-          const cy = h / 2 + Math.sin(node.angle) * dist * aspectY;
-          const scale = 0.18 + eased * 1.24;
-          const halfW = (node.size * scale) / 2;
-          const halfH =
-            (node.size * (node.kind === "celestial" ? node.ratio : 1.25) * scale) /
-            2;
-          const margin = Math.min(cx - halfW, w - cx - halfW, cy - halfH, h - cy - halfH);
-          const fade =
-            Math.min(1, t / 0.16) *
-            Math.min(1, (1 - t) / 0.09) *
-            Math.max(0, Math.min(1, margin / 48));
-
-          const el = itemRefs.current[idx];
-          if (!el) return;
-
-          const itemH =
-            node.size * (node.kind === "celestial" ? node.ratio : 1.25);
-          el.style.transform = `translate3d(${(cx - node.size / 2).toFixed(1)}px, ${(cy - itemH / 2).toFixed(1)}px, 0) scale(${scale.toFixed(3)})`;
-          const finalOpacity = fade * (0.34 + 0.66 * Math.min(1, eased * 2.3));
-          el.style.opacity = finalOpacity.toFixed(3);
-          el.style.zIndex = String(Math.round(eased * 100));
-          el.style.visibility = finalOpacity <= 0.01 ? "hidden" : "visible";
-
-          const btn = el.firstElementChild as HTMLElement | null;
-          if (btn && node.kind === "member") {
-            btn.style.pointerEvents =
-              scale * node.size < 42 || fade < 0.22 ? "none" : "auto";
-          }
-        });
+      if (!hasInitialPaint) {
+        hasInitialPaint = true;
+        applyLayout(0, false);
+      } else if (inView) {
+        applyLayout(dt, true);
       }
 
       if (!reducedMotion) {
@@ -234,9 +279,12 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
     rafId = window.requestAnimationFrame(renderFrame);
     return () => {
       window.cancelAnimationFrame(rafId);
+      if (relayoutRafId !== 0) window.cancelAnimationFrame(relayoutRafId);
       io?.disconnect();
+      ro?.disconnect();
+      window.removeEventListener("resize", onWindowResize);
     };
-  }, [nodes]);
+  }, [nodes, prefersReducedMotion]);
 
   const pickRandomMember = useCallback(
     (excludeId?: string) => {
@@ -254,92 +302,7 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
   return (
     <>
       <section className="hero-celestial-stage">
-        {/* 随机漂浮委员肖像与复古天体背景星海 */}
-        <div
-          ref={stageRef}
-          className="hero-drift-layer"
-          aria-label="漂浮的思想者肖像与古典天体"
-        >
-          {nodes.map((node, idx) => {
-            const heightPx = Math.round(
-              node.size * (node.kind === "celestial" ? node.ratio : 1.25),
-            );
-            const widthPx = Math.round(node.size);
-            if (node.kind === "celestial") {
-              return (
-                <div
-                  key={node.key}
-                  ref={(el) => {
-                    itemRefs.current[idx] = el;
-                  }}
-                  className="hero-drift-item"
-                  style={{ width: widthPx, height: heightPx }}
-                  aria-hidden="true"
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={node.src}
-                    alt=""
-                    draggable={false}
-                    data-celestial-tone={node.tone}
-                    className="hero-celestial-img"
-                  />
-                </div>
-              );
-            }
-
-            const webp = resolveAvatarWebp(node.member.avatar);
-            const isHovered = hoveredId === node.member.id;
-            return (
-              <div
-                key={node.key}
-                ref={(el) => {
-                  itemRefs.current[idx] = el;
-                }}
-                className="hero-drift-item"
-                style={{ width: widthPx, height: heightPx }}
-              >
-                <button
-                  type="button"
-                  className={`hero-specimen ${node.tileClass ? `is-framed ${node.tileClass}` : ""}`}
-                  aria-label={`查看委员 ${node.member.name}`}
-                  onPointerEnter={() => {
-                    hoverPauseRef.current = true;
-                    setHoveredId(node.member.id);
-                  }}
-                  onPointerLeave={() => {
-                    hoverPauseRef.current = false;
-                    setHoveredId(null);
-                  }}
-                  onFocus={() => {
-                    hoverPauseRef.current = true;
-                    setHoveredId(node.member.id);
-                  }}
-                  onBlur={() => {
-                    hoverPauseRef.current = false;
-                    setHoveredId(null);
-                  }}
-                  onClick={() => setSpotlight(node.member)}
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={webp?.src128 ?? node.member.avatar ?? ""}
-                    alt=""
-                    draggable={false}
-                    decoding="async"
-                  />
-                  {isHovered ? (
-                    <span className="hero-specimen-caption">
-                      {node.member.name}
-                    </span>
-                  ) : null}
-                </button>
-              </div>
-            );
-          })}
-        </div>
-
-        {/* 中央宣言与行动区 */}
+        {/* 中央宣言与行动区（DOM 首位，确保键盘 Tab 先抵达主行动与暂停控制） */}
         <div className="hero-copy-veil pointer-events-none relative z-[120] mx-auto max-w-3xl px-6 text-center">
           <h1 className="hero-title text-text">
             在思想<span className="whitespace-nowrap">星海中</span>校准坐标，
@@ -387,6 +350,94 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
               <span>{userPaused ? "继续" : "暂停"}</span>
             </button>
           ) : null}
+        </div>
+
+        {/* 随机漂浮委员肖像与复古天体背景星海（仅清晰可见节点进入 Tab 序） */}
+        <div
+          ref={stageRef}
+          role="group"
+          className="hero-drift-layer"
+          aria-label="漂浮的思想者肖像与古典天体"
+        >
+          {nodes.map((node, idx) => {
+            const heightPx = Math.round(
+              node.size * (node.kind === "celestial" ? node.ratio : 1.25),
+            );
+            const widthPx = Math.round(node.size);
+            if (node.kind === "celestial") {
+              return (
+                <div
+                  key={node.key}
+                  ref={(el) => {
+                    itemRefs.current[idx] = el;
+                  }}
+                  className="hero-drift-item"
+                  style={{ width: widthPx, height: heightPx }}
+                  aria-hidden="true"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={node.src}
+                    alt=""
+                    draggable={false}
+                    data-celestial-tone={node.tone}
+                    className="hero-celestial-img"
+                  />
+                </div>
+              );
+            }
+
+            const webp = resolveAvatarWebp(node.member.avatar);
+            const isHovered = hoveredId === node.member.id;
+            return (
+              <div
+                key={node.key}
+                ref={(el) => {
+                  itemRefs.current[idx] = el;
+                }}
+                className="hero-drift-item"
+                style={{ width: widthPx, height: heightPx }}
+              >
+                <button
+                  type="button"
+                  tabIndex={-1}
+                  aria-hidden="true"
+                  className={`hero-specimen ${node.tileClass ? `is-framed ${node.tileClass}` : ""}`}
+                  aria-label={`查看委员 ${node.member.name}`}
+                  onPointerEnter={() => {
+                    hoverPauseRef.current = true;
+                    setHoveredId(node.member.id);
+                  }}
+                  onPointerLeave={() => {
+                    hoverPauseRef.current = false;
+                    setHoveredId(null);
+                  }}
+                  onFocus={() => {
+                    hoverPauseRef.current = true;
+                    setHoveredId(node.member.id);
+                  }}
+                  onBlur={() => {
+                    hoverPauseRef.current = false;
+                    setHoveredId(null);
+                  }}
+                  onClick={() => setSpotlight(node.member)}
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={webp?.src128 ?? node.member.avatar ?? ""}
+                    alt=""
+                    draggable={false}
+                    decoding="async"
+                  />
+                  {isHovered ? (
+                    <span className="hero-specimen-caption">
+                      {node.member.name}
+                    </span>
+                  ) : null}
+                </button>
+              </div>
+            );
+          })}
         </div>
       </section>
 

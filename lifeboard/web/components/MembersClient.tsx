@@ -273,18 +273,23 @@ export function MembersClient({
     <div className="mx-auto max-w-6xl px-5 pb-16 pt-10">
       <header className="border-b border-border pb-6">
         <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
-          COMMITTEE ATLAS
+          COMMITTEE ATLAS · {totalAuthorCount} 位跨领域思想者
         </p>
-        <div className="mt-2 flex flex-wrap items-end justify-between gap-4">
-          <div className="flex flex-wrap items-baseline gap-3">
-            <h1 className="font-serif-display text-3xl font-bold tracking-tight text-text sm:text-4xl">
-              委员会图谱
-            </h1>
-            <span className="font-mono-num rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-xs text-text-2">
-              {hasActiveFilters && isHydratingFull
-                ? `检索全库中… / ${totalAuthorCount}`
-                : `${hasActiveFilters || fullAuthors ? filtered.length : totalAuthorCount} / ${totalAuthorCount}`}
-            </span>
+        <div className="mt-1.5 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <div className="flex flex-wrap items-baseline gap-3">
+              <h1 className="font-serif-display text-3xl font-bold tracking-[0.04em] text-text sm:text-4xl">
+                委员会图谱
+              </h1>
+              <span className="font-mono-num rounded-[6px] border border-border bg-surface px-2.5 py-0.5 text-xs text-text-2">
+                {hasActiveFilters && isHydratingFull
+                  ? `检索全库中… / ${totalAuthorCount}`
+                  : `${hasActiveFilters || fullAuthors ? filtered.length : totalAuthorCount} / ${totalAuthorCount}`}
+              </span>
+            </div>
+            <p className="mt-2 max-w-2xl text-sm text-text-2">
+              按困境、受控思维标签与最新收录检索全部跨领域智者，悬停姓名可原地展开双层档案卡。
+            </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
@@ -298,13 +303,13 @@ export function MembersClient({
             <div
               role="group"
               aria-label="视图切换"
-              className="inline-flex rounded-[3px] border border-border bg-surface-2 p-0.5 text-xs"
+              className="inline-flex rounded-[6px] border border-border bg-surface-2 p-0.5 text-xs"
             >
               <button
                 type="button"
                 onClick={() => setViewMode("gallery")}
                 aria-pressed={viewMode === "gallery"}
-                className={`inline-flex min-h-8 items-center gap-1.5 rounded-[2px] px-3 transition-colors ${
+                className={`inline-flex min-h-8 items-center gap-1.5 rounded-[5px] px-3 transition-colors ${
                   viewMode === "gallery"
                     ? "bg-surface font-medium text-text"
                     : "text-text-2 hover:text-text"
@@ -317,7 +322,7 @@ export function MembersClient({
                 type="button"
                 onClick={() => setViewMode("index")}
                 aria-pressed={viewMode === "index"}
-                className={`inline-flex min-h-8 items-center gap-1.5 rounded-[2px] px-3 transition-colors ${
+                className={`inline-flex min-h-8 items-center gap-1.5 rounded-[5px] px-3 transition-colors ${
                   viewMode === "index"
                     ? "bg-surface font-medium text-text"
                     : "text-text-2 hover:text-text"
@@ -351,7 +356,7 @@ export function MembersClient({
                 setQuery(e.target.value);
                 setVisibleCount(PAGE_SIZE);
               }}
-              className="min-h-10 w-full rounded-[3px] border border-control bg-surface py-2 pl-9 pr-3.5 text-sm text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
+              className="min-h-10 w-full rounded-[6px] border border-control bg-surface py-2 pl-9 pr-3.5 text-sm text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
             />
           </div>
 
@@ -366,7 +371,7 @@ export function MembersClient({
                 setDilemmaId(e.target.value);
                 setVisibleCount(PAGE_SIZE);
               }}
-              className="min-h-10 rounded-[3px] border border-border bg-surface px-3 py-2 text-xs text-text"
+              className="min-h-10 rounded-[6px] border border-border bg-surface px-3 py-2 text-xs text-text focus:border-accent focus:outline-none"
             >
               <option value="all">全部 {dilemmaTotal} 项困境</option>
               {groups.map((g) => (
@@ -390,7 +395,7 @@ export function MembersClient({
                 setTagId(e.target.value);
                 setVisibleCount(PAGE_SIZE);
               }}
-              className="min-h-10 rounded-[3px] border border-border bg-surface px-3 py-2 text-xs text-text"
+              className="min-h-10 rounded-[6px] border border-border bg-surface px-3 py-2 text-xs text-text focus:border-accent focus:outline-none"
             >
               <option value="all">全部 {tags.length} 个标签</option>
               {tagsByCategory.map(([cat, list]) => (
@@ -415,7 +420,7 @@ export function MembersClient({
                 setSortBy(v);
                 if (v === "shuffle") setShuffleSeed((s) => s + 1);
               }}
-              className="min-h-10 rounded-[3px] border border-border bg-surface px-3 py-2 text-xs text-text"
+              className="min-h-10 rounded-[6px] border border-border bg-surface px-3 py-2 text-xs text-text focus:border-accent focus:outline-none"
             >
               <option value="featured">精选优先</option>
               <option value="latest">按最新收录文章</option>
@@ -428,7 +433,7 @@ export function MembersClient({
               <button
                 type="button"
                 onClick={() => setShuffleSeed((s) => s + 1)}
-                className="inline-flex min-h-10 items-center gap-1 rounded-[3px] border border-border px-2.5 text-xs text-text-2 hover:border-control hover:text-text"
+                className="inline-flex min-h-10 items-center gap-1 rounded-[6px] border border-border bg-surface px-2.5 text-xs text-text-2 transition-colors hover:border-control hover:text-text"
               >
                 <IconShuffle size={13} />
                 <span>重排</span>
@@ -445,10 +450,10 @@ export function MembersClient({
               setVisibleCount(PAGE_SIZE);
             }}
             aria-pressed={onlyPortrait}
-            className={`inline-flex min-h-8 items-center gap-1.5 rounded-[3px] border px-3 transition-colors ${
+            className={`inline-flex min-h-8 items-center gap-1.5 rounded-[6px] border px-3 transition-colors ${
               onlyPortrait
                 ? "border-text bg-text font-medium text-bg"
-                : "border-border text-text-2 hover:border-control hover:text-text"
+                : "border-border bg-surface/65 text-text-2 hover:border-control hover:text-text"
             }`}
           >
             <IconUser size={13} />
@@ -461,10 +466,10 @@ export function MembersClient({
               setVisibleCount(PAGE_SIZE);
             }}
             aria-pressed={onlySeated}
-            className={`inline-flex min-h-8 items-center gap-1.5 rounded-[3px] border px-3 transition-colors ${
+            className={`inline-flex min-h-8 items-center gap-1.5 rounded-[6px] border px-3 transition-colors ${
               onlySeated
                 ? "border-accent bg-accent font-medium text-accent-fg"
-                : "border-border text-text-2 hover:border-control hover:text-text"
+                : "border-border bg-surface/65 text-text-2 hover:border-control hover:text-text"
             }`}
           >
             <IconRoundtable size={13} />
@@ -479,10 +484,10 @@ export function MembersClient({
               setVisibleCount(PAGE_SIZE);
             }}
             aria-pressed={onlySaved}
-            className={`inline-flex min-h-8 items-center gap-1.5 rounded-[3px] border px-3 transition-colors ${
+            className={`inline-flex min-h-8 items-center gap-1.5 rounded-[6px] border px-3 transition-colors ${
               onlySaved
                 ? "border-text bg-text font-medium text-bg"
-                : "border-border text-text-2 hover:border-control hover:text-text"
+                : "border-border bg-surface/65 text-text-2 hover:border-control hover:text-text"
             }`}
           >
             <IconBookmark size={13} />
@@ -504,7 +509,7 @@ export function MembersClient({
       {fullLoadError ? (
         <div
           role="status"
-          className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-[3px] border border-accent/45 bg-[var(--accent-soft)] px-4 py-2.5 text-xs"
+          className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-[8px] border border-accent/45 bg-[var(--accent-soft)] px-4 py-2.5 text-xs"
         >
           <span className="text-text">{fullLoadError}</span>
           <button
@@ -627,7 +632,7 @@ export function MembersClient({
           {previewMember ? (
             <aside
               aria-label="委员速览"
-              className="hidden rounded-[3px] border border-border bg-surface p-5 lg:sticky lg:top-20 lg:block"
+              className="hidden rounded-[10px] border border-border bg-surface p-5 shadow-[0_8px_24px_-18px_rgba(58,47,39,0.2)] lg:sticky lg:top-20 lg:block"
             >
               <SmartLink
                 href={`/members/${previewMember.id}/`}
@@ -643,7 +648,7 @@ export function MembersClient({
                   variant="plate"
                 />
               </SmartLink>
-              <h2 className="mt-4 text-lg font-semibold leading-snug text-text">
+              <h2 className="font-serif-display mt-4 text-lg font-semibold leading-snug text-text">
                 {previewMember.name}
               </h2>
               <p className="mt-1 text-xs text-text-2">{previewMember.role}</p>
@@ -652,7 +657,7 @@ export function MembersClient({
                   {previewMember.lens.slice(0, 3).map((l) => (
                     <span
                       key={l}
-                      className="rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-xs text-text-2"
+                      className="rounded-[4px] border border-border bg-surface-2 px-2 py-0.5 text-xs text-text-2"
                     >
                       {l}
                     </span>
@@ -660,7 +665,7 @@ export function MembersClient({
                 </div>
               ) : null}
               {previewMember.quote_hook ? (
-                <blockquote className="mt-3 rounded-[2px] border-l-2 border-accent bg-surface-2 p-3 text-xs leading-relaxed text-text">
+                <blockquote className="mt-3 rounded-[6px] border-l-2 border-accent bg-surface-2 p-3 text-xs leading-relaxed text-text">
                   {previewMember.quote_hook}
                 </blockquote>
               ) : null}
@@ -673,7 +678,7 @@ export function MembersClient({
                 {previewMember.primary_dilemmas.map((did) => (
                   <span
                     key={did}
-                    className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-xs text-text-3"
+                    className="rounded-[4px] bg-surface-2 px-2 py-0.5 text-xs text-text-3"
                   >
                     {dilemmaNames[did] || did}
                   </span>

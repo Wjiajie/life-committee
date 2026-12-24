@@ -66,7 +66,7 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
   }, [searchIndex, searchTerm]);
 
   return (
-    <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-[8px] border border-border bg-surface p-3">
+    <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-[10px] border border-border bg-surface p-3 shadow-[0_6px_18px_-14px_rgba(58,47,39,0.18)]">
       <div
         role="group"
         aria-label="星图模式切换：星域与交战区"
@@ -117,13 +117,13 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
           placeholder={`搜 ${members.length} 位委员`}
-          className="min-h-9 w-full rounded-[3px] border border-border bg-bg py-1.5 pl-8 pr-3 text-xs text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
+          className="min-h-9 w-full rounded-[6px] border border-border bg-bg py-1.5 pl-8 pr-3 text-xs text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
         />
         {searchHits.length > 0 ? (
           <ul
             role="listbox"
             aria-label="星海检索命中"
-            className="absolute left-0 right-0 top-full z-40 mt-1 max-h-60 overflow-y-auto rounded-[3px] border border-border bg-surface p-1 shadow-xl"
+            className="absolute left-0 right-0 top-full z-40 mt-1 max-h-60 overflow-y-auto rounded-[8px] border border-border bg-surface p-1 shadow-xl"
           >
             {searchHits.map((m) => (
               <li key={m.id}>
@@ -133,7 +133,7 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
                     onSelectSearchMember(m.id);
                     setSearchTerm("");
                   }}
-                  className="flex w-full items-center justify-between gap-2 rounded-[2px] px-2.5 py-1.5 text-left text-xs hover:bg-surface-2"
+                  className="flex w-full items-center justify-between gap-2 rounded-[5px] px-2.5 py-1.5 text-left text-xs hover:bg-surface-2"
                 >
                   <span className="truncate font-medium text-text">
                     {m.name}
@@ -157,7 +157,7 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
             type="button"
             aria-pressed={!isCosmic}
             onClick={() => onThemeToggle("archival")}
-            className={`min-h-7 rounded-[4px] px-2.5 text-[11.5px] ${
+            className={`min-h-7 rounded-[5px] px-2.5 text-[11.5px] transition-colors ${
               !isCosmic
                 ? "bg-surface font-medium text-text"
                 : "text-text-3 hover:text-text"
@@ -169,7 +169,7 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
             type="button"
             aria-pressed={isCosmic}
             onClick={() => onThemeToggle("cosmic")}
-            className={`min-h-7 rounded-[4px] px-2.5 text-[11.5px] ${
+            className={`min-h-7 rounded-[5px] px-2.5 text-[11.5px] transition-colors ${
               isCosmic
                 ? "bg-surface font-medium text-text"
                 : "text-text-3 hover:text-text"
@@ -182,7 +182,7 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
         <div
           role="group"
           aria-label="右侧列表与星海扫描排序"
-          className="hidden items-center rounded-[3px] border border-border bg-bg p-0.5 sm:inline-flex"
+          className="hidden items-center rounded-[6px] border border-border bg-bg p-0.5 sm:inline-flex"
         >
           {(
             [
@@ -196,7 +196,7 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
               type="button"
               aria-pressed={sortMode === k}
               onClick={() => onSortModeChange(k)}
-              className={`min-h-7 rounded-[2px] px-2 text-[11px] transition-colors ${
+              className={`min-h-7 rounded-[4px] px-2 text-[11px] transition-colors ${
                 sortMode === k
                   ? "bg-surface-2 font-medium text-text"
                   : "text-text-3 hover:text-text"
@@ -207,7 +207,7 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
           ))}
         </div>
 
-        <div className="hidden items-center rounded-[3px] border border-border bg-bg sm:inline-flex">
+        <div className="hidden items-center rounded-[6px] border border-border bg-bg sm:inline-flex">
           <button
             type="button"
             aria-label="缩小星图"
@@ -235,7 +235,7 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
             setSearchTerm("");
             onResetCamera();
           }}
-          className="min-h-8 rounded-[3px] border border-border bg-bg px-2.5 text-[11.5px] text-text-2 hover:border-accent hover:text-accent"
+          className="min-h-8 rounded-[6px] border border-border bg-bg px-2.5 text-[11.5px] text-text-2 transition-colors hover:border-accent hover:text-accent"
         >
           重置坐标
         </button>
@@ -243,7 +243,7 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
         {!immersive ? (
           <Link
             href="/atlas/"
-            className="inline-flex min-h-8 items-center rounded-[3px] border border-accent/50 bg-[var(--accent-soft)] px-2.5 text-[11.5px] font-medium text-accent-soft-text no-underline hover:opacity-85"
+            className="inline-flex min-h-8 items-center rounded-[6px] border border-accent/50 bg-[var(--accent-soft)] px-2.5 text-[11.5px] font-medium text-accent-soft-text no-underline hover:opacity-85"
           >
             全幅指挥舱 →
           </Link>
@@ -269,7 +269,7 @@ export const StarAtlasQuickLockBar = memo(function StarAtlasQuickLockBar({
   onToggleNodeFocus,
 }: QuickLockProps) {
   return (
-    <div className="rounded-[8px] border border-border bg-surface p-3.5">
+    <div className="rounded-[10px] border border-border bg-surface p-3.5 shadow-[0_6px_18px_-14px_rgba(58,47,39,0.18)]">
       <div className="mb-2 flex items-center justify-between gap-2 text-[11.5px]">
         <span className="font-mono-num text-text-3">
           {mode === "sectors"
@@ -298,7 +298,7 @@ export const StarAtlasQuickLockBar = memo(function StarAtlasQuickLockBar({
                   onClick={() =>
                     onToggleNodeFocus({ type: "sector", id: sec.id })
                   }
-                  className={`min-h-8 rounded-[2px] border px-2.5 text-xs transition-colors ${
+                  className={`min-h-8 rounded-[6px] border px-2.5 text-xs transition-colors ${
                     active
                       ? "border-accent bg-[var(--accent-soft)] font-medium text-accent-soft-text"
                       : "border-border bg-bg text-text-2 hover:border-control hover:text-text"
@@ -321,7 +321,7 @@ export const StarAtlasQuickLockBar = memo(function StarAtlasQuickLockBar({
                   onClick={() =>
                     onToggleNodeFocus({ type: "zone", id: z.id })
                   }
-                  className={`min-h-8 rounded-[2px] border px-2.5 text-xs transition-colors ${
+                  className={`min-h-8 rounded-[6px] border px-2.5 text-xs transition-colors ${
                     active
                       ? "border-accent bg-[var(--accent-soft)] font-medium text-accent-soft-text"
                       : "border-border bg-bg text-text-2 hover:border-control hover:text-text"

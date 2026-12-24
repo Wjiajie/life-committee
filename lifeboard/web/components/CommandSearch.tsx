@@ -397,7 +397,7 @@ export function CommandSearch({
         <button
           type="button"
           onClick={closeModal}
-          className="shrink-0 rounded-[3px] border border-border px-2.5 py-1 font-mono text-xs text-text-3 transition-colors hover:border-control hover:text-text"
+          className="shrink-0 rounded-[6px] border border-border px-2.5 py-1 font-mono text-xs text-text-3 transition-colors hover:border-control hover:text-text"
         >
           Esc
         </button>
@@ -439,7 +439,7 @@ export function CommandSearch({
                     type="button"
                     onMouseEnter={() => setActiveIdx(i)}
                     onClick={() => navigateTo(item.href)}
-                    className={`flex w-full items-center justify-between gap-3 rounded-[3px] px-3 py-2.5 text-left transition-colors ${
+                    className={`flex w-full items-center justify-between gap-3 rounded-[6px] px-3 py-2.5 text-left transition-colors ${
                       active ? "bg-surface-2 text-text" : "text-text-2 hover:bg-surface-2/60"
                     }`}
                   >
@@ -452,7 +452,7 @@ export function CommandSearch({
                       </p>
                     </div>
                     <span
-                      className={`font-mono-num shrink-0 rounded-[2px] border px-2 py-0.5 text-xs ${
+                      className={`font-mono-num shrink-0 rounded-[4px] border px-2 py-0.5 text-xs ${
                         item.kind === "dilemma"
                           ? "border-accent/40 bg-[var(--accent-soft)] text-accent-soft-text"
                           : item.kind === "tag"

@@ -76,7 +76,7 @@ export function SaveButton({
                 ? "已收藏（点击移出）"
                 : "收入我的收藏"
         }
-        className={`inline-flex min-h-8 items-center gap-1.5 rounded-[3px] px-2.5 text-xs ${
+        className={`inline-flex min-h-8 items-center gap-1.5 rounded-[6px] px-2.5 text-xs ${
           showConfirm
             ? "border-2 border-dashed border-accent bg-surface font-semibold text-accent shadow-xs"
             : isSaved

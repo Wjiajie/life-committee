@@ -93,7 +93,7 @@ const StarAtlasListRow = memo(function StarAtlasListRow({
                 {m.name}
               </PreviewTrigger>
               {isPrimaryInZone ? (
-                <span className="shrink-0 rounded-[2px] bg-[var(--accent-soft)] px-1 py-0.2 text-[9.5px] font-medium text-accent-soft-text">
+                <span className="shrink-0 rounded-[4px] bg-[var(--accent-soft)] px-1.5 py-0.5 text-[9.5px] font-medium leading-none text-accent-soft-text">
                   主攻
                 </span>
               ) : null}
@@ -117,7 +117,7 @@ const StarAtlasListRow = memo(function StarAtlasListRow({
         {m.lens.slice(0, 2).map((l) => (
           <span
             key={l}
-            className="shrink-0 rounded-[2px] bg-surface-2 px-1.5 py-0.5 text-[10px] leading-none text-text-2"
+            className="shrink-0 rounded-[4px] bg-surface-2 px-1.5 py-0.5 text-[10px] leading-none text-text-2"
           >
             {l}
           </span>
@@ -236,7 +236,7 @@ export const StarAtlasListPane = memo(function StarAtlasListPane({
   return (
     <aside
       aria-label="星图档案简报舱"
-      className={`mt-3 flex flex-col overflow-hidden rounded-[10px] border border-border bg-surface lg:col-span-5 lg:mt-0 ${
+      className={`mt-3 flex flex-col overflow-hidden rounded-[10px] border border-border bg-surface shadow-[0_8px_24px_-18px_rgba(58,47,39,0.2)] lg:col-span-5 lg:mt-0 ${
         immersive ? "lg:h-[796px]" : "lg:h-[756px]"
       }`}
     >
@@ -276,7 +276,7 @@ export const StarAtlasListPane = memo(function StarAtlasListPane({
                   id: briefingMeta.sector!.id,
                 })
               }
-              className={`rounded-[2px] border px-1.5 py-0.5 text-[10.5px] ${
+              className={`rounded-[5px] border px-2 py-0.5 text-[10.5px] transition-colors ${
                 focus?.type === "sector" && !focus.tagId
                   ? "border-accent bg-[var(--accent-soft)] font-medium text-accent-soft-text"
                   : "border-border bg-bg text-text-2 hover:border-control"
@@ -300,7 +300,7 @@ export const StarAtlasListPane = memo(function StarAtlasListPane({
                       tagId: active ? undefined : tid,
                     })
                   }
-                  className={`rounded-[2px] border px-1.5 py-0.5 text-[10.5px] ${
+                  className={`rounded-[5px] border px-2 py-0.5 text-[10.5px] transition-colors ${
                     active
                       ? "border-accent bg-[var(--accent-soft)] font-medium text-accent-soft-text"
                       : "border-border bg-bg text-text-2 hover:border-control"
@@ -316,7 +316,7 @@ export const StarAtlasListPane = memo(function StarAtlasListPane({
         {/* 交战区专属主攻/侧翼筛选与行动按钮 */}
         {briefingMeta.zone ? (
           <div className="mt-2 flex flex-wrap items-center justify-between gap-2 border-t border-border/80 pt-2">
-            <div className="inline-flex rounded-[2px] border border-border bg-bg p-0.5 text-[10.5px]">
+            <div className="inline-flex rounded-[6px] border border-border bg-bg p-0.5 text-[10.5px]">
               {(
                 [
                   ["all", `全部 ${briefingMeta.zone.allMemberIds.length}`],
@@ -335,7 +335,7 @@ export const StarAtlasListPane = memo(function StarAtlasListPane({
                   type="button"
                   aria-pressed={zoneRoleFilter === role}
                   onClick={() => onSetZoneRoleFilter(role)}
-                  className={`rounded-[2px] px-2 py-0.5 ${
+                  className={`rounded-[4px] px-2 py-0.5 transition-colors ${
                     zoneRoleFilter === role
                       ? "bg-[var(--accent-soft)] font-medium text-accent-soft-text"
                       : "text-text-3 hover:text-text"
@@ -369,7 +369,7 @@ export const StarAtlasListPane = memo(function StarAtlasListPane({
             星窗 <strong className="text-text">{scanRangeLabel}</strong> · 连续滚览
           </span>
           <div className="flex items-center gap-2">
-            <div className="inline-flex rounded-[2px] border border-border bg-bg p-0.5 text-[10px] sm:hidden">
+            <div className="inline-flex rounded-[6px] border border-border bg-bg p-0.5 text-[10px] sm:hidden">
               {(
                 [
                   ["relevance", "综合"],
@@ -382,7 +382,7 @@ export const StarAtlasListPane = memo(function StarAtlasListPane({
                   type="button"
                   aria-pressed={sortMode === k}
                   onClick={() => onSetSortMode(k)}
-                  className={`rounded-[2px] px-1.5 py-0.5 ${
+                  className={`rounded-[4px] px-1.5 py-0.5 ${
                     sortMode === k
                       ? "bg-surface-2 font-medium text-text"
                       : "text-text-3"

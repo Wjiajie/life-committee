@@ -142,7 +142,7 @@ export function Mark({
   if (variant === "square") {
     return (
       <span
-        className={`relative inline-flex shrink-0 items-center justify-center overflow-hidden rounded-[2px] border border-border bg-[var(--portrait-mat)] ${className}`}
+        className={`relative inline-flex shrink-0 items-center justify-center overflow-hidden rounded-[6px] border border-border bg-[var(--portrait-mat)] ${className}`}
         style={{ width: size, height: size }}
         aria-hidden="true"
       >
@@ -181,7 +181,7 @@ export function Mark({
 
   return (
     <div
-      className={`relative aspect-[4/5] w-full overflow-hidden rounded-[2px] border border-border bg-[var(--portrait-mat)] ${className}`}
+      className={`relative aspect-[4/5] w-full overflow-hidden rounded-[8px] border border-border bg-[var(--portrait-mat)] ${className}`}
       aria-hidden={name ? undefined : true}
     >
       {avatar ? (
@@ -271,7 +271,7 @@ export function Mark({
 
       {saved ? (
         <span
-          className="pointer-events-none absolute right-2.5 top-2.5 z-10 inline-flex items-center gap-1 rounded-[2px] bg-accent px-2 py-0.5 text-xs font-medium leading-none text-accent-fg"
+          className="pointer-events-none absolute right-2.5 top-2.5 z-10 inline-flex items-center gap-1 rounded-[5px] bg-accent px-2 py-0.5 text-xs font-medium leading-none text-accent-fg"
           aria-label="已收藏"
         >
           <span className="h-1.5 w-1.5 rounded-full bg-accent-fg" />

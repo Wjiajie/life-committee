@@ -591,13 +591,13 @@ export function StarAtlasClient({
     if (focus?.type === "sector" || focus?.type === "zone") {
       return (
         innerAccentById[focus.id] ??
-        (isCosmic ? "#38BDF8" : "var(--atlas-edge-primary)")
+        (isCosmic ? "#D8A679" : "var(--atlas-edge-primary)")
       );
     }
     if (hoveredInnerId) {
       return (
         innerAccentById[hoveredInnerId] ??
-        (isCosmic ? "#38BDF8" : "var(--atlas-edge-primary)")
+        (isCosmic ? "#D8A679" : "var(--atlas-edge-primary)")
       );
     }
     return null;
@@ -1044,10 +1044,10 @@ export function StarAtlasClient({
                         m === "expanded" ? "compact" : "expanded",
                       )
                     }
-                    className={`inline-flex min-h-8 items-center rounded-[2px] border px-2.5 text-[11px] font-medium leading-none ${
+                    className={`inline-flex min-h-8 items-center rounded-[6px] border px-2.5 text-[11px] font-medium leading-none transition-colors ${
                       isCosmic
-                        ? "border-slate-600/80 bg-slate-900/90 text-sky-200"
-                        : "border-border bg-bg text-text-2"
+                        ? "border-amber-200/30 bg-[#201b17]/90 text-amber-100 hover:border-amber-200/50"
+                        : "border-border bg-bg text-text-2 hover:border-control hover:text-text"
                     }`}
                   >
                     {mobileRadarMode === "expanded" ? "小窗" : "展开"}
@@ -1059,10 +1059,10 @@ export function StarAtlasClient({
                         m === "collapsed" ? "compact" : "collapsed",
                       )
                     }
-                    className={`inline-flex min-h-8 items-center rounded-[2px] border px-2.5 text-[11px] font-medium leading-none ${
+                    className={`inline-flex min-h-8 items-center rounded-[6px] border px-2.5 text-[11px] font-medium leading-none transition-colors ${
                       isCosmic
-                        ? "border-slate-600/80 bg-slate-900/90 text-slate-300"
-                        : "border-border bg-bg text-text-3"
+                        ? "border-amber-200/25 bg-[#1a1613]/90 text-[#c3b7a6] hover:border-amber-200/45 hover:text-amber-100"
+                        : "border-border bg-bg text-text-3 hover:border-control hover:text-text"
                     }`}
                   >
                     {mobileRadarMode === "collapsed" ? "打开雷达" : "收起"}
@@ -1111,13 +1111,13 @@ export function StarAtlasClient({
                       stopColor={
                         mode === "sectors"
                           ? isCosmic
-                            ? "#38BDF8"
+                            ? "#D8A679"
                             : "var(--atlas-core-halo-sectors)"
                           : isCosmic
-                            ? "#F59E0B"
+                            ? "#E59866"
                             : "var(--atlas-core-halo-zones)"
                       }
-                      stopOpacity={isCosmic ? "0.26" : "0.14"}
+                      stopOpacity={isCosmic ? "0.24" : "0.14"}
                     />
                     <stop offset="100%" stopColor="transparent" stopOpacity="0" />
                   </radialGradient>
@@ -1164,7 +1164,7 @@ export function StarAtlasClient({
                   mobileRadarMode === "compact" ? "hidden lg:flex" : "flex"
                 } flex-wrap items-center justify-between gap-2 border-t px-3.5 py-2 font-mono text-[11px] ${
                   isCosmic
-                    ? "border-slate-700/60 bg-slate-950/85 text-sky-200/90"
+                    ? "border-amber-200/20 bg-[#14110f]/92 text-amber-100/85"
                     : "border-border bg-surface/95 text-text-2"
                 }`}
               >

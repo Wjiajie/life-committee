@@ -1444,8 +1444,8 @@ dialog.star-card-dialog::backdrop {
   overflow: hidden;
   contain: layout style paint;
   background:
-    radial-gradient(ellipse 68% 54% at 24% 22%, rgba(216, 166, 121, 0.12), transparent 62%),
-    radial-gradient(ellipse 58% 48% at 78% 76%, rgba(125, 178, 224, 0.14), transparent 62%),
+    radial-gradient(ellipse 68% 54% at 24% 22%, rgba(216, 166, 121, 0.14), transparent 62%),
+    radial-gradient(ellipse 58% 48% at 78% 76%, rgba(183, 141, 121, 0.12), transparent 62%),
     radial-gradient(circle at 50% 50%, #171412 0%, #0f0d0c 60%, #090807 100%);
   color: #efe9dc;
   border: 1px solid rgba(216, 166, 121, 0.24);

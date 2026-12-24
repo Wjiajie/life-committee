@@ -118,11 +118,11 @@ export default async function MemberPage({ params }: Props) {
         </div>
 
         <div className="md:col-span-8">
-          <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
+          <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
             {noLabel ? `${noLabel} · ` : ""}
             {kindLabel(author.kind)} · 收录 {author.article_count} 篇
           </p>
-          <h1 className="mt-2 text-3xl font-semibold leading-tight tracking-tight text-text sm:text-4xl">
+          <h1 className="font-serif-display mt-2 text-3xl font-bold leading-tight tracking-[0.04em] text-text sm:text-4xl">
             {author.name}
           </h1>
           {author.name_en && author.name_en !== author.name ? (
@@ -180,7 +180,7 @@ export default async function MemberPage({ params }: Props) {
                 {author.lens.map((tag) => (
                   <span
                     key={tag}
-                    className="rounded-[2px] border border-border bg-surface px-2.5 py-1 text-xs text-text-2"
+                    className="rounded-[5px] border border-border bg-surface px-2.5 py-1 text-xs text-text-2"
                   >
                     {tag}
                   </span>
@@ -205,7 +205,7 @@ export default async function MemberPage({ params }: Props) {
                   <SmartLink
                     key={did}
                     href={`/dilemmas/${did}/`}
-                    className="rounded-[2px] border border-border bg-bg px-2.5 py-1 text-xs text-text no-underline transition-colors hover:border-accent hover:text-accent"
+                    className="rounded-[6px] border border-border bg-bg px-2.5 py-1 text-xs text-text no-underline transition-colors hover:border-accent hover:text-accent"
                   >
                     {dilemmaMap[did]?.name || did} →
                   </SmartLink>
@@ -220,10 +220,10 @@ export default async function MemberPage({ params }: Props) {
       <section className="border-b border-border py-10">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <div>
-            <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
+            <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
               READING LIST · 原文外链索引
             </p>
-            <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text">
+            <h2 className="font-serif-display mt-1 text-2xl font-semibold tracking-[0.03em] text-text">
               收录篇目与思维拆解（{author.articles.length}）
             </h2>
           </div>
@@ -243,7 +243,7 @@ export default async function MemberPage({ params }: Props) {
               <li key={art.id}>
                 {showUndatedNote ? (
                   <div className="mb-4 mt-2 flex flex-wrap items-center gap-2 border-t border-border pt-4 text-xs text-text-3">
-                    <span className="font-mono-num rounded-[2px] border border-dashed border-control px-2 py-0.5 text-text-2">
+                    <span className="font-mono-num rounded-[6px] border border-dashed border-control px-2 py-0.5 text-text-2">
                       源站未标日期
                     </span>
                     <span>以下篇目源站未标注明确日期，诚实置底收录。</span>
@@ -263,7 +263,7 @@ export default async function MemberPage({ params }: Props) {
                       {dateInfo.isUndated ? (
                         <span
                           title={art.date_note || "源站未标注明确发表日期"}
-                          className="font-mono-num rounded-[2px] border border-dashed border-control px-2 py-0.5 text-text-3"
+                          className="font-mono-num rounded-[5px] border border-dashed border-control px-2 py-0.5 text-text-3"
                         >
                           {dateInfo.text}
                         </span>
@@ -280,12 +280,12 @@ export default async function MemberPage({ params }: Props) {
                         {readingMinutes(art.est_minutes, art.char_count)}
                       </span>
                       {isSignature ? (
-                        <span className="rounded-[2px] bg-[var(--accent-soft)] px-2 py-0.5 font-medium text-accent-soft-text">
+                        <span className="rounded-[5px] bg-[var(--accent-soft)] px-2 py-0.5 font-medium text-accent-soft-text">
                           代表篇
                         </span>
                       ) : null}
                       {hLabel ? (
-                        <span className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-text-2">
+                        <span className="rounded-[5px] bg-surface-2 px-2 py-0.5 text-text-2">
                           {hLabel}
                         </span>
                       ) : null}
@@ -308,7 +308,7 @@ export default async function MemberPage({ params }: Props) {
                         href={art.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center rounded-[2px] border border-border bg-bg px-2 py-0.5 text-xs font-normal text-text-2 no-underline transition-colors hover:border-accent hover:text-accent"
+                        className="inline-flex items-center rounded-[5px] border border-border bg-bg px-2 py-0.5 text-xs font-normal text-text-2 no-underline transition-colors hover:border-accent hover:text-accent"
                       >
                         <span>前往原文</span>
                         <span aria-hidden="true" className="ml-1">
@@ -349,7 +349,7 @@ export default async function MemberPage({ params }: Props) {
 
                   {/* 决策适用场景 */}
                   {art.decision_scenarios?.length ? (
-                    <div className="mt-3 rounded-[3px] border-l-2 border-control bg-surface-2 px-3.5 py-2.5 text-xs leading-relaxed text-text-2">
+                    <div className="mt-3 rounded-[6px] border-l-2 border-control bg-surface-2 px-3.5 py-2.5 text-xs leading-relaxed text-text-2">
                       <span className="font-medium text-text">适用场景：</span>
                       {art.decision_scenarios.join("；")}
                     </div>
@@ -372,7 +372,7 @@ export default async function MemberPage({ params }: Props) {
                         <SmartLink
                           key={`${art.id}-${d.id}`}
                           href={`/dilemmas/${d.id}/`}
-                          className="rounded-[2px] bg-surface-2 px-2 py-0.5 text-xs text-text-2 no-underline hover:text-accent"
+                          className="rounded-[5px] bg-surface-2 px-2 py-0.5 text-xs text-text-2 no-underline hover:text-accent"
                         >
                           {dilemmaMap[d.id]?.name || d.id}
                         </SmartLink>
@@ -389,10 +389,10 @@ export default async function MemberPage({ params }: Props) {
       {/* 思想近邻 */}
       {relatedCards.length ? (
         <section className="pt-12">
-          <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
+          <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
             RELATED THINKERS · 继续漫游
           </p>
-          <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text">
+          <h2 className="font-serif-display mt-1 text-2xl font-semibold tracking-[0.03em] text-text">
             思想近邻与对照视角
           </h2>
           <p className="mt-1 text-sm text-text-2">

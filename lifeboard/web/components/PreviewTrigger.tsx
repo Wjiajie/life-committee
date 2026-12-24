@@ -46,7 +46,7 @@ export function PreviewTrigger({
       }}
       className={
         asChip
-          ? `inline-flex min-h-7 items-center gap-1 rounded-[2px] border border-border bg-surface-2/80 px-2 py-0.5 text-[11px] font-medium text-text-2 transition-colors hover:border-accent hover:text-accent ${className}`
+          ? `inline-flex min-h-7 items-center gap-1 rounded-[5px] border border-border bg-surface-2/80 px-2 py-0.5 text-[11px] font-medium text-text-2 transition-colors hover:border-accent hover:text-accent ${className}`
           : `gwern-trigger inline text-left ${className}`
       }
     >

@@ -8,6 +8,7 @@ import {
   CX,
   CY,
   SECTOR_SPOKES,
+  ZONE_OUTER_SPOKES,
   type AtlasPalette,
 } from "./palette";
 
@@ -138,8 +139,8 @@ export const StarAtlasBackgroundLayer = memo(function StarAtlasBackgroundLayer({
           strokeWidth="1.05"
         />
 
-        {/* 6 大星域放射虚线 */}
-        {SECTOR_SPOKES.map((sp) => (
+        {/* 6 大星域扇区边界经线（星域模式自罗盘外缘辐射，交战区模式自外环星海内界起笔避让 15 座交战区） */}
+        {(mode === "sectors" ? SECTOR_SPOKES : ZONE_OUTER_SPOKES).map((sp) => (
           <line
             key={sp.deg}
             x1={sp.x1}
@@ -147,7 +148,7 @@ export const StarAtlasBackgroundLayer = memo(function StarAtlasBackgroundLayer({
             x2={sp.x2}
             y2={sp.y2}
             stroke={palette.grid}
-            strokeWidth="0.85"
+            strokeWidth="0.9"
             strokeDasharray="1.5 5.5"
           />
         ))}

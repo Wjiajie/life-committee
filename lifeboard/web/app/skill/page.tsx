@@ -89,10 +89,10 @@ export default async function SkillPage() {
       {/* 安装与使用：零手动下载 */}
       <section className="space-y-6 border-b border-border py-10">
         <div>
-          <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
+          <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
             INSTALLATION · 无需下载源码
           </p>
-          <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text">
+          <h2 className="font-serif-display mt-1 text-2xl font-semibold tracking-[0.03em] text-text">
             把地址交给 Agent，自动完成接入
           </h2>
         </div>
@@ -127,10 +127,10 @@ export default async function SkillPage() {
 
       {/* 四步工作流 */}
       <section className="border-b border-border py-10">
-        <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
+        <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
           HOW IT WORKS · 工作流
         </p>
-        <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text">
+        <h2 className="font-serif-display mt-1 text-2xl font-semibold tracking-[0.03em] text-text">
           Skill 如何帮你解决问题
         </h2>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -172,10 +172,10 @@ export default async function SkillPage() {
 
       {/* 示例提问 */}
       <section className="py-10">
-        <p className="font-mono-num text-xs tracking-[0.14em] text-text-3">
+        <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
           PROMPTS · 试试这样问
         </p>
-        <h2 className="mt-1 text-2xl font-semibold tracking-tight text-text">
+        <h2 className="font-serif-display mt-1 text-2xl font-semibold tracking-[0.03em] text-text">
           三个真实困境示例
         </h2>
         <div className="mt-5 space-y-4">

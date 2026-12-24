@@ -229,7 +229,7 @@ export function RoundtableStage({
                   {activeSeat.member.role}
                 </p>
                 {activeSeat.member.lens.length > 0 ? (
-                  <span className="mt-1.5 inline-block max-w-full truncate rounded-[2px] bg-[var(--accent-soft)] px-1.5 py-0.5 text-[9.5px] font-medium text-accent-soft-text">
+                  <span className="mt-1.5 inline-block max-w-full truncate rounded-[4px] bg-[var(--accent-soft)] px-1.5 py-0.5 text-[9.5px] font-medium text-accent-soft-text">
                     {activeSeat.member.lens[0]}
                   </span>
                 ) : null}
@@ -331,7 +331,7 @@ export function RoundtableStage({
 
               {/* 精简姓名标签（正上方席位 #1 外置到头像顶部，避开进度弧） */}
               <span
-                className={`pointer-events-none absolute left-1/2 max-w-[76px] -translate-x-1/2 truncate rounded-[2px] border border-border/60 bg-surface px-1 py-0.5 text-center text-[10px] font-medium leading-none shadow-2xs sm:max-w-[84px] sm:text-[10.5px] ${
+                className={`pointer-events-none absolute left-1/2 max-w-[76px] -translate-x-1/2 truncate rounded-[4px] border border-border/60 bg-surface px-1.5 py-0.5 text-center text-[10px] font-medium leading-none shadow-2xs sm:max-w-[84px] sm:text-[10.5px] ${
                   idx === 0 ? "bottom-full mb-1.5" : "top-full mt-1.5"
                 } ${isSelected ? "text-accent" : "text-text"}`}
               >
@@ -345,9 +345,9 @@ export function RoundtableStage({
 
       {/* 选中席位紧凑控制条（仅在点选某个已入席头像后显现） */}
       {selectedSeat && selectedIdx !== null ? (
-        <div className="no-print flex flex-wrap items-center justify-between gap-2 rounded-[3px] border border-accent/45 bg-bg px-3 py-2 text-xs">
+        <div className="no-print flex flex-wrap items-center justify-between gap-2 rounded-[8px] border border-accent/45 bg-bg px-3 py-2 text-xs">
           <div className="flex min-w-0 items-center gap-2">
-            <span className="font-mono-num shrink-0 rounded-[2px] bg-accent px-1.5 py-0.5 text-[10.5px] font-bold text-accent-fg">
+            <span className="font-mono-num shrink-0 rounded-[4px] bg-accent px-1.5 py-0.5 text-[10.5px] font-bold text-accent-fg">
               #{selectedIdx + 1}
             </span>
             <PreviewTrigger
@@ -367,7 +367,7 @@ export function RoundtableStage({
                 onReorderSeat(selectedSeat.member.id, "up");
                 setSelectedIdx(Math.max(0, selectedIdx - 1));
               }}
-              className="inline-flex h-7 w-7 items-center justify-center rounded-[2px] border border-border bg-surface text-text-2 hover:border-control hover:text-text disabled:opacity-30"
+              className="inline-flex h-7 w-7 items-center justify-center rounded-[5px] border border-border bg-surface text-text-2 transition-colors hover:border-control hover:text-text disabled:opacity-30"
             >
               <IconChevronLeft size={13} />
             </button>
@@ -379,13 +379,13 @@ export function RoundtableStage({
                 onReorderSeat(selectedSeat.member.id, "down");
                 setSelectedIdx(Math.min(seats.length - 1, selectedIdx + 1));
               }}
-              className="inline-flex h-7 w-7 items-center justify-center rounded-[2px] border border-border bg-surface text-text-2 hover:border-control hover:text-text disabled:opacity-30"
+              className="inline-flex h-7 w-7 items-center justify-center rounded-[5px] border border-border bg-surface text-text-2 transition-colors hover:border-control hover:text-text disabled:opacity-30"
             >
               <IconChevronRight size={13} />
             </button>
             <SmartLink
               href={`/members/${selectedSeat.member.id}/`}
-              className="inline-flex h-7 items-center gap-1 rounded-[2px] border border-border bg-surface px-2 text-[11px] text-text-2 no-underline hover:border-accent hover:text-accent"
+              className="inline-flex h-7 items-center gap-1 rounded-[5px] border border-border bg-surface px-2 text-[11px] text-text-2 no-underline transition-colors hover:border-accent hover:text-accent"
             >
               <span>人物志</span>
               <IconArrowRight size={11} />
@@ -397,7 +397,7 @@ export function RoundtableStage({
                 setSelectedIdx(null);
               }}
               aria-label={`移出 ${selectedSeat.member.name}`}
-              className="inline-flex h-7 items-center gap-1 rounded-[2px] border border-border bg-surface px-2 text-[11px] text-text-3 hover:border-accent hover:text-accent"
+              className="inline-flex h-7 items-center gap-1 rounded-[5px] border border-border bg-surface px-2 text-[11px] text-text-3 transition-colors hover:border-accent hover:text-accent"
             >
               <IconX size={12} />
             </button>

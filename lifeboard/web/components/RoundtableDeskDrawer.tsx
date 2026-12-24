@@ -217,7 +217,7 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
     <div className="max-h-[72vh] overflow-y-auto border-t border-border py-4">
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
         {/* 左栏：1–7 席管理 */}
-        <div className="space-y-3 rounded-[3px] border border-border bg-bg p-3.5 lg:col-span-5">
+        <div className="space-y-3 rounded-[10px] border border-border bg-bg p-3.5 lg:col-span-5">
           <div className="flex items-center justify-between">
             <h3 className="font-serif-display text-sm font-bold text-text">
               当前圆桌席位（最多 {MAX_ROUNDTABLE_SEATS} 席）
@@ -249,7 +249,7 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
               return (
                 <span
                   key={s.id}
-                  className="inline-flex items-center gap-1.5 rounded-[2px] border border-accent/50 bg-surface px-2 py-1 text-xs text-text"
+                  className="inline-flex items-center gap-1.5 rounded-[5px] border border-accent/50 bg-surface px-2 py-1 text-xs text-text"
                 >
                   <span className="font-mono-num text-[10.5px] text-accent">
                     #{idx + 1}
@@ -283,12 +283,12 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
               value={quickQuery}
               onChange={(e) => setQuickQuery(e.target.value)}
               placeholder="快速搜索委员加入圆桌（如 汉明 / 芒格 / 纳瓦尔）"
-              className="min-h-9 w-full rounded-[3px] border border-border bg-surface px-3 text-xs text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
+              className="min-h-9 w-full rounded-[6px] border border-border bg-surface px-3 text-xs text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
             />
             {hasCorpusError ? (
               <div
                 role="alert"
-                className="mt-1.5 flex items-center justify-between gap-2 rounded-[3px] border border-accent/40 bg-surface px-2.5 py-1.5 text-[11px]"
+                className="mt-1.5 flex items-center justify-between gap-2 rounded-[6px] border border-accent/40 bg-surface px-2.5 py-1.5 text-[11px]"
               >
                 <span className="text-accent">档案未能载入，暂无法检索委员</span>
                 <button
@@ -306,7 +306,7 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
               </p>
             ) : null}
             {quickSearchMatches.length > 0 ? (
-              <ul className="mt-1 divide-y divide-border rounded-[3px] border border-border bg-surface">
+              <ul className="mt-1 divide-y divide-border overflow-hidden rounded-[8px] border border-border bg-surface">
                 {quickSearchMatches.map((a) => {
                   const already = seats.some((s) => s.id === a.id);
                   return (
@@ -327,7 +327,7 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
                           addRoundtableSeatWithToast(a.id, a.name);
                           setQuickQuery("");
                         }}
-                        className="shrink-0 rounded-[2px] border border-border px-2 py-0.5 text-[11px] text-accent hover:border-accent disabled:opacity-45"
+                        className="shrink-0 rounded-[5px] border border-border px-2 py-0.5 text-[11px] text-accent transition-colors hover:border-accent disabled:opacity-45"
                       >
                         {already ? "已在席" : "+ 入席"}
                       </button>
@@ -340,13 +340,13 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
         </div>
 
         {/* 右栏：议题输入 + 动态阵营辩论 Prompt 预览 */}
-        <div className="space-y-2.5 rounded-[3px] border border-border bg-bg p-3.5 lg:col-span-7">
+        <div className="space-y-2.5 rounded-[10px] border border-border bg-bg p-3.5 lg:col-span-7">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="font-serif-display text-sm font-bold text-text">
               圆桌辩论 Prompt 生成（外部 Agent 自主划分 1–
               {Math.max(1, seats.length)} 个阵营）
             </h3>
-            <div className="inline-flex rounded-[2px] border border-border bg-surface-2 p-0.5 text-[11px]">
+            <div className="inline-flex rounded-[6px] border border-border bg-surface-2 p-0.5 text-[11px]">
               {(
                 [
                   { id: "sharp", label: "深度交锋" },
@@ -361,7 +361,7 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
                   onClick={() =>
                     updateUserPreferences({ debateStyle: s.id })
                   }
-                  className={`rounded-[2px] px-2 py-0.5 ${
+                  className={`rounded-[4px] px-2 py-0.5 transition-colors ${
                     cache.preferences.debateStyle === s.id
                       ? "bg-surface font-medium text-text"
                       : "text-text-3 hover:text-text"
@@ -382,10 +382,10 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
             value={cache.data.debateTopic}
             onChange={(e) => updateDebateTopic(e.target.value)}
             placeholder="输入你想提交给董事会讨论的具体问题（自动缓存到本地）…"
-            className="min-h-9 w-full rounded-[3px] border border-control bg-surface px-3 text-xs text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
+            className="min-h-9 w-full rounded-[6px] border border-control bg-surface px-3 text-xs text-text placeholder:text-text-3 focus:border-accent focus:outline-none"
           />
 
-          <pre className="max-h-40 overflow-y-auto whitespace-pre-wrap break-words rounded-[3px] border border-border bg-surface p-3 font-mono text-[11px] leading-relaxed text-text-2">
+          <pre className="max-h-40 overflow-y-auto whitespace-pre-wrap break-words rounded-[8px] border border-border bg-surface p-3 font-mono text-[11px] leading-relaxed text-text-2">
             {isLoadingCorpusForSeats
               ? "正在载入已入席委员的收录文章与思想棱镜……"
               : hasCorpusError && seats.length > 0
@@ -443,7 +443,7 @@ export function RoundtableDeskDrawer({ onCloseDrawer }: Props) {
               readOnly
               value={copyFallback}
               rows={4}
-              className="w-full rounded-[2px] border border-accent bg-surface p-2 font-mono text-[11px] text-text"
+              className="w-full rounded-[6px] border border-accent bg-surface p-2 font-mono text-[11px] text-text"
             />
           ) : null}
         </div>

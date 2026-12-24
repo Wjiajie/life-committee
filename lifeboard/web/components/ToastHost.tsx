@@ -49,7 +49,7 @@ export function ToastHost() {
         <div
           key={t.id}
           role="status"
-          className={`pointer-events-auto w-full rounded-[3px] border px-4 py-2.5 text-center text-xs font-medium shadow-xl backdrop-blur-md ${
+          className={`pointer-events-auto w-full rounded-[8px] border px-4 py-2.5 text-center text-xs font-medium shadow-xl backdrop-blur-md ${
             t.tone === "warn"
               ? "border-accent bg-surface text-accent"
               : t.tone === "success"

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { AtlasPageBridge } from "@/components/AtlasPageBridge";
-import { AtlasLoadingSkeleton } from "@/components/HomeStarAtlasSection";
+import { AtlasLoadingSkeleton } from "@/components/atlas/AtlasLoadingSkeleton";
 import {
   loadArticles,
   loadAuthors,
