@@ -127,7 +127,10 @@ export function SiteHeader({ authorCount }: Props) {
               <circle cx="11" cy="11" r="8" />
               <path d="m21 21-4.3-4.3" />
             </svg>
-            <kbd className="font-mono-num hidden text-[11px] leading-none text-text-3 xl:inline">
+            <kbd
+              aria-hidden="true"
+              className="font-mono-num hidden text-[11px] leading-none text-text-3 xl:inline"
+            >
               ⌘K
             </kbd>
           </button>

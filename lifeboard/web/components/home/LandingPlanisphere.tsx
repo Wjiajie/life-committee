@@ -266,13 +266,26 @@ export function LandingPlanisphere({ planisphere, dilemmaCount }: Props) {
                     key={star.id}
                     transform={`translate(${star.x} ${star.y})`}
                     role="button"
-                    tabIndex={star.bright ? 0 : -1}
+                    tabIndex={star.bright && matched ? 0 : -1}
                     aria-label={`${star.name}，${star.role}`}
                     onPointerEnter={() => setHoveredStar(star)}
                     onFocus={() => setHoveredStar(star)}
+                    onBlur={() =>
+                      setHoveredStar((cur) =>
+                        cur?.id === star.id ? null : cur,
+                      )
+                    }
                     onClick={() => setSpotlight(star)}
                     onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
+                      if (e.key === "Enter") {
+                        e.preventDefault();
+                        setSpotlight(star);
+                      } else if (e.key === " ") {
+                        e.preventDefault();
+                      }
+                    }}
+                    onKeyUp={(e) => {
+                      if (e.key === " ") {
                         e.preventDefault();
                         setSpotlight(star);
                       }

@@ -138,7 +138,7 @@ export function LandingArchiveMarquee({
       </section>
 
       {/* AI Skill 接入收口（复古铜版土星插画居中） */}
-      <section className="reveal-on-scroll mx-auto grid max-w-[1200px] justify-items-center gap-6 px-5 py-24 text-center sm:px-10 sm:py-32">
+      <section className="reveal-on-scroll mx-auto grid max-w-[1200px] grid-cols-1 justify-items-center gap-6 px-5 py-24 text-center sm:px-10 sm:py-32">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/sky/planet.webp"
@@ -155,8 +155,8 @@ export function LandingArchiveMarquee({
           悬停任意学者、篇目或思维模型即可就地查阅双层注释卡；亦可通过一行命令接入公开 Skill，在你的 AI 助手中基于真实文献展开请教。
         </p>
 
-        <div className="flex max-w-full flex-col items-stretch gap-3 rounded-[8px] border border-border bg-surface px-5 py-3 shadow-[0_8px_24px_-18px_rgba(58,47,39,0.28)] sm:flex-row sm:items-center sm:gap-4 sm:pl-6 sm:pr-3">
-          <code className="overflow-x-auto whitespace-nowrap font-mono text-xs text-text sm:text-[13px]">
+        <div className="flex w-full min-w-0 max-w-full flex-col items-stretch gap-3 rounded-[8px] border border-border bg-surface px-4 py-3 shadow-[0_8px_24px_-18px_rgba(58,47,39,0.28)] sm:w-auto sm:flex-row sm:items-center sm:gap-4 sm:pl-6 sm:pr-3">
+          <code className="min-w-0 max-w-full break-words whitespace-normal font-mono text-xs leading-relaxed text-text sm:overflow-x-auto sm:whitespace-nowrap sm:text-[13px]">
             {cliInstall}
           </code>
           <button

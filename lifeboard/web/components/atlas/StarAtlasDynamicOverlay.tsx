@@ -180,7 +180,19 @@ export const StarAtlasDynamicOverlay = memo(function StarAtlasDynamicOverlay({
               );
             }}
             onKeyDown={(e) => {
-              if (e.key === "Enter" || e.key === " ") {
+              if (e.key === "Enter") {
+                e.preventDefault();
+                onToggleNodeFocus(
+                  node.type === "sector"
+                    ? { type: "sector", id: node.id }
+                    : { type: "zone", id: node.id },
+                );
+              } else if (e.key === " ") {
+                e.preventDefault();
+              }
+            }}
+            onKeyUp={(e) => {
+              if (e.key === " ") {
                 e.preventDefault();
                 onToggleNodeFocus(
                   node.type === "sector"
@@ -267,7 +279,7 @@ export const StarAtlasDynamicOverlay = memo(function StarAtlasDynamicOverlay({
                   textAnchor="middle"
                   fontFamily="var(--font-serif-stack)"
                   fontWeight="700"
-                  fontSize="12"
+                  fontSize={node.label.length > 5 ? "9.5" : "12"}
                   fill={isActive ? nodeAccent : palette.nodeText}
                 >
                   {node.label}
@@ -415,7 +427,15 @@ export const StarAtlasDynamicOverlay = memo(function StarAtlasDynamicOverlay({
               onStarClick(m.id, true);
             }}
             onKeyDown={(e) => {
-              if (e.key === "Enter" || e.key === " ") {
+              if (e.key === "Enter") {
+                e.preventDefault();
+                onStarClick(m.id, true);
+              } else if (e.key === " ") {
+                e.preventDefault();
+              }
+            }}
+            onKeyUp={(e) => {
+              if (e.key === " ") {
                 e.preventDefault();
                 onStarClick(m.id, true);
               }

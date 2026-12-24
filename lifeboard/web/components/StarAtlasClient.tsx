@@ -1119,7 +1119,19 @@ export function StarAtlasClient({
                       }
                       stopOpacity={isCosmic ? "0.24" : "0.14"}
                     />
-                    <stop offset="100%" stopColor="transparent" stopOpacity="0" />
+                    <stop
+                      offset="100%"
+                      stopColor={
+                        mode === "sectors"
+                          ? isCosmic
+                            ? "#D8A679"
+                            : "var(--atlas-core-halo-sectors)"
+                          : isCosmic
+                            ? "#E59866"
+                            : "var(--atlas-core-halo-zones)"
+                      }
+                      stopOpacity="0"
+                    />
                   </radialGradient>
                 </defs>
 

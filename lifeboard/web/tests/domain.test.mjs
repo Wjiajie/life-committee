@@ -1644,5 +1644,42 @@ describe("home-showcase: 首页 5 幕产品叙事数据与真实委员引用校�
       mobileResized.cx < midMember.cx,
       "移动端窄屏下右侧节点应向新中心收缩而非滞留在桌面像素坐标",
     );
+
+    // 聚焦保护：当聚焦节点因窗口缩放淡出（opacity=0），聚焦期间须保持高可见度且钳位在舞台内；失焦后立即隐藏并移出 Tab 序
+    const focusedOffscreen = homeShowcaseMod.resolveDriftNodePresentation({
+      kind: "member",
+      frame: edgeOut,
+      isFocused: true,
+      size: 72,
+      heightRatio: 1.25,
+      stageWidth: 390,
+      stageHeight: 700,
+    });
+    assert.equal(focusedOffscreen.visible, true);
+    assert.equal(focusedOffscreen.canInteract, true);
+    assert.equal(focusedOffscreen.tabIndex, 0);
+    assert.equal(focusedOffscreen.ariaHidden, false);
+    assert.ok(
+      focusedOffscreen.opacity >= 0.92,
+      `聚焦节点绝不能隐形（opacity=0）: ${focusedOffscreen.opacity}`,
+    );
+    assert.ok(
+      focusedOffscreen.translateX >= 12 &&
+        focusedOffscreen.translateX <= 390 - 72 - 12,
+      `聚焦节点 X 应钳位在舞台内: ${focusedOffscreen.translateX}`,
+    );
+
+    const blurredOffscreen = homeShowcaseMod.resolveDriftNodePresentation({
+      kind: "member",
+      frame: edgeOut,
+      isFocused: false,
+      size: 72,
+      heightRatio: 1.25,
+      stageWidth: 390,
+      stageHeight: 700,
+    });
+    assert.equal(blurredOffscreen.canInteract, false);
+    assert.equal(blurredOffscreen.tabIndex, -1);
+    assert.equal(blurredOffscreen.ariaHidden, true);
   });
 });

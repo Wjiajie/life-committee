@@ -584,3 +584,74 @@ export function computeDriftItemFrame(params: {
     interactive,
   };
 }
+
+export type DriftNodePresentation = {
+  translateX: number;
+  translateY: number;
+  scale: number;
+  opacity: number;
+  zIndex: number;
+  visible: boolean;
+  canInteract: boolean;
+  tabIndex: 0 | -1;
+  ariaHidden: boolean;
+};
+
+/**
+ * 将几何帧解析为 DOM 呈现状态：
+ * 当键盘焦点停留在某个委员卡片上、窗口缩放导致其移出自然可视区时，
+ * 临时钳位在画布内并维持高可见度（避免焦点落入 opacity:0 隐形节点）；
+ * 一旦失焦即恢复真实帧状态并移出 Tab 序。
+ */
+export function resolveDriftNodePresentation(params: {
+  kind: "celestial" | "member";
+  frame: DriftItemFrame;
+  isFocused: boolean;
+  size: number;
+  heightRatio: number;
+  stageWidth: number;
+  stageHeight: number;
+}): DriftNodePresentation {
+  const { kind, frame, isFocused, size, heightRatio, stageWidth, stageHeight } =
+    params;
+
+  if (kind !== "member") {
+    return {
+      translateX: frame.translateX,
+      translateY: frame.translateY,
+      scale: frame.scale,
+      opacity: frame.finalOpacity,
+      zIndex: frame.zIndex,
+      visible: frame.visible,
+      canInteract: false,
+      tabIndex: -1,
+      ariaHidden: true,
+    };
+  }
+
+  const keepVisibleForFocus = isFocused && !frame.interactive;
+  const itemH = size * heightRatio;
+  const pad = 12;
+  const translateX = keepVisibleForFocus
+    ? Math.max(pad, Math.min(Math.max(pad, stageWidth - size - pad), frame.translateX))
+    : frame.translateX;
+  const translateY = keepVisibleForFocus
+    ? Math.max(pad, Math.min(Math.max(pad, stageHeight - itemH - pad), frame.translateY))
+    : frame.translateY;
+  const scale = keepVisibleForFocus ? Math.max(frame.scale, 0.85) : frame.scale;
+  const opacity = isFocused ? Math.max(frame.finalOpacity, 0.92) : frame.finalOpacity;
+  const canInteract = frame.interactive || isFocused;
+  const visible = frame.visible || isFocused;
+
+  return {
+    translateX,
+    translateY,
+    scale,
+    opacity,
+    zIndex: isFocused ? 115 : frame.zIndex,
+    visible,
+    canInteract,
+    tabIndex: canInteract ? 0 : -1,
+    ariaHidden: !canInteract,
+  };
+}

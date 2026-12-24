@@ -9,6 +9,7 @@ import {
 import { resolveAvatarWebp } from "@/lib/avatar-sources";
 import {
   computeDriftItemFrame,
+  resolveDriftNodePresentation,
   type HomeShowcaseData,
   type ShowcaseMemberChip,
 } from "@/lib/home-showcase";
@@ -124,8 +125,11 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
   const itemRefs = useRef<Array<HTMLDivElement | null>>([]);
   const hoverPauseRef = useRef(false);
   const userPausedRef = useRef(false);
+  const syncLoopRef = useRef<(() => void) | null>(null);
+  const relayoutRef = useRef<(() => void) | null>(null);
 
   const [seed, setSeed] = useState(17);
+  const [clientReady, setClientReady] = useState(false);
   const [userPaused, setUserPaused] = useState(false);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
   const [hoveredId, setHoveredId] = useState<string | null>(null);
@@ -133,14 +137,19 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
     null,
   );
 
-  // 客户端首次挂载后轻度随机化展示组合，保持 SSR hydration 完全一致
+  // 客户端首次挂载后在首次绘制前初始化组合（减少动效模式保持静定零跳变），保持 SSR hydration 完全一致
   useEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
     const syncMotion = () => setPrefersReducedMotion(mq.matches);
     syncMotion();
     mq.addEventListener("change", syncMotion);
-    const nextSeed = Math.floor(Math.random() * 90000) + 1000;
-    const id = window.requestAnimationFrame(() => setSeed(nextSeed));
+    const nextSeed = mq.matches
+      ? 17
+      : Math.floor(Math.random() * 90000) + 1000;
+    const id = window.requestAnimationFrame(() => {
+      setSeed(nextSeed);
+      setClientReady(true);
+    });
     return () => {
       window.cancelAnimationFrame(id);
       mq.removeEventListener("change", syncMotion);
@@ -149,6 +158,7 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
 
   useEffect(() => {
     userPausedRef.current = userPaused;
+    syncLoopRef.current?.();
   }, [userPaused]);
 
   const nodes = useMemo(
@@ -157,6 +167,7 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
   );
 
   useEffect(() => {
+    if (!clientReady) return;
     const stage = stageRef.current;
     if (!stage) return;
 
@@ -197,25 +208,39 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
         const el = itemRefs.current[idx];
         if (!el) return;
 
-        el.style.transform = `translate3d(${frame.translateX.toFixed(1)}px, ${frame.translateY.toFixed(1)}px, 0) scale(${frame.scale.toFixed(3)})`;
-        el.style.opacity = frame.finalOpacity.toFixed(3);
-        el.style.zIndex = String(frame.zIndex);
-
         const btn = el.firstElementChild as HTMLElement | null;
+        const isFocused =
+          node.kind === "member" && Boolean(btn) && document.activeElement === btn;
+        const pres = resolveDriftNodePresentation({
+          kind: node.kind,
+          frame,
+          isFocused,
+          size: node.size,
+          heightRatio,
+          stageWidth: w,
+          stageHeight: h,
+        });
+
+        el.style.transform = `translate3d(${pres.translateX.toFixed(1)}px, ${pres.translateY.toFixed(1)}px, 0) scale(${pres.scale.toFixed(3)})`;
+        el.style.opacity = pres.opacity.toFixed(3);
+        el.style.zIndex = String(pres.zIndex);
+
+        const nextVis = pres.visible ? "visible" : "hidden";
+        if (el.style.visibility !== nextVis) el.style.visibility = nextVis;
+
         if (btn && node.kind === "member") {
-          const isFocused = document.activeElement === btn;
-          const canInteract = frame.interactive || isFocused;
-          el.style.visibility =
-            frame.visible || isFocused ? "visible" : "hidden";
-          btn.style.pointerEvents = frame.interactive ? "auto" : "none";
-          btn.tabIndex = canInteract ? 0 : -1;
-          if (canInteract) {
-            btn.removeAttribute("aria-hidden");
-          } else {
+          const nextPointer = pres.canInteract ? "auto" : "none";
+          if (btn.style.pointerEvents !== nextPointer) {
+            btn.style.pointerEvents = nextPointer;
+          }
+          if (btn.tabIndex !== pres.tabIndex) btn.tabIndex = pres.tabIndex;
+          if (!pres.ariaHidden) {
+            if (btn.hasAttribute("aria-hidden")) {
+              btn.removeAttribute("aria-hidden");
+            }
+          } else if (btn.getAttribute("aria-hidden") !== "true") {
             btn.setAttribute("aria-hidden", "true");
           }
-        } else {
-          el.style.visibility = frame.visible ? "visible" : "hidden";
         }
       });
     };
@@ -228,14 +253,47 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
       });
     };
 
+    const shouldRunLoop = () =>
+      !reducedMotion &&
+      inView &&
+      !hoverPauseRef.current &&
+      !userPausedRef.current;
+
+    const renderFrame = (ts: number) => {
+      rafId = 0;
+      if (!shouldRunLoop()) return;
+      const dt = Math.min(0.05, Math.max(0, (ts - lastTs) / 1000));
+      lastTs = ts;
+      applyLayout(dt, true);
+      if (shouldRunLoop()) {
+        rafId = window.requestAnimationFrame(renderFrame);
+      }
+    };
+
+    const syncLoop = () => {
+      if (shouldRunLoop()) {
+        if (rafId === 0) {
+          lastTs = performance.now();
+          rafId = window.requestAnimationFrame(renderFrame);
+        }
+      } else if (rafId !== 0) {
+        window.cancelAnimationFrame(rafId);
+        rafId = 0;
+      }
+    };
+
+    syncLoopRef.current = syncLoop;
+    relayoutRef.current = scheduleStaticRelayout;
+
     const io =
       typeof IntersectionObserver !== "undefined"
         ? new IntersectionObserver(
             (entries) => {
               inView = entries.some((e) => e.isIntersecting);
-              if (inView && reducedMotion) {
+              if (inView && !shouldRunLoop()) {
                 scheduleStaticRelayout();
               }
+              syncLoop();
             },
             { threshold: 0.02 },
           )
@@ -245,7 +303,7 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
     const ro =
       typeof ResizeObserver !== "undefined"
         ? new ResizeObserver(() => {
-            if (reducedMotion || userPausedRef.current || !inView) {
+            if (!shouldRunLoop()) {
               scheduleStaticRelayout();
             }
           })
@@ -253,38 +311,26 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
     ro?.observe(stage);
 
     const onWindowResize = () => {
-      if (reducedMotion || userPausedRef.current || !inView) {
+      if (!shouldRunLoop()) {
         scheduleStaticRelayout();
       }
     };
     window.addEventListener("resize", onWindowResize, { passive: true });
 
-    let hasInitialPaint = false;
-    const renderFrame = (ts: number) => {
-      const dt = Math.min(0.05, Math.max(0, (ts - lastTs) / 1000));
-      lastTs = ts;
+    // 首帧定位后按需启动动效循环（暂停/离屏/减少动效下零多余 rAF 与零 DOM 写入）
+    scheduleStaticRelayout();
+    syncLoop();
 
-      if (!hasInitialPaint) {
-        hasInitialPaint = true;
-        applyLayout(0, false);
-      } else if (inView) {
-        applyLayout(dt, true);
-      }
-
-      if (!reducedMotion) {
-        rafId = window.requestAnimationFrame(renderFrame);
-      }
-    };
-
-    rafId = window.requestAnimationFrame(renderFrame);
     return () => {
-      window.cancelAnimationFrame(rafId);
+      syncLoopRef.current = null;
+      relayoutRef.current = null;
+      if (rafId !== 0) window.cancelAnimationFrame(rafId);
       if (relayoutRafId !== 0) window.cancelAnimationFrame(relayoutRafId);
       io?.disconnect();
       ro?.disconnect();
       window.removeEventListener("resize", onWindowResize);
     };
-  }, [nodes, prefersReducedMotion]);
+  }, [nodes, prefersReducedMotion, clientReady]);
 
   const pickRandomMember = useCallback(
     (excludeId?: string) => {
@@ -343,7 +389,7 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
             <button
               type="button"
               onClick={() => setUserPaused((p) => !p)}
-              aria-label={userPaused ? "恢复星海漂浮动画" : "暂停星海漂浮动画"}
+              aria-label={userPaused ? "继续星海漂浮动画" : "暂停星海漂浮动画"}
               className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-border bg-bg/85 px-3 text-xs text-text-2 backdrop-blur-sm transition-colors hover:border-control hover:text-text"
             >
               {userPaused ? <IconPlay size={11} /> : <IconPause size={11} />}
@@ -406,19 +452,24 @@ export function LandingHeroDrift({ driftMembers, stats }: Props) {
                   aria-label={`查看委员 ${node.member.name}`}
                   onPointerEnter={() => {
                     hoverPauseRef.current = true;
+                    syncLoopRef.current?.();
                     setHoveredId(node.member.id);
                   }}
                   onPointerLeave={() => {
                     hoverPauseRef.current = false;
+                    syncLoopRef.current?.();
                     setHoveredId(null);
                   }}
                   onFocus={() => {
                     hoverPauseRef.current = true;
+                    syncLoopRef.current?.();
                     setHoveredId(node.member.id);
                   }}
                   onBlur={() => {
                     hoverPauseRef.current = false;
                     setHoveredId(null);
+                    relayoutRef.current?.();
+                    syncLoopRef.current?.();
                   }}
                   onClick={() => setSpotlight(node.member)}
                 >

@@ -56,9 +56,11 @@
   --note-butter-l: #f9ecbf;
   --note-rule-l: rgba(107, 91, 75, 0.085);
   --note-gum-l: rgba(58, 47, 39, 0.055);
+  --note-sheen-l: rgba(255, 255, 255, 0.22);
   --note-shadow-l: rgba(58, 47, 39, 0.28);
   --note-tape-l: rgba(215, 194, 158, 0.68);
   --note-tape-stripe-l: rgba(255, 252, 242, 0.32);
+  --note-tape-highlight-l: rgba(255, 255, 255, 0.36);
 
   /* 古典宣纸星盘 SVG 语义色（亮色） */
   --atlas-grid-l: rgba(58, 47, 39, 0.16);
@@ -128,9 +130,11 @@
   --note-butter-d: #2d271a;
   --note-rule-d: rgba(239, 233, 220, 0.065);
   --note-gum-d: rgba(255, 242, 220, 0.045);
+  --note-sheen-d: rgba(255, 244, 224, 0.045);
   --note-shadow-d: rgba(0, 0, 0, 0.62);
   --note-tape-d: rgba(186, 152, 122, 0.36);
   --note-tape-stripe-d: rgba(255, 244, 226, 0.14);
+  --note-tape-highlight-d: rgba(255, 244, 226, 0.14);
 
   /* 古典宣纸星盘 SVG 语义色（暗色：夜·烛光古铜星盘） */
   --atlas-grid-d: rgba(216, 166, 121, 0.22);
@@ -198,9 +202,11 @@
   --note-butter: var(--note-butter-l);
   --note-rule: var(--note-rule-l);
   --note-gum: var(--note-gum-l);
+  --note-sheen: var(--note-sheen-l);
   --note-shadow: var(--note-shadow-l);
   --note-tape: var(--note-tape-l);
   --note-tape-stripe: var(--note-tape-stripe-l);
+  --note-tape-highlight: var(--note-tape-highlight-l);
 
   --atlas-grid: var(--atlas-grid-l);
   --atlas-grid-strong: var(--atlas-grid-strong-l);
@@ -271,9 +277,11 @@
     --note-butter: var(--note-butter-d);
     --note-rule: var(--note-rule-d);
     --note-gum: var(--note-gum-d);
+    --note-sheen: var(--note-sheen-d);
     --note-shadow: var(--note-shadow-d);
     --note-tape: var(--note-tape-d);
     --note-tape-stripe: var(--note-tape-stripe-d);
+    --note-tape-highlight: var(--note-tape-highlight-d);
 
     --atlas-grid: var(--atlas-grid-d);
     --atlas-grid-strong: var(--atlas-grid-strong-d);
@@ -343,9 +351,11 @@
     --note-butter: var(--note-butter-d);
     --note-rule: var(--note-rule-d);
     --note-gum: var(--note-gum-d);
+    --note-sheen: var(--note-sheen-d);
     --note-shadow: var(--note-shadow-d);
     --note-tape: var(--note-tape-d);
     --note-tape-stripe: var(--note-tape-stripe-d);
+    --note-tape-highlight: var(--note-tape-highlight-d);
 
     --atlas-grid: var(--atlas-grid-d);
     --atlas-grid-strong: var(--atlas-grid-strong-d);
@@ -415,9 +425,11 @@
     --note-butter: var(--note-butter-l);
     --note-rule: var(--note-rule-l);
     --note-gum: var(--note-gum-l);
+    --note-sheen: var(--note-sheen-l);
     --note-shadow: var(--note-shadow-l);
     --note-tape: var(--note-tape-l);
     --note-tape-stripe: var(--note-tape-stripe-l);
+    --note-tape-highlight: var(--note-tape-highlight-l);
 
     --atlas-grid: var(--atlas-grid-l);
     --atlas-grid-strong: var(--atlas-grid-strong-l);
@@ -797,7 +809,7 @@ h4 {
   min-height: clamp(640px, 88svh, 900px);
   display: grid;
   place-items: center;
-  overflow: hidden;
+  overflow: clip;
   border-bottom: 1px solid var(--line);
 }
 
@@ -923,7 +935,7 @@ h4 {
 .hero-copy-veil::before {
   content: "";
   position: absolute;
-  inset: -64px -96px;
+  inset: -48px -24px;
   z-index: -1;
   pointer-events: none;
   background: radial-gradient(
@@ -932,6 +944,12 @@ h4 {
     color-mix(in oklab, var(--bg) 82%, transparent) 64%,
     transparent 100%
   );
+}
+
+@media (min-width: 640px) {
+  .hero-copy-veil::before {
+    inset: -64px -96px;
+  }
 }
 
 /* ============== 古典天文星盘（首页 Planisphere） ============== */
@@ -1083,8 +1101,8 @@ h4 {
       180deg,
       var(--note-gum) 0px,
       var(--note-gum) 28px,
-      rgba(255, 255, 255, 0.22) 29px,
-      rgba(255, 255, 255, 0) 56%,
+      var(--note-sheen) 29px,
+      transparent 56%,
       rgba(58, 47, 39, 0.04) 100%
     ),
     repeating-linear-gradient(
@@ -1171,7 +1189,7 @@ h4 {
     var(--note-tape-stripe) 7px
   );
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.36),
+    inset 0 1px 0 var(--note-tape-highlight),
     inset 0 -1px 0 rgba(58, 47, 39, 0.1),
     0 3px 7px -2px rgba(58, 47, 39, 0.2);
   backdrop-filter: blur(1px);
