@@ -3,7 +3,13 @@
 import { memo, useCallback } from "react";
 import type { AtlasFocus, StarfieldPoint } from "@/lib/atlas-graph";
 import type { AtlasMode } from "@/lib/types";
-import { COMPASS_TICKS, CX, CY, type AtlasPalette } from "./palette";
+import {
+  COMPASS_TICKS,
+  CX,
+  CY,
+  SECTOR_SPOKES,
+  type AtlasPalette,
+} from "./palette";
 
 type Props = {
   mode: AtlasMode;
@@ -26,10 +32,8 @@ type Props = {
 };
 
 /**
- * Layer 0（经纬参考环与中心读数） + Layer 1（全库 382 颗固定恒星背景层）。
- * - 使用事件委托替代 382×3 个内联闭包；
- * - 单圆 + 透明描边热区（strokeWidth=11, pointerEvents="all"）将 1146 个 SVG 节点缩减为 382 个；
- * - 与滚动激活视窗完全解耦（L2/L3 具名星在上方 Layer 4c 覆盖不透明底盘），因此滚览与卡片悬停期间零重渲染。
+ * Layer 0（古典星盘双刻度环、6 星域放射经线与四向罗盘指针） + Layer 1（全库 382 颗固定恒星背景层）。
+ * 与首页古典星盘共享同一视觉语言，并在宣纸星盘与深空夜盘双模式下均保持极高清晰度。
  */
 export const StarAtlasBackgroundLayer = memo(function StarAtlasBackgroundLayer({
   mode,
@@ -81,26 +85,38 @@ export const StarAtlasBackgroundLayer = memo(function StarAtlasBackgroundLayer({
 
   return (
     <>
-      {/* Layer 0: 天文经纬参考环与慢旋刻度 */}
+      {/* Layer 0: 古典天文星盘刻度环、经纬放射线与四向中心罗盘 */}
       <g aria-hidden="true">
         <circle cx={CX} cy={CY} r="225" fill="url(#atlas-core-halo)" />
-        <circle
+
+        {/* 外层星盘双框刻度椭圆（呼应首页星盘 72 格赤经环） */}
+        <ellipse
           cx={CX}
           cy={CY}
-          r="62"
+          rx="460"
+          ry="330"
           fill="none"
           stroke={palette.gridStrong}
-          strokeWidth="1"
-          strokeDasharray="3 4"
+          strokeWidth="1.35"
         />
         <ellipse
           cx={CX}
           cy={CY}
-          rx={mode === "sectors" ? 148 : 185}
-          ry={mode === "sectors" ? 127 : 152}
+          rx="438"
+          ry="315"
           fill="none"
-          stroke={palette.gridStrong}
-          strokeWidth="1.1"
+          stroke={palette.grid}
+          strokeWidth="0.95"
+        />
+        <ellipse
+          cx={CX}
+          cy={CY}
+          rx="332"
+          ry="250"
+          fill="none"
+          stroke={palette.grid}
+          strokeWidth="0.9"
+          strokeDasharray="2.5 6"
         />
         <ellipse
           cx={CX}
@@ -110,46 +126,34 @@ export const StarAtlasBackgroundLayer = memo(function StarAtlasBackgroundLayer({
           fill="none"
           stroke={palette.grid}
           strokeWidth="0.9"
-          strokeDasharray="3 6"
+          strokeDasharray="2.5 6"
         />
         <ellipse
           cx={CX}
           cy={CY}
-          rx="332"
-          ry="252"
+          rx={mode === "sectors" ? 148 : 185}
+          ry={mode === "sectors" ? 127 : 152}
           fill="none"
-          stroke={palette.grid}
-          strokeWidth="0.9"
-          strokeDasharray="4 6"
-        />
-        <ellipse
-          cx={CX}
-          cy={CY}
-          rx="442"
-          ry="312"
-          fill="none"
-          stroke={palette.grid}
-          strokeWidth="1"
-          strokeDasharray="6 5"
-        />
-        <line
-          x1={CX - 460}
-          y1={CY}
-          x2={CX + 460}
-          y2={CY}
-          stroke={palette.grid}
-          strokeWidth="0.7"
-        />
-        <line
-          x1={CX}
-          y1={CY - 332}
-          x2={CX}
-          y2={CY + 332}
-          stroke={palette.grid}
-          strokeWidth="0.7"
+          stroke={palette.gridStrong}
+          strokeWidth="1.05"
         />
 
-        <g className="atlas-orbit-slow">
+        {/* 6 大星域放射虚线 */}
+        {SECTOR_SPOKES.map((sp) => (
+          <line
+            key={sp.deg}
+            x1={sp.x1}
+            y1={sp.y1}
+            x2={sp.x2}
+            y2={sp.y2}
+            stroke={palette.grid}
+            strokeWidth="0.85"
+            strokeDasharray="1.5 5.5"
+          />
+        ))}
+
+        {/* 72 格赤经刻度环 */}
+        <g className={isCosmic ? "atlas-orbit-slow" : undefined}>
           {COMPASS_TICKS.map((tick) => (
             <line
               key={tick.deg}
@@ -163,34 +167,52 @@ export const StarAtlasBackgroundLayer = memo(function StarAtlasBackgroundLayer({
           ))}
         </g>
 
-        <g className="atlas-orbit-rev">
-          <circle
-            cx={CX}
-            cy={CY}
-            r="44"
-            fill="none"
-            stroke={palette.gridStrong}
-            strokeWidth="1"
-            strokeDasharray="16 8 4 8"
+        {/* 中心古典四向罗盘指针 + 星数读数 */}
+        <circle
+          cx={CX}
+          cy={CY}
+          r="50"
+          fill="none"
+          stroke={palette.gridStrong}
+          strokeWidth="0.95"
+          strokeDasharray="3 4"
+        />
+        <g opacity={isCosmic ? 0.45 : 0.34}>
+          <path
+            d={`M${CX} ${CY - 44} L${CX + 5.5} ${CY} L${CX} ${CY + 44} L${CX - 5.5} ${CY} Z`}
+            fill={palette.nodeText}
+          />
+          <path
+            d={`M${CX - 44} ${CY} L${CX} ${CY + 5.5} L${CX + 44} ${CY} L${CX} ${CY - 5.5} Z`}
+            fill={palette.nodeText}
+            opacity="0.45"
           />
         </g>
+        <circle
+          cx={CX}
+          cy={CY}
+          r="28"
+          fill={palette.nodeBg}
+          stroke={palette.gridStrong}
+          strokeWidth="1"
+        />
         <text
           x={CX}
-          y={CY - 5}
+          y={CY - 4}
           textAnchor="middle"
           fontFamily="var(--font-mono-stack)"
-          fontSize="9.5"
-          letterSpacing="0.16em"
+          fontSize="8.5"
+          letterSpacing="0.14em"
           fill={palette.nodeMuted}
         >
-          {mode === "sectors" ? "GALAXY" : "ZONES"}
+          {mode === "sectors" ? "ATLAS" : "ZONES"}
         </text>
         <text
           x={CX}
           y={CY + 10}
           textAnchor="middle"
           fontFamily="var(--font-mono-stack)"
-          fontSize="11"
+          fontSize="10.5"
           fontWeight="700"
           fill={palette.edgePrimary}
         >
@@ -198,7 +220,7 @@ export const StarAtlasBackgroundLayer = memo(function StarAtlasBackgroundLayer({
         </text>
       </g>
 
-      {/* Layer 1: 固定 382 星银河底座（事件委托 + 单圆透明热区） */}
+      {/* Layer 1: 固定 382 星恒星背景层（事件委托 + 单圆透明热区） */}
       <g
         aria-label={`全库 ${totalMembers} 颗固定坐标恒星背景层`}
         onPointerOver={handlePointerOver}
@@ -211,32 +233,34 @@ export const StarAtlasBackgroundLayer = memo(function StarAtlasBackgroundLayer({
             isZoneFocus && primaryZoneMemberSet.has(st.id);
 
           const dotFill = isMatched
-            ? activeFilterAccent ?? (isCosmic ? st.accentHex : st.archivalHex)
+            ? activeFilterAccent ?? (isCosmic ? st.accentHex : palette.nodeText)
             : palette.starDust;
 
           const dotR = isMatched
             ? isPrimaryInZone || st.featured
-              ? 3.4
+              ? 3.3
               : hasFilter
-                ? 2.65
-                : st.r + 0.55
-            : 1.25;
+                ? 2.55
+                : st.r + 0.45
+            : 1.3;
 
           const dotOpacity = isMatched
             ? hasFilter
               ? isPrimaryInZone || st.featured
                 ? isCosmic
-                  ? 0.88
-                  : 0.78
+                  ? 0.9
+                  : 0.85
                 : isCosmic
                   ? 0.56
-                  : 0.48
+                  : 0.52
               : isCosmic
-                ? st.brightness * 0.68
-                : 0.52
+                ? st.brightness * 0.72
+                : st.featured
+                  ? 0.84
+                  : 0.55
             : isCosmic
               ? 0.16
-              : 0.24;
+              : 0.2;
 
           const twinkleClass =
             isMatched && !hasFilter && idx % 11 === 0

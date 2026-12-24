@@ -9,9 +9,11 @@ import {
   useRef,
   useState,
 } from "react";
+import { IconList, IconMembers } from "@/components/Icons";
 import { PreviewTrigger } from "@/components/PreviewTrigger";
 import { ReadToggle } from "@/components/ReadToggle";
 import { SmartLink } from "@/components/SmartLink";
+import { resolveAvatarWebp } from "@/lib/avatar-sources";
 import {
   getCachedArticlesTimeline,
   loadArticlesTimelineClient,
@@ -26,8 +28,26 @@ type Props = {
   groups: DilemmaGroup[];
   tags: TagDef[];
   authorNames: Record<string, string>;
+  authorAvatars?: Record<string, string | null>;
   dilemmaNames: Record<string, string>;
 };
+
+const STICKY_TONES = ["cream", "apricot", "sage", "rose", "butter"] as const;
+const STICKY_TAPES = ["washi-center", "washi-left", "washi-right", "pin"] as const;
+
+function hashArticleStyle(id: string) {
+  let h = 2166136261;
+  for (let i = 0; i < id.length; i++) {
+    h ^= id.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  const u = h >>> 0;
+  return {
+    tone: STICKY_TONES[u % STICKY_TONES.length],
+    tape: STICKY_TAPES[(u >>> 4) % STICKY_TAPES.length],
+    tilt: Math.round((((u >>> 8) % 19) - 9) * 0.12 * 100) / 100,
+  };
+}
 
 const HELP_FILTERS = [
   { id: "all", label: "全部" },
@@ -72,6 +92,7 @@ function ArticlesTimelineInner({
   groups,
   tags,
   authorNames,
+  authorAvatars = {},
   dilemmaNames,
   initialQuery,
   initialTag,
@@ -79,6 +100,7 @@ function ArticlesTimelineInner({
   initialHelp,
 }: InnerProps) {
   const cache = useUserCache();
+  const [viewMode, setViewMode] = useState<"timeline" | "notes">("timeline");
   const [fullArticles, setFullArticles] = useState<ArticleTimelineItem[] | null>(
     () => getCachedArticlesTimeline(),
   );
@@ -276,10 +298,42 @@ function ArticlesTimelineInner({
             文章时间线
           </h1>
           <div className="flex flex-wrap items-center gap-2 text-xs">
-            <span className="font-mono-num rounded-[3px] border border-read/30 bg-[var(--read-soft)] px-2.5 py-1 text-read-soft-text">
+            <div
+              role="group"
+              aria-label="文章展示视图切换"
+              className="inline-flex rounded-[6px] border border-border bg-surface-2 p-0.5 text-xs"
+            >
+              <button
+                type="button"
+                aria-pressed={viewMode === "timeline"}
+                onClick={() => setViewMode("timeline")}
+                className={`inline-flex min-h-8 items-center gap-1.5 rounded-[5px] px-3 transition-colors ${
+                  viewMode === "timeline"
+                    ? "bg-surface font-medium text-text"
+                    : "text-text-2 hover:text-text"
+                }`}
+              >
+                <IconList size={13} />
+                <span>时间线</span>
+              </button>
+              <button
+                type="button"
+                aria-pressed={viewMode === "notes"}
+                onClick={() => setViewMode("notes")}
+                className={`inline-flex min-h-8 items-center gap-1.5 rounded-[5px] px-3 transition-colors ${
+                  viewMode === "notes"
+                    ? "bg-surface font-medium text-text"
+                    : "text-text-2 hover:text-text"
+                }`}
+              >
+                <IconMembers size={13} />
+                <span>便利贴墙</span>
+              </button>
+            </div>
+            <span className="font-mono-num rounded-[6px] border border-read/30 bg-[var(--read-soft)] px-2.5 py-1 text-read-soft-text">
               已读 {totalReadInArchive} / {totalArticleCount} 篇
             </span>
-            <span className="font-mono-num rounded-[3px] border border-border bg-surface px-2.5 py-1 text-text-2">
+            <span className="font-mono-num rounded-[6px] border border-border bg-surface px-2.5 py-1 text-text-2">
               {hasActiveFilters && isHydratingFull
                 ? `检索全库 ${totalArticleCount} 篇中…`
                 : `当前匹配 ${hasActiveFilters || fullArticles ? filtered.length : totalArticleCount} 篇`}
@@ -507,6 +561,128 @@ function ArticlesTimelineInner({
             </button>
           </div>
         )
+      ) : viewMode === "notes" ? (
+        <div className="sticky-wall-masonry mt-10 pt-3">
+          {visible.map((art, idx) => {
+            const dateInfo = formatArticleDate(art.published_at, art.date_status);
+            const styleMeta = hashArticleStyle(art.id);
+            const firstAuthorId = art.author_ids[0] ?? "";
+            const firstAvatar = authorAvatars[firstAuthorId] ?? null;
+            const firstWebp = resolveAvatarWebp(firstAvatar);
+            const firstAuthorName = authorNames[firstAuthorId] || firstAuthorId;
+
+            return (
+              <div key={art.id} className="sticky-note-slot">
+                <article
+                  style={{ "--note-tilt": `${styleMeta.tilt}deg` } as React.CSSProperties}
+                  className={`sticky-note sticky-note--${styleMeta.tone}`}
+                >
+                {styleMeta.tape === "pin" ? (
+                  <span aria-hidden="true" className="sticky-pin" />
+                ) : (
+                  <span
+                    aria-hidden="true"
+                    className={`sticky-tape ${
+                      styleMeta.tape === "washi-left"
+                        ? "sticky-tape--left"
+                        : styleMeta.tape === "washi-right"
+                          ? "sticky-tape--right"
+                          : "sticky-tape--center"
+                    }`}
+                  />
+                )}
+                <span aria-hidden="true" className="sticky-note-curl" />
+
+                <div className="px-6 pb-4 pt-6">
+                  <div className="mb-2 flex items-center justify-between gap-2 text-[11px]">
+                    <span className="font-mono-num text-text-3">
+                      #{String(idx + 1).padStart(3, "0")}
+                    </span>
+                    <div className="flex items-center gap-1.5">
+                      {art.is_signature ? (
+                        <span className="rounded-[3px] bg-[var(--accent-soft)] px-1.5 py-0.5 text-[10.5px] font-medium text-accent-soft-text">
+                          代表篇
+                        </span>
+                      ) : null}
+                      {art.url ? (
+                        <a
+                          href={art.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="rounded-[3px] border border-border bg-bg/70 px-1.5 py-0.5 text-[10.5px] text-text-2 no-underline hover:border-accent hover:text-accent"
+                        >
+                          原文 ↗
+                        </a>
+                      ) : null}
+                    </div>
+                  </div>
+
+                  <h2 className="font-serif-display text-[1.1rem] font-semibold leading-snug text-text">
+                    <PreviewTrigger
+                      target={{ kind: "article", id: art.id }}
+                      className="font-serif-display font-semibold text-text"
+                    >
+                      {art.title}
+                    </PreviewTrigger>
+                  </h2>
+
+                  {art.summary ? (
+                    <p className="mt-2.5 text-[13.5px] leading-[1.82] text-text-2">
+                      {art.summary}
+                    </p>
+                  ) : null}
+
+                  {art.mental_models.length ? (
+                    <ul className="mt-3.5 flex flex-wrap gap-x-3 gap-y-1 text-xs text-accent">
+                      {art.mental_models.slice(0, 3).map((m) => (
+                        <li key={m} className="inline-flex items-center gap-1">
+                          <span aria-hidden="true" className="text-[9px]">✦</span>
+                          <PreviewTrigger
+                            target={{ kind: "model", id: m, sourceArticleId: art.id }}
+                            className="text-xs text-accent"
+                          >
+                            {m}
+                          </PreviewTrigger>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
+                </div>
+
+                <footer className="flex items-center justify-between gap-2 border-t border-dashed border-border/90 px-6 pb-5 pt-3">
+                  <PreviewTrigger
+                    target={{ kind: "author", id: firstAuthorId }}
+                    className="inline-flex min-w-0 items-center gap-2 text-xs font-semibold text-text no-underline hover:text-accent"
+                  >
+                    {firstAvatar ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        src={firstWebp?.src128 ?? firstAvatar}
+                        alt=""
+                        width={24}
+                        height={24}
+                        loading="lazy"
+                        className="h-6 w-6 shrink-0 rounded-full object-cover object-top grayscale"
+                      />
+                    ) : (
+                      <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-surface-2 text-[11px] font-semibold text-text">
+                        {firstAuthorName.slice(0, 1)}
+                      </span>
+                    )}
+                    <span className="truncate">{firstAuthorName}</span>
+                  </PreviewTrigger>
+                  <div className="flex shrink-0 items-center gap-2">
+                    <span className="font-mono-num whitespace-nowrap text-[11px] text-text-2">
+                      {dateInfo.text} · {readingMinutes(art.est_minutes, art.char_count)}
+                    </span>
+                    <ReadToggle articleId={art.id} title={art.title} compact />
+                  </div>
+                </footer>
+                </article>
+              </div>
+            );
+          })}
+        </div>
       ) : (
         <div className="mt-8 space-y-4">
           {visible.map((art, idx) => {
@@ -518,7 +694,7 @@ function ArticlesTimelineInner({
               <div key={art.id}>
                 {showUndatedBanner ? (
                   <div className="mb-4 mt-6 flex flex-wrap items-center gap-3 border-t border-border pt-6">
-                    <span className="font-mono-num rounded-[2px] border border-dashed border-control px-2.5 py-1 text-xs text-text-2">
+                    <span className="font-mono-num rounded-[4px] border border-dashed border-control px-2.5 py-1 text-xs text-text-2">
                       源站未标日期
                     </span>
                     <span className="text-xs text-text-3">
@@ -527,7 +703,7 @@ function ArticlesTimelineInner({
                   </div>
                 ) : null}
 
-                <article className="cv-row grid grid-cols-1 gap-4 rounded-[3px] border border-border bg-surface p-5 transition-colors hover:border-control md:grid-cols-12 md:p-6">
+                <article className="cv-row grid grid-cols-1 gap-4 rounded-[10px] border border-border bg-surface p-5 shadow-[0_6px_18px_-14px_rgba(58,47,39,0.18)] transition-colors hover:border-control md:grid-cols-12 md:p-6">
                   {/* 左侧日期与作者元信息列 */}
                   <div className="flex flex-col gap-2 md:col-span-3">
                     <div className="flex flex-wrap items-center gap-2">

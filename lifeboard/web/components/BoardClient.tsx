@@ -583,7 +583,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
       <div className="mt-7 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start">
         <section
           aria-label="7 席圆桌舞台"
-          className="space-y-4 rounded-[4px] border border-border bg-surface p-5 lg:col-span-5"
+          className="space-y-4 rounded-[10px] border border-border bg-surface p-5 shadow-[0_8px_24px_-18px_rgba(58,47,39,0.22)] lg:col-span-5"
         >
           <div className="flex items-center justify-between gap-2 border-b border-border pb-3">
             <h2 className="font-serif-display text-base font-bold text-text">
@@ -715,7 +715,7 @@ export function BoardClient({ dilemmaNames, totalAuthorCount }: Props) {
         {/* 右栏：圆桌辩论 Prompt 生成器 */}
         <section
           aria-label="圆桌辩论 Prompt 生成器"
-          className="space-y-4 rounded-[4px] border border-border bg-surface p-5 lg:col-span-7"
+          className="space-y-4 rounded-[10px] border border-border bg-surface p-5 shadow-[0_8px_24px_-18px_rgba(58,47,39,0.22)] lg:col-span-7"
         >
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border pb-3">
             <h2 className="font-serif-display text-lg font-bold text-text">

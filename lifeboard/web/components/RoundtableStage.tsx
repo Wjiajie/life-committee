@@ -94,12 +94,39 @@ export function RoundtableStage({
       {/* 7 席动态圆形议事桌舞台 */}
       <div className="pt-4 pb-2">
         <div className="relative mx-auto mt-3 mb-2 aspect-square w-full max-w-[390px] select-none">
-        {/* SVG 桌面、轨道环、进度弧与思维张力连线 */}
+        {/* SVG 桌面、古典星盘刻度轨道环、进度弧与思维张力连线 */}
         <svg
           viewBox="0 0 100 100"
           className="pointer-events-none absolute inset-0 h-full w-full"
           aria-hidden="true"
         >
+          {/* 古典星盘外圈双框与 36 格细刻度 */}
+          <circle
+            cx={CX}
+            cy={CY}
+            r={46.5}
+            fill="none"
+            stroke="var(--border)"
+            strokeWidth="0.35"
+            opacity="0.7"
+          />
+          {Array.from({ length: 36 }, (_, i) => {
+            const rad = ((i * 10 - 90) * Math.PI) / 180;
+            const r1 = 44.6;
+            const r2 = i % 3 === 0 ? 46.5 : 45.6;
+            return (
+              <line
+                key={`rt-tick-${i}`}
+                x1={(CX + r1 * Math.cos(rad)).toFixed(2)}
+                y1={(CY + r1 * Math.sin(rad)).toFixed(2)}
+                x2={(CX + r2 * Math.cos(rad)).toFixed(2)}
+                y2={(CY + r2 * Math.sin(rad)).toFixed(2)}
+                stroke="var(--text-3)"
+                strokeWidth={i % 3 === 0 ? "0.35" : "0.2"}
+                opacity="0.55"
+              />
+            );
+          })}
           {/* 外圈座次轨道环 */}
           <circle
             cx={CX}

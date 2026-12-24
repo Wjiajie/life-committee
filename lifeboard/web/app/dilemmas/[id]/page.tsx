@@ -149,7 +149,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
             return (
               <li
                 key={item.author.id}
-                className={`${idx >= 4 ? "cv-row " : ""}rounded-[3px] border border-border bg-surface p-5 transition-colors hover:border-control`}
+                className={`${idx >= 4 ? "cv-row " : ""}rounded-[10px] border border-border bg-surface p-5 shadow-[0_6px_18px_-14px_rgba(58,47,39,0.18)] transition-colors hover:border-control`}
               >
                 <div className="flex flex-wrap items-start justify-between gap-4">
                   <div className="flex items-start gap-3.5">
@@ -286,7 +286,7 @@ export default async function DilemmaDetailPage({ params }: Props) {
             {secondary.slice(0, 24).map((item) => (
               <div
                 key={item.author.id}
-                className="cv-row flex items-start justify-between gap-3 rounded-[3px] border border-border bg-surface p-4"
+                className="cv-row flex items-start justify-between gap-3 rounded-[10px] border border-border bg-surface p-4"
               >
                 <div className="min-w-0">
                   <PreviewTrigger

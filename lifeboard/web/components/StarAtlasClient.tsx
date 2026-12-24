@@ -70,6 +70,7 @@ type Props = {
   /** 是否在独立全幅页面渲染（/atlas/） */
   immersive?: boolean;
   initialMode?: AtlasMode;
+  initialFocusSectorId?: string;
   initialFocusTagId?: string;
   initialFocusZoneId?: string;
 };
@@ -103,13 +104,18 @@ export function StarAtlasClient({
   tags,
   immersive = false,
   initialMode,
+  initialFocusSectorId,
   initialFocusTagId,
   initialFocusZoneId,
 }: Props) {
   const cache = useUserCache();
   const [urlOverrideMode, setUrlOverrideMode] = useState<AtlasMode | null>(
     initialMode ??
-      (initialFocusZoneId ? "zones" : initialFocusTagId ? "sectors" : null),
+      (initialFocusZoneId
+        ? "zones"
+        : initialFocusSectorId || initialFocusTagId
+          ? "sectors"
+          : null),
   );
   const mode: AtlasMode = urlOverrideMode ?? cache.preferences.atlasMode;
   const atlasTheme: AtlasTheme = cache.preferences.atlasTheme;
@@ -141,6 +147,9 @@ export function StarAtlasClient({
     if (initialFocusZoneId && zoneById[initialFocusZoneId]) {
       return { type: "zone", id: initialFocusZoneId };
     }
+    if (initialFocusSectorId && sectorById[initialFocusSectorId]) {
+      return { type: "sector", id: initialFocusSectorId };
+    }
     if (initialFocusTagId && tagById[initialFocusTagId]) {
       const targetTag = tagById[initialFocusTagId];
       const sec = sectors.find((s) => s.name === targetTag.category);
@@ -149,7 +158,15 @@ export function StarAtlasClient({
       }
     }
     return null;
-  }, [initialFocusTagId, initialFocusZoneId, sectors, tagById, zoneById]);
+  }, [
+    initialFocusSectorId,
+    initialFocusTagId,
+    initialFocusZoneId,
+    sectorById,
+    sectors,
+    tagById,
+    zoneById,
+  ]);
 
   const [focus, setFocus] = useState<AtlasFocus>(initialFocus);
   const [sortMode, setSortMode] = useState<AtlasSortMode>("relevance");
@@ -972,7 +989,7 @@ export function StarAtlasClient({
             ref={viewportRef}
             data-atlas-theme={atlasTheme}
             data-atlas-paused={animationsPaused ? "true" : "false"}
-            className="star-atlas-viewport rounded-[4px] shadow-lg"
+            className="star-atlas-viewport rounded-[10px] shadow-[0_18px_42px_-26px_rgba(58,47,39,0.28)]"
           >
             {isCosmic ? (
               <div className="star-atlas-scanline" aria-hidden="true" />
@@ -980,17 +997,17 @@ export function StarAtlasClient({
 
             {/* 顶部 HUD 状态条 + 移动端吸顶雷达切换按钮 */}
             <div
-              className={`relative z-10 flex items-center justify-between gap-2 border-b px-3 py-1.5 font-mono text-[10.5px] ${
+              className={`relative z-10 flex items-center justify-between gap-2 border-b px-3.5 py-2 font-mono text-[10.5px] ${
                 isCosmic
-                  ? "border-slate-700/60 bg-slate-950/85 text-sky-200"
+                  ? "border-amber-200/20 bg-[#14110f]/90 text-amber-100/90"
                   : "border-border bg-surface/95 text-text-2"
               }`}
             >
               <span className="truncate">
                 <span className="hidden lg:inline">
                   {mode === "sectors"
-                    ? "MODE // STAR SECTORS · 固定银河星域拓扑"
-                    : "MODE // CONTESTED ZONES · 困境交战前线"}
+                    ? "PLANISPHERE // 6 大知识星域 · 古典星盘观测"
+                    : "CONTESTED ZONES // 15 项现实困境前线"}
                 </span>
                 <span className="lg:hidden">
                   {focus?.type === "sector" || focus?.type === "zone"

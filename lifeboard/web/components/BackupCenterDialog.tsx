@@ -390,8 +390,8 @@ export function BackupCenterPanel({ embedded = false }: Props) {
             <div className="mt-1.5 inline-flex rounded-[3px] border border-border bg-surface-2 p-0.5 text-xs">
               {(
                 [
-                  { id: "cosmic", label: "深空科幻" },
-                  { id: "archival", label: "亚麻星盘" },
+                  { id: "archival", label: "宣纸星盘" },
+                  { id: "cosmic", label: "深空夜盘" },
                 ] as Array<{ id: AtlasTheme; label: string }>
               ).map((opt) => (
                 <button

@@ -30,13 +30,16 @@ export default async function AtlasPage() {
 
   return (
     <div className="mx-auto max-w-[1360px] px-4 pb-16 pt-8 sm:px-6">
-      <header className="mb-6 border-b border-border pb-4">
+      <header className="mb-6 border-b border-border pb-5">
         <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
-          STAR ATLAS · {authors.length} · {dilemmaTotal} ZONES
+          PLANISPHERE ATLAS · {authors.length} 位思想者 · {dilemmaTotal} 座交战区
         </p>
-        <h1 className="font-serif-display mt-1.5 text-3xl font-bold tracking-tight text-text sm:text-4xl">
+        <h1 className="font-serif-display mt-1.5 text-3xl font-bold tracking-[0.04em] text-text sm:text-4xl">
           思想星图
         </h1>
+        <p className="mt-2 max-w-2xl text-sm text-text-2">
+          与首页古典星盘同源的全幅观测仪：按 6 大知识星域或 15 项现实困境筛选，滚动右侧档案实时照亮对应恒星与航线。
+        </p>
       </header>
 
       <Suspense

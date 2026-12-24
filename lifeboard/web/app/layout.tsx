@@ -28,10 +28,16 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     title: {
-      default: "人生董事会 · Life Committee",
-      template: "%s · 人生董事会",
+      default: "LifeCommittee · 人生董事会",
+      template: "%s · LifeCommittee",
     },
-    description: `收录 ${authors.length} 位跨领域思想者与 ${articles.length} 篇经得起时间检验的深度长文，覆盖 ${dilemmaCount} 项人生与 AI 时代核心交战区困境。集成科幻思想星图（星域/交战区）、7 席圆桌辩论 Prompt 生成、两层递归预览与纯本地数据备份。`,
+    description: `LifeCommittee（人生董事会）收录 ${authors.length} 位跨领域思想者与 ${articles.length} 篇经得起时间检验的深度长文，覆盖 ${dilemmaCount} 项人生与 AI 时代核心交战区困境。集成古典思想星盘、7 席圆桌辩论 Prompt 生成、两层递归预览与纯本地数据备份。`,
+    icons: {
+      icon: [
+        { url: "/favicon.svg", type: "image/svg+xml" },
+        { url: "/favicon.ico", sizes: "any" },
+      ],
+    },
   };
 }
 
@@ -51,12 +57,30 @@ export default async function RootLayout({
   return (
     <html lang="zh-Hans" suppressHydrationWarning className="h-full">
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&display=swap"
+        />
+        <link
+          rel="preload"
+          href="/fonts/great-vibes-wordmark.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
       <body className="flex min-h-full flex-col bg-bg text-text">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-[3px] focus:bg-accent focus:px-3 focus:py-2 focus:text-sm focus:text-accent-fg"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-[6px] focus:bg-text focus:px-3.5 focus:py-2 focus:text-sm focus:text-bg"
         >
           跳到主要内容
         </a>

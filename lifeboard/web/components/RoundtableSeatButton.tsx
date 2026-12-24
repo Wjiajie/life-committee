@@ -45,7 +45,7 @@ export function RoundtableSeatButton({
             : `邀请 ${authorName} 入席董事会圆桌`
         }
         title={title}
-        className={`inline-flex shrink-0 touch-manipulation items-center whitespace-nowrap rounded-[3px] border transition-colors ${
+        className={`inline-flex shrink-0 touch-manipulation items-center whitespace-nowrap rounded-[6px] border transition-colors ${
           dense
             ? "min-h-7 gap-1 px-2 text-[11px] max-lg:min-h-8"
             : "min-h-8 gap-1.5 px-2.5 text-xs"

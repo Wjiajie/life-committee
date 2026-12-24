@@ -66,17 +66,17 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
   }, [searchIndex, searchTerm]);
 
   return (
-    <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-[3px] border border-border bg-surface p-3">
+    <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-[8px] border border-border bg-surface p-3">
       <div
         role="group"
         aria-label="星图模式切换：星域与交战区"
-        className="inline-flex rounded-[3px] border border-border bg-surface-2 p-0.5 text-xs"
+        className="inline-flex rounded-[6px] border border-border bg-surface-2 p-0.5 text-xs"
       >
         <button
           type="button"
           aria-pressed={mode === "sectors"}
           onClick={() => onModeChange("sectors")}
-          className={`inline-flex min-h-9 items-center gap-1.5 rounded-[2px] px-3 font-medium transition-colors ${
+          className={`inline-flex min-h-9 items-center gap-1.5 rounded-[5px] px-3 font-medium transition-colors ${
             mode === "sectors"
               ? "bg-text text-bg shadow-xs"
               : "text-text-2 hover:text-text"
@@ -90,7 +90,7 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
           type="button"
           aria-pressed={mode === "zones"}
           onClick={() => onModeChange("zones")}
-          className={`inline-flex min-h-9 items-center gap-1.5 rounded-[2px] px-3 font-medium transition-colors ${
+          className={`inline-flex min-h-9 items-center gap-1.5 rounded-[5px] px-3 font-medium transition-colors ${
             mode === "zones"
               ? "bg-accent text-accent-fg shadow-xs"
               : "text-text-2 hover:text-text"
@@ -152,30 +152,30 @@ export const StarAtlasToolbar = memo(function StarAtlasToolbar({
 
       {/* 视口控制按钮组 */}
       <div className="flex flex-wrap items-center gap-1.5 text-xs">
-        <div className="inline-flex rounded-[3px] border border-border bg-surface-2 p-0.5">
-          <button
-            type="button"
-            aria-pressed={isCosmic}
-            onClick={() => onThemeToggle("cosmic")}
-            className={`min-h-7 rounded-[2px] px-2.5 text-[11.5px] ${
-              isCosmic
-                ? "bg-surface font-medium text-text"
-                : "text-text-3 hover:text-text"
-            }`}
-          >
-            深空星图
-          </button>
+        <div className="inline-flex rounded-[6px] border border-border bg-surface-2 p-0.5">
           <button
             type="button"
             aria-pressed={!isCosmic}
             onClick={() => onThemeToggle("archival")}
-            className={`min-h-7 rounded-[2px] px-2.5 text-[11.5px] ${
+            className={`min-h-7 rounded-[4px] px-2.5 text-[11.5px] ${
               !isCosmic
                 ? "bg-surface font-medium text-text"
                 : "text-text-3 hover:text-text"
             }`}
           >
-            亚麻星盘
+            宣纸星盘
+          </button>
+          <button
+            type="button"
+            aria-pressed={isCosmic}
+            onClick={() => onThemeToggle("cosmic")}
+            className={`min-h-7 rounded-[4px] px-2.5 text-[11.5px] ${
+              isCosmic
+                ? "bg-surface font-medium text-text"
+                : "text-text-3 hover:text-text"
+            }`}
+          >
+            深空夜盘
           </button>
         </div>
 
@@ -269,7 +269,7 @@ export const StarAtlasQuickLockBar = memo(function StarAtlasQuickLockBar({
   onToggleNodeFocus,
 }: QuickLockProps) {
   return (
-    <div className="rounded-[3px] border border-border bg-surface p-3.5">
+    <div className="rounded-[8px] border border-border bg-surface p-3.5">
       <div className="mb-2 flex items-center justify-between gap-2 text-[11.5px]">
         <span className="font-mono-num text-text-3">
           {mode === "sectors"

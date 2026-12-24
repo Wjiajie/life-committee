@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { BrandIcon, BrandWordmark } from "@/components/BrandIdentity";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { MAX_ROUNDTABLE_SEATS } from "@/lib/cache-core";
 import {
@@ -12,12 +13,12 @@ import {
 } from "@/lib/user-cache";
 
 const NAV_ITEMS = [
-  { href: "/", label: "探索" },
   { href: "/atlas/", label: "思想星图" },
   { href: "/members/", label: "委员会图谱" },
   { href: "/articles/", label: "文章时间线" },
   { href: "/dilemmas/", label: "交战区" },
   { href: "/skill/", label: "Skill" },
+  { href: "/about/", label: "关于" },
 ];
 
 type Props = {
@@ -36,7 +37,6 @@ export function SiteHeader({ authorCount }: Props) {
     return pathname.startsWith(href.replace(/\/$/, ""));
   };
 
-  // scroll-state container query 渐进增强兜底（Firefox / Safari）
   useEffect(() => {
     if (typeof window === "undefined") return;
     if (CSS.supports("container-type", "scroll-state")) return;
@@ -63,36 +63,30 @@ export function SiteHeader({ authorCount }: Props) {
       data-menu-open={menuOpen ? "true" : "false"}
       className="site-header"
     >
-      <div className="mx-auto flex min-h-14 max-w-6xl items-center justify-between gap-2 px-3.5 sm:gap-3 sm:px-5">
-        <div className="flex min-w-0 items-center gap-2">
+      <div className="mx-auto flex min-h-16 max-w-6xl items-center justify-between gap-2 px-4 sm:gap-3 sm:px-6">
+        <div className="flex min-w-0 items-center gap-2.5">
           <Link
             href="/"
-            className="group inline-flex shrink-0 items-center gap-2 no-underline sm:gap-2.5"
+            aria-label={`LifeCommittee · 人生董事会（收录 ${authorCount} 位思想者）`}
+            className="group inline-flex shrink-0 items-center gap-2.5 no-underline"
           >
-            <span
-              aria-hidden="true"
-              className="font-serif-display flex h-7 w-7 items-center justify-center rounded-[3px] bg-accent text-xs font-bold leading-none text-accent-fg transition-transform duration-150 group-hover:scale-105"
-            >
-              董
-            </span>
-            <span className="font-serif-display text-[0.94rem] font-bold tracking-tight text-text sm:text-[1.02rem]">
-              人生董事会
-            </span>
+            <BrandIcon
+              size={30}
+              className="transition-transform duration-200 group-hover:scale-105"
+            />
+            <BrandWordmark variant="header" />
           </Link>
-          <span className="font-mono-num hidden rounded-[2px] border border-border bg-surface-2 px-2 py-0.5 text-[11px] tracking-[0.08em] text-text-3 xl:inline">
-            ATLAS {authorCount}
-          </span>
         </div>
 
-        {/* 桌面导航 */}
-        <nav aria-label="主导航" className="hidden items-center gap-4 lg:flex">
+        {/* 桌面主导航 */}
+        <nav aria-label="主导航" className="hidden items-center gap-5 lg:flex">
           {NAV_ITEMS.map((item) => {
             const active = isActive(item.href);
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`relative py-1.5 text-sm whitespace-nowrap no-underline transition-colors ${
+                className={`relative py-1.5 text-[0.9rem] whitespace-nowrap no-underline transition-colors ${
                   active
                     ? "font-semibold text-text"
                     : "text-text-2 hover:text-text"
@@ -102,7 +96,7 @@ export function SiteHeader({ authorCount }: Props) {
                 {active ? (
                   <span
                     aria-hidden="true"
-                    className="absolute inset-x-0 -bottom-0.5 h-[2px] bg-accent"
+                    className="absolute inset-x-0 -bottom-0.5 h-[1.5px] bg-accent"
                   />
                 ) : null}
               </Link>
@@ -115,8 +109,9 @@ export function SiteHeader({ authorCount }: Props) {
           <button
             type="button"
             onClick={openCommandSearch}
-            className="inline-flex min-h-9 items-center gap-1.5 rounded-[3px] border border-border bg-bg px-2.5 text-xs text-text-2 transition-colors hover:border-control hover:text-text"
+            className="inline-flex min-h-9 items-center gap-1.5 rounded-[6px] border border-border bg-surface/70 px-2.5 text-xs text-text-2 transition-colors hover:border-control hover:text-text"
             aria-label="全站检索委员、文章、标签与困境（Ctrl+K）"
+            title="全站快捷检索（⌘K）"
           >
             <svg
               width="14"
@@ -132,8 +127,7 @@ export function SiteHeader({ authorCount }: Props) {
               <circle cx="11" cy="11" r="8" />
               <path d="m21 21-4.3-4.3" />
             </svg>
-            <span className="hidden md:inline">检索</span>
-            <kbd className="font-mono-num hidden rounded-[2px] border border-border bg-surface-2 px-1 py-0.5 text-[11px] leading-none text-text-3 xl:inline">
+            <kbd className="font-mono-num hidden text-[11px] leading-none text-text-3 xl:inline">
               ⌘K
             </kbd>
           </button>
@@ -141,7 +135,7 @@ export function SiteHeader({ authorCount }: Props) {
           <button
             type="button"
             onClick={openBackupCenter}
-            className="inline-flex min-h-9 items-center gap-1.5 rounded-[3px] border border-border bg-bg px-2.5 text-xs text-text-2 transition-colors hover:border-control hover:text-text"
+            className="hidden min-h-9 items-center justify-center rounded-[6px] border border-border bg-surface/70 px-2.5 text-xs text-text-2 transition-colors hover:border-control hover:text-text sm:inline-flex"
             title="浏览器缓存偏好与本地数据备份/恢复"
             aria-label="打开浏览器缓存与本地数据备份面板"
           >
@@ -160,17 +154,16 @@ export function SiteHeader({ authorCount }: Props) {
               <polyline points="17 21 17 13 7 13 7 21" />
               <polyline points="7 3 7 8 15 8" />
             </svg>
-            <span className="hidden md:inline">备份</span>
           </button>
 
           <ThemeToggle />
 
           <Link
             href="/board/"
-            className={`inline-flex min-h-9 items-center gap-1.5 rounded-[3px] border px-2.5 text-xs no-underline transition-colors ${
+            className={`inline-flex min-h-9 items-center gap-1.5 rounded-[6px] border px-3 text-xs font-medium no-underline transition-colors ${
               isActive("/board/")
-                ? "border-accent bg-[var(--accent-soft)] font-semibold text-accent-soft-text"
-                : "border-border bg-bg text-text-2 hover:border-accent hover:text-accent"
+                ? "border-text bg-text text-bg"
+                : "border-text/75 bg-transparent text-text hover:bg-text/6"
             }`}
             title="董事会圆桌（最多 7 席）与圆桌辩论 Prompt 生成"
           >
@@ -180,10 +173,12 @@ export function SiteHeader({ authorCount }: Props) {
                 className="h-1.5 w-1.5 rounded-full bg-accent"
               />
             ) : null}
-            <span className="hidden sm:inline">圆桌</span>
-            <span className="font-mono-num">
-              {seatCount}/{MAX_ROUNDTABLE_SEATS}
-            </span>
+            <span>圆桌</span>
+            {seatCount > 0 ? (
+              <span className="font-mono-num opacity-80">
+                {seatCount}/{MAX_ROUNDTABLE_SEATS}
+              </span>
+            ) : null}
           </Link>
 
           <button
@@ -191,7 +186,7 @@ export function SiteHeader({ authorCount }: Props) {
             onClick={() => setMenuOpen((v) => !v)}
             aria-expanded={menuOpen}
             aria-label={menuOpen ? "关闭导航菜单" : "打开导航菜单"}
-            className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-[3px] border border-border text-text-2 lg:hidden"
+            className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-[6px] border border-border text-text-2 lg:hidden"
           >
             <span className="text-sm leading-none">{menuOpen ? "✕" : "☰"}</span>
           </button>
@@ -201,19 +196,21 @@ export function SiteHeader({ authorCount }: Props) {
       {menuOpen ? (
         <nav
           aria-label="移动端导航"
-          className="border-t border-border bg-surface px-5 py-2 lg:hidden"
+          className="border-t border-border bg-bg px-5 py-3 lg:hidden"
         >
           <ul className="flex flex-col text-sm">
             {[
               ...NAV_ITEMS,
-              { href: "/board/", label: `董事会圆桌 (${seatCount}/${MAX_ROUNDTABLE_SEATS})` },
-              { href: "/about/", label: "关于与版权" },
+              {
+                href: "/board/",
+                label: `董事会圆桌 (${seatCount}/${MAX_ROUNDTABLE_SEATS})`,
+              },
             ].map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   onClick={() => setMenuOpen(false)}
-                  className={`flex min-h-11 items-center justify-between border-b border-border/60 no-underline last:border-b-0 ${
+                  className={`flex min-h-11 items-center justify-between border-b border-border/60 no-underline ${
                     isActive(item.href)
                       ? "font-semibold text-accent"
                       : "text-text-2"
@@ -226,6 +223,21 @@ export function SiteHeader({ authorCount }: Props) {
                 </Link>
               </li>
             ))}
+            <li>
+              <button
+                type="button"
+                onClick={() => {
+                  setMenuOpen(false);
+                  openBackupCenter();
+                }}
+                className="flex min-h-11 w-full items-center justify-between text-left text-text-2"
+              >
+                <span>本地数据备份与偏好</span>
+                <span aria-hidden="true" className="text-xs text-text-3">
+                  →
+                </span>
+              </button>
+            </li>
           </ul>
         </nav>
       ) : null}

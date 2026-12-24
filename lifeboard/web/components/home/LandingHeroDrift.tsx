@@ -1,0 +1,418 @@
+"use client";
+
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { IconPause, IconPlay, IconShuffle } from "@/components/Icons";
+import {
+  LandingMemberDialog,
+  type LandingMemberSpotlight,
+} from "@/components/home/LandingMemberDialog";
+import { resolveAvatarWebp } from "@/lib/avatar-sources";
+import type { HomeShowcaseData, ShowcaseMemberChip } from "@/lib/home-showcase";
+
+type Props = {
+  driftMembers: ShowcaseMemberChip[];
+  stats: HomeShowcaseData["stats"];
+};
+
+const CELESTIAL_ASSETS = [
+  { name: "planet", src: "/sky/planet.webp", ratio: 262 / 560 },
+  { name: "moon", src: "/sky/moon.webp", ratio: 559 / 560 },
+  { name: "comet", src: "/sky/comet.webp", ratio: 560 / 542 },
+  { name: "armillary", src: "/sky/armillary.webp", ratio: 560 / 402 },
+  { name: "galaxy", src: "/sky/galaxy.webp", ratio: 346 / 560 },
+] as const;
+
+const FRAME_TILES: ReadonlyArray<string | null> = [
+  "#dcc3b9",
+  "#d0d7c0",
+  "#dccdb8",
+  null,
+  null,
+  null,
+  null,
+];
+
+type DriftNode =
+  | {
+      key: string;
+      kind: "celestial";
+      src: string;
+      ratio: number;
+      size: number;
+      angle: number;
+      t: number;
+      speed: number;
+    }
+  | {
+      key: string;
+      kind: "member";
+      member: ShowcaseMemberChip;
+      size: number;
+      tile: string | null;
+      angle: number;
+      t: number;
+      speed: number;
+    };
+
+function createRng(seed: number) {
+  let state = seed >>> 0 || 1;
+  return () => {
+    state = (state * 16807) % 2147483647;
+    return (state - 1) / 2147483646;
+  };
+}
+
+function buildDriftNodes(
+  members: ShowcaseMemberChip[],
+  seed: number,
+): DriftNode[] {
+  const rand = createRng(seed);
+  const shuffled = [...members]
+    .map((m) => ({ m, k: rand() }))
+    .sort((a, b) => a.k - b.k)
+    .map((x) => x.m);
+
+  const nodes: DriftNode[] = [];
+  let skyIdx = 0;
+  let mIdx = 0;
+  const totalSlots = Math.min(42, shuffled.length + 8);
+
+  for (let i = 0; i < totalSlots; i++) {
+    const angle = (i / totalSlots) * Math.PI * 2 + (rand() - 0.5) * 0.42;
+    const t = (i / totalSlots + rand() * 0.45) % 1;
+    const speed = 0.022 + rand() * 0.015;
+
+    if (i % 5 === 2 && skyIdx < 8) {
+      const sky = CELESTIAL_ASSETS[skyIdx % CELESTIAL_ASSETS.length];
+      skyIdx += 1;
+      nodes.push({
+        key: `sky-${seed}-${sky.name}-${i}`,
+        kind: "celestial",
+        src: sky.src,
+        ratio: sky.ratio,
+        size: 74 + rand() * 52,
+        angle,
+        t,
+        speed,
+      });
+    } else if (mIdx < shuffled.length) {
+      const member = shuffled[mIdx++];
+      nodes.push({
+        key: `mem-${seed}-${member.id}`,
+        kind: "member",
+        member,
+        size: 48 + rand() * 44,
+        tile: FRAME_TILES[Math.floor(rand() * FRAME_TILES.length)],
+        angle,
+        t,
+        speed,
+      });
+    }
+  }
+  return nodes;
+}
+
+export function LandingHeroDrift({ driftMembers, stats }: Props) {
+  const stageRef = useRef<HTMLDivElement>(null);
+  const itemRefs = useRef<Array<HTMLDivElement | null>>([]);
+  const hoverPauseRef = useRef(false);
+  const userPausedRef = useRef(false);
+
+  const [seed, setSeed] = useState(17);
+  const [userPaused, setUserPaused] = useState(false);
+  const [hoveredId, setHoveredId] = useState<string | null>(null);
+  const [spotlight, setSpotlight] = useState<LandingMemberSpotlight | null>(
+    null,
+  );
+
+  // 客户端首次挂载后轻度随机化展示组合，保持 SSR hydration 完全一致
+  useEffect(() => {
+    const nextSeed = Math.floor(Math.random() * 90000) + 1000;
+    const id = window.requestAnimationFrame(() => setSeed(nextSeed));
+    return () => window.cancelAnimationFrame(id);
+  }, []);
+
+  useEffect(() => {
+    userPausedRef.current = userPaused;
+  }, [userPaused]);
+
+  const nodes = useMemo(
+    () => buildDriftNodes(driftMembers, seed),
+    [driftMembers, seed],
+  );
+
+  useEffect(() => {
+    const stage = stageRef.current;
+    if (!stage) return;
+
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    let rafId = 0;
+    let lastTs = performance.now();
+    let inView = true;
+
+    const io =
+      typeof IntersectionObserver !== "undefined"
+        ? new IntersectionObserver(
+            (entries) => {
+              inView = entries.some((e) => e.isIntersecting);
+            },
+            { threshold: 0.02 },
+          )
+        : null;
+    io?.observe(stage);
+
+    const renderFrame = (ts: number) => {
+      const dt = Math.min(0.05, Math.max(0, (ts - lastTs) / 1000));
+      lastTs = ts;
+
+      if (inView) {
+        const w = stage.clientWidth;
+        const h = stage.clientHeight;
+        const maxDist = Math.hypot(w, h) * 0.58;
+        const shouldAdvance =
+          !reducedMotion && !hoverPauseRef.current && !userPausedRef.current;
+
+        nodes.forEach((node, idx) => {
+          if (shouldAdvance) {
+            node.t = (node.t + dt * node.speed) % 1;
+          }
+          const t = node.t;
+          const eased = t * t * 0.58 + t * 0.42;
+          const dist = 28 + eased * maxDist;
+          const aspectX = w >= h ? 1.12 : 0.76;
+          const aspectY = w >= h ? 0.74 : 1.04;
+          const cx = w / 2 + Math.cos(node.angle) * dist * aspectX;
+          const cy = h / 2 + Math.sin(node.angle) * dist * aspectY;
+          const scale = 0.18 + eased * 1.24;
+          const halfW = (node.size * scale) / 2;
+          const halfH =
+            (node.size * (node.kind === "celestial" ? node.ratio : 1.25) * scale) /
+            2;
+          const margin = Math.min(cx - halfW, w - cx - halfW, cy - halfH, h - cy - halfH);
+          const fade =
+            Math.min(1, t / 0.16) *
+            Math.min(1, (1 - t) / 0.09) *
+            Math.max(0, Math.min(1, margin / 48));
+
+          const el = itemRefs.current[idx];
+          if (!el) return;
+
+          const itemH =
+            node.size * (node.kind === "celestial" ? node.ratio : 1.25);
+          el.style.transform = `translate3d(${(cx - node.size / 2).toFixed(1)}px, ${(cy - itemH / 2).toFixed(1)}px, 0) scale(${scale.toFixed(3)})`;
+          const finalOpacity = fade * (0.34 + 0.66 * Math.min(1, eased * 2.3));
+          el.style.opacity = finalOpacity.toFixed(3);
+          el.style.zIndex = String(Math.round(eased * 100));
+          el.style.visibility = finalOpacity <= 0.01 ? "hidden" : "visible";
+
+          const btn = el.firstElementChild as HTMLElement | null;
+          if (btn && node.kind === "member") {
+            btn.style.pointerEvents =
+              scale * node.size < 42 || fade < 0.22 ? "none" : "auto";
+          }
+        });
+      }
+
+      if (!reducedMotion) {
+        rafId = window.requestAnimationFrame(renderFrame);
+      }
+    };
+
+    rafId = window.requestAnimationFrame(renderFrame);
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      io?.disconnect();
+    };
+  }, [nodes]);
+
+  const pickRandomMember = useCallback(
+    (excludeId?: string) => {
+      if (!driftMembers.length) return;
+      const pool =
+        excludeId && driftMembers.length > 1
+          ? driftMembers.filter((m) => m.id !== excludeId)
+          : driftMembers;
+      const chosen = pool[Math.floor(Math.random() * pool.length)];
+      if (chosen) setSpotlight(chosen);
+    },
+    [driftMembers],
+  );
+
+  return (
+    <>
+      <section className="hero-celestial-stage">
+        {/* 随机漂浮委员肖像与复古天体背景星海 */}
+        <div
+          ref={stageRef}
+          className="hero-drift-layer"
+          aria-label="漂浮的思想者肖像与古典天体"
+        >
+          {nodes.map((node, idx) => {
+            const heightPx = Math.round(
+              node.size * (node.kind === "celestial" ? node.ratio : 1.25),
+            );
+            const widthPx = Math.round(node.size);
+            if (node.kind === "celestial") {
+              return (
+                <div
+                  key={node.key}
+                  ref={(el) => {
+                    itemRefs.current[idx] = el;
+                  }}
+                  className="hero-drift-item"
+                  style={{ width: widthPx, height: heightPx }}
+                  aria-hidden="true"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={node.src}
+                    alt=""
+                    draggable={false}
+                    className="hero-celestial-img"
+                  />
+                </div>
+              );
+            }
+
+            const webp = resolveAvatarWebp(node.member.avatar);
+            const isHovered = hoveredId === node.member.id;
+            return (
+              <div
+                key={node.key}
+                ref={(el) => {
+                  itemRefs.current[idx] = el;
+                }}
+                className="hero-drift-item"
+                style={{ width: widthPx, height: heightPx }}
+              >
+                <button
+                  type="button"
+                  className={`hero-specimen ${node.tile ? "is-framed" : ""}`}
+                  style={node.tile ? { background: node.tile } : undefined}
+                  aria-label={`查看委员 ${node.member.name}`}
+                  onPointerEnter={() => {
+                    hoverPauseRef.current = true;
+                    setHoveredId(node.member.id);
+                  }}
+                  onPointerLeave={() => {
+                    hoverPauseRef.current = false;
+                    setHoveredId(null);
+                  }}
+                  onFocus={() => {
+                    hoverPauseRef.current = true;
+                    setHoveredId(node.member.id);
+                  }}
+                  onBlur={() => {
+                    hoverPauseRef.current = false;
+                    setHoveredId(null);
+                  }}
+                  onClick={() => setSpotlight(node.member)}
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={webp?.src128 ?? node.member.avatar ?? ""}
+                    alt=""
+                    draggable={false}
+                    decoding="async"
+                  />
+                  {isHovered ? (
+                    <span className="hero-specimen-caption">
+                      {node.member.name}
+                    </span>
+                  ) : null}
+                </button>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* 中央宣言与行动区 */}
+        <div className="hero-copy-veil pointer-events-none relative z-[120] mx-auto max-w-3xl px-6 text-center">
+          <h1 className="hero-title text-text">
+            在思想星海中校准坐标，
+            <br />
+            召集你的 7 席<span className="whitespace-nowrap">人生董事会</span>
+          </h1>
+          <p className="prose-copy mx-auto mt-6 max-w-[36em] text-[0.95rem] text-text-2 sm:text-[1.02rem]">
+            精选跨越时代与 AI 浪潮的深度长文，在思想星图中厘清坐标，邀约不同领域的智者围坐圆桌，陪你独立思辨。
+          </p>
+          <div className="pointer-events-auto mt-9 flex flex-wrap items-center justify-center gap-4">
+            <a href="#roundtable" className="btn-primary">
+              进入圆桌预演
+            </a>
+            <button
+              type="button"
+              onClick={() => pickRandomMember()}
+              className="btn-ghost"
+            >
+              随手摘一颗星
+            </button>
+          </div>
+        </div>
+
+        {/* 底部克制动效控制条（WCAG 2.2.2 暂停机制 + 换一批星海，避开底部圆桌托盘） */}
+        <div className="pointer-events-auto absolute bottom-16 right-4 z-[125] flex items-center gap-2 sm:bottom-16 sm:right-6">
+          <button
+            type="button"
+            onClick={() =>
+              setSeed((s) => ((s * 37 + 1013) % 90000) + 100)
+            }
+            className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-border bg-bg/85 px-3 text-xs text-text-2 backdrop-blur-sm transition-colors hover:border-control hover:text-text"
+            title="随机切换漂浮的委员与天体组合"
+          >
+            <IconShuffle size={12} />
+            <span>换一批</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => setUserPaused((p) => !p)}
+            aria-label={userPaused ? "恢复星海漂浮动画" : "暂停星海漂浮动画"}
+            className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-border bg-bg/85 px-3 text-xs text-text-2 backdrop-blur-sm transition-colors hover:border-control hover:text-text"
+          >
+            {userPaused ? <IconPlay size={11} /> : <IconPause size={11} />}
+            <span>{userPaused ? "继续" : "暂停"}</span>
+          </button>
+        </div>
+      </section>
+
+      {/* 典藏数字带 */}
+      <section
+        aria-label="典藏统计"
+        className="reveal-on-scroll mx-auto grid max-w-[1080px] grid-cols-3 gap-4 border-b border-border px-5 py-14 sm:py-20"
+      >
+        <div className="flex flex-col items-center gap-2 text-center">
+          <b className="font-serif-display text-3xl font-normal tracking-tight text-text sm:text-5xl">
+            {stats.authorCount}
+          </b>
+          <span className="text-xs text-text-2 sm:text-sm">
+            位跨领域思想者
+          </span>
+        </div>
+        <div className="flex flex-col items-center gap-2 text-center">
+          <b className="font-serif-display text-3xl font-normal tracking-tight text-text sm:text-5xl">
+            {stats.articleCount}
+          </b>
+          <span className="text-xs text-text-2 sm:text-sm">
+            篇经得起时间检验的长文
+          </span>
+        </div>
+        <div className="flex flex-col items-center gap-2 text-center">
+          <b className="font-serif-display text-3xl font-normal tracking-tight text-text sm:text-5xl">
+            {stats.dilemmaCount}
+          </b>
+          <span className="text-xs text-text-2 sm:text-sm">
+            座交战区专题馆
+          </span>
+        </div>
+      </section>
+
+      <LandingMemberDialog
+        member={spotlight}
+        onClose={() => setSpotlight(null)}
+        onAnother={() => pickRandomMember(spotlight?.id)}
+      />
+    </>
+  );
+}

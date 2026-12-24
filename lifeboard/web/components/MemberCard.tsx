@@ -30,7 +30,7 @@ export function MemberCard({
 
   return (
     <article
-      className={`${aboveFold ? "" : "cv-card "}group relative flex flex-col rounded-[3px] border bg-surface transition-colors ${
+      className={`${aboveFold ? "" : "cv-card "}group relative flex flex-col overflow-hidden rounded-[10px] border bg-surface shadow-[0_6px_18px_-14px_rgba(58,47,39,0.22)] transition-[transform,border-color,box-shadow] duration-200 hover:-translate-y-0.5 hover:shadow-[0_18px_36px_-22px_rgba(58,47,39,0.32)] ${
         isSeated
           ? "border-accent/65"
           : "border-border hover:border-control"
@@ -51,11 +51,11 @@ export function MemberCard({
             saved={isSaved}
             variant="plate"
             eager={aboveFold}
-            className="rounded-b-none border-0 border-b border-border"
+            className="rounded-none border-0 border-b border-border"
           />
         </SmartLink>
         {badge ? (
-          <span className="pointer-events-none absolute left-2.5 top-2.5 z-10 rounded-[2px] border border-border bg-surface/92 px-2 py-0.5 text-xs leading-none text-text-2">
+          <span className="pointer-events-none absolute left-2.5 top-2.5 z-10 rounded-[4px] border border-border bg-surface/92 px-2 py-0.5 text-xs leading-none text-text-2">
             {badge}
           </span>
         ) : null}

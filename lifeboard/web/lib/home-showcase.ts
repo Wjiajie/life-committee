@@ -1,4 +1,10 @@
-import type { Author, DilemmaGroup, MarkDef } from "./types";
+import type {
+  ArticleTimelineItem,
+  Author,
+  DateStatus,
+  DilemmaGroup,
+  MarkDef,
+} from "./types";
 
 export type ShowcaseMemberChip = {
   id: string;
@@ -12,6 +18,28 @@ export type ShowcaseMemberChip = {
   quote_hook: string;
   when_to_consult: string;
   article_count: number;
+};
+
+export type LandingStickyNote = {
+  id: string;
+  title: string;
+  summary: string;
+  published_at: string | null;
+  date_status: DateStatus;
+  est_minutes: number | null;
+  char_count: number | null;
+  url: string | null;
+  mental_models: string[];
+  is_signature: boolean;
+  group_id: string;
+  dilemma_ids: string[];
+  author_id: string;
+  author_name: string;
+  author_avatar: string | null;
+  author_mark: MarkDef;
+  tone: "cream" | "apricot" | "sage" | "rose" | "butter";
+  tiltDeg: number;
+  tapeStyle: "washi-left" | "washi-center" | "washi-right" | "pin";
 };
 
 export type HomeScenarioPreset = {
@@ -42,7 +70,9 @@ export type HomeDilemmaGroupShowcase = {
 export type HomeShowcaseData = {
   scenarios: HomeScenarioPreset[];
   heroBackdropMembers: ShowcaseMemberChip[];
+  driftMembers: ShowcaseMemberChip[];
   portraitRibbonMembers: ShowcaseMemberChip[];
+  marqueeMembers: ShowcaseMemberChip[];
   highlightPortraitSamples: ShowcaseMemberChip[];
   dilemmaGroups: HomeDilemmaGroupShowcase[];
   stats: {
@@ -318,6 +348,10 @@ export function buildHomeShowcaseData(params: {
 
   const portraitRibbonMembers = buildPortraitRibbon(sortedWithAvatar);
 
+  // Hero 随机漂浮池（优先高辨识度肖像，36 位）与全宽横向双排长廊（48 位中外穿插）
+  const driftMembers = sortedWithAvatar.slice(0, 36).map(toMemberChip);
+  const marqueeMembers = buildMarqueePool(sortedWithAvatar, 48);
+
   const dilemmaGroups: HomeDilemmaGroupShowcase[] = groups.map((group) => ({
     id: group.id,
     name: group.name,
@@ -340,7 +374,9 @@ export function buildHomeShowcaseData(params: {
   return {
     scenarios,
     heroBackdropMembers,
+    driftMembers,
     portraitRibbonMembers,
+    marqueeMembers,
     highlightPortraitSamples,
     dilemmaGroups,
     stats: {
@@ -351,4 +387,118 @@ export function buildHomeShowcaseData(params: {
       tagCount,
     },
   };
+}
+
+function buildMarqueePool(
+  sortedWithAvatar: Author[],
+  target: number,
+): ShowcaseMemberChip[] {
+  const chinesePool = sortedWithAvatar.filter(isLikelyChineseAuthor);
+  const otherPool = sortedWithAvatar.filter((a) => !isLikelyChineseAuthor(a));
+  const picked: Author[] = [];
+  const seen = new Set<string>();
+  const push = (a: Author | undefined) => {
+    if (!a || seen.has(a.id) || picked.length >= target) return;
+    seen.add(a.id);
+    picked.push(a);
+  };
+
+  let ci = 0;
+  let oi = 0;
+  while (
+    picked.length < target &&
+    (oi < otherPool.length || ci < chinesePool.length)
+  ) {
+    if (oi < otherPool.length) push(otherPool[oi++]);
+    if (oi < otherPool.length && picked.length < target) push(otherPool[oi++]);
+    if (oi < otherPool.length && picked.length < target) push(otherPool[oi++]);
+    if (ci < chinesePool.length && picked.length < target) push(chinesePool[ci++]);
+  }
+  return picked.map(toMemberChip);
+}
+
+function hashNoteSeed(input: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < input.length; i++) {
+    h ^= input.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+const GROUP_NOTE_TONE: Record<string, LandingStickyNote["tone"]> = {
+  self: "cream",
+  work: "apricot",
+  mind: "sage",
+  world: "rose",
+};
+
+const TAPE_VARIANTS: ReadonlyArray<LandingStickyNote["tapeStyle"]> = [
+  "washi-center",
+  "washi-left",
+  "washi-right",
+  "pin",
+];
+
+/**
+ * 为首页「最新收录 · 仿真便利贴墙」与文章页便签视图生成确定性纸张质感参数。
+ */
+export function buildLandingStickyNotes(params: {
+  articles: ArticleTimelineItem[];
+  authors: Author[];
+  groups: DilemmaGroup[];
+  limit?: number;
+}): LandingStickyNote[] {
+  const { articles, authors, groups, limit = 36 } = params;
+  const authorById = new Map(authors.map((a) => [a.id, a]));
+  const dilemmaToGroup = new Map<string, string>();
+  for (const g of groups) {
+    for (const d of g.dilemmas) dilemmaToGroup.set(d.id, g.id);
+  }
+
+  return articles.slice(0, limit).map((art) => {
+    const primaryAuthorId = art.author_ids[0] ?? "";
+    const author = authorById.get(primaryAuthorId);
+    const groupId =
+      art.dilemma_ids.map((d) => dilemmaToGroup.get(d)).find(Boolean) ??
+      groups[0]?.id ??
+      "self";
+    const h = hashNoteSeed(art.id);
+    const tiltRaw = ((h % 21) - 10) * 0.12; // -1.2deg ~ +1.2deg 克制微倾角
+    const tiltDeg = Math.round(tiltRaw * 100) / 100;
+    const baseTone = GROUP_NOTE_TONE[groupId] ?? "cream";
+    const tone: LandingStickyNote["tone"] =
+      art.is_signature && h % 3 === 0 ? "butter" : baseTone;
+    const tapeStyle = TAPE_VARIANTS[(h >>> 4) % TAPE_VARIANTS.length];
+
+    return {
+      id: art.id,
+      title: art.title,
+      summary: art.summary,
+      published_at: art.published_at,
+      date_status: art.date_status,
+      est_minutes: art.est_minutes,
+      char_count: art.char_count,
+      url: art.url,
+      mental_models: art.mental_models.slice(0, 3),
+      is_signature: art.is_signature,
+      group_id: groupId,
+      dilemma_ids: art.dilemma_ids,
+      author_id: primaryAuthorId,
+      author_name: author?.name || primaryAuthorId,
+      author_avatar: author?.avatar ?? null,
+      author_mark: author?.mark ?? {
+        glyph: (author?.name || primaryAuthorId || "?").slice(0, 1),
+        kind: "person",
+        size: "md",
+        gap_deg: 90,
+        start_deg: 0,
+        stroke_scale: 1,
+        rotate_deg: 0,
+      },
+      tone,
+      tiltDeg,
+      tapeStyle,
+    };
+  });
 }

@@ -32,18 +32,21 @@ export function AtlasLoadingSkeleton({
 }) {
   return (
     <div className="space-y-4" aria-busy="true">
-      <div className="h-[62px] rounded-[3px] border border-border bg-surface/80" />
+      <div className="h-[62px] rounded-[8px] border border-border bg-surface/80" />
       <div className="grid gap-4 lg:grid-cols-12">
         <div className="lg:col-span-7">
-          <div className="star-atlas-viewport flex aspect-[1000/720] w-full flex-col items-center justify-center rounded-[4px] text-center font-mono text-xs text-sky-200/80">
-            <span className="tracking-[0.16em]">STAR ATLAS</span>
+          <div
+            data-atlas-theme="archival"
+            className="star-atlas-viewport flex aspect-[1000/720] w-full flex-col items-center justify-center rounded-[10px] text-center font-mono text-xs text-text-2"
+          >
+            <span className="tracking-[0.16em] text-accent">PLANISPHERE ATLAS</span>
             <span className="mt-2 text-[11px] opacity-75">
-              正在装载{totalMembers ? ` ${totalMembers} 位委员` : ""}深空星图坐标……
+              正在装载{totalMembers ? ` ${totalMembers} 位委员` : ""}思想星盘坐标……
             </span>
           </div>
         </div>
         <div
-          className={`rounded-[4px] border border-border bg-surface p-4 lg:col-span-5 ${
+          className={`rounded-[10px] border border-border bg-surface p-4 lg:col-span-5 ${
             immersive ? "lg:h-[796px]" : "lg:h-[756px]"
           }`}
         >

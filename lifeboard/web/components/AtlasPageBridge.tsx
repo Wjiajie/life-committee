@@ -28,6 +28,7 @@ export function AtlasPageBridge({ groups, tags, totalMembers }: Props) {
     rawMode === "sectors" || rawMode === "zones" ? rawMode : undefined;
   const tagId = params.get("tag") || undefined;
   const zoneId = params.get("zone") || undefined;
+  const sectorId = params.get("sector") || undefined;
 
   const [members, setMembers] = useState<AtlasMemberNode[] | null>(
     () => getCachedMembersIndex()?.atlasMembers ?? null,
@@ -75,12 +76,13 @@ export function AtlasPageBridge({ groups, tags, totalMembers }: Props) {
 
   return (
     <StarAtlasClient
-      key={`${rawMode || ""}-${tagId || ""}-${zoneId || ""}`}
+      key={`${rawMode || ""}-${sectorId || ""}-${tagId || ""}-${zoneId || ""}`}
       members={members}
       groups={groups}
       tags={tags}
       immersive
       initialMode={initialMode}
+      initialFocusSectorId={sectorId}
       initialFocusTagId={tagId}
       initialFocusZoneId={zoneId}
     />

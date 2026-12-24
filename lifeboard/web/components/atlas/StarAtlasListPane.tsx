@@ -236,7 +236,7 @@ export const StarAtlasListPane = memo(function StarAtlasListPane({
   return (
     <aside
       aria-label="星图档案简报舱"
-      className={`mt-3 flex flex-col rounded-[4px] border border-border bg-surface lg:col-span-5 lg:mt-0 ${
+      className={`mt-3 flex flex-col overflow-hidden rounded-[10px] border border-border bg-surface lg:col-span-5 lg:mt-0 ${
         immersive ? "lg:h-[796px]" : "lg:h-[756px]"
       }`}
     >

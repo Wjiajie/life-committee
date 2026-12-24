@@ -29,6 +29,9 @@ export default async function ArticlesPage() {
   ]);
 
   const authorNames = Object.fromEntries(authors.map((a) => [a.id, a.name]));
+  const authorAvatars = Object.fromEntries(
+    authors.map((a) => [a.id, a.avatar ?? null]),
+  );
   const dilemmaNames = Object.fromEntries(
     Object.entries(dilemmaMap).map(([id, d]) => [id, d.name]),
   );
@@ -47,6 +50,7 @@ export default async function ArticlesPage() {
         groups={groups}
         tags={tags}
         authorNames={authorNames}
+        authorAvatars={authorAvatars}
         dilemmaNames={dilemmaNames}
       />
     </Suspense>

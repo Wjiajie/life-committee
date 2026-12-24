@@ -44,33 +44,45 @@ export default async function SkillPage() {
 
   return (
     <div className="mx-auto max-w-4xl px-5 pb-16 pt-10">
-      <header className="border-b border-border pb-7">
-        <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
-          AGENT SKILL
-        </p>
-        <h1 className="font-serif-display mt-1.5 text-3xl font-bold tracking-tight text-text sm:text-4xl">
-          在 AI 客户端里召集董事会
-        </h1>
-        <p className="prose-copy mt-3 text-sm text-text-2">
-          直接把公开仓库地址交给 Agent，自动拉取安装，无需手动克隆。
-        </p>
-        <div className="mt-6 flex flex-wrap gap-3">
-          <a
-            href={SKILL_REPO_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary"
-          >
-            在 GitHub 查看 Skill 目录 ↗
-          </a>
-          <a
-            href={SKILL_RAW_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-ghost"
-          >
-            打开 SKILL.md 原文 ↗
-          </a>
+      <header className="grid items-center gap-6 border-b border-border pb-8 sm:grid-cols-[1fr_160px]">
+        <div>
+          <p className="font-mono-num text-xs tracking-[0.14em] text-accent">
+            AGENT SKILL
+          </p>
+          <h1 className="font-serif-display mt-1.5 text-3xl font-bold tracking-[0.04em] text-text sm:text-4xl">
+            在 AI 客户端里召集董事会
+          </h1>
+          <p className="prose-copy mt-3 text-sm text-text-2">
+            直接把公开仓库地址交给 Agent，自动拉取安装，无需手动克隆。
+          </p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a
+              href={SKILL_REPO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary"
+            >
+              在 GitHub 查看 Skill 目录 ↗
+            </a>
+            <a
+              href={SKILL_RAW_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-ghost"
+            >
+              打开 SKILL.md 原文 ↗
+            </a>
+          </div>
+        </div>
+        <div className="hidden justify-self-end sm:block">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/sky/planet.webp"
+            alt=""
+            width={160}
+            height={75}
+            className="hero-celestial-img h-auto w-[160px] opacity-90"
+          />
         </div>
       </header>
 
@@ -146,7 +158,7 @@ export default async function SkillPage() {
           ].map((s) => (
             <div
               key={s.no}
-              className="rounded-[3px] border border-border bg-surface p-5"
+              className="rounded-[10px] border border-border bg-surface p-5 shadow-[0_6px_18px_-14px_rgba(58,47,39,0.18)]"
             >
               <span className="font-mono-num text-xs text-accent">{s.no}</span>
               <h3 className="mt-1.5 text-base font-semibold text-text">

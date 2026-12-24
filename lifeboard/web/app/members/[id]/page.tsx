@@ -190,7 +190,7 @@ export default async function MemberPage({ params }: Props) {
           ) : null}
         </div>
 
-        <aside className="rounded-[3px] border border-border bg-surface p-5 md:sticky md:top-20 md:col-span-5">
+        <aside className="rounded-[10px] border border-border bg-surface p-5 shadow-[0_6px_18px_-14px_rgba(58,47,39,0.2)] md:sticky md:top-20 md:col-span-5">
           <h2 className="font-mono-num text-xs tracking-[0.14em] text-text-3">
             WHEN TO CONSULT · 何时请教 TA
           </h2>
@@ -251,8 +251,8 @@ export default async function MemberPage({ params }: Props) {
                 ) : null}
 
                 <div
-                  className={`rounded-[3px] border bg-surface p-5 ${
-                    isSignature ? "border-accent/45" : "border-border"
+                  className={`rounded-[10px] border bg-surface p-5 shadow-[0_6px_18px_-14px_rgba(58,47,39,0.18)] ${
+                    isSignature ? "border-accent/55" : "border-border"
                   }`}
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">

@@ -1198,5 +1198,128 @@ describe("home-showcase: 首页 5 幕产品叙事数据与真实委员引用校�
     assert.equal(showcase.stats.authorCount, authors.length);
     assert.equal(showcase.stats.articleCount, articles.length);
     assert.equal(showcase.stats.tagCount, tags.length);
+
+    assert.equal(showcase.driftMembers.length, 36);
+    assert.equal(new Set(showcase.driftMembers.map((m) => m.id)).size, 36);
+    assert.ok(showcase.driftMembers.every((m) => Boolean(m.avatar)));
+
+    assert.equal(showcase.marqueeMembers.length, 48);
+    assert.equal(new Set(showcase.marqueeMembers.map((m) => m.id)).size, 48);
+    assert.ok(showcase.marqueeMembers.every((m) => Boolean(m.avatar)));
+  });
+
+  it("buildPlanisphereData: 生成与全幅星图同源的 6 大星域、382 颗星盘坐标与星座连线", () => {
+    const rawAuthors = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "authors.json"), "utf8"),
+    ).authors;
+    const rawDilemmas = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "dilemmas.json"), "utf8"),
+    ).groups;
+    const rawTags = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "tags.json"), "utf8"),
+    ).tags;
+
+    const atlasMembers = rawAuthors.map((a) => {
+      const tagSet = new Set();
+      const dilSet = new Set(a.primary_dilemmas);
+      for (const art of a.articles) {
+        for (const t of art.tags || []) tagSet.add(t);
+        for (const d of art.dilemmas || []) dilSet.add(d.id);
+      }
+      return {
+        id: a.id,
+        catalog_no: a.catalog_no,
+        name: a.name,
+        name_en: a.name_en,
+        role: a.role,
+        mark: a.mark,
+        avatar: a.avatar ?? null,
+        featured: a.featured,
+        article_count: a.article_count,
+        primary_dilemmas: a.primary_dilemmas,
+        all_dilemmas: Array.from(dilSet),
+        tags: Array.from(tagSet),
+        lens: a.lens,
+        when_to_consult: a.when_to_consult,
+        quote_hook: a.quote_hook,
+        sig_id: null,
+        sig_title: null,
+        sig_url: null,
+        sig_date: null,
+        sig_status: "undated",
+        sig_minutes: null,
+        sig_models: [],
+      };
+    });
+
+    const p1 = atlasMod.buildPlanisphereData(atlasMembers, rawDilemmas, rawTags);
+    const p2 = atlasMod.buildPlanisphereData(atlasMembers, rawDilemmas, rawTags);
+    assert.deepEqual(p1, p2, "星盘计算必须完全确定（防 SSR hydration 偏差）");
+    assert.equal(p1.sectors.length, 6);
+    assert.equal(p1.stars.length, 382);
+    assert.ok(p1.constellations.length >= 24, "每个星域应包含星座连线");
+    assert.equal(p1.brightestAll.length, 8);
+
+    for (const st of p1.stars) {
+      const dist = Math.hypot(st.x - 500, st.y - 500);
+      assert.ok(dist >= 80 && dist <= 430, `星点 ${st.id} 半径越界: ${dist}`);
+    }
+    for (const sec of p1.sectors) {
+      assert.ok(
+        p1.brightestBySector[sec.id]?.length > 0,
+        `星域 ${sec.id} 应有最亮的星列表`,
+      );
+    }
+  });
+
+  it("buildLandingStickyNotes: 生成仿真便利贴纸色、微倾角与胶带样式且保持确定性", () => {
+    const authors = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "authors.json"), "utf8"),
+    ).authors;
+    const rawArticles = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "articles.json"), "utf8"),
+    ).articles;
+    const groups = JSON.parse(
+      fs.readFileSync(path.join(dataDir, "dilemmas.json"), "utf8"),
+    ).groups;
+    const timeline = rawArticles.slice(0, 40).map((a) => ({
+      id: a.id,
+      title: a.title,
+      author_ids: a.author_ids,
+      published_at: a.published_at,
+      date_status: a.date_status,
+      date_note: a.date_note,
+      est_minutes: a.est_minutes,
+      char_count: a.char_count,
+      url: a.url,
+      summary: a.summary,
+      help: a.help,
+      mental_models: a.mental_models || [],
+      decision_scenarios: a.decision_scenarios || [],
+      tags: a.tags || [],
+      dilemma_ids: (a.annotation?.dilemmas || []).map((d) => d.id),
+      is_signature: false,
+    }));
+
+    const notesA = homeShowcaseMod.buildLandingStickyNotes({
+      articles: timeline,
+      authors,
+      groups,
+      limit: 24,
+    });
+    const notesB = homeShowcaseMod.buildLandingStickyNotes({
+      articles: timeline,
+      authors,
+      groups,
+      limit: 24,
+    });
+    assert.deepEqual(notesA, notesB);
+    assert.equal(notesA.length, 24);
+    for (const n of notesA) {
+      assert.ok(Math.abs(n.tiltDeg) <= 1.25, `便签倾角应克制: ${n.tiltDeg}`);
+      assert.ok(["cream", "apricot", "sage", "rose", "butter"].includes(n.tone));
+      assert.ok(["washi-center", "washi-left", "washi-right", "pin"].includes(n.tapeStyle));
+      assert.ok(n.author_name.length > 0);
+    }
   });
 });

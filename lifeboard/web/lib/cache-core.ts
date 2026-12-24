@@ -24,7 +24,7 @@ export const DEFAULT_PRISM_PAIR: [string, string] = [
 export const DEFAULT_PREFERENCES: UserPreferences = Object.freeze({
   theme: "system",
   atlasMode: "sectors",
-  atlasTheme: "cosmic",
+  atlasTheme: "archival",
   hoverPreview: true,
   debateStyle: "sharp",
   includeNotesInPrompt: false,

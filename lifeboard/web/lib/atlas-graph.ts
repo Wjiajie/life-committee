@@ -1351,3 +1351,200 @@ export function computeGalaxyFrame(params: {
     spotlightId: resolvedSpotlightId,
   };
 }
+
+export type PlanisphereStar = {
+  id: string;
+  name: string;
+  role: string;
+  quote_hook: string;
+  avatar: string | null;
+  article_count: number;
+  featured: boolean;
+  sectorIdx: number;
+  sectorId: string;
+  sectorIds: string[];
+  x: number;
+  y: number;
+  r: number;
+  bright: boolean;
+};
+
+export type PlanisphereConstellationEdge = {
+  sectorIdx: number;
+  sectorId: string;
+  x1: number;
+  y1: number;
+  x2: number;
+  y2: number;
+};
+
+export type PlanisphereSectorSummary = {
+  id: string;
+  idx: number;
+  name: string;
+  shortName: string;
+  subtitle: string;
+  count: number;
+  archivalHex: string;
+};
+
+export type PlanisphereData = {
+  sectors: PlanisphereSectorSummary[];
+  stars: PlanisphereStar[];
+  constellations: PlanisphereConstellationEdge[];
+  brightestBySector: Record<string, PlanisphereStar[]>;
+  brightestAll: PlanisphereStar[];
+};
+
+/**
+ * 构建首页古典天文星盘（1000×1000 圆形星图）的确定性坐标与星座连线。
+ * 与全幅思想星图共享 buildAtlasTopology 域规则，保持 6 大星域与 382 颗恒星严格同源。
+ */
+export function buildPlanisphereData(
+  members: AtlasMemberNode[],
+  groups: DilemmaGroup[],
+  tags: TagDef[],
+): PlanisphereData {
+  const { sectors, memberSectorMap } = buildAtlasTopology(
+    members,
+    groups,
+    tags,
+  );
+  const sectorCount = Math.max(1, sectors.length);
+  const sectorIdxById = new Map(sectors.map((s, i) => [s.id, i]));
+  const cx = 500;
+  const cy = 500;
+  const sectorSummaries: PlanisphereSectorSummary[] = sectors.map((s, idx) => ({
+    id: s.id,
+    idx,
+    name: s.name,
+    shortName: s.shortName,
+    subtitle: s.subtitle,
+    count: s.memberIds.length,
+    archivalHex: SECTOR_ARCHIVAL_BY_ID[s.id] ?? "#81574a",
+  }));
+
+  // 按主星域归类并按文章数、精选状态确定性排序
+  const grouped = new Map<number, AtlasMemberNode[]>();
+  for (let i = 0; i < sectorCount; i++) grouped.set(i, []);
+  for (const m of members) {
+    const primId = memberSectorMap[m.id]?.[0];
+    const sIdx = primId !== undefined ? (sectorIdxById.get(primId) ?? 0) : 0;
+    grouped.get(sIdx)!.push(m);
+  }
+
+  const stars: PlanisphereStar[] = [];
+  const constellations: PlanisphereConstellationEdge[] = [];
+  const GOLDEN_ANGLE = 2.399963229728653;
+
+  for (let sIdx = 0; sIdx < sectorCount; sIdx++) {
+    const sec = sectors[sIdx];
+    const list = [...(grouped.get(sIdx) ?? [])].sort(
+      (a, b) =>
+        b.article_count - a.article_count ||
+        Number(b.featured) - Number(a.featured) ||
+        a.id.localeCompare(b.id),
+    );
+    const total = Math.max(1, list.length);
+    const startDeg = sIdx * (360 / sectorCount);
+    const spanDeg = 360 / sectorCount;
+
+    const sectorStars: PlanisphereStar[] = [];
+    for (let k = 0; k < list.length; k++) {
+      const m = list[k];
+      const h1 = hashString32(`planisphere:${m.id}:a`);
+      const h2 = hashString32(`planisphere:${m.id}:r`);
+      const goldenNorm = ((k * GOLDEN_ANGLE) % (2 * Math.PI)) / (2 * Math.PI);
+      const jitterDeg = ((h1 % 1000) / 1000 - 0.5) * 7.5;
+      const deg =
+        startDeg +
+        clamp(6 + goldenNorm * (spanDeg - 12) + jitterDeg, 4.5, spanDeg - 4.5);
+      // 数学极角：0° 从正上方 12 点钟顺时针起算，与古典星盘刻度环一致
+      const rad = ((deg - 90) * Math.PI) / 180;
+      const radialT = clamp(
+        0.16 +
+          Math.sqrt((k + 0.6) / total) * 0.78 +
+          ((h2 % 1000) / 1000 - 0.5) * 0.12,
+        0.14,
+        0.93,
+      );
+      const radius = 86 + radialT * (418 - 86);
+      const x = round1(cx + radius * Math.cos(rad));
+      const y = round1(cy + radius * Math.sin(rad));
+      const bright = m.article_count >= 5 || (m.featured && k < 3);
+      const r = bright
+        ? clamp(2.8 + Math.min(m.article_count, 16) * 0.14, 3.0, 5.0)
+        : clamp(1.5 + Math.min(m.article_count, 8) * 0.16, 1.6, 2.7);
+
+      const star: PlanisphereStar = {
+        id: m.id,
+        name: m.name,
+        role: m.role,
+        quote_hook: m.quote_hook,
+        avatar: m.avatar,
+        article_count: m.article_count,
+        featured: m.featured,
+        sectorIdx: sIdx,
+        sectorId: sec.id,
+        sectorIds: memberSectorMap[m.id] ?? [sec.id],
+        x,
+        y,
+        r: round1(r),
+        bright,
+      };
+      sectorStars.push(star);
+      stars.push(star);
+    }
+
+    // 在每个星域内取最亮的 6-8 颗星按极角顺次连成星座折线
+    const anchors = sectorStars
+      .slice(0, Math.min(7, sectorStars.length))
+      .sort((a, b) => {
+        const angA = Math.atan2(a.y - cy, a.x - cx);
+        const angB = Math.atan2(b.y - cy, b.x - cx);
+        return angA - angB;
+      });
+    for (let i = 0; i < anchors.length - 1; i++) {
+      const a = anchors[i];
+      const b = anchors[i + 1];
+      constellations.push({
+        sectorIdx: sIdx,
+        sectorId: sec.id,
+        x1: a.x,
+        y1: a.y,
+        x2: b.x,
+        y2: b.y,
+      });
+    }
+  }
+
+  const brightestAll = [...stars]
+    .sort(
+      (a, b) =>
+        b.article_count - a.article_count ||
+        Number(b.featured) - Number(a.featured) ||
+        a.id.localeCompare(b.id),
+    )
+    .slice(0, 8);
+
+  const brightestBySector: Record<string, PlanisphereStar[]> = {};
+  for (const s of sectors) {
+    brightestBySector[s.id] = stars
+      .filter((st) => st.sectorIds.includes(s.id))
+      .sort(
+        (a, b) =>
+          b.article_count - a.article_count ||
+          Number(b.featured) - Number(a.featured) ||
+          a.id.localeCompare(b.id),
+      )
+      .slice(0, 8);
+  }
+
+  return {
+    sectors: sectorSummaries,
+    stars,
+    constellations,
+    brightestBySector,
+    brightestAll,
+  };
+}

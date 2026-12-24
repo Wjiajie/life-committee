@@ -1,50 +1,98 @@
 @import "tailwindcss";
 
+/* 自托管极轻量 SIL OFL 花体艺术字体子集（仅含 LifeCommittee 字形，离线零延迟） */
+@font-face {
+  font-family: "LifeCommitteeScript";
+  src: url("/fonts/great-vibes-wordmark.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 /*
- * 昼 · 亚麻书阁画廊 / 夜 · 深空天文沙龙
- * 默认跟随系统偏好；<meta name="color-scheme"> 被 JS 更新后，
- * :has() 同步切换 :root 的 color-scheme 与 --resolved-scheme。
+ * 昼 · 复古宣纸天文书阁 / 夜 · 烛光古铜天文台
+ * 默认跟随系统偏好；html[data-theme] 显式覆盖。
  */
 :root {
-  /* 亮色原色（昼 · 亚麻书阁画廊） */
-  --bg-l: #f6f3ec;
-  --surface-l: #fcfbf7;
-  --surface-2-l: #ece7dc;
-  --text-l: #151412;
-  --text-2-l: #45413a;
-  --text-3-l: #656056;
-  --accent-l: #9a2b22;
-  --accent-fg-l: #fcfbf7;
-  --accent-soft-text-l: #7d2018;
-  --read-l: #2a5c4d;
-  --read-soft-text-l: #1e463a;
-  --border-l: #dcd6c8;
-  --control-l: #7b7467;
-  --portrait-mat-l: #ece7dc;
-  --scroll-thumb-l: #7b7467;
-  --scroll-track-l: #ece7dc;
-  --backdrop-l: rgba(21, 20, 18, 0.44);
+  /* 亮色原色（昼 · 复古宣纸 × 墨褐 × 陶土玫瑰） */
+  --bg-l: #f3eddd;
+  --surface-l: #f8f3e6;
+  --surface-2-l: #ebe3cf;
+  --text-l: #3a2f27;
+  --text-2-l: #6b5b4b;
+  --text-3-l: #756454;
+  --accent-l: #81574a;
+  --accent-fg-l: #f6f0e1;
+  --accent-soft-text-l: #6d4336;
+  --ink-btn-l: #3a2f27;
+  --ink-btn-hover-l: #241c16;
+  --ink-btn-fg-l: #f3eddd;
+  --rose-l: #bc9c92;
+  --taupe-l: #ac8374;
+  --olive-l: #8c8365;
+  --read-l: #3b6352;
+  --read-soft-text-l: #294c3d;
+  --border-l: #d9cfba;
+  --line-l: rgba(58, 47, 39, 0.16);
+  --control-l: #8c7b6a;
+  --portrait-mat-l: #e7dcc8;
+  --scroll-thumb-l: #9a8a78;
+  --scroll-track-l: #ebe3cf;
+  --backdrop-l: rgba(58, 47, 39, 0.42);
+  --brand-badge-bg-l: #3a2f27;
+  --brand-badge-fg-l: #f3eddd;
+  --brand-star-dot-l: #d98a6c;
 
-  /* 暗色原色（夜 · 深空天文沙龙） */
-  --bg-d: #090b11;
-  --surface-d: #111520;
-  --surface-2-d: #181e2d;
-  --text-d: #ece8df;
-  --text-2-d: #b7b3a8;
-  --text-3-d: #8b887e;
-  --accent-d: #e2b86b;
-  --accent-fg-d: #090b11;
-  --accent-soft-text-d: #f0d092;
-  --read-d: #6ee7b7;
-  --read-soft-text-d: #9ff0cf;
-  --border-d: #232b3e;
-  --control-d: #5a657d;
-  --portrait-mat-d: #171c29;
-  --scroll-thumb-d: #5a657d;
-  --scroll-track-d: #10141f;
-  --backdrop-d: rgba(4, 6, 12, 0.74);
+  /* 便利贴纸张色系（亮色） */
+  --note-cream-l: #fbf6e8;
+  --note-apricot-l: #f7eedc;
+  --note-sage-l: #eff0e2;
+  --note-rose-l: #f5eae2;
+  --note-butter-l: #faf2d7;
+  --note-rule-l: rgba(107, 91, 75, 0.08);
+  --note-shadow-l: rgba(58, 47, 39, 0.22);
+  --note-tape-l: rgba(212, 193, 162, 0.56);
 
-  /* 默认回退（无 light-dark() 浏览器） */
+  /* 暗色原色（夜 · 暖炭古铜天文台） */
+  --bg-d: #151210;
+  --surface-d: #1e1a16;
+  --surface-2-d: #28231e;
+  --text-d: #efe9dc;
+  --text-2-d: #c3b7a6;
+  --text-3-d: #9a8d7d;
+  --accent-d: #d8a679;
+  --accent-fg-d: #191410;
+  --accent-soft-text-d: #ebc49e;
+  --ink-btn-d: #efe9dc;
+  --ink-btn-hover-d: #ffffff;
+  --ink-btn-fg-d: #191410;
+  --rose-d: #56423b;
+  --taupe-d: #b78d79;
+  --olive-d: #8b8367;
+  --read-d: #73caa2;
+  --read-soft-text-d: #a6e3c6;
+  --border-d: #352e27;
+  --line-d: rgba(239, 233, 220, 0.14);
+  --control-d: #6f6255;
+  --portrait-mat-d: #29231d;
+  --scroll-thumb-d: #5d5146;
+  --scroll-track-d: #1a1613;
+  --backdrop-d: rgba(10, 8, 6, 0.72);
+  --brand-badge-bg-d: #efe9dc;
+  --brand-badge-fg-d: #191410;
+  --brand-star-dot-d: #c96f53;
+
+  /* 便利贴纸张色系（暗色） */
+  --note-cream-d: #231f1a;
+  --note-apricot-d: #272019;
+  --note-sage-d: #1f231d;
+  --note-rose-d: #281f1d;
+  --note-butter-d: #292419;
+  --note-rule-d: rgba(239, 233, 220, 0.06);
+  --note-shadow-d: rgba(0, 0, 0, 0.52);
+  --note-tape-d: rgba(183, 141, 121, 0.34);
+
+  /* 语义色默认回退（亮色） */
   --bg: var(--bg-l);
   --surface: var(--surface-l);
   --surface-2: var(--surface-2-l);
@@ -54,14 +102,33 @@
   --accent: var(--accent-l);
   --accent-fg: var(--accent-fg-l);
   --accent-soft-text: var(--accent-soft-text-l);
+  --ink-btn: var(--ink-btn-l);
+  --ink-btn-hover: var(--ink-btn-hover-l);
+  --ink-btn-fg: var(--ink-btn-fg-l);
+  --rose: var(--rose-l);
+  --taupe: var(--taupe-l);
+  --olive: var(--olive-l);
   --read: var(--read-l);
   --read-soft-text: var(--read-soft-text-l);
   --border: var(--border-l);
+  --line: var(--line-l);
   --control: var(--control-l);
   --portrait-mat: var(--portrait-mat-l);
   --scroll-thumb: var(--scroll-thumb-l);
   --scroll-track: var(--scroll-track-l);
   --backdrop: var(--backdrop-l);
+  --brand-badge-bg: var(--brand-badge-bg-l);
+  --brand-badge-fg: var(--brand-badge-fg-l);
+  --brand-star-dot: var(--brand-star-dot-l);
+
+  --note-cream: var(--note-cream-l);
+  --note-apricot: var(--note-apricot-l);
+  --note-sage: var(--note-sage-l);
+  --note-rose: var(--note-rose-l);
+  --note-butter: var(--note-butter-l);
+  --note-rule: var(--note-rule-l);
+  --note-shadow: var(--note-shadow-l);
+  --note-tape: var(--note-tape-l);
 
   --resolved-scheme: light;
   color-scheme: light dark;
@@ -77,17 +144,35 @@
     --accent: var(--accent-d);
     --accent-fg: var(--accent-fg-d);
     --accent-soft-text: var(--accent-soft-text-d);
+    --ink-btn: var(--ink-btn-d);
+    --ink-btn-hover: var(--ink-btn-hover-d);
+    --ink-btn-fg: var(--ink-btn-fg-d);
+    --rose: var(--rose-d);
+    --taupe: var(--taupe-d);
+    --olive: var(--olive-d);
     --read: var(--read-d);
     --read-soft-text: var(--read-soft-text-d);
     --border: var(--border-d);
+    --line: var(--line-d);
     --control: var(--control-d);
     --portrait-mat: var(--portrait-mat-d);
     --scroll-thumb: var(--scroll-thumb-d);
     --scroll-track: var(--scroll-track-d);
     --backdrop: var(--backdrop-d);
+    --brand-badge-bg: var(--brand-badge-bg-d);
+    --brand-badge-fg: var(--brand-badge-fg-d);
+    --brand-star-dot: var(--brand-star-dot-d);
+
+    --note-cream: var(--note-cream-d);
+    --note-apricot: var(--note-apricot-d);
+    --note-sage: var(--note-sage-d);
+    --note-rose: var(--note-rose-d);
+    --note-butter: var(--note-butter-d);
+    --note-rule: var(--note-rule-d);
+    --note-shadow: var(--note-shadow-d);
+    --note-tape: var(--note-tape-d);
   }
 
-  /* 将 html[data-theme] 覆盖映射回 CSS color-scheme 与全部语义色变量（避免 Chromium :has(meta) 动态重绘滞后） */
   &[data-theme="dark"] {
     color-scheme: dark;
     --resolved-scheme: dark;
@@ -100,14 +185,33 @@
     --accent: var(--accent-d);
     --accent-fg: var(--accent-fg-d);
     --accent-soft-text: var(--accent-soft-text-d);
+    --ink-btn: var(--ink-btn-d);
+    --ink-btn-hover: var(--ink-btn-hover-d);
+    --ink-btn-fg: var(--ink-btn-fg-d);
+    --rose: var(--rose-d);
+    --taupe: var(--taupe-d);
+    --olive: var(--olive-d);
     --read: var(--read-d);
     --read-soft-text: var(--read-soft-text-d);
     --border: var(--border-d);
+    --line: var(--line-d);
     --control: var(--control-d);
     --portrait-mat: var(--portrait-mat-d);
     --scroll-thumb: var(--scroll-thumb-d);
     --scroll-track: var(--scroll-track-d);
     --backdrop: var(--backdrop-d);
+    --brand-badge-bg: var(--brand-badge-bg-d);
+    --brand-badge-fg: var(--brand-badge-fg-d);
+    --brand-star-dot: var(--brand-star-dot-d);
+
+    --note-cream: var(--note-cream-d);
+    --note-apricot: var(--note-apricot-d);
+    --note-sage: var(--note-sage-d);
+    --note-rose: var(--note-rose-d);
+    --note-butter: var(--note-butter-d);
+    --note-rule: var(--note-rule-d);
+    --note-shadow: var(--note-shadow-d);
+    --note-tape: var(--note-tape-d);
   }
 
   &[data-theme="light"] {
@@ -122,34 +226,60 @@
     --accent: var(--accent-l);
     --accent-fg: var(--accent-fg-l);
     --accent-soft-text: var(--accent-soft-text-l);
+    --ink-btn: var(--ink-btn-l);
+    --ink-btn-hover: var(--ink-btn-hover-l);
+    --ink-btn-fg: var(--ink-btn-fg-l);
+    --rose: var(--rose-l);
+    --taupe: var(--taupe-l);
+    --olive: var(--olive-l);
     --read: var(--read-l);
     --read-soft-text: var(--read-soft-text-l);
     --border: var(--border-l);
+    --line: var(--line-l);
     --control: var(--control-l);
     --portrait-mat: var(--portrait-mat-l);
     --scroll-thumb: var(--scroll-thumb-l);
     --scroll-track: var(--scroll-track-l);
     --backdrop: var(--backdrop-l);
+    --brand-badge-bg: var(--brand-badge-bg-l);
+    --brand-badge-fg: var(--brand-badge-fg-l);
+    --brand-star-dot: var(--brand-star-dot-l);
+
+    --note-cream: var(--note-cream-l);
+    --note-apricot: var(--note-apricot-l);
+    --note-sage: var(--note-sage-l);
+    --note-rose: var(--note-rose-l);
+    --note-butter: var(--note-butter-l);
+    --note-rule: var(--note-rule-l);
+    --note-shadow: var(--note-shadow-l);
+    --note-tape: var(--note-tape-l);
   }
 
-  /* 派生半透明色（使用 in oklab） */
-  --accent-soft: color-mix(in oklab, var(--accent) 12%, transparent);
+  /* 派生半透明色（oklab） */
+  --accent-soft: color-mix(in oklab, var(--accent) 13%, transparent);
   --read-soft: color-mix(in oklab, var(--read) 14%, transparent);
-  --selection-bg: color-mix(in oklab, var(--accent) 18%, transparent);
+  --selection-bg: color-mix(in oklab, var(--taupe) 28%, transparent);
 
   /* 字体与动效 */
   --font-serif-stack: "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia,
     "Times New Roman", serif;
-  --font-ui: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI",
-    "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont,
-    "Helvetica Neue", sans-serif;
+  --font-ui: "Noto Serif SC", "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei UI", "Noto Sans SC", -apple-system, BlinkMacSystemFont,
+    serif;
+  --font-sans-clean: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI",
+    "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script-stack: "LifeCommitteeScript", "LifeCommitteeWordmark",
+    "Snell Roundhand", "Brush Script MT", cursive;
+  --font-wordmark-stack: "LifeCommitteeWordmark", "LifeCommitteeScript",
+    "Snell Roundhand", cursive;
   --font-mono-stack: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas,
     monospace;
-  --radius-arch: 3px;
-  --radius-dialog: 6px;
-  --ease: cubic-bezier(0.2, 0, 0, 1);
-  --dur-micro: 120ms;
-  --dur-state: 220ms;
+  --radius-arch: 6px;
+  --radius-card: 10px;
+  --radius-dialog: 12px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-micro: 150ms;
+  --dur-state: 260ms;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -187,7 +317,6 @@ html {
   scrollbar-color: var(--scroll-thumb) var(--scroll-track);
 }
 
-/* 主题切换瞬间禁用过渡，防止 Chromium CSS 变量过渡卡在灰底/灰字中间帧 */
 html[data-theme-switching="true"],
 html[data-theme-switching="true"] *,
 html[data-theme-switching="true"] *::before,
@@ -198,13 +327,40 @@ html[data-theme-switching="true"] *::after {
 body {
   background-color: var(--bg);
   color: var(--text);
-  font-family: var(--font-ui);
-  font-size: 1rem;
-  line-height: 1.7;
+  font-family: var(--font-serif-stack);
+  font-size: 0.96rem;
+  line-height: 1.8;
+  letter-spacing: 0.02em;
   text-align: start;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+}
+
+/* 复古宣纸纤维肌理（极轻量纯 SVG 噪点，昼乘片/夜轻雾） */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.48;
+  mix-blend-mode: multiply;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88 0.012' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.38 0 0 0 0 0.28 0 0 0 0.22 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='2' seed='9'/%3E%3CfeColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.33 0 0 0 0 0.25 0 0 0 0.11 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body::before {
+    opacity: 0.14;
+    mix-blend-mode: soft-light;
+  }
+}
+
+:root[data-theme="dark"] body::before {
+  opacity: 0.14;
+  mix-blend-mode: soft-light;
 }
 
 ::selection {
@@ -217,7 +373,7 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--taupe);
   outline-offset: 3px;
 }
 
@@ -234,12 +390,54 @@ textarea {
   font-family: var(--font-serif-stack);
 }
 
-/* 排版：流式大标题 + 定向换行优化 + 舒适行宽 */
+.font-ui-clean {
+  font-family: var(--font-sans-clean);
+}
+
+/* 艺术字 `LifeCommittee` 样式层级 */
+.brand-script-header {
+  font-family: var(--font-script-stack);
+  font-size: clamp(1.22rem, 1.04rem + 0.85vw, 1.82rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--text);
+  display: inline-block;
+  padding-top: 0.14em;
+  padding-right: 0.14em;
+  white-space: nowrap;
+}
+
+.brand-script-footer {
+  font-family: var(--font-script-stack);
+  font-size: 1.52rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--text);
+  display: inline-block;
+  padding-top: 0.1em;
+  white-space: nowrap;
+}
+
+.brand-script-banner {
+  font-family: var(--font-script-stack);
+  font-size: clamp(3.6rem, 11.2vw, 11.6rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: #f6f0e1;
+  text-shadow: 0 3px 34px rgba(58, 47, 39, 0.34);
+  white-space: nowrap;
+}
+
+/* 排版：流式大标题 + 定向换行优化 */
 .hero-title {
   font-family: var(--font-serif-stack);
-  font-size: clamp(2rem, 1.35rem + 2.5vw, 3.2rem);
-  line-height: 1.16;
-  letter-spacing: -0.02em;
+  font-size: clamp(1.9rem, 1.25rem + 2.6vw, 3.35rem);
+  line-height: 1.32;
+  letter-spacing: 0.04em;
+  font-weight: 900;
   text-wrap: balance;
 }
 
@@ -252,34 +450,37 @@ h4 {
 
 .prose-copy {
   max-inline-size: 62ch;
-  line-height: 1.75;
+  line-height: 1.85;
   text-wrap: pretty;
   overflow-wrap: break-word;
 }
 
-/* 按钮（min-block-size >= 40px，移动端粗指针友好） */
+/* 主/次按钮（复古墨印方角 + 流畅抬升） */
 .btn-primary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
-  min-block-size: 2.5rem;
-  padding: 0.55rem 1.25rem;
-  background: var(--accent);
-  color: var(--accent-fg);
-  border: 1px solid var(--accent);
+  min-block-size: 2.6rem;
+  padding: 0.6rem 1.35rem;
+  background: var(--ink-btn);
+  color: var(--ink-btn-fg);
+  border: 1px solid var(--ink-btn);
   border-radius: var(--radius-arch);
   font-size: 0.875rem;
-  font-weight: 500;
+  font-weight: 600;
+  letter-spacing: 0.05em;
   line-height: 1.3;
   text-decoration: none;
   cursor: pointer;
-  transition: opacity var(--dur-micro) var(--ease),
-    transform var(--dur-micro) var(--ease);
+  transition: background-color var(--dur-micro) var(--ease),
+    transform var(--dur-micro) var(--ease),
+    opacity var(--dur-micro) var(--ease);
 }
 
 .btn-primary:hover:not(:disabled) {
-  opacity: 0.9;
+  background: var(--ink-btn-hover);
+  transform: translateY(-1px);
 }
 
 .btn-primary:active:not(:disabled) {
@@ -296,13 +497,15 @@ h4 {
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
-  min-block-size: 2.5rem;
-  padding: 0.52rem 1.05rem;
+  min-block-size: 2.6rem;
+  padding: 0.56rem 1.2rem;
   background: transparent;
-  border: 1px solid var(--control);
+  border: 1px solid color-mix(in oklab, var(--text) 55%, var(--border));
   color: var(--text);
   border-radius: var(--radius-arch);
   font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
   line-height: 1.3;
   text-decoration: none;
   cursor: pointer;
@@ -312,8 +515,8 @@ h4 {
 }
 
 .btn-ghost:hover:not(:disabled) {
-  background: var(--surface-2);
-  border-color: var(--text-2);
+  background: color-mix(in oklab, var(--text) 6%, transparent);
+  border-color: var(--text);
 }
 
 .btn-ghost:disabled {
@@ -328,15 +531,16 @@ h4 {
   }
 }
 
-/* 滚动去噪顶栏 */
+/* 滚动去噪顶栏（温润宣纸半透明底） */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 35;
-  background: color-mix(in oklab, var(--surface) 92%, transparent);
+  background: color-mix(in oklab, var(--bg) 88%, transparent);
   backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
-  transition: transform 220ms var(--ease);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+  transition: transform 240ms var(--ease);
 }
 
 @container scroll-state((scrolled: bottom) and (scrollable: top)) {
@@ -360,7 +564,7 @@ h4 {
 
 .portrait-ink {
   mix-blend-mode: multiply;
-  filter: grayscale(1) contrast(1.06) brightness(1.02);
+  filter: grayscale(1) sepia(0.14) contrast(1.06) brightness(1.02);
 }
 
 .portrait-vignette {
@@ -368,9 +572,6 @@ h4 {
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) body {
-    letter-spacing: 0.01em;
-  }
   :root:not([data-theme="light"]) .show-when-light {
     display: none;
   }
@@ -379,17 +580,14 @@ h4 {
   }
   :root:not([data-theme="light"]) .portrait-ink {
     mix-blend-mode: normal;
-    filter: grayscale(1) sepia(0.08) contrast(1.06) brightness(0.76);
+    filter: grayscale(1) sepia(0.12) contrast(1.06) brightness(0.84);
   }
   :root:not([data-theme="light"]) .portrait-vignette {
     display: block;
-    box-shadow: inset 0 0 36px rgba(9, 11, 17, 0.56);
+    box-shadow: inset 0 0 32px rgba(14, 11, 9, 0.56);
   }
 }
 
-:root[data-theme="dark"] body {
-  letter-spacing: 0.01em;
-}
 :root[data-theme="dark"] .show-when-light {
   display: none;
 }
@@ -398,11 +596,519 @@ h4 {
 }
 :root[data-theme="dark"] .portrait-ink {
   mix-blend-mode: normal;
-  filter: grayscale(1) sepia(0.08) contrast(1.06) brightness(0.76);
+  filter: grayscale(1) sepia(0.12) contrast(1.06) brightness(0.84);
 }
 :root[data-theme="dark"] .portrait-vignette {
   display: block;
-  box-shadow: inset 0 0 36px rgba(9, 11, 17, 0.56);
+  box-shadow: inset 0 0 32px rgba(14, 11, 9, 0.56);
+}
+
+/* ============== Hero 随机委员与天体景深漂浮动画 ============== */
+.hero-celestial-stage {
+  position: relative;
+  min-height: clamp(640px, 88svh, 900px);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-drift-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.hero-drift-item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+  transform-origin: 50% 50%;
+  will-change: transform, opacity;
+}
+
+.hero-specimen {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 3px;
+  box-shadow: 0 8px 24px -14px rgba(58, 47, 39, 0.35);
+}
+
+.hero-specimen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  filter: grayscale(1) sepia(0.28) contrast(1.06);
+  transition: transform 280ms var(--ease);
+}
+
+.hero-specimen.is-framed {
+  padding: 12%;
+}
+
+.hero-specimen.is-framed img {
+  mix-blend-mode: multiply;
+  filter: grayscale(1) contrast(1.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .hero-specimen.is-framed img {
+    mix-blend-mode: normal;
+    filter: grayscale(1) sepia(0.15) contrast(1.05) brightness(0.92);
+  }
+}
+
+:root[data-theme="dark"] .hero-specimen.is-framed img {
+  mix-blend-mode: normal;
+  filter: grayscale(1) sepia(0.15) contrast(1.05) brightness(0.92);
+}
+
+.hero-specimen:hover img,
+.hero-specimen:focus-visible img {
+  transform: scale(1.05);
+}
+
+.hero-specimen-caption {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  padding: 2px 5px;
+  background: color-mix(in oklab, var(--ink-btn) 88%, transparent);
+  color: var(--ink-btn-fg);
+  font-size: 11px;
+  line-height: 1.45;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hero-drift-item .hero-celestial-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hero-celestial-img {
+  pointer-events: none;
+  filter: sepia(0.12) contrast(1.03);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .hero-celestial-img {
+    filter: invert(0.84) sepia(0.32) hue-rotate(348deg) brightness(0.95);
+  }
+}
+
+:root[data-theme="dark"] .hero-celestial-img {
+  filter: invert(0.84) sepia(0.32) hue-rotate(348deg) brightness(0.95);
+}
+
+.hero-copy-veil::before {
+  content: "";
+  position: absolute;
+  inset: -64px -90px;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in oklab, var(--bg) 94%, transparent) 0%,
+    color-mix(in oklab, var(--bg) 74%, transparent) 60%,
+    transparent 100%
+  );
+}
+
+/* ============== 古典天文星盘（首页 Planisphere） ============== */
+.planisphere-svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  display: block;
+}
+
+.planisphere-ring {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 1px;
+  opacity: 0.48;
+}
+
+.planisphere-ring-outer {
+  stroke-width: 1.55px;
+  opacity: 0.78;
+}
+
+.planisphere-ring-dashed {
+  stroke-dasharray: 2.5 6.5;
+  opacity: 0.34;
+}
+
+.planisphere-tick {
+  stroke: var(--text);
+  stroke-width: 1px;
+  opacity: 0.44;
+}
+
+.planisphere-spoke {
+  stroke: var(--text);
+  stroke-width: 1px;
+  stroke-dasharray: 1.5 5.5;
+  opacity: 0.34;
+}
+
+.planisphere-sector-label {
+  font-family: var(--font-serif-stack);
+  font-size: 17px;
+  letter-spacing: 0.28em;
+  fill: var(--text-2);
+  transition: fill 260ms var(--ease);
+}
+
+.planisphere-sector-group.is-active .planisphere-sector-label {
+  fill: var(--text);
+  font-weight: 700;
+}
+
+.planisphere-constellation {
+  stroke: var(--taupe);
+  stroke-width: 1.15px;
+  opacity: 0.72;
+  transition: opacity 320ms var(--ease);
+}
+
+.planisphere-constellation.is-dim {
+  opacity: 0.08;
+}
+
+.planisphere-star {
+  cursor: pointer;
+  fill: var(--text);
+  transition: opacity 320ms var(--ease), fill 180ms var(--ease);
+}
+
+.planisphere-star.is-dim {
+  opacity: 0.14;
+}
+
+.planisphere-star:hover,
+.planisphere-star.is-highlighted {
+  fill: var(--accent);
+}
+
+@keyframes planisphere-twinkle {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.74);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .planisphere-star.is-bright .planisphere-star-shape {
+    transform-box: fill-box;
+    transform-origin: 50% 50%;
+    animation: planisphere-twinkle 5.2s ease-in-out infinite;
+  }
+  .planisphere-star.is-bright:nth-child(3n) .planisphere-star-shape {
+    animation-delay: -1.7s;
+  }
+  .planisphere-star.is-bright:nth-child(3n + 1) .planisphere-star-shape {
+    animation-delay: -3.4s;
+  }
+}
+
+.planisphere-tooltip-text {
+  font-family: var(--font-serif-stack);
+  font-size: 20px;
+  font-weight: 700;
+  fill: var(--text);
+  paint-order: stroke;
+  stroke: var(--bg);
+  stroke-width: 7px;
+  stroke-linejoin: round;
+}
+
+/* ============== 仿真便利贴系统（Archival Sticky Notes） ============== */
+.sticky-wall-masonry {
+  columns: 1;
+  column-gap: 1.75rem;
+}
+
+@media (min-width: 640px) {
+  .sticky-wall-masonry {
+    columns: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .sticky-wall-masonry {
+    columns: 3;
+  }
+}
+
+.sticky-note-slot {
+  break-inside: avoid;
+  padding-top: 14px;
+  padding-bottom: 18px;
+}
+
+.sticky-note {
+  position: relative;
+  padding-top: 0.35rem;
+  border-radius: 3px 3px 16px 3px;
+  border: 1px solid color-mix(in oklab, var(--text) 14%, transparent);
+  background-color: var(--note-bg, var(--note-cream));
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.24) 0%,
+      rgba(255, 255, 255, 0) 24%,
+      rgba(58, 47, 39, 0.03) 100%
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 29px,
+      var(--note-rule) 29px,
+      var(--note-rule) 30px
+    );
+  transform: rotate(var(--note-tilt, 0deg));
+  box-shadow:
+    0 1px 2px rgba(58, 47, 39, 0.08),
+    0 10px 22px -14px var(--note-shadow);
+  transition:
+    transform 320ms var(--ease),
+    box-shadow 320ms var(--ease),
+    border-color 220ms var(--ease);
+}
+
+/* 仿真纸张底角微翘阴影（模拟便签底部略微悬离桌面） */
+.sticky-note::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  bottom: 5px;
+  width: 56%;
+  height: 16px;
+  z-index: -1;
+  background: var(--note-shadow);
+  filter: blur(8px);
+  transform: rotate(2.6deg);
+  opacity: 0.52;
+  transition: opacity 320ms var(--ease), transform 320ms var(--ease);
+}
+
+/* 仿真右下折角微翘高光 */
+.sticky-note-curl {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+  border-top-left-radius: 5px;
+  background: linear-gradient(
+    315deg,
+    var(--bg) 47%,
+    color-mix(in oklab, var(--text) 16%, transparent) 49%,
+    color-mix(in oklab, var(--note-bg, var(--note-cream)) 86%, var(--text)) 56%,
+    color-mix(in oklab, var(--note-bg, var(--note-cream)) 96%, #ffffff) 100%
+  );
+}
+
+/* 和纸胶带（Washi Tape）装饰贴片 */
+.sticky-tape {
+  position: absolute;
+  top: -11px;
+  height: 22px;
+  width: 78px;
+  pointer-events: none;
+  background: var(--note-tape);
+  border-inline: 1px dashed color-mix(in oklab, var(--text) 14%, transparent);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.34),
+    0 2px 6px rgba(58, 47, 39, 0.12);
+  backdrop-filter: blur(1px);
+  clip-path: polygon(
+    0% 6%, 4% 0%, 96% 2%, 100% 10%,
+    98% 92%, 94% 100%, 5% 98%, 1% 90%
+  );
+}
+
+.sticky-tape--center {
+  left: 50%;
+  transform: translateX(-50%) rotate(-1.8deg);
+}
+
+.sticky-tape--left {
+  left: 18px;
+  width: 68px;
+  transform: rotate(-7deg);
+}
+
+.sticky-tape--right {
+  right: 22px;
+  width: 68px;
+  transform: rotate(6.5deg);
+}
+
+/* 铜头图钉装饰 */
+.sticky-pin {
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  transform: translateX(-50%);
+  border-radius: 9999px;
+  pointer-events: none;
+  background: radial-gradient(
+    circle at 35% 32%,
+    #e5c5a4 0%,
+    #a87158 55%,
+    #5c3d30 100%
+  );
+  box-shadow:
+    0 3px 6px rgba(58, 47, 39, 0.38),
+    inset 0 1px 2px rgba(255, 255, 255, 0.48);
+}
+
+.sticky-note--cream {
+  --note-bg: var(--note-cream);
+}
+
+.sticky-note--apricot {
+  --note-bg: var(--note-apricot);
+}
+
+.sticky-note--sage {
+  --note-bg: var(--note-sage);
+}
+
+.sticky-note--rose {
+  --note-bg: var(--note-rose);
+}
+
+.sticky-note--butter {
+  --note-bg: var(--note-butter);
+}
+
+.sticky-note:hover,
+.sticky-note:focus-within {
+  z-index: 4;
+  transform: translateY(-6px) rotate(0deg);
+  border-color: color-mix(in oklab, var(--accent) 42%, var(--border));
+  box-shadow:
+    0 2px 4px rgba(58, 47, 39, 0.08),
+    0 22px 40px -20px var(--note-shadow);
+}
+
+.sticky-note:hover::after,
+.sticky-note:focus-within::after {
+  opacity: 0.78;
+  transform: translateY(3px) rotate(1.4deg);
+}
+
+/* ============== 横向滚动玫瑰陶土肖像带 + LifeCommittee 艺术字 ============== */
+.archive-marquee-band {
+  position: relative;
+  display: grid;
+  gap: 1rem;
+  padding-block: 1.5rem;
+  background: var(--rose);
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+@keyframes archive-slide-left {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes archive-slide-right {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.archive-marquee-row {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .archive-marquee-row[data-dir="left"] {
+    animation: archive-slide-left 88s linear infinite;
+  }
+  .archive-marquee-row[data-dir="right"] {
+    animation: archive-slide-right 106s linear infinite;
+  }
+}
+
+.archive-marquee-host[data-paused="true"] .archive-marquee-row,
+.archive-marquee-host:focus-within .archive-marquee-row {
+  animation-play-state: paused;
+}
+
+.archive-marquee-face {
+  position: relative;
+  width: 92px;
+  height: 115px;
+  border-radius: 5px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: color-mix(in oklab, var(--bg) 35%, var(--rose));
+}
+
+@media (min-width: 640px) {
+  .archive-marquee-face {
+    width: 120px;
+    height: 150px;
+  }
+}
+
+.archive-marquee-face img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  filter: grayscale(1) contrast(1.06);
+  mix-blend-mode: multiply;
+  transition: transform 360ms var(--ease);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .archive-marquee-face img {
+    mix-blend-mode: normal;
+    filter: grayscale(1) sepia(0.14) contrast(1.06) brightness(0.86);
+  }
+}
+
+:root[data-theme="dark"] .archive-marquee-face img {
+  mix-blend-mode: normal;
+  filter: grayscale(1) sepia(0.14) contrast(1.06) brightness(0.86);
+}
+
+.archive-marquee-face:hover img,
+.archive-marquee-face:focus-visible img {
+  transform: scale(1.06);
 }
 
 /* 长列表渲染优化 */
@@ -426,7 +1132,6 @@ dialog::backdrop {
   overscroll-behavior: contain;
 }
 
-/* 原生 ⌘K 搜索弹窗与本地备份弹窗 */
 dialog.cmd-dialog {
   width: min(92vw, 44rem);
   max-height: 84vh;
@@ -437,7 +1142,7 @@ dialog.cmd-dialog {
   background: var(--surface);
   color: var(--text);
   overflow: hidden;
-  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.32);
+  box-shadow: 0 28px 72px rgba(24, 18, 13, 0.38);
 }
 
 .cmd-input:focus-visible {
@@ -453,25 +1158,45 @@ dialog.cmd-dialog::backdrop {
   backdrop-filter: blur(4px);
 }
 
-/* ============== 科幻星空思想星图（Star Atlas） ============== */
+/* 随机摘星精装人物弹框 */
+dialog.star-card-dialog {
+  width: min(92vw, 46rem);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  overflow: visible;
+}
+
+dialog.star-card-dialog:not([open]) {
+  display: none;
+}
+
+dialog.star-card-dialog::backdrop {
+  background: var(--backdrop);
+  backdrop-filter: blur(3px);
+}
+
+/* ============== 统一星盘与深空思想星图（Star Atlas） ============== */
 .star-atlas-viewport {
   position: relative;
   overflow: hidden;
   contain: layout style paint;
   background:
-    radial-gradient(ellipse 68% 54% at 24% 22%, rgba(56, 189, 248, 0.14), transparent 62%),
-    radial-gradient(ellipse 58% 48% at 78% 76%, rgba(167, 139, 250, 0.14), transparent 62%),
-    radial-gradient(circle at 50% 50%, #0d1428 0%, #070b15 58%, #04060c 100%);
-  color: #e8edf7;
-  border: 1px solid rgba(148, 163, 184, 0.24);
+    radial-gradient(ellipse 68% 54% at 24% 22%, rgba(216, 166, 121, 0.12), transparent 62%),
+    radial-gradient(ellipse 58% 48% at 78% 76%, rgba(125, 178, 224, 0.14), transparent 62%),
+    radial-gradient(circle at 50% 50%, #171412 0%, #0f0d0c 60%, #090807 100%);
+  color: #efe9dc;
+  border: 1px solid rgba(216, 166, 121, 0.24);
 }
 
+/* 默认宣纸星盘模式（与首页古典星盘 100% 同源） */
 .star-atlas-viewport[data-atlas-theme="archival"] {
   background:
-    radial-gradient(circle at 22% 20%, rgba(154, 43, 34, 0.06), transparent 52%),
-    radial-gradient(circle at 78% 80%, rgba(42, 92, 77, 0.06), transparent 52%),
-    #f3efe5;
-  color: #151412;
+    radial-gradient(circle at 50% 50%, color-mix(in oklab, var(--surface) 92%, var(--bg)) 0%, var(--bg) 74%),
+    var(--bg);
+  color: var(--text);
   border-color: var(--border);
 }
 
@@ -481,11 +1206,11 @@ dialog.cmd-dialog::backdrop {
   inset: 0;
   background-image: linear-gradient(
     to bottom,
-    rgba(148, 163, 184, 0.03) 1px,
+    rgba(216, 166, 121, 0.03) 1px,
     transparent 1px
   );
   background-size: 100% 4px;
-  opacity: 0.45;
+  opacity: 0.4;
 }
 
 @keyframes atlas-orbit-spin {
@@ -503,18 +1228,6 @@ dialog.cmd-dialog::backdrop {
   }
   to {
     transform: rotate(0deg);
-  }
-}
-
-@keyframes atlas-pulse-ring {
-  0%,
-  100% {
-    opacity: 0.35;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 0.85;
-    transform: scale(1.12);
   }
 }
 
@@ -537,27 +1250,29 @@ dialog.cmd-dialog::backdrop {
   }
 }
 
-.atlas-orbit-slow {
-  transform-origin: 500px 360px;
-  animation: atlas-orbit-spin 140s linear infinite;
-}
+@media (prefers-reduced-motion: no-preference) {
+  .atlas-orbit-slow {
+    transform-origin: 500px 360px;
+    animation: atlas-orbit-spin 160s linear infinite;
+  }
 
-.atlas-orbit-rev {
-  transform-origin: 500px 360px;
-  animation: atlas-orbit-spin-rev 180s linear infinite;
-}
+  .atlas-orbit-rev {
+    transform-origin: 500px 360px;
+    animation: atlas-orbit-spin-rev 200s linear infinite;
+  }
 
-.atlas-edge-flow {
-  stroke-dasharray: 8 6;
-  animation: atlas-energy-flow 1.4s linear infinite;
-}
+  .atlas-edge-flow {
+    stroke-dasharray: 8 6;
+    animation: atlas-energy-flow 1.4s linear infinite;
+  }
 
-.atlas-twinkle-a {
-  animation: atlas-star-twinkle 4.4s ease-in-out infinite;
-}
+  .atlas-twinkle-a {
+    animation: atlas-star-twinkle 4.4s ease-in-out infinite;
+  }
 
-.atlas-twinkle-b {
-  animation: atlas-star-twinkle 6.2s ease-in-out 1.6s infinite;
+  .atlas-twinkle-b {
+    animation: atlas-star-twinkle 6.2s ease-in-out 1.6s infinite;
+  }
 }
 
 .atlas-node-interactive {
@@ -619,33 +1334,34 @@ dialog.cmd-dialog::backdrop {
   }
 }
 
-.atlas-beam-draw {
-  stroke-dasharray: 100;
-  stroke-dashoffset: 0;
-  animation: atlas-beam-draw 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
-}
+@media (prefers-reduced-motion: no-preference) {
+  .atlas-beam-draw {
+    stroke-dasharray: 100;
+    stroke-dashoffset: 0;
+    animation: atlas-beam-draw 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
 
-.atlas-beam-fade {
-  animation: atlas-beam-fade 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
-}
+  .atlas-beam-fade {
+    animation: atlas-beam-fade 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
 
-.atlas-star-ignite {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: atlas-star-bloom 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
-}
+  .atlas-star-ignite {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: atlas-star-bloom 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
 
-.atlas-reticle-spin {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: atlas-reticle-rotate 18s linear infinite;
+  .atlas-reticle-spin {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: atlas-reticle-rotate 18s linear infinite;
+  }
 }
 
 .atlas-star-dot {
   transition: fill-opacity 220ms var(--ease), fill 220ms var(--ease);
 }
 
-/* 星图离屏、移动端折叠或标签页隐藏时暂停全部无限循环动效（Modern Web Guidance） */
 .star-atlas-viewport[data-atlas-paused="true"] .atlas-orbit-slow,
 .star-atlas-viewport[data-atlas-paused="true"] .atlas-orbit-rev,
 .star-atlas-viewport[data-atlas-paused="true"] .atlas-edge-flow,
@@ -674,7 +1390,7 @@ dialog.cmd-dialog::backdrop {
 .gwern-trigger {
   text-decoration: underline;
   text-decoration-style: dotted;
-  text-decoration-color: color-mix(in oklab, var(--accent) 55%, var(--border));
+  text-decoration-color: color-mix(in oklab, var(--taupe) 65%, var(--border));
   text-underline-offset: 4px;
   text-decoration-thickness: 1.5px;
   cursor: pointer;
@@ -698,10 +1414,16 @@ dialog.cmd-dialog::backdrop {
   background: var(--surface);
   color: var(--text);
   border: 1px solid color-mix(in oklab, var(--control) 65%, var(--border));
-  border-radius: 4px;
-  box-shadow: 0 20px 52px -12px rgba(0, 0, 0, 0.34),
-    0 2px 10px rgba(0, 0, 0, 0.12);
-  animation: plate-fade 160ms var(--ease);
+  border-radius: 10px;
+  box-shadow:
+    0 22px 54px -16px rgba(34, 24, 17, 0.36),
+    0 2px 10px rgba(34, 24, 17, 0.12);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gwern-popover-card {
+    animation: plate-fade 180ms var(--ease);
+  }
 }
 
 .gwern-popover-card.is-layer-2 {
@@ -737,7 +1459,7 @@ dialog.cmd-dialog::backdrop {
 @keyframes plate-fade {
   from {
     opacity: 0;
-    transform: translateY(4px);
+    transform: translateY(6px);
   }
   to {
     opacity: 1;
@@ -745,14 +1467,16 @@ dialog.cmd-dialog::backdrop {
   }
 }
 
-.animate-plate {
-  animation: plate-fade 200ms var(--ease);
+@media (prefers-reduced-motion: no-preference) {
+  .animate-plate {
+    animation: plate-fade 240ms var(--ease);
+  }
 }
 
 @keyframes roundtable-seat-pop {
   from {
     opacity: 0;
-    transform: scale(0.76);
+    transform: scale(0.78);
   }
   to {
     opacity: 1;
@@ -760,8 +1484,10 @@ dialog.cmd-dialog::backdrop {
   }
 }
 
-.roundtable-seat-enter {
-  animation: roundtable-seat-pop 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+@media (prefers-reduced-motion: no-preference) {
+  .roundtable-seat-enter {
+    animation: roundtable-seat-pop 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
 }
 
 .roundtable-chord-line {
@@ -773,82 +1499,14 @@ dialog.cmd-dialog::backdrop {
   transition: stroke-dasharray 320ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* ============== 首页 5 幕式产品叙事动效（2026 原生 CSS） ============== */
-.home-cosmos-band {
-  position: relative;
-  background:
-    radial-gradient(ellipse 68% 48% at 18% 12%, rgba(56, 189, 248, 0.12), transparent 60%),
-    radial-gradient(ellipse 56% 42% at 84% 88%, rgba(226, 184, 107, 0.1), transparent 58%),
-    linear-gradient(180deg, #070b14 0%, #090e1c 50%, #060912 100%);
-  border-top: 1px solid rgba(148, 163, 184, 0.2);
-  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
-}
-
-.home-reel-track {
-  display: flex;
-  gap: 1.25rem;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  overscroll-behavior-x: contain;
-  touch-action: manipulation;
-  scrollbar-width: none;
-  padding-inline: 0.25rem;
-  padding-bottom: 0.5rem;
-}
-
-.home-reel-track::-webkit-scrollbar {
-  display: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .home-reel-track {
-    scroll-behavior: smooth;
-  }
-}
-
-.home-aap-pill {
-  position: sticky;
-  bottom: 4.35rem;
-  z-index: 20;
-  background: color-mix(in oklab, var(--surface) 78%, transparent);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.24);
-}
-
-@keyframes home-dot-fill {
-  from {
-    transform: scaleX(0);
-  }
-  to {
-    transform: scaleX(1);
-  }
-}
-
-.home-aap-dot-progress {
-  transform-origin: left center;
-  transform: scaleX(1);
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .home-aap-dot-progress[data-active="true"] {
-    animation: home-dot-fill 6000ms linear both;
-  }
-  .home-aap-dot-progress[data-paused="true"] {
-    animation-play-state: paused;
-  }
-}
-
 @keyframes spring-enter {
   from {
     opacity: 0;
-    translate: 0 10px;
-    scale: 0.97;
+    transform: translateY(10px) scale(0.985);
   }
   to {
     opacity: 1;
-    translate: 0 0;
-    scale: 1;
+    transform: translateY(0) scale(1);
   }
 }
 
@@ -858,134 +1516,39 @@ dialog.cmd-dialog::backdrop {
 
 @media (prefers-reduced-motion: no-preference) {
   .spring-swap {
-    animation: spring-enter 380ms ease-out both;
-    animation: spring-enter 440ms linear(0, 0.45 15%, 1.06 38%, 0.98 62%, 1.01 82%, 1) both;
+    animation: spring-enter 380ms var(--ease) both;
   }
 }
 
-.lab-accordion-body {
-  display: grid;
-  grid-template-rows: 0fr;
-  transition: grid-template-rows 280ms var(--ease);
-}
-
-.lab-accordion-body[data-open="true"] {
-  grid-template-rows: 1fr;
-}
-
-.lab-accordion-inner {
-  overflow: hidden;
-}
-
-@keyframes marquee-left {
-  from {
-    transform: translate3d(0, 0, 0);
-  }
-  to {
-    transform: translate3d(-50%, 0, 0);
-  }
-}
-
-@keyframes marquee-right {
-  from {
-    transform: translate3d(-50%, 0, 0);
-  }
-  to {
-    transform: translate3d(0, 0, 0);
-  }
-}
-
-.portrait-marquee-track {
-  display: flex;
-  width: max-content;
-  will-change: transform;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .portrait-marquee-track[data-dir="left"] {
-    animation: marquee-left 52s linear infinite;
-  }
-  .portrait-marquee-track[data-dir="right"] {
-    animation: marquee-right 56s linear infinite;
-  }
-}
-
-.portrait-marquee-host[data-paused="true"] .portrait-marquee-track,
-.portrait-marquee-host:hover .portrait-marquee-track,
-.portrait-marquee-host:focus-within .portrait-marquee-track {
-  animation-play-state: paused;
-}
-
-/* 仅对非首屏标题与段落做轻柔入画，避免把内层粘性控件或大卡片置于持续合成位移中 */
+/* 滚动入画（原生 View Timeline 渐进增强） */
 @media (prefers-reduced-motion: no-preference) {
   @supports ((animation-timeline: view()) and (animation-range: entry)) {
     @keyframes reveal-rise {
       from {
         opacity: 0.25;
-        translate: 0 22px;
+        transform: translateY(20px);
       }
       to {
         opacity: 1;
-        translate: 0 0;
+        transform: translateY(0);
       }
     }
 
     .reveal-on-scroll {
       animation: reveal-rise auto linear both;
       animation-timeline: view();
-      animation-range: entry 0% cover 20%;
-    }
-  }
-
-  @supports ((animation-timeline: scroll()) and (animation-range: 0% 100%)) {
-    @keyframes hero-drift-out {
-      from {
-        translate: 0 0;
-        opacity: 1;
-      }
-      to {
-        translate: 0 -56px;
-        opacity: 0.25;
-      }
-    }
-
-    .hero-parallax-backdrop {
-      animation: hero-drift-out auto linear both;
-      animation-timeline: scroll(root);
-      animation-range: 0% 24%;
+      animation-range: entry 0% cover 18%;
     }
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-plate,
-  .spring-swap,
-  .reveal-on-scroll,
-  .hero-parallax-backdrop,
-  .home-aap-dot-progress,
-  .portrait-marquee-track,
-  .lab-accordion-body,
-  .site-header,
-  .atlas-orbit-slow,
-  .atlas-orbit-rev,
-  .atlas-edge-flow,
-  .atlas-twinkle-a,
-  .atlas-twinkle-b,
-  .atlas-beam-draw,
-  .atlas-beam-fade,
-  .atlas-star-ignite,
-  .atlas-reticle-spin,
-  .atlas-star-dot,
-  .atlas-mobile-sticky,
-  .roundtable-seat-enter,
-  .roundtable-chord-line,
-  .roundtable-arc-progress,
-  .gwern-popover-card {
-    animation: none !important;
-    transition: none !important;
-  }
   html {
     scroll-behavior: auto;
+  }
+  .sticky-note,
+  .sticky-note::after {
+    transition: none;
   }
 }
 
@@ -994,12 +1557,16 @@ dialog.cmd-dialog::backdrop {
   .btn-ghost {
     border: 1px solid ButtonText;
   }
-  .portrait-vignette {
+  body::before,
+  .portrait-vignette,
+  .sticky-note::after,
+  .sticky-tape {
     display: none;
   }
 }
 
 @media print {
+  body::before,
   .site-header,
   .site-footer,
   .no-print {
@@ -1010,9 +1577,12 @@ dialog.cmd-dialog::backdrop {
     color: #111110 !important;
   }
   .cv-card,
-  .cv-row {
+  .cv-row,
+  .sticky-note {
     content-visibility: visible !important;
     break-inside: avoid;
+    transform: none !important;
+    box-shadow: none !important;
   }
 }
 

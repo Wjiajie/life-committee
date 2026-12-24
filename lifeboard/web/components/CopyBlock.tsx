@@ -22,8 +22,8 @@ export function CopyBlock({ label, content, wrap = true }: Props) {
   }
 
   return (
-    <div className="min-w-0 max-w-full overflow-hidden rounded-[3px] border border-border bg-surface-2">
-      <div className="flex items-center justify-between border-b border-border px-4 py-2 text-xs">
+    <div className="min-w-0 max-w-full overflow-hidden rounded-[8px] border border-border bg-surface shadow-[0_6px_18px_-14px_rgba(58,47,39,0.18)]">
+      <div className="flex items-center justify-between border-b border-border bg-surface-2/55 px-4 py-2 text-xs">
         <span className="font-mono-num text-text-3">{label}</span>
         <button
           type="button"

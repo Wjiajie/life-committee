@@ -19,7 +19,7 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={handleToggle}
-      className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-[3px] border border-border bg-transparent px-2 text-text-2 transition-colors hover:border-control hover:bg-surface-2 hover:text-text"
+      className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-[6px] border border-border bg-surface/70 px-2 text-text-2 transition-colors hover:border-control hover:bg-surface-2 hover:text-text"
       title="切换昼 / 夜主题"
     >
       {/* 亮色态显示月亮图标（提示切到暗色沙龙） */}
